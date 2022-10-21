@@ -702,7 +702,7 @@ After supper, Phyebe rested against Yokasteya, who played idly with her hair. Si
 She, the ninety-first Khara, would become what her ninety predecessors only pretended to be. In the innermost fires of Egdiljalu, she would become the bearer, the mother, of Wisdom.
 
 
-<newnew>
+
 **Chapter XXV**
 24 Early Spring IA129 
 
