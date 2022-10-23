@@ -702,7 +702,7 @@ After supper, Phyebe rested against Yokasteya, who played idly with her hair. Si
 She, the ninety-first Khara, would become what her ninety predecessors only pretended to be. In the innermost fires of Egdiljalu, she would become the bearer, the mother, of Wisdom.
 
 
-
+<newnew>
 **Chapter XXV**
 24 Early Spring IA129 
 
@@ -718,7 +718,10 @@ The long march through the gray wastes of the Nedermundus awaited most of them, 
 
 He wondered what would become of friends who survived him, and of his sister Aleanna. *I am sorry sister, may the Brotherhood save you from your own imprisonment.* He hoped that Amnar and Lucius would leave Helyopol, and would not be foolish enough to try and continue his work. At trial, he determined to tell them to not to, through whatever advocate given him. 
 
-Again, he could see the river that separated Mundus from Arcadia, and on the opposite side, in the distance, he could see its version of the Villa Viti, of Tré Arbi, and of the Brotherhood Fortress-Academy. They appeared as they had appeared to him in his childhood, before everything changed, when he was still innocent.
+Again, he could see the river that separated Mundus from Arcadia, and on the opposite side, in the distance, he could see its version of the Villa Viti, of Tré Arbi, and of the Brotherhood★ Fortress-Academy. They appeared as they had appeared to him in his childhood, before everything changed, when he was still innocent.
+
+;;★ Did you intend an apostrophe-s here?
+
 
 "But what of the innocents?" a voice from atop the bridge addressed him, and Aledonus' blood froze. He saw Nemon, and at his side, Selena--as the rat-eyed demoness, though dressed as the orphans' *Blue Lady*. "What have you accomplished in denying me my due for a little while?" Nemon continued.
 
@@ -754,7 +757,10 @@ Aledonus did not say yes, but he did not yet say no. And of that fact, he began 
 
 When he reopened them, Reverend-Mother Vorena stood before him, holding a lantern. Accompanying her were two men, dressed as temple guards. One he did not recognize, but the other he did--the elderly locksmith named Nadoros Eknadorou.
 
-"Miodomo, Aledonus," Vorena said, "please tell me you're okay." She could see the heavy and dark bags beneath his eyes, and the starved terror of his countenance. 
+"Miodomo, Aledonus," Vorena said, "please tell me you're okay★." She could see the heavy and dark bags beneath his eyes, and the starved terror of his countenance. 
+
+;;★'okay' feels a bit low-register for a sentence that stars with 'miodomo', from a person of such prestige.
+
 
 His heart swelled with relief and joy at the sight of her, and he almost cried. However, he took hold of himself as best he could, and said, "It is good to see you, excellency. I am not yet dead, though I've been better." 
 
@@ -768,3 +774,4 @@ With an elbow, Nadoros silenced him.
 
 Now Alé chuckled. "Indeed, the gods yet surprise me."
 
+;;The gradual progression of Ale through temptation & the resolution of his soul, I like how this is unfolding. Having Nemon appear in his visions - I assume Nemon is actually appearing in his mind, but even if these are just phantasms born of Ale's own doubt, or stirred by other demons, they do help to give Nemon more pagetime, to establish him as a persistent figure & threat. Which is v important for a character who is a threat - or meant to be of great import in the grand scheme of the story in general. So the closest we got to an appearance of Sauron in Lord of the Rings was prolly when Aragorn stared him down in the Plantir, but Sauron is spoken of often & the fruits of his works present to all. In Moby Dick Ahab's rumor precedes him -- so do, does the Whale's. I think you are handling this thing quite well. I look forward to seeing Aledoomer reborn as Aledonus the White Pilled.
