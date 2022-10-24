@@ -702,36 +702,33 @@ After supper, Phyebe rested against Yokasteya, who played idly with her hair. Si
 She, the ninety-first Khara, would become what her ninety predecessors only pretended to be. In the innermost fires of Egdiljalu, she would become the bearer, the mother, of Wisdom.
 
 
-<newnew>
+
 **Chapter XXV**
 24 Early Spring IA129 
 
-Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but his stomach grew accustomed to lack, and lethargy replaced the pain. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
+Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but then his stomach grew accustomed to lack, and lethargy replaced the pain--except in his leg. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
 
-Some of the jailers' visits were not to make clamor, but to bring food before his eyes and nostrils, and eat before him. In the earlier hours of his imprisonment, he ignored them, though as time continued, he found it harder to do so. Before any thought might arise in his mind to the contrary, the sight of illumination, the smell of food, and the presence of another, could not but represent hope to the body.
+Some of the jailers' visits were not to make clamor, but to bring food before his eyes and nostrils, and eat in his sight. In the earlier hours of his imprisonment, he ignored them, though as time continued, he found it harder to do so. Before any thought might arise in his mind to the contrary, the sight of illumination, the smell of food, and the presence of another, could not but represent hope to his body.
 
-Most of the time, however, there was only the darkness and solitude. He endured by the knowledge that he would soon die. His enemies would have their victory, and dance on the graves of the Macandri, but then they too would die. Doubtless, Nemon and his bandit army would, sooner or later, descend upon Helyopol, and many would die. 
+Most of the time, however, there was only darkness and solitude. He endured by the knowledge that he would soon die. It was his consolation. His enemies would have their victory, and dance before the mausolea of the Macandri, but then they too would die. Doubtless, Nemon and his bandit army would, sooner or later, descend upon Helyopol, and many would die. 
 
 The long march through the gray wastes of the Nedermundus awaited most of them, and he made no judgment as to who would find their way to Arcadia, who would spend the remainder of time in the Gray City of Filicia, and who would be cast into the Abyss. He only knew that he would not be alone in death, and he wondered whom he might encounter on his own way to Arcadia.
 
 *Those souls who fell by my sword in Thur,* he thought, *I will show those lost in the wastes the way to Agapa's Valley.*
 
-He wondered what would become of friends who survived him, and of his sister Aleanna. *I am sorry sister, may the Brotherhood save you from your own imprisonment.* He hoped that Amnar and Lucius would leave Helyopol, and would not be foolish enough to try and continue his work. At trial, he determined to tell them to not to, through whatever advocate given him. 
+He wondered what would become of friends who survived him, and of Aleanna. *I am sorry sister, may the Brotherhood save you from your own imprisonment.* He hoped that Amnar and Lucius would leave Helyopol, and would not be foolish enough to try and continue his work. At trial, he determined to tell them not to, through whatever advocate might be given him. 
 
-Again, he could see the river that separated Mundus from Arcadia, and on the opposite side, in the distance, he could see its version of the Villa Viti, of Tré Arbi, and of the Brotherhood{} Fortress-Academy. They appeared as they had appeared to him in his childhood, before everything changed, when he was still innocent.
+Again, he could see the river that separated Mundus from Arcadia, and on the opposite side, in the distance, he could see its version of the Villa Viti, of Tré Arbi, and of the Brotherhood's Fortress-Academy. They appeared as they had appeared to him in his childhood, before everything changed, when he was still innocent.
 
-;;[1: Did you intend an apostrophe-s here?]
-
-
-"But what of the innocents?" a voice from atop the bridge addressed him, and Aledonus' blood froze. He saw Nemon, and at his side, Selena--as the rat-eyed demoness, though dressed as the orphans' *Blue Lady*. "What have you accomplished in denying me my due for a little while?" Nemon continued.
+"But what of the innocents?" a voice from atop the river's bridge addressed him, and Aledonus' blood froze. He saw Nemon, and at his side, Selena--as the rat-eyed demoness, though dressed as the orphans' *Blue Lady*. "What have you accomplished in denying me my due for a little while?" Nemon continued.
 
 Aledonus replied, "I have denied you the Red Diamond."
 
-"No worry, as I tear your Brotherhood apart, I am sure someone will tell me where it is hiding."
+"No worry, as I tear the Brotherhood apart, I am sure someone will tell me where it is hiding."
 
 "So you come to gloat and mock. I have nothing to say to you. Stand aside!"
 
-Selena shivered upon hearing him issue a command, but hastened to regain her composure. "Neither of us can yet enter," she said.
+Selena shivered upon hearing him issue a command, but then hastened to regain her composure. "None of us can yet enter," she said.
 
 "Alé," Nemon said, "I will have the diamond, and the children, as is my birthright. And you can do nothing to stop me. Rest assured, for your little stunt a few days ago, I will demand eighty more to replace the eighty you denied me. However, I do not come to gloat and mock, but to offer you a gift."
 
@@ -739,40 +736,36 @@ Selena shivered upon hearing him issue a command, but hastened to regain her com
 
 "Naevius."
 
-Aledonus did not reply, but Nemon could see the boy Macander, ever so slightly, begin to soften to his words. 
+Aledonus did not reply, but Nemon could see the boy Macander, ever so slightly, begin to soften in his resistance. 
 
-"Can you depart Mundus without vengeance? I can ensure that Naevius *suffers*; I can deliver him to you. Before the gods and Heaven, I swear it to you."
+"Can you depart Mundus without vengeance?" Nemon continued, "I can ensure that Naevius *suffers*; I can deliver him to you. Before the gods and Heaven, I swear it to you."
 
 Aledonus found that he did not immediately decline.
 
-"And it would be only the beginning, Alé," Nemon continued. "All those cowardly senators who delight in the massacre of your family, who trade your sister like chattel, and even now seek to kill you and your friends--I can put them beneath your foot."
+"And it would be only the beginning, Alé. All those cowardly senators who delight in the massacre of your family, who trade your sister like chattel, and even now seek to kill you and your friends--I can put them beneath your heel."
 
 "Arcadia is mere wishful thinking, Alé," Selena said, "a projection of long-lost childhood memories. Death is only oblivion."
 
-A fear not his own, but foreign and unfamiliar, occurred to Aledonus, that the demoness' claim was true. He found himself unconvinced of the truth of death as dreamless sleep, and yet still he felt afraid. *They torment me with psychic tricks and temptations*
+A fear not his own, but foreign and unfamiliar, occurred to Aledonus, that the demoness' claim was true. He found himself unconvinced of the truth of death as dreamless sleep, and yet still he felt afraid. *They torment me with psychic tricks and temptations.*
 
-Nemon spoke. "Bow before me, and I will make you ruler of Helyopol, a revenant-emperor whom all would fear, my viceroy."
+Nemon spoke. "Bow before me, and I will make you ruler of Helyopol, a revenant-emperor whom all would fear, my viceregent."
 
-Aledonus did not say yes, but he did not yet say no. And of that fact, he began to feel a fear which was very much his own. Then, a light like a second sun, descended from Mount Pax Nuvu, a woman of immeasurable beauty, clothed in the very rays she emitted, approached in the distance. Nemon and Selena vanished, and the brightness compelled Aledonus to close his eyes.
+Aledonus did not say yes, but he did not yet say no. And of that fact, he began to feel a fear which was very much his own. Then, a light like a second sun, descended from Mount Pax Nuvu, a woman of immeasurable beauty, clothed in the very rays she emanated, approached in the distance. Nemon and Selena vanished, and the brightness compelled Aledonus to close his eyes.
 
 When he reopened them, Reverend-Mother Vorena stood before him, holding a lantern. Accompanying her were two men, dressed as temple guards. One he did not recognize, but the other he did--the elderly locksmith named Nadoros Eknadorou.
 
-"Miodomo, Aledonus," Vorena said, "please tell me you're okay{}." She could see the heavy and dark bags beneath his eyes, and the starved terror of his countenance. 
-
-;;[1: 'okay' feels a bit low-register for a sentence that stars with 'miodomo', from a person of such prestige]
-
+"Miodomo, Aledonus," Vorena said, "I can see they have treated your cruelly." Her manner was more motherly than formal. She could see the heavy and dark bags beneath his eyes, and the starved terror of his countenance. 
 
 His heart swelled with relief and joy at the sight of her, and he almost cried. However, he took hold of himself as best he could, and said, "It is good to see you, excellency. I am not yet dead, though I've been better." 
 
-One of the men with Vorena, the younger, chuckled and murmured, "No sh--"
+One of the men with Vorena, the younger, muttered, "No shit..."
 
-With an elbow, Nadoros silenced him.
+With an elbow, Nadoros chastised him.
 
 "I met both of these men," said Vorena, "on my way here. I am permitted to visit you as I am a part of your advocacy, and these have been permitted to join me in this visit in guise of my bodyguards. 
 
-"This silver-haired gentleman tells me you two are acquainted; he is Nadoros the Locksmith. And this brawny young man says he...well I'll let him tell you himself in time. They both sought an audience with you, Aledonus, if you'd believe it."
+"This silver-haired gentleman tells me you two are acquainted; he is Nadoros the Locksmith. And this brawny young man says he...well I'll let him tell you himself, in time. They both sought an audience with you, Aledonus, if you'd believe it."
 
-Now Alé chuckled. "Indeed, the gods yet surprise me."
+Alé chuckled. "Is that so? The gods surprise me yet."
 
-<general-commentary>
-;;[The gradual progression of Ale through temptation & the resolution of his soul, I like how this is unfolding. Having Nemon appear in his visions - I assume Nemon is actually appearing in his mind, but even if these are just phantasms born of Ale's own doubt, or stirred by other demons, they do help to give Nemon more pagetime, to establish him as a persistent figure & threat. Which is v important for a character who is a threat - or meant to be of great import in the grand scheme of the story in general. So the closest we got to an appearance of Sauron in Lord of the Rings was prolly when Aragorn stared him down in the Plantir, but Sauron is spoken of often & the fruits of his works present to all. In Moby Dick Ahab's rumor precedes him -- so do, does the Whale's. I think you are handling this thing quite well. I look forward to seeing Aledoomer reborn as Aledonus the White Pilled.]
+x
