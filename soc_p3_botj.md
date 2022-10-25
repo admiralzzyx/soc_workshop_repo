@@ -762,10 +762,82 @@ One of the men with Vorena, the younger, muttered, "No shit..."
 
 With an elbow, Nadoros chastised him.
 
-"I met both of these men," said Vorena, "on my way here. I am permitted to visit you as I am a part of your advocacy, and these have been permitted to join me in this visit in guise of my bodyguards. 
+"I met both of these men on my way here," said Vorena, "I am permitted to visit you as your advocate, and these have been permitted to join me in this visit in guise of my bodyguards. 
 
 "This silver-haired gentleman tells me you two are acquainted; he is Nadoros the Locksmith. And this brawny young man says he...well I'll let him tell you himself, in time. They both sought an audience with you, Aledonus, if you'd believe it."
 
 Alé chuckled. "Is that so? The gods surprise me yet."
+<newnew>
 
-x
+"Unfortunately," said Vorena, "no lawyer of any ability in Helyopol is willing to take-up your advocacy. In such cases, the Temple of Agapa has been known to advocate for those whom otherwise would be without. Normally, it would be strange that none would represent a noble--the son of a former doxe even--at trial, but none wish enmity with the Kleoba."
+
+"That is understandable," replied Aledonus, "but why have you chosen my advocacy? Did my ravings in the gardens of the Gold Hills move you so?"
+
+Vorena shrugged. "I prayed on it to the goddess. It seemed the right thing to do."
+
+"Though, frankly, I expect to die, I appreciate your help. I do not suspect that you have much faith in any particular trial strategy?"
+
+"None," said Vorena. "The jury was handpicked by Procurator Vares and Ilicia. The governor himself will preside as judge, though he will, as he always does, do as Vares advises, and Vares will advise your guilt and execution."
+
+"I have made peace with death--"
+
+"What?!" interrupted the brawny man. "You're the fucking Hero of Helyopol!"
+
+Aledonus paused in surprise, staring at the man. "I apologize, Pounosian," he said, regaining his composure. "I've not heard many use that title, but you're the first to say it non-sarcastically. What might I call you?"
+
+"I am Purbakos of Helyopol," he said, adding upon realizing his impropriety, "Miodomo."
+
+"Purbakos," Aledonus said, "what would you have me do? Even if I wanted to, I am here, firmly in my enemy's grasp. I have done what I could, and the gods have done as they have willed."
+
+"You speak prematurely," said Vorena. "Heaven's will is not yet played-out. You yet live."
+
+"Yes, Miodomo, you're not dead yet. Hell, I've been in situations just as sticky, and I pulled through," said Purbakos. "Please don't give up now, I need your help."
+
+"And how might I help you?"
+
+Purbakos knelt upon on knee, and bowed his head. "I am ashamed to admit it, but I have spent my life serving evil men, O Noble Macander. But the gods have given me a mission--two now actually--and I must do them to repent for my lifetime of sin. 
+
+"Gaius the Thinker said you are descended from Anaxos Hupatos the World-Conqueror, that means you are the Anaxos of Helyopol, I think."
+
+"The last Anaxos to reign here died decades ago, Purbakos," Aledonus replied.
+
+Purbakos stood again, as his knee began to ache against the stone floor. He said, confused, "Wasn't your father our ruler before he...passed, Miodomo?"
+
+"I suppose that much is true, but neither my father nor I have any power here. I possess no scepter and no crown. Nor do does anyone, save you, recognize my claim to the office."
+
+"But you killed the sorceress-priestess, and I heard of how you and three companions slew twenty of our men--"
+
+"So you are Kleoba?"
+
+Purbakos bowed his head in shame. "I confess it, yes, Miodomo, I was. But I renounce Mezkyos and Nemon and all criminality!" He took to his knee again. "And I would swear fealty to Anaxos Aledonus Macander, as his warrior and servant, in hopes that he would help me with my quest to bury Valiska and her father, and to rescue my friend Megalye."
+
+"What has happened to your friend, this Megalye?"
+
+"The villain Bopor has made her, a citizen of the Republic by birthright, a slave, to be prostituted for a copper a customer, till she dies."
+
+"That's horrible," said Vorena, and Nadoros shook his head in disgust.
+
+"You gave Bopor his bruises, Miodomo," said Purbakos. "I know you're not afraid of him, and I'm not either, but Megalye is."
+
+"This news saddens my heart, Purbakos, but I cannot escape. They have me under heavy guard. I wish I could help you, but, I am neither the hero nor the anaxos of Helyopol."
+
+"You're wrong, Miodomo," Purbakos replied, returning to his feet, and looking Aledonus in the eye. "If you want to escape, you will."
+
+"Though I cannot yet explain why," Vorena said, "I agree."
+
+"You brought my granddaughter back, in defiance of even Nemon, from the bowels of a dungeon no doubt similar to this one," said Nadoros. "I refuse to believe this ends here. No, I'm not letting go of my newfound hope so quickly. You've got to regain your strength; Helyopol needs you." The locksmith reached into his linothorax cuirass, withdrawing something wrapped in waxed parchment. "Baked fish, Miodomo, wanted to thank you for bringing my little girl back."
+
+Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, he devoured it once he could see and smell the food. As he picked at the flesh with his fingers, and ate, between bytes he spoke. "Apologies. I have not eaten in days." 
+
+Nadoros then handed him a waterskin, and Aledonus drank deeply.
+
+"Though there is no hope in a legal victory," Vorena said, "There is value in using this trial to win the public to your side, and there are other machinations at play. Your friends in Helyopol have not forgotten you, Aledonus. Lucius has not given up on you."
+
+Aledonus sat in his cell, bemused at how food and drink, and the company of those not assigned to torment him, blunted his grimness. 
+
+"Please, promise me only this if nothing else," said Vorena, "that if a chance at escape appears, you will not decline it."
+
+"All of you seem quite intent on my not making peace with death," Aledonus laughed a pained laugh.
+
+"Helyopol had made its peace with death too," said Nadoros, "And then you arrived." 
+
