@@ -781,11 +781,15 @@ Vorena shrugged. "I prayed on it to the goddess. It seemed the right thing to do
 
 "I have made peace with death--"
 
-"What?!" interrupted the brawny man. "You're the fucking Hero of Helyopol!"
+"What?!" interrupted the brawny man. "You're the fucking Hero of Helyopol!🌙"
+
+;;🌙This got a chuckle out of me, in a good way.
 
 Aledonus paused in surprise, staring at the man. "I apologize, Pounosian," he said, regaining his composure. "I've not heard many use that title, but you're the first to say it non-sarcastically. What might I call you?"
 
-"I am Purbakos of Helyopol," he said, adding upon realizing his impropriety, "Miodomo."
+"I am Purbakos🌙 of Helyopol," he said, adding upon realizing his impropriety, "Miodomo."
+
+;;🌙 Dude it Purbakos! Interesting how he shows up with Vorena. I don't recall him knowing her beforehand.
 
 "Purbakos," Aledonus said, "what would you have me do? Even if I wanted to, I am here, firmly in my enemy's grasp. I have done what I could, and the gods have done as they have willed."
 
@@ -797,7 +801,9 @@ Aledonus paused in surprise, staring at the man. "I apologize, Pounosian," he sa
 
 Purbakos knelt upon on knee, and bowed his head. "I am ashamed to admit it, but I have spent my life serving evil men, O Noble Macander. But the gods have given me a mission--two now actually--and I must do them to repent for my lifetime of sin. 
 
-"Gaius the Thinker said you are descended from Anaxos Hupatos the World-Conqueror, that means you are the Anaxos of Helyopol, I think."
+"Gaius the Thinker said you are descended from Anaxos Hupatos the World-Conqueror, that means you are the Anaxos🌙 of Helyopol, I think."
+
+;;🌙"Anaxos" is interesting to me. I understand it's derived from 'anax', but why the -os? Or is this just a grammatical feature of the conlang?
 
 "The last Anaxos to reign here died decades ago, Purbakos," Aledonus replied.
 
@@ -809,7 +815,9 @@ Purbakos stood again, as his knee began to ache against the stone floor. He said
 
 "So you are Kleoba?"
 
-Purbakos bowed his head in shame. "I confess it, yes, Miodomo, I was. But I renounce Mezkyos and Nemon and all criminality!" He took to his knee again. "And I would swear fealty to Anaxos Aledonus Macander, as his warrior and servant, in hopes that he would help me with my quest to bury Valiska and her father, and to rescue my friend Megalye."
+Purbakos bowed his head in shame. "I confess it, yes, Miodomo, I was. But I renounce Mezkyos and Nemon and all criminality!" He took to his knee again. "And I would swear fealty to Anaxos Aledonus Macander, as his warrior and servant, in hopes that he would help me with my quest to bury Valiska and her father, and to rescue my friend Megalye."🌙
+
+;;🌙I really, really like Purbakos' simplicity & straightforwardness. & the simple honesty of his repentance as well. He's quite far removed from le GRRM-esque schemer sort of character that plebbitors delight in.
 
 "What has happened to your friend, this Megalye?"
 
@@ -825,9 +833,11 @@ Purbakos bowed his head in shame. "I confess it, yes, Miodomo, I was. But I reno
 
 "Though I cannot yet explain why," Vorena said, "I agree."
 
-"You brought my granddaughter back, in defiance of even Nemon, from the bowels of a dungeon no doubt similar to this one," said Nadoros. "I refuse to believe this ends here. No, I'm not letting go of my newfound hope so quickly. You've got to regain your strength; Helyopol needs you." The locksmith reached into his linothorax cuirass, withdrawing something wrapped in waxed parchment. "Baked fish, Miodomo, wanted to thank you for bringing my little girl back."
+"You brought my granddaughter back, in defiance of even Nemon, from the bowels of a dungeon no doubt similar to this one," said Nadoros. "I refuse to believe this ends here. No, I'm not letting go of my newfound hope so quickly. You've got to regain your strength; Helyopol needs you." The locksmith reached into his linothorax cuirass, withdrawing something wrapped in waxed parchment. "Baked fish, Miodomo,🌙 wanted to thank you for bringing my little girl back."
 
-Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, he devoured it once he could see and smell the food. As he picked at the flesh with his fingers, and ate, between bytes he spoke. "Apologies. I have not eaten in days." 
+;;🌙I would put a semicolon here rather than a comma, so it's clear he's subject-dropping & referring to his own desire, & not stating that the baked fish wanted to thank Ale.
+
+Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, he devoured it once he could see and smell the food. As he picked at the flesh with his fingers, and ate, between bites he spoke. "Apologies. I have not eaten in days."
 
 Nadoros then handed him a waterskin, and Aledonus drank deeply.
 
@@ -835,9 +845,14 @@ Nadoros then handed him a waterskin, and Aledonus drank deeply.
 
 Aledonus sat in his cell, bemused at how food and drink, and the company of those not assigned to torment him, blunted his grimness. 
 
-"Please, promise me only this if nothing else," said Vorena, "that if a chance at escape appears, you will not decline it."
+"Please, promise me only this if nothing else," said Vorena, "that if a chance at escape appears, you will not refuse it."
 
-"All of you seem quite intent on my not making peace with death," Aledonus laughed a pained laugh.
+"All of you seem quite intent on my not making peace with death,"🌙 Aledonus laughed a pained laugh.
 
-"Helyopol had made its peace with death too," said Nadoros, "And then you arrived." 
+;;🌙 Should be a period at the end of the quote-encased speaking. What he said was not a pained laugh, after all.
 
+"Helyopol had made its peace with death too," said Nadoros, "And then you arrived."🌙
+
+;;🌙Good comeback.
+
+;;I see the process of Ale's whitepilling is underway. Good, good. I think you are handling this v well. My only issue -- this may be a fault of my own memory -- is how a Kleoba enforcer like Purbakos was able to win Vorena & Nadoros' trust. Well, I suppose word on the street being that the Kleoba is out for his head, would incline them to trust him. But as far as I recall, this has not been indicated at all to the reader (unless, once again, I am mis-remembering).
