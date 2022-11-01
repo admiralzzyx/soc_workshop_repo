@@ -1222,7 +1222,7 @@ He recognized the voice which called his name. “Stay behind me and be prepared
 
 “It's my life on the line too,” Lira replied. “But fine. I agree to your terms. Who are your friends?” She looked at Aledonus, but could only barely see his face under his hood and through the weather.
 
-“We will be staying at the Anaxos Krastor Inn in the city, for now. Goodbye, Lira.”
+“We will be staying at the anax Krastor Inn in the city, for now. Goodbye, Lira.”
 
 “Wait!” she shouted as he began to turn back around, to the south. “Some of Mezkyos' men, under Galagos, are searching for you down the road. They have been commanded to kill you, unless I should find you first. I must come with you.”
 
