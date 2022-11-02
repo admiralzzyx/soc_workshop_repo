@@ -134,7 +134,7 @@ He returned to his bedroom, to his sleeping wife.
 
 ♦♦♦
 
-When the slave opened the gate to the orphanage courtyard, the well-kept garden contrasted sharply with the crowded, urban world outside. It even smelled different--earthy; the city's scents of sweat and wood smoke and spices did not penetrate the garden walls. Aledonus and Lucius stepped inside, and the gate was closed behind them.
+When the slave opened the gate to the orphanage courtyard, the well-kept garden contrasted sharply with the crowded, urban world outside. It even smelled different--earthy; the city's bombardment of scents--from discount perfume to the smell of wet stray dogs--somehow did not penetrate the garden walls. Aledonus and Lucius stepped inside, and the gate was closed behind them.
 
 “Reminds me of the gardens back home, back at the Villa Viti,” said Lucius. Aledonus agreed, but remained silent. The slave which had greeted them told them to wait while he fetched Reverend-Sister Selena. Aledonus went over to an olive tree, the grassy ground around it spotted with small blue flowers, and he sat in the shade. Lucius joined him, and the two said nothing more.
 
@@ -258,7 +258,11 @@ Selena spoke, “Only three people have a key. Myself, the high priestess, and M
 
 ♦♦♦
 
-Stalls and open shops lined the side of the city road. Too many people making too much noise filled the street. “Do you think Mouros might be responsible or involved somehow?” asked Lucius.
+<>Stalls and open workshops and eateries lined the side of the street, vendors shouting advertisement at the countless passers-by. The clinking of coin, shuffling of feet, and hawing of mules formed a constant layer over the cacophany of talk. The air smelled of spice and sweat and baking bread, and the ever-present hint of human waste that one simply learned to ignore. 
+
+<>Painted plaster and brick buildings, two or three stories high, roofed with red terra-cotta tiles, overlooked the shops. They overlooked relatively clean streets, save the gutters, and the grafitti kept itself to the alleys in this district. The apartments above the shops were more spacious and structurally-sound than those found in the slums of *Old Helyopol* to the south. One thing, however, that this *Artisans' District* had in common with the slums, at least on the streets, was the endless mass of people walking them in the daylight. In fact, it was often the more crowded district, as both visitors to the city and the wealthier residents of the slums preferred to conduct their business here. And on this day in particular, to Aledonus' ear, too many people made too much noise.
+
+“Do you think Mouros might be responsible or involved somehow?” asked Lucius.
 
 “I'm not dismissing any possibility, but Helyopol does not lack for criminals and selling children is profitable. A humble grounds-keeper might put aside moral scruples for a price. However, whoever is taking them knows something about magic. The children's apparitions began a few days ago, promising imminent death, and then they just start disappearing. I don't believe it's coincidental,” said Aledonus.
 
@@ -330,13 +334,13 @@ Further down the street, Lucius spoke, “Do you think Nadoros is the one?”
 
 ♦♦♦
 
-“So, are you going to sit by the window *all* night?” said the potter as he removed his work tunic, preparing for bed.
+<>“So, Miodomo, are you going to sit by the window *all* night? N-not that I mind, mind you...” said the potter as he removed his work tunic, preparing for bed.
 
 “Maybe, if I need to,” replied Aledonus.
 
-“Was supper okay?”
+“And, uh, was supper okay?”
 
-“Your wife is a good cook.” He wasn't used to the Pounosian working-class tradition of eating a small meal near sundown instead of a large meal at mid-afternoon. He had shown up at the young couple's second-floor apartment with a shortsword at his side and silver in hand--three denarii: enough for a jug full of good-quality olive oil, enough to have them tolerate him sitting by their window all night, and enough to have them insist he join them for supper. It was probably for the best too; he hadn't eaten since breakfast.
+<>“Your wife is a good cook.” He wasn't used to the Pounosian working-class tradition of eating a small meal near sundown instead of a large meal at mid-afternoon. He had shown up at the young couple's second-floor apartment introducing his aristocratic name, and with a gladius at his side and a pouch of silver in hand--five denarii: enough for a large jug full of quality olive oil, enough to have them tolerate him sitting by their window all night, and enough to have them insist he join them for supper. It was probably for the best too; he hadn't eaten since breakfast.
 
 The potter stood ready to blow out the last candle in their main room and enter his bedroom. “Should...” he said pausing, “should I blow this out or not?”
 
@@ -505,7 +509,7 @@ Mikhô pocketed the coin and smirked again. “Sure thing. I'll even do it free 
 
 ♦♦♦
 
-From the shade of the colonnades, Amnarillaeus and Nereus watched the agora. The market day was still two days away, but there was no shortage of people present today--trading and browsing wares, conversing with friends, criers announcing events and parties, and a scholar was giving a lecture to a small assembly of students and bystanders. A small troop of actors in white tunics with costume wings on their backs passed before them, and when they passed, as if she had emerged from their midst, a black-haired woman in a long white stola appeared. She wore a single leather vambrace on her right forearm.
+From the shade of the colonnades, Amnarillaeus and Nereus watched the agora. The weekly market day was still two days ahead, but there was no shortage of people present today--trading and browsing wares, conversing with friends, criers announcing events and parties, and a scholar was giving a lecture to a small assembly of students and bystanders. A small troop of actors in white tunics with costume wings on their backs passed before them, and when they passed, as if she had emerged from their midst, a black-haired woman in a long white stola appeared. She wore a single leather vambrace on her right forearm.
 
 “Lira?” asked Nereus.
 
@@ -531,7 +535,7 @@ Nereus checked his surroundings carefully for eavesdroppers, or anyone who might
 
 “That doesn't give us a lot of time to prepare.”
 
-	“No it doesn't. Are you still interested?”
+“No it doesn't. Are you still interested?”
 
 “But why does it have to be so soon?” asked Nereus.
 
@@ -543,7 +547,7 @@ Nereus checked his surroundings carefully for eavesdroppers, or anyone who might
 
 “Who is?” asked Amnarillaeus.
 
-She chuckled to herself, but with a note of melancholy. “My neighbor. My elderly neighbor. Her name is Khayle. And she needs regular doses of a silphyon-based medication.” She looked at Nereus with her piercing blue eyes. “And because you idiots trusted Mikhô with this message. It's only a matter of time before he tells Mezkyos about this for an extra silver or two.”
+She chuckled to herself, but with a note of melancholy. “My neighbor. My elderly neighbor. Khayle. She needs regular doses of silphyon.” She looked at Nereus with her icy blue eyes. “And because you idiots trusted Mikhô with this message, it's only a matter of time before he tells Mezkyos about this for an extra silver or two.”
 
 “How do we know you'll deliver on your end if we deliver on ours?” asked Nereus.
 
@@ -551,7 +555,7 @@ She chuckled to herself, but with a note of melancholy. “My neighbor. My elder
 
 “Fine. Tomorrow night, we will show up where you need us to, and do what you tell us to. But after that, you get us what we need to know.” Nereus offered her his hand. She gently took it, and then quickly released. “Where and when exactly?” he continued.
 
-“An hour before midnight, meet me at the docks of the Stelyos Harbor. I will be waiting in the alley between the Kholenye Gabor Warehouse and the Fifth Timber Warehouse.” And with that, she walked away and melted into the agora crowd.
+“An hour before midnight, meet me at the docks of the Stelyos Harbor. I will be waiting in the alley between the Kholenye Gabor Warehouse and the Fifth Timber Warehouse.” With that, she walked away and melted into the agora crowd.
 
 ♦♦♦
 
@@ -619,13 +623,15 @@ Vares spoke. “Neither the governor's office nor anyone else has opted to charg
 
 “A hero? Or do you mean a spectacle?”
 
-“If you insist, your excellency, I too can speak the language of cynical pragmatism. I will succeed Flavius as governor someday. That is not a secret. And when I do, I will need the votes of the senate in Macandria City. The popular approval of the governor and his procurator goes a long way toward that support. So, yes I mean a spectacle. But what does it matter my intentions? If I draw attention to the orphanage, donations will follow, and the people of Helyopol will have hope, something which they need desperately.”
+“If you insist, your excellency, I can speak cynically. I will succeed Flavius as governor someday. That is not a secret. And when I do, I will need the votes of the senate in Macandria City. The popular approval of the governor and his procurator goes a long way toward that support. So, yes I mean a spectacle. But what does it matter my intentions? If I draw attention to the orphanage, donations will follow, and the people of Helyopol will have hope, something which they need desperately.”
 
-“People need real hope, not false hope. The kind that uplifts, not the kind that disappoints. And I know, all to well, that you know, Vares, either kind purchases short-term political capital,” said Vorena. “I do not suppose that in addition to giving the people a 'hopeful' spectacle, you will also do something about the actual problem--the Kleoba?”
+“People need real hope, not false hope. The kind that uplifts, not the kind that disappoints. And I know, all to well, that you know, Vares, either kind purchases the short-term political capital you want,” said Vorena. “I do not suppose that in addition to giving the people a 'hopeful' spectacle, you will also do something about the actual problem--the Kleoba?”
 
-“If the governor made an actual stand against the Kleoba, he and those loyal to him, would soon be dead. The Kleoba would still be here, but so would new orphans. In any case, this award would not come from the temple, but from the governor's office. I do not need your consent, no offense, your excellency. I only need Aledonus'.” He rose from the couch, adjusted his toga, and smiled at Aledonus. “Like I said, the people need a hero.”
+“If the governor made an actual stand against the Kleoba, he and those loyal to him, would soon be dead. The Kleoba would still be here, but so would new orphans. It is tragic, but nonetheless true.
 
-Turning from Vares, he looked toward the translucent glass of the office window. He saw the waning daylight shining on the blurred garden outside. The night approached. He considered the offer carefully. He turned again to the procurator. “I accept, your honor.”
+"In any case, this award would not come from the temple, but from the governor's office. I do not need your consent...no offense, your excellency. I only need Aledonus'.” He rose from the couch, adjusted his toga, and smiled at Aledonus. “Like I said, the people need a hero.”
+
+Turning from Vares, he looked toward the translucent glass of the office window. He saw the waning daylight shining on the blurred garden outside. The night approached. He considered the offer carefully. Without turning to face the procurator, he spoke. “I accept, your honor.”
 
 Vorena shook her head in silence, and Lucius was confused. “Excellent!” said Vares. “I will make arrangements at once; it should only be a few days. Watch for a message from me sometime tomorrow.” He then offered his hand to Aledonus, but that Aledonus did not accept.
 
@@ -633,7 +639,7 @@ On the road back to the house of Nereus, Lucius asked Aledonus, “Why did you a
 
 At the edge of the Golden Hills district, just before the city proper began, Aledonus stopped and rested on a stone bench. Lucius sat with him. “Selena played a cruel game with the orphans. Crueler than the monsters in the stories Old Holtarna would tell us as children. She didn't just have demons torment them. She didn't just have them kidnapped and tortured. She played the part of their protector--*played*. She turned hope itself into her plaything. And even in death, she laughs from the realms beyond the flesh, at all those shocked that kind and sweet Selena was not so.” He watched the sunset. “That is what Helyopol, the *City of the Sun*, is doing to her people. Its rulers offer the phantom of hope, while its criminals terrorize them. But the two are in league, bound together by an evil which neither understands. An evil which feeds off of despair, and a despair which depends on that phantom of hope.
 
-“But I am the blood of Macander. In my veins, flows the ancient life of hope. It dispelled Selena's magic. It is the tool by which hope, true hope, will be resurrected. I accepted Vares' award ceremony because it is there that I will begin to fulfill the duty which my blood has given to me. Whereas the procurator will offer empty promises to appease the people, subtly feeding the devil of despair, I will tell the people the truth and they will not like me for it, and I will bleed for it, Lucius...but I will kill despair as I killed Selena.” His thoughts turned to the red diamond. *I must find it*.
+“But I am the blood of Macander. In my veins, flows the ancient life of hope. It dispelled Selena's magic. It is the tool by which hope, true hope, will be resurrected. I accepted Vares' award ceremony because it is there that I will begin to fulfill the duty which my blood has given to me. Whereas the procurator will offer empty promises to appease the people, subtly feeding the devil of despair, I will tell the people the truth and they will not like me for it, and I will bleed for it, Lucius...but I aim to kill despair as I killed Selena.” His thoughts turned to the red diamond. *I must find it*.
 
 Lucius grinned. “So you have a plan.”
 
@@ -1053,7 +1059,7 @@ Aledonus picked up the cup of wine and examined it. “I've no need for pamperin
 
 ♦♦♦
 
-A boy in a slave's tunic ran past them. Immediately, Amnar and Lucius took their cart and moved to the gate uphill. When they were close enough, they flung off their brown cloaks and hats, revealing helmets and chainmail armor--neither ideally fitting, but they would do. Lucius removed the tarp covering the inside of their cart. The two of them slung the oval shields within onto their shoulders, and each took in-hand a handle on the small, iron-capped battering ram. It wasn't until the first strike against the gate that the guards within even noticed their presence. With Mezkyos out of the house, Amnar expected six household guards, including their commander, within. Only a few more strikes and the gate broke open for them. As they had rehearsed, Lucius and Amnar dropped the ram and readied their shields; they drew the shortswords at their sides. Five guardsmen, holding blades of their own, awaited them in the outer courtyard.
+A boy in a slave's tunic ran past them. Immediately, Amnar and Lucius took their cart and moved to the gate uphill. When they were close enough, they flung off their brown cloaks and hats, revealing helmets and chainmail armor--neither ideally fitting, but they would do. Lucius removed the tarp covering the inside of their cart. The two of them slung the oval shields within onto their shoulders, and each took in-hand a handle on the small, iron-capped battering ram. It wasn't until the first strike against the gate that the guards within even noticed their presence. With Mezkyos out of the house, Amnar expected six household guards, including their commander, within. Only a few more strikes and the gate broke open for them. As they had rehearsed, Lucius and Amnar dropped the ram and readied their shields; they drew the gladii at their sides. Five guardsmen, holding blades of their own, awaited them in the outer courtyard.
 
 “These two got shields and good armor, don't try to be heroic, just hold them back,” said one of the guards, an older man with an authoritative voice. “Yozonelos, go inside and cover us from the second floor. Send a slave out one of the side doors to get the city watch.”
 
@@ -1071,17 +1077,17 @@ At that, Amnar laughed. “A counter-offer--you run off or we kill you one by on
 
 ♦♦♦
 
-As he heard the crash of the courtyard gates being forced open, Aledonus shot forth from the couch. He drew his own sword, and made for the stairs as per his memory of the map Amnar had shown him. He passed through the inner courtyard, where a panicked servant hid behind the stone well. As he hurried up the stairs, he heard a shout from behind him--a man in a leather vest. “Come down here at once thief!”
+As he heard the crash of the courtyard gates being forced open, Aledonus shot forth from the couch. He drew his own shortsword, and made for the stairs as per his memory of the map Amnar had shown him. He passed through the inner courtyard, where a panicked servant hid behind the stone well. As he hurried up the stairs, he heard a shout from behind him--a man in a boiled leather vest. “Come down here at once thief!”
 
 Aledonus finished climbing to the second floor; he hid behind a wall, and heard the guard coming after him. The footsteps stopped just short of the top. “So, how are we going to play this one?” asked the guard.
 
 “I'm better with a blade than you, and faster. Leave,” replied Aledonus.
 
-“No, no I don't think I will,” said the guard with a snort.
+“No, I don't think I will,” said the guard with a snort.
 
-Aledonus remembered that the red diamond was somewhere in Mezkyos' bedroom, and that was on the other side of the second floor, past the inner courtyard balcony. He ran for it, and the guard followed him. On a table adjacent to the archway leading to the balcony, he found a platter carrying sweetbreads and fruit. As he ran by it, he grabbed it. He looked behind him and saw the guard following him onto the balcony, and he threw the platter at his chest. Aledonus rushed into the guard as he threw the platter aside, and stabbed him several times through his armor.
+Aledonus remembered that the red diamond was somewhere in Mezkyos' bedroom, and that was on the other side of the second floor, past the inner courtyard balcony. He ran for it, and the guard followed him. On a table adjacent to the archway leading to the balcony, he found a platter carrying sweetbreads and fruit. As he ran by it, he grabbed it. He looked behind him and saw the guard following him onto the balcony, and he threw the platter at his chest. Aledonus rushed into the guard as he launched the platter, and stabbed him several times through his armor.
 
-The guard was stunned, enraged as he bled from his torso. He dropped his sword to grab onto Aledonus' cloak, and he sank to the floor. “I'll kill you,” he gasped as he passed from consciousness, and from this life. Aledonus knelt and looked at the man, unsure of what he ought to do. There was no time. The dead man's grip held tight to the cloak, and Aledonus had to unclasp it to move on.
+The guard was stunned, enraged as he bled from his torso. He dropped his sword to grab onto Aledonus' cloak, and then he sank to the floor. “I'll kill you,” he gasped as he passed from consciousness, and from this life. Aledonus knelt and looked at the man, unsure of what he ought to do. There was no time. The dead man's grip held tight to the cloak, and Aledonus had to unclasp it to move on.
 
 He entered Mezkyos' bedroom. Inside was another guard, in the midst of reloading a crossbow. “Please...leave,” Aledonus said. And seeing the fresh blood on his clothing, the guard dropped the bow and cautiously left the room before running downstairs.
 
@@ -1095,7 +1101,7 @@ His eye caught the blood on his hand, and he felt ashamed. He placed the red dia
 
 The commander rushed back into the mansion as Amnar and Lucius charged him. The other guards in the outer courtyard lost heart and fled too. Only one remained, wounded, on the ground. Seeing that the fight had been won, Amnar and Lucius left the courtyard and awaited Aledonus beneath a window in Mezkyos' bedroom. The city watch would be here very soon. Amnar whistled. “Hurry!” he said.
 
-With the diamond in his satchel, Aledonus climbed out of the window. He hung onto its sill and then dropped into the grass below, outside of the mansion grounds. The three of them hurried to a pond elsewhere in the Golden Hills district, where they had left another cart. They cleaned as best they could, but quickly, in the water. They replaced their armor with fresh attire, taking on the guise of farmers, and exited the City of the Sun.
+With the diamond in his satchel, Aledonus climbed out of the window. He hung onto its sill and then dropped into the grass below, outside of the mansion grounds. The three of them hurried to a pond elsewhere in the Golden Hills district, where they had left another cart. They cleaned hurriedly, as best they could, in the water. Then they replaced their armor with fresh attire, taking on the guise of farmers, and exited the City of the Sun.
 
 
 
