@@ -452,7 +452,7 @@ Aledonus fell asleep, at peace for the first time in five days.
 
 
 
-**Chapter II♦♦♦
+**Chapter II**
 01-02 Early Spring IA129 
 
 The House of Delight: where the sensuous pleasures of the world--music, alcohol, food, flesh, and spectacle, normally enjoyed only by the wealthy, was shared generously by Mezkyos Ekganta with the common man. A fresco painted on the wall above its main entrance displayed a nude woman holding an overflowing goblet of red wine, and inside everything excited the senses. The air was a complex and relaxing haze, lavender and spice and baking bread and a hint of perspiration. In it, the sounds of exotic instrumental music, lyres and skin drums, carried itself to the ears of the tavern's patrons. The eyes were drawn to women dancing about in thin but colorful fabrics, and the light of candles and lanterns within bounced off of their brass jewelry. Beer and wine flowed without hesitation, and no belly wanted for food.
@@ -697,7 +697,7 @@ She found her way out of the cellar, locked it behind her with her own keys, and
 
 
 
-**Chapter III♦♦♦
+**Chapter III***
 02-03 Early Spring 
 
 As he had last night, and the night before that too, Aymilyos stood watch outside of the Kholenye Gabor warehouse. It was shortly before midnight, and two things kept him awake--first, the fact that if he was caught sleeping on duty, Mudi would likely have him killed or at the very least beaten severely, and second, the amber-of-euphoria. He had smoked only a little, of course; the resin kept a man awake and alert in small doses, but anymore than that and mania followed, which was great fun but a bad idea on the job. And ever since Mudi hired him, Aymilyos considered himself something of a professional. Naturally, he still knew how to have a good time, but he was better than the lowlives who lived off of the public dole, trading whatever grain they didn't eat for a little sour wine or just enough amber for one good high. Aymilyos was a salaried man now, and when he was on the job, he had to put aside his whims, and endure the boredom to help keep the burglars from touching Mudi's cargoes.
