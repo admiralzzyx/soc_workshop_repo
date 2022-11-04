@@ -2,7 +2,7 @@
 
 
 
-**Chapter IX**
+**Chapter IX**\
 07-08 Early Spring IA129
 
 Four stories in height, forty-times-four luxurious suites catering to the comfort of wealthy merchants, of every color and from across the known world--from the fair-haired Vintyrmen of the north, to black-skinned Orumites of the south of the island of Taurom, and from the oiled mustaches of the Lurit Lyhevic Empire in the east to the eye-folds of the Jade Landers on the other side of the Grand Vitae Sea--the *Anax Krastor Inn* was an island of splendor amid the warehouses, tenements, shacks, and foundries of Helyopol's Port District. Rotations of city watchmen were responsible for its security, but--like the inn itself--they too were under the ownership of the Kleoba.
@@ -145,7 +145,7 @@ And Laurus left without another word, disappearing into the dark hallway. Lira c
 
 
 
-**Chapter X**
+**Chapter X**\
 09-10 Early Spring IA129 
 
 The moon was full and the stars brilliant; heaven watched the earth intently tonight. 
@@ -156,13 +156,13 @@ Normally, only supply wagons and watch patrols, and the occasional party of dinn
 
 A few of the guests, chosen at random, the doorman searched for weapons. A line of people awaited entry, and among them were Aledonus and Lira. He wore a simple tunic of fine wool and a light toga over. Lira wore the *shari* of the Lyhevic people, draped over one shoulder and wrapped around the back of her legs, over a silken breast cloth and a long skirt. Her hair was oiled and perfumed, and her eyes and lips were painted with exotic cosmetics. These hid behind a theatrical mask decorated with colorful feathers, from tropical birds, and embedded pearls. Indeed, all entering the house, save Aledonus, wore masks. Upon the whole of Lira's left arm, in henna, which appeared as cut flesh beneath the red papyrus lanterns hanging above Bopor's door, was drawn in calligraphy the scene of an ancient Lyhevic romance.
 
-	*Poison Water-Lily,*
-	*Show thy naked beauty to him,*
-	*The ravenous tiger.*
+	Poison Water-Lily,
+	Show thy naked beauty to him,
+	The ravenous tiger.
 
-	*He hungers for you.*
-	*And you long to be devoured.*
-	*Sate yourselves, forever.*
+	He hungers for you.
+	And you long to be devoured.
+	Sate yourselves, forever.
 
 The doorman looked Lira up and down dispassionately, and, nodding with approval, let her enter. Within, like the other guests, she removed her mask. But Aledonus the doorman greeted with excitement in his voice. “The Hero of Helyopol,” he said, “my master welcomes you eagerly.”
 
@@ -318,7 +318,7 @@ Lira rested her chin on his shoulder. “Kill Mudi,” she said, “by the hand 
 
 
 
-**Chapter XI**
+**Chapter XI**\
 10-11 Early Spring 
 
 He sat on the floor, back rested against the wall, in the shade of the vine-filled trellises which roofed the courtyard of the house of Pannanus the Smith. Aledonus broke open the seal of the scroll in his hands; a little to his right, his shortsword rested also, lying on the smooth stone floor.
@@ -499,7 +499,7 @@ Aledonus nodded.
 
 
 
-**Chapter XII**
+**Chapter XII**\
 12-13 Early Spring IA129 
 
 Purbakos awoke but did not open his eyes. He could see the slivers of light, entering through the closed shutters, through his eyelids. He wished to sleep longer, but the light would not let him rest. Half-asleep and half-awake, he wrestled against his body, but in the end, it won. He opened his eyes, and he arose, having, through grit teeth, accepted the new day.
@@ -672,7 +672,7 @@ Then, Purbakos remembered his sins, all the people he had hurt. He remembered th
 
 
 
-**Chapter XIII**
+**Chapter XIII**\
 14 Early Spring IA129 
 
 The baths beneath the Anax Krastor Inn were warm and dark, illuminated by slit-windows high on the walls and by numerous red candles, scented with cinnamon, held up on shelves--many of which were held in the hands of statue nymphs lining the perimeter of the central pool. The ceiling was vaulted, its tiles barely visible, but Aledonus could make out the mosaic, a tangled dance of serpents. Men and women mingled in the pool; there were no separate hours for men and women as there were in Aestia. In the entrance chamber, Mudi's two bodyguards made sure he stripped completely--save for an ivory talisman of the justiciar-god, Naliarus, around his neck--before an attendant handed him a linen towel, which he wrapped around his waist. Amnarillaeus had entered the baths earlier, and now sat in the pool, scraping dirt and sweat from his skin with a strigil. 
@@ -731,26 +731,26 @@ Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight s
 
 Lucius sat again. And as Lira let herself relax, and sleep began to overcome her, softly, she sang, almost under her breath.
 
-	*Father kept a little inn*
-	*Beneath the sparrow's nest,*
-	*On the silver-bricked highway*
-	*Where all the pilgrims rest,*
+	Father kept a little inn
+	Beneath the sparrow's nest,
+	On the silver-bricked highway
+	Where all the pilgrims rest,
 
-	*Where the apple trees would grow*
-	*	And travelers' plates were full.*
-	*The warm cider for winter;*
-	*	Rose wine for summer's lull.*
+	Where the apple trees would grow
+		And travelers' plates were full.
+	The warm cider for winter;
+		Rose wine for summer's lull.
 
-	*In the shade the pilgrims slept.*
-	*Was it all just a dream?*
-	*Father woke up at midnight;*
-	*Last dying embers' gleam.*
+	In the shade the pilgrims slept.
+	Was it all just a dream?
+	Father woke up at midnight;
+	Last dying embers' gleam.
 
-	*"It's so cold," his daughter cried.*
-	*He stoked the pilgrims' fire.*
-	*Father made night warm like day...*
+	"It's so cold," his daughter cried.
+	He stoked the pilgrims' fire.
+	Father made night warm like day...
 
-	*...Like the dream of a summer day...*
+	...Like the dream of a summer day...
 
 Then, she had drifted off to sleep.
 
@@ -990,7 +990,7 @@ An unexpected and muffled voice upstairs, at the door to the cellar, jolted him 
 
 
 
-**Chapter XIV**
+**Chapter XIV**\
 15 Early Spring IA129 
 
 Sixty years ago the sprawling gardens of the Golden Hills District, now yellow-green treetops and many-colored spring flower-meadows all waving at the sea, had replaced the landscape of boulders and dry grass that came before. Anax Yonos Kaylakôlophô had then ruled Pounos. He was the brother and puppet-king of the infamous Heremyos of Taurom, and uncle of the later Governor Pharegyus of Taurom. 
@@ -1105,7 +1105,7 @@ Vorena whispered under her breath, at the conclusion of the vespers, her secret 
 
 
 
-**Chapter XV**
+**Chapter XV**\
 16 Early Spring IA129 
 
 Adorned by engravings of Filicia carved into the stone walls, between the arches that held up the ceiling, the dim candle-lit mortuary basement had a smoky and sacred air about it. There were no windows and incense mingled with the scent of the dead. Purbakos had paid the mortician, a young red-haired woman physician named Ariela, to embalm and preserve the bodies of both Valiska and her father Reygnr. He had intended to have both of them delivered to their distant homeland in Kapal in Thur. He wasn't sure where that place was, and even if he did, he had nearly exhausted his meager cache of silver paying Ariela’s fees. The mortician made him uncomfortable. She was a quiet and unassuming sort, but she had a fascination with the dead. Purbakos had heard she was the niece of the Archon-Prince of Prista, and of all the opportunities afforded royalty, she chose to work with the dead and the dying. 
@@ -1242,7 +1242,7 @@ Megalye continued. “If it's alright with Amos, if you help us, we'll give a th
 
 
 
-**Chapter XVI**
+**Chapter XVI**\
 17-18 Early Spring IA129 
 
 While the vendor was distracted, haggling with two angry older women, their faces caked with leaden powders and kohl, fake silk ribbons in their wiry hair, Rokô stole two oranges from his stall. Barefoot, he quietly slipped away into the shadows of a tight side-street which led to an alley where Mime slept in the shade, curled in a worn sheet of linen cloth. She was his best friend, and, because she was mute, he didn't know her real name, but with her fingers she had told him that she was five. That was last year.
@@ -1375,7 +1375,7 @@ When she concluded her dark meditation, clouds hid the evening sky. There was no
 
 
 
-**Chapter XVII**
+**Chapter XVII**\
 19 Early Spring IA129 
 
 He pulled-out the red silken ribbons which interlaced the black curls of the wig in his lap. Earlier, thick kohl had lined his eyes, and he had rubbed a glimmering paste of crushed garnets on his lips and eyelids. But now the skin of his face was irritated, still slightly red from when he had washed in the morning. Last night he had entertained a smaller, more intimate, circle of friends and artists. He had appreciated the opportunity to speak at greater length of his new painting before the debaucheries began--one last feast before duty called him again to the road, to Huporpol. 
@@ -1650,7 +1650,7 @@ A twisted face flashed through the darkness of her drunken sleep, and Lira was t
 
 
 
-**Chapter XVIII**
+**Chapter XVIII**\
 23-26 Early Spring IA129 
 
 Wagon wheels rolled through the muddy road just before the gates of Huporpol. The road was forgotten, left to its own fate, with missing stones and patches of grass sprouting among its remains. The air was still, the sky overcast. Rosa sat, hands bound, in the back of the uncovered wagon. A masked man, his ceramic face still and cold, watched her in-case she should seek escape. But as the high-priest had said, lifting her into the wagon, “Where would you even go?” She had been afraid then, and for some time after, but now she struggled to keep her eyelids open, and her thoughts wandered off to distant memories. The masked man had periodically forced her to drink from a bottle throughout their journey; its liquid numbed her tongue as she swallowed, and it made her weak and tired.
