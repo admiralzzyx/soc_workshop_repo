@@ -1,6 +1,6 @@
 <div style="text-align: center;">
 
-## THE SHADOWS OF CHAOS ##
+# THE SHADOWS OF CHAOS #
 Angus Palafox
 
 </div>
