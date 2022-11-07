@@ -845,23 +845,13 @@ Aledonus sat in his cell, bemused at how food and drink, and the company of thos
 **Chapter XXVI**
 25 Early Spring IA129
 
-Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her red eyes shined🌙 in the night, as her ilk's did when they willed not to conceal their nature. 
-
-;;🌙Glowing eyes have always struck me as odd. The effect immitates the reflection one can see from eyes staring out the dark. Is reflection meant here? Eyes creating their own light might make it rather difficult to see. Though fantasy, I know, I know. On the converse, being able to project like to imitate a flashing effect could be used to intimidate, esp when it's clear that it's a light from within, not a reflection.
-
-
+Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her eyes shined bluish-white in the night, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
 
 Shortly before her arrival, this dingy alley in the slums of Old Helyopol had been the hangout for a small gang of adolescent boys--Bopor's thugs. They had been drinking and singing bawdy rhymes around a small fire when Lira arrived. This group had been known to, occaisionally, gang rape and rob, but tonight dice and good company had sufficed for them. Nonetheless, when they saw Lira enter the alley, they wolf-whistled until realizing that it was Mezkyos' girl. Then they offered a quick apology and returned to their dice, playing more quietly than before.
 
-When Ikra had arrived, however, and they saw her red eyes, they fled at once. Beneath her maroon cloak, the vampiress wore an alien outfit of black leather. She did not intend to hide what she was tonight.🌙 In some cities, Ratul tried to keep their existence a secret, but it was only ever a matter of time before their hunger betrayed them, and the authorities or angry mobs would drive them away. The Brotherhood earned renown in their earlier years for their ruthless extermination of vampires in the Aestian Peninsula. However, here in Helyopol, the authorities protected the handful that lived within its walls.🌙🌙 Ikra was foremost among them, and like the hideous mutant Laurus, she spoke for Nemon.
+When Ikra had arrived, however, and they saw her glowing eyes, they fled at once. Beneath her maroon cloak, the vampiress wore an alien outfit of black leather. She did not intend to hide what she was tonight. In some cities, Ratul tried to keep their existence a secret, but it was only ever a matter of time before their hunger betrayed them, and the authorities or angry mobs would drive them away. The Brotherhood earned renown in their earlier years for their ruthless extermination of vampires in the Aestian Peninsula. However, here in Helyopol, the authorities protected the handful that lived within its walls. Ikra was foremost among them, and like the hideous mutant Laurus, she spoke for Nemon.
 
-;;🌙🌙 Our greatest ally.
-
-
-
-Though most did not notice it, Lira had smelled the stench of death on Ikra as she had approached. It always accompanied by🌙 vampiress, and tonight was no different. Part of Lira wished that the Brotherhood would drive a bolt through Ikra's heart, here and now.
-
-;;🌙'It always accompanied by'
+Though most did not notice it, Lira had smelled the stench of death on Ikra as she had approached. It always accompanied the vampiress, and tonight was no different. Part of Lira wished that the Brotherhood would drive a bolt through Ikra's heart, here and now.
 
 "Before I do this," said Lira, "I need you to guarantee that this is what Nemon wants. It was he who had me sharing Mezkyos' bed in the first place, and now, suddenly, he's okay with Ilicia and Coscades murdering him? I thought Mezkyos was Nemon's top man in the city?"
 
@@ -871,13 +861,10 @@ Ikra shrugged, smiling in her unnerving manner. She was beginning to hunger. "Pe
 
 Ikra displayed her razor-teeth as she grinned in response. "I know you are, my sweet. That is why you did not ask me for a potion of moon-milk and wolfsbane, gently lulling him into unending sleep. No, you, asked for the particular paralytic extract which, when properly dosed--and I know you are an expert in such things--ensures the victim is at once lucid and immobile, and which does not bring death in itself. You would torment your lover before killing him."
 
-"He deserves it," said Lira. "He's not a good man. But then, none of us really are." She looked up to see Ikra's hungry red eyes again. "Drink someone else. I have work to do tonight."
+"He deserves it," said Lira. "He's not a good man. But then, none of us really are." She looked up to see Ikra's hungry eyes again. "Drink someone else. I have work to do tonight."
 
 Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
 
-;;Lira really, really wants to kill Mezkyos, but is so much of a Nemon-simp she has to double-check that it's his will. It checks out.
-
-;;I am going to have to reread this all from the top sometime to see how it all flows together as a narrative whole.
-
 ♦♦♦
+
 
