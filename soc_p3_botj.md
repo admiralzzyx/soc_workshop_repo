@@ -1,7 +1,7 @@
 ## Part III: Book of the Justiciar ##
 
 
-**Chapter XIX**\
+**Chapter XIX**
 26 Early Spring IA129
 
 The prairie-lands of Dora were particularly verdant at this time of year. The wind blew before him gently, shaping waves of green and sunlit gold; its breath, giving and then receding as though a person’s breath, was the only sound. From the back of his old horse, the only friend left from his life as a Brother of the Forgotten Heart, Naevius saw that he was alone on the highway between Dorepol and the sacred city of Dogor. No other travelers walked beside him, or anywhere in sight. No homesteads or inns, no shepherds and their flocks, no pilgrims or camps. He could see only the grass sea, and an old worn stele, bearing an engraving of the First Khara and a word--a word which he could not understand--carved carefully long ago in the curvy, ancient script of the Kharaxite people native to these lands. To him, the characters looked as if the wind were itself entombed within the stone.
@@ -74,7 +74,7 @@ Phyebe and Naevius spent the evening feasting and talking and making love. It wa
 
 
 
-**Chapter XX**\
+**Chapter XX**
 20 Early Spring IA129 
 
 Rainbow lights swirled about him in the depth of his slumber, and as he sank downward into the sea of colors, they began to slowly meld into one--as rhizomes give way to roots give way to a single trunk--until all was white. 
@@ -257,7 +257,7 @@ Pannanus continued, “He is resting and recovering at a secret location within 
 
 
 
-**Chapter XXI**\
+**Chapter XXI**
 20 Early Spring IA129 
 
 He rested upon a crimson bed in the *House of White Roses*, surrounded by brazen pillars, each the likeness of a different nymph--some demurely smiling, averting their gazes, and others looking boldly upon those who might come together in their midst. Pressed against the wall, a fountain flowed at the foot of the marble platform upon which the bed was raised, as though this brothel chamber were a hidden grotto, the secret place of two forbidden lovers.
@@ -324,7 +324,7 @@ Coscades shook his head.
 
 
 
-**Chapter XXII**\
+**Chapter XXII**
 20-27 Early Spring IA129 
 
 Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol’s two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus’ most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica *crossed the water of the Nereorum Sea, only narrowly avoiding tempest. For much of the short trip, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
@@ -511,7 +511,7 @@ Amnar wasted no more time, returning to the wagon to put on his chainmail and he
 
 
 
-**Chapter XXIII**\
+**Chapter XXIII**
 23 Early Spring IA129 
 
 Already, Purbakos and his friends had found a fence for the high priest’s demonic idol. He held the gold--yes gold--from that in the coin-pouch at his belt, and he held the pouch tight with his sword hand as he made his way through the Helyopolitan streets toward the Sorrowful Satyr. 
@@ -584,7 +584,7 @@ And so, Purbakos decided he would seek-out the Hero of Helyopol.
 
 
 
-**Chapter XXIV**\
+**Chapter XXIV**
 27 Early Spring IA129 
 
 At the place where the aqueduct’s water fell into a complex network of canals and pipes which carried it down the terraces of the great Zigguart-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn’s rising light, rose petals floated about the High-Priestess Khara XCI--Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
@@ -703,7 +703,7 @@ She, the ninety-first Khara, would become what her ninety predecessors only pret
 
 
 
-**Chapter XXV**\
+**Chapter XXV**
 24 Early Spring IA129 
 
 Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but then his stomach grew accustomed to lack, and lethargy replaced the pain--except in his leg. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
@@ -842,16 +842,26 @@ Aledonus sat in his cell, bemused at how food and drink, and the company of thos
 
 
 
-**Chapter XXVI**\
+**Chapter XXVI**
 25 Early Spring IA129
 
-Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her red eyes shined in the night, as her ilk's did when they willed not to conceal their nature. 
+Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her red eyes shined🌙 in the night, as her ilk's did when they willed not to conceal their nature. 
+
+;;🌙Glowing eyes have always struck me as odd. The effect immitates the reflection one can see from eyes staring out the dark. Is reflection meant here? Eyes creating their own light might make it rather difficult to see. Though fantasy, I know, I know. On the converse, being able to project like to imitate a flashing effect could be used to intimidate, esp when it's clear that it's a light from within, not a reflection.
+
+
 
 Shortly before her arrival, this dingy alley in the slums of Old Helyopol had been the hangout for a small gang of adolescent boys--Bopor's thugs. They had been drinking and singing bawdy rhymes around a small fire when Lira arrived. This group had been known to, occaisionally, gang rape and rob, but tonight dice and good company had sufficed for them. Nonetheless, when they saw Lira enter the alley, they wolf-whistled until realizing that it was Mezkyos' girl. Then they offered a quick apology and returned to their dice, playing more quietly than before.
 
-When Ikra had arrived, however, and they saw her glowing red eyes, they fled at once. Beneath her maroon cloak, the vampiress wore black leather--vest, trousers, and boots. She did not intend to hide what she was tonight. In some cities, Ratul tried to keep their existence a secret, but it was only ever a matter of time before their hunger betrayed them, and the authorities or angry mobs would drive them away. The Brotherhood earned renown in their earlier years for their ruthless extermination of vampires in the Aestian Peninsula. However, here in Helyopol, the authorities protected the handful that lived within its walls. Ikra was foremost among them, and like the hideous mutant Laurus, she spoke for Nemon.
+When Ikra had arrived, however, and they saw her red eyes, they fled at once. Beneath her maroon cloak, the vampiress wore an alien outfit of black leather. She did not intend to hide what she was tonight.🌙 In some cities, Ratul tried to keep their existence a secret, but it was only ever a matter of time before their hunger betrayed them, and the authorities or angry mobs would drive them away. The Brotherhood earned renown in their earlier years for their ruthless extermination of vampires in the Aestian Peninsula. However, here in Helyopol, the authorities protected the handful that lived within its walls.🌙🌙 Ikra was foremost among them, and like the hideous mutant Laurus, she spoke for Nemon.
 
-Though most did not notice it, Lira had smelled the stench of death on Ikra as she had approached. It always accompanied by vampiress, and tonight was no different. Part of Lira wished that the Brotherhood would drive a bolt through Ikra's heart, here and now.
+;;🌙🌙 Our greatest ally.
+
+
+
+Though most did not notice it, Lira had smelled the stench of death on Ikra as she had approached. It always accompanied by🌙 vampiress, and tonight was no different. Part of Lira wished that the Brotherhood would drive a bolt through Ikra's heart, here and now.
+
+;;🌙'It always accompanied by'
 
 "Before I do this," said Lira, "I need you to guarantee that this is what Nemon wants. It was he who had me sharing Mezkyos' bed in the first place, and now, suddenly, he's okay with Ilicia and Coscades murdering him? I thought Mezkyos was Nemon's top man in the city?"
 
@@ -864,6 +874,10 @@ Ikra displayed her razor-teeth as she grinned in response. "I know you are, my s
 "He deserves it," said Lira. "He's not a good man. But then, none of us really are." She looked up to see Ikra's hungry red eyes again. "Drink someone else. I have work to do tonight."
 
 Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
+
+;;Lira really, really wants to kill Mezkyos, but is so much of a Nemon-simp she has to double-check that it's his will. It checks out.
+
+;;I am going to have to reread this all from the top sometime to see how it all flows together as a narrative whole.
 
 ♦♦♦
 
