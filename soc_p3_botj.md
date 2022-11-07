@@ -270,7 +270,7 @@ Perhaps many counted such numbness as a gift, but Bopor had a restless heart, an
 
 A woman in a lewd gown of black and rose-pink, and skin like ivory, appeared before him--Ikra, the madame of the House of White Roses and one of its co-owners, the other being Ilicia Argentus. Further, she was a witch and priestess of the mystery cult, Kurbo Kôzor, and she had initiated both Bopor and Ilicia into its lurid rites years ago. 
 
-Just as was now happening for Bopor, all the darkness of human excess had become routine for Ikra. She had confided as much to him in the remote past, though at the time, he could not imagine how such a thing might be possible. She had explained to him then, seeing his incredulity, that she was *Ratul--*someone somewhere between humanity and vampirism--who had been alive for over a century and a half. Though she had need for blood as one needs food, she had always been kind to Bopor; she was always kind to everybody. For this, and so much more, she had always attracted Bopor, a mystery to be unraveled, and a bridge between the mundane and the preternatural. 
+Just as was now happening for Bopor, all the darkness of human excess had become routine for Ikra. She had confided as much to him in the remote past, though at the time, he could not imagine how such a thing might be possible. She had explained to him then, seeing his incredulity, that she was *Ratul*--someone somewhere between humanity and vampirism--who had been alive for over a century and a half. Though she had need for blood as one needs food, she had always been kind to Bopor; she was always kind to everybody. For this, and so much more, she had always attracted Bopor, a mystery to be unraveled, and a bridge between the mundane and the preternatural. 
 
 “A pity I could not catch you before you partook of my house’s gifts, I should have enjoyed drinking from you while excitement still flowed in your veins,” Ikra said to him.
 
@@ -767,7 +767,6 @@ With an elbow, Nadoros chastised him.
 "This silver-haired gentleman tells me you two are acquainted; he is Nadoros the Locksmith. And this brawny young man says he...well I'll let him tell you himself, in time. They both sought an audience with you, Aledonus, if you'd believe it."
 
 Alé chuckled. "Is that so? The gods surprise me yet."
-<newnew>
 
 "Unfortunately," said Vorena, "no lawyer of any ability in Helyopol is willing to take-up your advocacy. In such cases, the Temple of Agapa has been known to advocate for those whom otherwise would be without. Normally, it would be strange that none would represent a noble--the son of a former doxe even--at trial, but none wish enmity with the Kleoba."
 
@@ -797,9 +796,9 @@ Aledonus paused in surprise, staring at the man. "I apologize, Pounosian," he sa
 
 Purbakos knelt upon on knee, and bowed his head. "I am ashamed to admit it, but I have spent my life serving evil men, O Noble Macander. But the gods have given me a mission--two now actually--and I must do them to repent for my lifetime of sin. 
 
-"Gaius the Thinker said you are descended from Anaxos Hupatos the World-Conqueror, that means you are the Anaxos of Helyopol, I think."
+"Gaius the Thinker said you are descended from Anax Hupatos the World-Conqueror, that means you are the Anax of Helyopol, I think."
 
-"The last Anaxos to reign here died decades ago, Purbakos," Aledonus replied.
+"The last Anax to reign here died decades ago, Purbakos," Aledonus replied.
 
 Purbakos stood again, as his knee began to ache against the stone floor. He said, confused, "Wasn't your father our ruler before he...passed, Miodomo?"
 
@@ -809,7 +808,7 @@ Purbakos stood again, as his knee began to ache against the stone floor. He said
 
 "So you are Kleoba?"
 
-Purbakos bowed his head in shame. "I confess it, yes, Miodomo, I was. But I renounce Mezkyos and Nemon and all criminality!" He took to his knee again. "And I would swear fealty to Anaxos Aledonus Macander, as his warrior and servant, in hopes that he would help me with my quest to bury Valiska and her father, and to rescue my friend Megalye."
+Purbakos bowed his head in shame. "I confess it, yes, Miodomo, I was. But I renounce Mezkyos and Nemon and all criminality!" He took to his knee again. "And I would swear fealty to Anax Aledonus Macander, as his warrior and servant, in hopes that he would help me with my quest to bury Valiska and her father, and to rescue my friend Megalye."
 
 "What has happened to your friend, this Megalye?"
 
@@ -819,15 +818,15 @@ Purbakos bowed his head in shame. "I confess it, yes, Miodomo, I was. But I reno
 
 "You gave Bopor his bruises, Miodomo," said Purbakos. "I know you're not afraid of him, and I'm not either, but Megalye is."
 
-"This news saddens my heart, Purbakos, but I cannot escape. They have me under heavy guard. I wish I could help you, but, I am neither the hero nor the anaxos of Helyopol."
+"This news saddens my heart, Purbakos, but I cannot escape. They have me under heavy guard. I wish I could help you, but, I am neither the hero nor the anax of Helyopol."
 
 "You're wrong, Miodomo," Purbakos replied, returning to his feet, and looking Aledonus in the eye. "If you want to escape, you will."
 
 "Though I cannot yet explain why," Vorena said, "I agree."
 
-"You brought my granddaughter back, in defiance of even Nemon, from the bowels of a dungeon no doubt similar to this one," said Nadoros. "I refuse to believe this ends here. No, I'm not letting go of my newfound hope so quickly. You've got to regain your strength; Helyopol needs you." The locksmith reached into his linothorax cuirass, withdrawing something wrapped in waxed parchment. "Baked fish, Miodomo, wanted to thank you for bringing my little girl back."
+"You brought my granddaughter back, in defiance of even Nemon, from the bowels of a dungeon no doubt similar to this one," said Nadoros. "I refuse to believe this ends here. No, I'm not letting go of my newfound hope so quickly. You've got to regain your strength; Helyopol needs you." The locksmith reached into his linothorax cuirass, withdrawing something wrapped in waxed parchment. "Baked fish, Miodomo. I wanted to thank you for bringing my little girl back."
 
-Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, he devoured it once he could see and smell the food. As he picked at the flesh with his fingers, and ate, between bytes he spoke. "Apologies. I have not eaten in days." 
+Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, he devoured it once he could see and smell the food. As he picked at the flesh with his fingers, and ate, between bites he spoke. "Apologies. I have not eaten in days."
 
 Nadoros then handed him a waterskin, and Aledonus drank deeply.
 
@@ -835,9 +834,37 @@ Nadoros then handed him a waterskin, and Aledonus drank deeply.
 
 Aledonus sat in his cell, bemused at how food and drink, and the company of those not assigned to torment him, blunted his grimness. 
 
-"Please, promise me only this if nothing else," said Vorena, "that if a chance at escape appears, you will not decline it."
+"Please, promise me only this if nothing else," said Vorena, "that if a chance at escape appears, you will not refuse it."
 
-"All of you seem quite intent on my not making peace with death," Aledonus laughed a pained laugh.
+"All of you seem quite intent on my not making peace with death." Aledonus laughed a pained laugh.
 
-"Helyopol had made its peace with death too," said Nadoros, "And then you arrived." 
+"Helyopol had made its peace with death too," said Nadoros, "And then you arrived."
+
+
+
+**Chapter XXVI**
+25 Early Spring IA129
+
+Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her eyes shined bluish-white in the night, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
+
+Shortly before her arrival, this dingy alley in the slums of Old Helyopol had been the hangout for a small gang of adolescent boys--Bopor's thugs. They had been drinking and singing bawdy rhymes around a small fire when Lira arrived. This group had been known to, occaisionally, gang rape and rob, but tonight dice and good company had sufficed for them. Nonetheless, when they saw Lira enter the alley, they wolf-whistled until realizing that it was Mezkyos' girl. Then they offered a quick apology and returned to their dice, playing more quietly than before.
+
+When Ikra had arrived, however, and they saw her glowing eyes, they fled at once. Beneath her maroon cloak, the vampiress wore an alien outfit of black leather. She did not intend to hide what she was tonight. In some cities, Ratul tried to keep their existence a secret, but it was only ever a matter of time before their hunger betrayed them, and the authorities or angry mobs would drive them away. The Brotherhood earned renown in their earlier years for their ruthless extermination of vampires in the Aestian Peninsula. However, here in Helyopol, the authorities protected the handful that lived within its walls. Ikra was foremost among them, and like the hideous mutant Laurus, she spoke for Nemon.
+
+Though most did not notice it, Lira had smelled the stench of death on Ikra as she had approached. It always accompanied the vampiress, and tonight was no different. Part of Lira wished that the Brotherhood would drive a bolt through Ikra's heart, here and now.
+
+"Before I do this," said Lira, "I need you to guarantee that this is what Nemon wants. It was he who had me sharing Mezkyos' bed in the first place, and now, suddenly, he's okay with Ilicia and Coscades murdering him? I thought Mezkyos was Nemon's top man in the city?"
+
+Ikra shrugged, smiling in her unnerving manner. She was beginning to hunger. "Perhaps Nemon is punishing Mezkyos for losing the Red Diamond. Perhaps he just finds his betrayal amusing. I cannot speak for our master's motives; I can only relay his messages. He is okay with Mezkyos dying tonight. You're not having second thoughts, are you dear?"
+
+"Of course not. You have no idea how much I loathe him. I'm glad for the opportunity."
+
+Ikra displayed her razor-teeth as she grinned in response. "I know you are, my sweet. That is why you did not ask me for a potion of moon-milk and wolfsbane, gently lulling him into unending sleep. No, you, asked for the particular paralytic extract which, when properly dosed--and I know you are an expert in such things--ensures the victim is at once lucid and immobile, and which does not bring death in itself. You would torment your lover before killing him."
+
+"He deserves it," said Lira. "He's not a good man. But then, none of us really are." She looked up to see Ikra's hungry eyes again. "Drink someone else. I have work to do tonight."
+
+Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
+
+♦♦♦
+
 

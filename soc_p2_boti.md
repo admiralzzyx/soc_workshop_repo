@@ -2,12 +2,12 @@
 
 
 
-**Chapter IX**
+**Chapter IX**\
 07-08 Early Spring IA129
 
-Four stories in height, forty-times-four luxurious suites catering to the comfort of wealthy merchants, of every color and from across the known world--from the fair-haired Vintyrmen of the north, to black-skinned Orumites of the south of the island of Taurom, and from the oiled mustaches of the Lurit Lyhevic Empire in the east to the eye-folds of the Jade Landers on the other side of the Grand Vitae Sea--the *Anaxos Krastor Inn* was an island of splendor amid the warehouses, tenements, shacks, and foundries of Helyopol's Port District. Rotations of city watchmen were responsible for its security, but--like the inn itself--they too were under the ownership of the Kleoba.
+Four stories in height, forty-times-four luxurious suites catering to the comfort of wealthy merchants, of every color and from across the known world--from the fair-haired Vintyrmen of the north, to black-skinned Orumites of the south of the island of Taurom, and from the oiled mustaches of the Lurit Lyhevic Empire in the east to the eye-folds of the Jade Landers on the other side of the Grand Vitae Sea--the *Anax Krastor Inn* was an island of splendor amid the warehouses, tenements, shacks, and foundries of Helyopol's Port District. Rotations of city watchmen were responsible for its security, but--like the inn itself--they too were under the ownership of the Kleoba.
 
-The *Anaxos Krastor* was the property of Ilicia Argentus. She was an actress turned Kleoba underboss, the chairwoman of the Aestian Collegia, and--formerly--Aledonus' aunt by her marriage to his uncle, Doxe Faustus. When she and Faustus had divorced in scandal, the Macander family's distrust of her turned into disdain; she was sent away from Macandria City. Between Ilicia and Aledonus there was no friendliness, but she was not Mezkyos either, and would not take kindly to his enforcers setting foot in her building uninvited. Amnarillaeus, Aledonus, and Lucius had rented a room elsewhere--a cheap sailors' inn--under false names.
+The *Anax Krastor* was the property of Ilicia Argentus. She was an actress turned Kleoba underboss, the chairwoman of the Aestian Collegia, and--formerly--Aledonus' aunt by her marriage to his uncle, Doxe Faustus. When she and Faustus had divorced in scandal, the Macander family's distrust of her turned into disdain; she was sent away from Macandria City. Between Ilicia and Aledonus there was no friendliness, but she was not Mezkyos either, and would not take kindly to his enforcers setting foot in her building uninvited. Amnarillaeus, Aledonus, and Lucius had rented a room elsewhere--a cheap sailors' inn--under false names.
 
 On this morning, the three of them waited to meet Lira in the lavishly-decorated lobby of the inn. The ceiling twenty feet above was a mosaic depicting Hupatos the Conqueror--the legendary father of Vitus Macander and son of Krastor--charging Lyhev barbarians, on the back of his black horse, lance in-hand, his helmet a lion of bronze aflame. Bowls of olives and glass pitchers of honeyed water sat on short tables, amid every assemblage of couches and chairs. The three wore tasteful tunics of fine linen, but under them, shirts of chainmail. And they carried daggers on their belts.
 
@@ -145,7 +145,7 @@ And Laurus left without another word, disappearing into the dark hallway. Lira c
 
 
 
-**Chapter X**
+**Chapter X**\
 09-10 Early Spring IA129 
 
 The moon was full and the stars brilliant; heaven watched the earth intently tonight. 
@@ -156,13 +156,13 @@ Normally, only supply wagons and watch patrols, and the occasional party of dinn
 
 A few of the guests, chosen at random, the doorman searched for weapons. A line of people awaited entry, and among them were Aledonus and Lira. He wore a simple tunic of fine wool and a light toga over. Lira wore the *shari* of the Lyhevic people, draped over one shoulder and wrapped around the back of her legs, over a silken breast cloth and a long skirt. Her hair was oiled and perfumed, and her eyes and lips were painted with exotic cosmetics. These hid behind a theatrical mask decorated with colorful feathers, from tropical birds, and embedded pearls. Indeed, all entering the house, save Aledonus, wore masks. Upon the whole of Lira's left arm, in henna, which appeared as cut flesh beneath the red papyrus lanterns hanging above Bopor's door, was drawn in calligraphy the scene of an ancient Lyhevic romance.
 
-	*Poison Water-Lily,*
-	*Show thy naked beauty to him,*
-	*The ravenous tiger.*
+	Poison Water-Lily,
+	Show thy naked beauty to him,
+	The ravenous tiger.
 
-	*He hungers for you.*
-	*And you long to be devoured.*
-	*Sate yourselves, forever.*
+	He hungers for you.
+	And you long to be devoured.
+	Sate yourselves, forever.
 
 The doorman looked Lira up and down dispassionately, and, nodding with approval, let her enter. Within, like the other guests, she removed her mask. But Aledonus the doorman greeted with excitement in his voice. “The Hero of Helyopol,” he said, “my master welcomes you eagerly.”
 
@@ -318,7 +318,7 @@ Lira rested her chin on his shoulder. “Kill Mudi,” she said, “by the hand 
 
 
 
-**Chapter XI**
+**Chapter XI**\
 10-11 Early Spring 
 
 He sat on the floor, back rested against the wall, in the shade of the vine-filled trellises which roofed the courtyard of the house of Pannanus the Smith. Aledonus broke open the seal of the scroll in his hands; a little to his right, his shortsword rested also, lying on the smooth stone floor.
@@ -437,7 +437,7 @@ Through the open doorway, through the trellised courtyard cieling, Lucius could 
 
 Around midnight, a knock on the door was heard.
 
-When Lucius opened the door, Lira entered the small parlor. It was part of private suite at the Anaxos Krastor Inn. In response to their demand, she had left the three the silver to pay for it with the dead-drop message. The room was alight with standing oil lamps and white candles. She wore a black cloak over a black stola, trimmed with gold color, and her left eye was bruised and red. She sat upon a chair, across from Aledonus and Lucius; Amnar stood.
+When Lucius opened the door, Lira entered the small parlor. It was part of private suite at the Anax Krastor Inn. In response to their demand, she had left the three the silver to pay for it with the dead-drop message. The room was alight with standing oil lamps and white candles. She wore a black cloak over a black stola, trimmed with gold color, and her left eye was bruised and red. She sat upon a chair, across from Aledonus and Lucius; Amnar stood.
 
 “What happened?” Lucius asked, pointing at his own eye.
 
@@ -499,7 +499,7 @@ Aledonus nodded.
 
 
 
-**Chapter XII**
+**Chapter XII**\
 12-13 Early Spring IA129 
 
 Purbakos awoke but did not open his eyes. He could see the slivers of light, entering through the closed shutters, through his eyelids. He wished to sleep longer, but the light would not let him rest. Half-asleep and half-awake, he wrestled against his body, but in the end, it won. He opened his eyes, and he arose, having, through grit teeth, accepted the new day.
@@ -672,10 +672,10 @@ Then, Purbakos remembered his sins, all the people he had hurt. He remembered th
 
 
 
-**Chapter XIII**
+**Chapter XIII**\
 14 Early Spring IA129 
 
-The baths beneath the Anaxos Krastor Inn were warm and dark, illuminated by slit-windows high on the walls and by numerous red candles, scented with cinnamon, held up on shelves--many of which were held in the hands of statue nymphs lining the perimeter of the central pool. The ceiling was vaulted, its tiles barely visible, but Aledonus could make out the mosaic, a tangled dance of serpents. Men and women mingled in the pool; there were no separate hours for men and women as there were in Aestia. In the entrance chamber, Mudi's two bodyguards made sure he stripped completely--save for an ivory talisman of the justiciar-god, Naliarus, around his neck--before an attendant handed him a linen towel, which he wrapped around his waist. Amnarillaeus had entered the baths earlier, and now sat in the pool, scraping dirt and sweat from his skin with a strigil. 
+The baths beneath the Anax Krastor Inn were warm and dark, illuminated by slit-windows high on the walls and by numerous red candles, scented with cinnamon, held up on shelves--many of which were held in the hands of statue nymphs lining the perimeter of the central pool. The ceiling was vaulted, its tiles barely visible, but Aledonus could make out the mosaic, a tangled dance of serpents. Men and women mingled in the pool; there were no separate hours for men and women as there were in Aestia. In the entrance chamber, Mudi's two bodyguards made sure he stripped completely--save for an ivory talisman of the justiciar-god, Naliarus, around his neck--before an attendant handed him a linen towel, which he wrapped around his waist. Amnarillaeus had entered the baths earlier, and now sat in the pool, scraping dirt and sweat from his skin with a strigil. 
 
 The bodyguards led Aledonus into the central pool area, around it, on a tiled walkway, and into the steam bath chamber. Within, Mudi awaited, his smiling teeth reflecting the flickering candle-light within.
 
@@ -713,7 +713,7 @@ Mudi did not laugh.
 
 ♦♦♦
 
-Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight shining through her window. Aledonus, Amnar, and Lucius had visited her apartment to receive from her ledgers from Mezkyos' accountant, Gaius, listing children sold to him by their debtor parents in the past three months. After Alé and Amnar had left for the Anaxos Krastor Inn, Lucius had remained behind to listen and to speak with her, for he saw the sorrow in her eyes, a sorrow she had been keen to show him. 
+Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight shining through her window. Aledonus, Amnar, and Lucius had visited her apartment to receive from her ledgers from Mezkyos' accountant, Gaius, listing children sold to him by their debtor parents in the past three months. After Alé and Amnar had left for the Anax Krastor Inn, Lucius had remained behind to listen and to speak with her, for he saw the sorrow in her eyes, a sorrow she had been keen to show him. 
 
 “I was once innocent you know, but no one rescued me; no gods; no heroes,” Lira had said.
 
@@ -731,26 +731,26 @@ Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight s
 
 Lucius sat again. And as Lira let herself relax, and sleep began to overcome her, softly, she sang, almost under her breath.
 
-	*Father kept a little inn*
-	*Beneath the sparrow's nest,*
-	*On the silver-bricked highway*
-	*Where all the pilgrims rest,*
+	Father kept a little inn
+	Beneath the sparrow's nest,
+	On the silver-bricked highway
+	Where all the pilgrims rest,
 
-	*Where the apple trees would grow*
-	*	And travelers' plates were full.*
-	*The warm cider for winter;*
-	*	Rose wine for summer's lull.*
+	Where the apple trees would grow
+		And travelers' plates were full.
+	The warm cider for winter;
+		Rose wine for summer's lull.
 
-	*In the shade the pilgrims slept.*
-	*Was it all just a dream?*
-	*Father woke up at midnight;*
-	*Last dying embers' gleam.*
+	In the shade the pilgrims slept.
+	Was it all just a dream?
+	Father woke up at midnight;
+	Last dying embers' gleam.
 
-	*"It's so cold," his daughter cried.*
-	*He stoked the pilgrims' fire.*
-	*Father made night warm like day...*
+	"It's so cold," his daughter cried.
+	He stoked the pilgrims' fire.
+	Father made night warm like day...
 
-	*...Like the dream of a summer day...*
+	...Like the dream of a summer day...
 
 Then, she had drifted off to sleep.
 
@@ -970,7 +970,7 @@ Two watchmen entered the baths, armed with clubs and donning their red cloaks an
 
 Amnar and Aledonus rushed through a corridor into the baths' latrine room. There, they entered the sewers, prying the lids from the latrines, and dropping into the putrid darkness. The tunnel beneath the inn was too short to stand in, and there was no light there whatsoever. Blind, through the muck they crawled until they found a broader, taller tunnel. The smell was foul and stung at Aledonus' eyes and the inside of his nose; he struggled even to draw breath. Aledonus felt his way along the sewer, wading through filth, sharp refuse poking at him throughout. He heard only the flowing waste water and the squeaking of rats. His hands felt only the texture of slimy brick walls. He searched for iron handles leading up to a manhole. A swimming rat bit at his calf, and then rushed off when he jerked in response.
 
-It seemed as though for hours, but Aledonus had no real sense of how long, that they continued to blindly wade through the rancid water. The adrenaline and terror dulled into discomfort and vague anxiety--the occaisional thought that they might never find their way to the surface. Aledonus feared he might go blind if he did not at least imagine some sight other than feces and muck and rats. He thought of the red-haired girl-scribe he had met amid his studies at the University of Gora, of how she put his dictated words to papyrus--a history of their own half of the world, the Tiera Fierra. He recalled a warm and comparatively dry library, carved into the oceanside cliff, with columned archways by which he could, in memory, look upon the Great Nereorum Sea. It smelled of salt water and of her perfume, though he had to strain to recall it amid his present circumstance.
+It seemed as though for hours, but Aledonus had no real sense of how long, that they continued to blindly wade through the rancid water. The adrenaline and terror dulled into discomfort and vague anxiety--the occaisional thought that they might never find their way to the surface. Aledonus feared he might go blind if he did not at least imagine some sight other than feces and muck and rats. He thought of the red-haired girl-scribe he had met amid his studies at the University of Gora, of how she put his dictated words to papyrus--a history of their own half of the world, the Tiera Media. He recalled a warm and comparatively dry library, carved into the oceanside cliff, with columned archways by which he could, in memory, look upon the Great Nereorum Sea. It smelled of salt water and of her perfume, though he had to strain to recall it amid his present circumstance.
 
 “Here!” Amnar shouted, “I’ve found an exit!” He guided Aledonus’ hands to it, and Aledonus felt the slick and rusted ladder handle. Amnar climbed first, and then Aledonus. A circular light--the light of dusk--appeared above him, and then Amnar offered his hand. Alé took it, and emerged into the waning day. The watch would be searching for them, and they reeked of blood and waste; the towel around Aledonus' waste was soaked with waste. He breathed in as much fresh air as his lungs could carry.
 
@@ -990,16 +990,16 @@ An unexpected and muffled voice upstairs, at the door to the cellar, jolted him 
 
 
 
-**Chapter XIV**
+**Chapter XIV**\
 15 Early Spring IA129 
 
-Sixty years ago the sprawling gardens of the Golden Hills District, now yellow-green treetops and many-colored spring flower-meadows all waving at the sea, had replaced the landscape of boulders and dry grass that came before. Anaxos Yonos Kaylakôlophô had then ruled Pounos. He was the brother and puppet-king of the infamous Heremyos of Taurom, and uncle of the later Governor Pharegyus of Taurom. 
+Sixty years ago the sprawling gardens of the Golden Hills District, now yellow-green treetops and many-colored spring flower-meadows all waving at the sea, had replaced the landscape of boulders and dry grass that came before. Anax Yonos Kaylakôlophô had then ruled Pounos. He was the brother and puppet-king of the infamous Heremyos of Taurom, and uncle of the later Governor Pharegyus of Taurom. 
 
-Yonos left governance in the hands of ministers and advisers appointed him by his brother. Instead, he spent much of his day signing his signature onto whatever papyrus was put upon his desk, daydreaming of the hour of freedom--of painting the windy sea crashing against the rock of Helyopol from the north balcony of the Citadel-Palace. He dreamt of poetry, and of his sweet young mistress, and of walking through the palatial gardens. Anaxos Yonos saw beauty as the only and accidental gift of an uncaring reality, and so, in the peace between the two Heremyoic Wars, as his courtiers schemed and ruled in his stead, he issued forth from his heart, sitting upon the ancient throne of Heror, a decree. Beauty would be his gift to his people--a great garden would be planted within the walls of the city.
+Yonos left governance in the hands of ministers and advisers appointed him by his brother. Instead, he spent much of his day signing his signature onto whatever papyrus was put upon his desk, daydreaming of the hour of freedom--of painting the windy sea crashing against the rock of Helyopol from the north balcony of the Citadel-Palace. He dreamt of poetry, and of his sweet young mistress, and of walking through the palatial gardens. Anax Yonos saw beauty as the only and accidental gift of an uncaring reality, and so, in the peace between the two Heremyoic Wars, as his courtiers schemed and ruled in his stead, he issued forth from his heart, sitting upon the ancient throne of Heror, a decree. Beauty would be his gift to his people--a great garden would be planted within the walls of the city.
 
-The anaxos summoned the mansion-owners of the Golden Hills, and with them he collaborated. Aqueducts were extended, and irrigation systems built. Flowers and trees, and vibrant deep-green hedges, were built among the blue-and-white hillside houses. Songbirds and butterflies, squirrels and vagrant musicians all soon followed. To history, Yonos would be known as but an extension of his brother's political will, but to himself, his legacy would be the beauty of the Golden Hills.
+The anax summoned the mansion-owners of the Golden Hills, and with them he collaborated. Aqueducts were extended, and irrigation systems built. Flowers and trees, and vibrant deep-green hedges, were built among the blue-and-white hillside houses. Songbirds and butterflies, squirrels and vagrant musicians all soon followed. To history, Yonos would be known as but an extension of his brother's political will, but to himself, his legacy would be the beauty of the Golden Hills.
 
-Under an archway of white blossoms--flocks of them dancing about in the breeze, from the trees planted by Anaxos Yonos and maintained now by the Temple of Agapa--walked Aledonus, his hair now cut short, and Reverend-Mother Vorena. “I assure you, the orphanage is in safe hands now,” said the high priestess, “The new overseer is Revereind-Sister Ianna, a lifelong friend of mine and one of only a few I can truly trust.”
+Under an archway of white blossoms--flocks of them dancing about in the breeze, from the trees planted by Anax Yonos and maintained now by the Temple of Agapa--walked Aledonus, his hair now cut short, and Reverend-Mother Vorena. “I assure you, the orphanage is in safe hands now,” said the high priestess, “The new overseer is Revereind-Sister Ianna, a lifelong friend of mine and one of only a few I can truly trust.”
 
 “I am glad to hear it,” replied Aledonus. “And, have priests of Naliarus yet visited to cleanse it of dark spirits?”
 
@@ -1105,7 +1105,7 @@ Vorena whispered under her breath, at the conclusion of the vespers, her secret 
 
 
 
-**Chapter XV**
+**Chapter XV**\
 16 Early Spring IA129 
 
 Adorned by engravings of Filicia carved into the stone walls, between the arches that held up the ceiling, the dim candle-lit mortuary basement had a smoky and sacred air about it. There were no windows and incense mingled with the scent of the dead. Purbakos had paid the mortician, a young red-haired woman physician named Ariela, to embalm and preserve the bodies of both Valiska and her father Reygnr. He had intended to have both of them delivered to their distant homeland in Kapal in Thur. He wasn't sure where that place was, and even if he did, he had nearly exhausted his meager cache of silver paying Ariela’s fees. The mortician made him uncomfortable. She was a quiet and unassuming sort, but she had a fascination with the dead. Purbakos had heard she was the niece of the Archon-Prince of Prista, and of all the opportunities afforded royalty, she chose to work with the dead and the dying. 
@@ -1242,7 +1242,7 @@ Megalye continued. “If it's alright with Amos, if you help us, we'll give a th
 
 
 
-**Chapter XVI**
+**Chapter XVI**\
 17-18 Early Spring IA129 
 
 While the vendor was distracted, haggling with two angry older women, their faces caked with leaden powders and kohl, fake silk ribbons in their wiry hair, Rokô stole two oranges from his stall. Barefoot, he quietly slipped away into the shadows of a tight side-street which led to an alley where Mime slept in the shade, curled in a worn sheet of linen cloth. She was his best friend, and, because she was mute, he didn't know her real name, but with her fingers she had told him that she was five. That was last year.
@@ -1375,7 +1375,7 @@ When she concluded her dark meditation, clouds hid the evening sky. There was no
 
 
 
-**Chapter XVII**
+**Chapter XVII**\
 19 Early Spring IA129 
 
 He pulled-out the red silken ribbons which interlaced the black curls of the wig in his lap. Earlier, thick kohl had lined his eyes, and he had rubbed a glimmering paste of crushed garnets on his lips and eyelids. But now the skin of his face was irritated, still slightly red from when he had washed in the morning. Last night he had entertained a smaller, more intimate, circle of friends and artists. He had appreciated the opportunity to speak at greater length of his new painting before the debaucheries began--one last feast before duty called him again to the road, to Huporpol. 
@@ -1650,7 +1650,7 @@ A twisted face flashed through the darkness of her drunken sleep, and Lira was t
 
 
 
-**Chapter XVIII**
+**Chapter XVIII**\
 23-26 Early Spring IA129 
 
 Wagon wheels rolled through the muddy road just before the gates of Huporpol. The road was forgotten, left to its own fate, with missing stones and patches of grass sprouting among its remains. The air was still, the sky overcast. Rosa sat, hands bound, in the back of the uncovered wagon. A masked man, his ceramic face still and cold, watched her in-case she should seek escape. But as the high-priest had said, lifting her into the wagon, “Where would you even go?” She had been afraid then, and for some time after, but now she struggled to keep her eyelids open, and her thoughts wandered off to distant memories. The masked man had periodically forced her to drink from a bottle throughout their journey; its liquid numbed her tongue as she swallowed, and it made her weak and tired.
