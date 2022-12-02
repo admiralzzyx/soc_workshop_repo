@@ -871,9 +871,7 @@ How he had screamed in fury, blaming every one of his lieutenants and underlings
 
 Perhaps, he had thought on that disastrous night, he might work together with Ilicia and Coscades to bring all the gangs of Helyopol together against Aledonus, but that curious relic which Naevius had brought him had them all afraid. Already they were delayed in delivering Nemon his tribute of children, for sacrifice to the Tridaemonium, but the red diamond's loss he would not tolerate.
 
-About a month ago, some hideous thing in scarlet robes--a denizen of the new Huporpol under Nemon--had delivered him a message from its master. As this abomination spoke, he could hear Nemon's voice in his head. He could all but see Nemon's grinning face, as though they occupied the same room, in his mind's eye. Ilicia and Mudi had been there with him.🌙
-
-;;🌙I like this paragraph, good imagery, sufficiently creepy.
+About a month ago, some hideous thing in scarlet robes--a denizen of the new Huporpol under Nemon--had delivered him a message from its master. As this abomination spoke, he could hear Nemon's voice in his head. He could all but see Nemon's grinning face, as though they occupied the same room, in his mind's eye. Ilicia and Mudi had been there with him.
 
 "I entrust the delivery of the *Heart of Chaos* to Mezkyos Ekganta, my viceregent in the City of the Sun," the abomination had said. "My pawn, Naevius, will arrive at your tavern and deliver the relic to you. You will secure it until a courier of mine arrives from Huporpol to take it to me. Know that it is precious to me, like a brother. Know that any failure on your part will be met with the most severe of punishments."
 
@@ -897,9 +895,7 @@ His head ached, and a weakness suddenly overcame him. Mezkyos stood from his cha
 
 When the convulsions began to seize him, Lira held him tight, as best she could. Then his muscles locked in place, so that he could move only his eyes and his breath--and those just barely. He had ordered this upon other men, and so he knew what was happening, and he knew why.
 
-Lira spoke to him gently. "I have never loved you," she said, though she did not look at him, keeping her eyes fixed upon the candle on his desk. She sat in silence, as he stared up at her, his head still in her lap. She thought of what words might cut him deepest, but for all the rehearsals which had raced through her mind since Ilicia approached her with the idea, nothing seemed as though it would satisfy her. "I am sorry," she whispered without realizing.🌙
-
-;;🌙This was unexpected but in a good way, my expectations were subverted positively.
+Lira spoke to him gently. "I have never loved you," she said, though she did not look at him, keeping her eyes fixed upon the candle on his desk. She sat in silence, as he stared up at her, his head still in her lap. She thought of what words might cut him deepest, but for all the rehearsals which had raced through her mind since Ilicia approached her with the idea, nothing seemed as though it would satisfy her. "I am sorry," she whispered without realizing.
 
 Then, she pushed Mezkyos to the floor and stood, drawing a dagger from her side. She rolled him onto his back, and sat by his side. He could only stare at her as she rose the blade above her head.
 
@@ -909,4 +905,4 @@ Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast dese
 
 A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
 
-;;This was really good I feel. The whole segment of Mezkyos remembering the dead & then the cosmic vision of the afterlife has a v strong sense of momentum to it.
+
