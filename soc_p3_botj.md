@@ -145,17 +145,15 @@ She finished applying the poultice, and then sat on one of the coffins opposite 
 
 “Last night you lost a lot of blood. Now, you’re swollen all over, and your arms and legs and back are covered in bandages. No ligaments nor important nerves were severed, so, most likely, you won’t become a cripple. You also took an axe to your back, broke several ribs, and should be dead, but all of that will heal with a lot of time and care, and it will hurt for the rest of your life after that. As for before that, everything else will hurt. Oh, and it’s also too early to know if you’ll die from an infection or not. So, all things considered, my professional opinion is that the gods favored you last night.”
 
-“No,” Amnar said, “rather, I owe them yet. Until I have paid that debt, they will not let me take my rest,” he replied, “from an infection or otherwise.” He stood and then paced about, to let the blood flow through his body, to see how he felt. Pain. “No, indeed, I have much still to pay.” Amnar quickly returned to the couch, and addressed Ariela. “How have things been going for you since we last spoke?”
+“No,” Amnar said, “rather, I owe them yet. Until I have paid that debt, they will not let me take my rest, from an infection or otherwise.” He stood and then paced about, to let the blood flow through his body and see how he felt. Pain. “No, indeed, I have much still to pay.” Amnar quickly returned to the couch, and addressed Ariela. “How have things been going for you since we last spoke?”
 
 “For the most part, this profession continues to afford me solitude,” she said. “Don’t worry about me, Amnar. I’m happy.”
 
 Many doubtless wondered why she chose to work here. Her mother was a princess of the city-state of Prista, and that princess’ husband was an Aestian nobleman, but Ariela’s actual father was another, whom her mother had called a visitor from another world. The Brotherhood had their own theories, but whoever this father was, he seized his daughter when she came of age, and, for years, kept her imprisoned--both in body and in mind. There, she learned many secret arts, the most palatable of which was medicine.
 
-When Amnar and Nereus came upon her father’s house, in the course of their work for the Brotherhood, they rescued her. Ever since--save for a year she had spent studying at Holtarna’s estate on Gora--she remained in Helyopol. And last night, Amnar had been glad of it. She was not the best healer in the city, but she was the one that Amnar could trust, and she had become as a surrogate daughter to him ever since the rescue. 
+When Amnar and Nereus came upon her father’s house, in the course of their work for the Brotherhood, they rescued her. Ever since--save for a year she had spent studying at Holtarna’s estate on Gora--she remained in Helyopol. And last night, Amnar had been glad of it. She was not the best healer in the city, but she was the one that Amnar could trust. 
 
-Her being here, spending most of her hours alone and among the dead, many miles from both her mother’s palace and her demoniac father’s lair, was a gift that Amnar and the Brotherhood had afforded her. 
-
-And so, last night, Amnar had entrusted her with yet another thing, just before passing into  slumber--if she could send a message for him to the house of Pannanus, to have its owner meet him at the mortuary the next day. She did as asked, delivering it herself at the first hint of dawn. Now, knocking was heard. Ariela received Pannanus, and soon he took a seat atop a coffin too. He laid a rucksack on the floor beside him. “How are you holding up, sir?” he asked.
+Her being here, spending most of her hours alone and among the dead, many miles from both her mother’s palace and her demoniac father’s lair, was a gift that Amnar and the Brotherhood had afforded her. And so, last night, Amnar had entrusted her with yet another thing, just before passing into  slumber--if she could send a message for him to the house of Pannanus, to have its owner meet him at the mortuary the next day. She did as asked, delivering it herself at the first hint of dawn. Now, knocking was heard. Ariela received Pannanus, and soon he took a seat atop a coffin too. He laid a rucksack on the floor beside him. “How are you holding up, sir?” he asked.
 
 “Far better than I expected to, brother,” Amnar replied, and he looked at the rucksack.
 
@@ -683,7 +681,7 @@ Before he could say anything, she gave him a hungered look, against which he cou
 
 Before noon, Phyebe and a small party of companions departed the grand temple, and then the city, of Dogor. They had dressed in boiled leather armor and common cloaks, and Phyebe had died her hair black; those who noticed them at all thought them no more than pilgrims returning home. Toward the mountains of the Lyhevic border they traveled afoot. 
 
-Only four accompanied Phyebe. At the front was Naevius, who served foremost as her bodyguard. Then, behind him walked Yokasteya, the trusted spy and a courtesan-friend of the high-priestess who had arrived in Dogor before dawn. She had skill with her thin dueling blade, almost on par with her horsemanship. Last in line was Shemyr, a Lyhevic eunuch whom both Naevius and Phyebe trusted and loved; he could fight, but more importantly, he could speak both Pounosian and Lyhevic fluently. In front of him walked Phyebe herself. The fourth companion she held within a pouch secured to her belt--the ancient puzzlebox. Therein lived the spirit called Aster, who would guide them to Egdiljalu.
+Only three accompanied Phyebe. At the front was Naevius, who served foremost as her bodyguard. Then, behind him walked Yokasteya, the trusted spy and a courtesan-friend of the high-priestess who had arrived in Dogor before dawn. She had skill with her thin dueling blade, almost on par with her horsemanship. Last in line was Shemyr, a Lyhevic eunuch whom both Naevius and Phyebe trusted and loved; he could fight, but more importantly, he could speak both Pounosian and Lyhevic fluently. In front of him walked Phyebe herself. The fourth companion she held within a pouch secured to her belt--the ancient puzzlebox. Therein lived the spirit called Aster, who would guide them to Egdiljalu.
 
 Each of the four carried what provisions they could in their rucksacks, for Phyebe intended to purchase further supplies and the mules to bear them in a town at the foot of the mountains, four days’ travel to the southeast. Therefore, a non-trivial portion of the weight in her own ruck consisted of gold and silver coin. When they encountered a patrol of horse-borne rangers, Phyebe remained unrecognized, and a little share of the silver sent them happily on their way.
 
@@ -866,5 +864,49 @@ Ikra displayed her razor-teeth as she grinned in response. "I know you are, my s
 Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
 
 ♦♦♦
+<newnew>
+Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his Papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again. 
 
+How he had screamed in fury, blaming every one of his lieutenants and underlings for their failure, how he cursed the gods he did not believe real, and the stars above in that night sky, and all the miserable people of Helyopol, when he had received news that the Boy Macander and his companions had killed twenty of his men. It had been the largest force he could muster without pulling guards off of key interests, without disrupting business, without exposing himself to a hundred new foes--a city drowning in avarice, desperation, and petty ambition to match his own. 
 
+Perhaps, he had thought on that disastrous night, he might work together with Ilicia and Coscades to bring all the gangs of Helyopol together against Aledonus, but that curious relic which Naevius had brought him had them all afraid. Already they were delayed in delivering Nemon his tribute of children, for sacrifice to the Tridaemonium, but the red diamond's loss he would not tolerate.
+
+About a month ago, some hideous thing in scarlet robes--a denizen of the new Huporpol under Nemon--had delivered him a message from its master. As this abomination spoke, he could hear Nemon's voice in his head. He could all but see Nemon's grinning face, as though they occupied the same room, in his mind's eye. Ilicia and Mudi had been there with him.🌙
+
+;;🌙I like this paragraph, good imagery, sufficiently creepy.
+
+"I entrust the delivery of the *Heart of Chaos* to Mezkyos Ekganta, my viceregent in the City of the Sun," the abomination had said. "My pawn, Naevius, will arrive at your tavern and deliver the relic to you. You will secure it until a courier of mine arrives from Huporpol to take it to me. Know that it is precious to me, like a brother. Know that any failure on your part will be met with the most severe of punishments."
+
+Once Mezkyos' anger, following Aledonus' rescue of the children, had subsided, he found that he had no hope left in him. He understood that he would not retrieve the red diamond. Fate had already decreed his doom, and now, as he remembered so again, he allowed himself a slight smile, and picked up the reed pen. He wetted its tip with ink, and upon the papyrus before him, he signed the promissory note, leaving Lira a fortune, that she might leave the city, and carry on elsewhere.
+
+When Lira brought the jasmine tea, he rolled-up the papyrus and tied a bit of twine around it; then he took the unadorned white cup from her hands into his, and he drank. He saw then a flash of genuine joy alight in her eyes, and he was happy for her. Come morning, he would hand her the promissory note, and tell her to leave him and Helyopol behind forever.
+
+Then, someday very soon, he would face death. He wondered if when the moment came, he would try to run or hide or beg, or if he would accept it with a bravery he had never possessed. He wondered if anything other than oblivion awaited on the other side, and if the tales priests and commoners believed were true, how he might fare in the gray wastes of the Nedermundus. However, it was a tale his actress-mother had told him as a child that most captured his imagination concerning the afterlife.
+
+He had asked her what happens to the dead after they die, for he had been very young then. She had laughed and assured him that the dead merely sleep and do not wake, and she encouraged her little boy to enjoy life while he could, but then, she told him another story, "Our people say that there is a desert in the next life, not unlike the one they live in, but far more vast. They say that in this ghastly desert, there is but one oasis, where a tribe of dog-men live, and the gods have there a grand tent where they judge all men. Thirst inevitably drives the dead to this oasis, and there, the dog-men share water and dates aplenty with any who visit, but they require all to go into the tent. 
+
+"Therein, one at a time, before the gods, the dog-men reach into the soul of the dead one, and extract his heart. Nalyos the Justiciar has in that tent a scale of gold. One platter is empty and upon the other is a single heron's feather. The dog-men place the dead one's heart upon Nalyos' scale, and only if the feather is found as heavy or heavier, will the dead one be permitted to stay in the oasis and share the gods' company. All others will be cast out, forever."
+
+Now that Mezkyos knew death to be so immanent, he saw no value in his long-hardened and heavy heart, even if his mother's tale were just a tale. Perhaps such a heart had earned him piles of gold, and the respect of thousands, and mansions and the women to fill those mansions, but none of that would be weighed against his heart.
+
+He had betrayed his childhood friend, Akradyos, once, to escape death for a while longer, and for wealth and power. When he could, he betrayed those for whom he had betrayed Arkadyos, and hoped that it would suffice as repayment for his earlier sin. He was not sure. For years, he had ensured that Arkadyos' wife was provided for, until the day she killed herself. Mezkyos hoped it would suffice as repayment. But he was not sure. Perhaps if he died, that would suffice.
+
+His head ached, and a weakness suddenly overcame him. Mezkyos stood from his chair, and stumbled his way to the office couch, and there he laid his head in Lira's lap. She wore her black stola tonight, trimmed in gold. She massaged his head and neck as his mother had long ago.
+
+"We never wanted any of this," he said. "I am sorry." And for a long while, he remembered his many sins, and spoke them aloud as Lira listened silently. 
+
+When the convulsions began to seize him, Lira held him tight, as best she could. Then his muscles locked in place, so that he could move only his eyes and his breath--and those just barely. He had ordered this upon other men, and so he knew what was happening, and he knew why.
+
+Lira spoke to him gently. "I have never loved you," she said, though she did not look at him, keeping her eyes fixed upon the candle on his desk. She sat in silence, as he stared up at her, his head still in her lap. She thought of what words might cut him deepest, but for all the rehearsals which had raced through her mind since Ilicia approached her with the idea, nothing seemed as though it would satisfy her. "I am sorry," she whispered without realizing.🌙
+
+;;🌙This was unexpected but in a good way, my expectations were subverted positively.
+
+Then, she pushed Mezkyos to the floor and stood, drawing a dagger from her side. She rolled him onto his back, and sat by his side. He could only stare at her as she rose the blade above her head.
+
+"This is for Dareon," she said, and then plunged the dagger into his heart, and withdrew it. As his life gushed from his side, he did not cease to look upon her blood-spattered face. She always had a strange sadness about her whenever she killed, and tonight was no different.
+
+Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast desert, and he would meet Arkadyos and his wife Phara, and Mezkyos would meet his mother Yadri, and Pharon, who was like an uncle to him. He would see Maxos Pikô, who had, more than any other, corrupted him. He would meet Mudi, the rival of his later years, and one by one they would enter the grand tent.
+
+A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
+
+;;This was really good I feel. The whole segment of Mezkyos remembering the dead & then the cosmic vision of the afterlife has a v strong sense of momentum to it.
