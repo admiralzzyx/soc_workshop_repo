@@ -1,7 +1,5 @@
 ## Part II: Book of the Innocents ##
 
-
-
 **Chapter IX**\
 07-08 Early Spring IA129
 
@@ -71,8 +69,8 @@ But Aledonus spoke. “This way is low-risk, and fast,” he said. “So arrange
 
 “I should warn you,” Lira replied, “that you'd have to come alone, and unarmed too. And that you'd be the butt of drunken jokes. That's the only reason they'd invite you anyway. But it is an in.”
 
-	Amnar was about to object, but Aledonus looked at him, and he stopped. Then, Aledonus turned his eyes back to Lira and nodded. “I understand.”
-
+Amnar was about to object, but Aledonus looked at him, and he stopped. Then, Aledonus turned his eyes back to Lira and nodded. “I understand."
+	
 “Can you get Mezkyos to call off the hunt?” asked Lucius.
 
 “Yes,” she replied, “for now.”
@@ -143,8 +141,8 @@ Lira nodded desperately. “Whatever he wishes,” she shot out.
 
 And Laurus left without another word, disappearing into the dark hallway. Lira closed the door behind him, and gasped for clean air. As she thought of Nemon, she felt an unwelcome warmth penetrate her, caressing her; it teased the entrance to her soul. She would do anything to be filled by it, she thought, staring at her prayer altar, shrouded in shadow, bitter tears flowing from her eyes.
 
-
-
+\
+\
 **Chapter X**\
 09-10 Early Spring IA129 
 
@@ -318,8 +316,8 @@ She then remembered herself, and knew that she still had to play her part. She b
 
 Lira rested her chin on his shoulder. “Kill Mudi,” she said, “by the hand of the Hero of Helyopol.”
 
-
-
+\
+\
 **Chapter XI**\
 10-11 Early Spring 
 
@@ -499,8 +497,8 @@ Aledonus nodded.
 
 “Quiet,” Aledonus said, and she stopped, worried. “We will not hand you over, Lira. I will negotiate with Mudi.”
 
-
-
+\
+\
 **Chapter XII**\
 12-13 Early Spring IA129 
 
@@ -672,8 +670,8 @@ Purbakos rolled her corpse off his arm, and arose. He cut his feet on the shards
 
 Then, Purbakos remembered his sins, all the people he had hurt. He remembered the dark satisfactions that filled his heart when he killed. He remembered how he had done so much evil for status, women, and money. He remembered how he had defiled the beauty which was that week's deepest longing on a dirty table, with her father's fresh corpse in the next room. Then he remembered the dead old man, next to whom he now sat. *I must take you home*. 
 
-
-
+\
+\
 **Chapter XIII**\
 14 Early Spring IA129 
 
@@ -990,8 +988,8 @@ For a while, Alé relaxed in the tub. He had thought the red-haired girl-scribe 
 
 An unexpected and muffled voice upstairs, at the door to the cellar, jolted him back to the present moment; he rose from the tub, and, keeping silent, slipped over his head a clean and white tunic of fine-spun wool. He armed himself with a ball-peen hammer, and slowly proceeded up the steps; the voice continued. Then, he heard, more clearly now, his friend's voice. He dropped the hammer and rushed up into the main room, pushing past Pannanus. Lucius was bruised, bleeding, half of his face purple and swollen. Alé went to him and grabbed his forearm. Lucius returned the gesture, and then Alé brought his friend to his breast, and hugged him tightly.
 
-
-
+\
+\
 **Chapter XIV**\
 15 Early Spring IA129 
 
@@ -1105,8 +1103,8 @@ Vorena whispered under her breath, at the conclusion of the vespers, her secret 
 
 “Reverend-Sister Hadrianna,” Vorena said, regaining her posture, “I need a message delivered to someone in the city, tonight; it cannot wait.”
 
-
-
+\
+\
 **Chapter XV**\
 16 Early Spring IA129 
 
@@ -1242,8 +1240,8 @@ Megalye continued. “If it's alright with Amos, if you help us, we'll give a th
 
 “Took them long enough!” exclaimed Amos, patting Purbakos on the back. “Took them long enough.”
 
-
-
+\
+\
 **Chapter XVI**\
 17-18 Early Spring IA129 
 
@@ -1399,7 +1397,8 @@ He rested his forehead against the bronze doors of the mausoleum, and beat his f
 
 I would trade it all to return to those early days, before Maxos Pikô entered our House of Delight."
 
-
+\
+\
 **Chapter XVII**\
 19 Early Spring IA129 
 
@@ -1673,8 +1672,8 @@ Why had he come to this city? Vengeance. The red diamond. He came to rescue it, 
 
 A twisted face flashed through the darkness of her drunken sleep, and Lira was thrust awake. Her head pounded; it was still night, a flickering and dwindling candle on Mezkyos' desk lit the office. She rolled from the couch and stumbled to the desk. Her mouth was dry and thirst burned her throat. She poured a cupful of wine and downed it. Its fire-warmth coursed through her; she was hot. She opened the window shutters and the night air cooled her face. A dull and slow-burning pain rested in her heart. She remembered her mother and, closing her eyes, sang to the stars her mother’s song.
 
-
-
+\
+\
 **Chapter XVIII**\
 23-26 Early Spring IA129 
 

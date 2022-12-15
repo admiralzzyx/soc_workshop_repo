@@ -1,13 +1,12 @@
 <div style="text-align: center;">
 
 # THE SHADOWS OF CHAOS
-Angus Palafox
+*Angus Palafox*
 
 </div>
 
-\
-\
-\
+<br>
+
 **Prologue**\
 01 Early Spring IA116
 
@@ -74,11 +73,9 @@ The servant brought the children water, and they sat in silent thought for some 
 
 “Later, as the time of his death approached, Man stood atop a high mountain. He looked over all that was his domain. No light but his own to illumine it. The cold was biting. It was dim. He said, 'I have killed my father. To whom shall I turn for comfort? For guidance? What fire will warm me? What water will wash the blood from my hands? To whom will I offer up my pleas for mercy? To whom will I atone? I have become as a god and more, I who killed God, and yet none are left to despair before my terrible greatness. I have subdued Heaven and I am alone.'”
 
-
+<br>
 
 ## Part I: The Book of the Red Diamond ##
-
-
 
 **Chapter I**\
 01-02 Early Spring IA129
@@ -263,9 +260,9 @@ Selena spoke, “Only three people have a key. Myself, the high priestess, and M
 
 ♦♦♦
 
-<>Stalls and open workshops and eateries lined the side of the street, vendors shouting advertisement at the countless passers-by. The clinking of coin, shuffling of feet, and hawing of mules formed a constant layer over the cacophany of talk. The air smelled of spice and sweat and baking bread, and the ever-present hint of human waste that one simply learned to ignore. 
+Stalls and open workshops and eateries lined the side of the street, vendors shouting advertisement at the countless passers-by. The clinking of coin, shuffling of feet, and hawing of mules formed a constant layer over the cacophany of talk. The air smelled of spice and sweat and baking bread, and the ever-present hint of human waste that one simply learned to ignore. 
 
-<>Painted plaster and brick buildings, two or three stories high, roofed with red terra-cotta tiles, overlooked the shops. They overlooked relatively clean streets, save the gutters, and the grafitti kept itself to the alleys in this district. The apartments above the shops were more spacious and structurally-sound than those found in the slums of *Old Helyopol* to the south. One thing, however, that this *Artisans' District* had in common with the slums, at least on the streets, was the endless mass of people walking them in the daylight. In fact, it was often the more crowded district, as both visitors to the city and the wealthier residents of the slums preferred to conduct their business here. And on this day in particular, to Aledonus' ear, too many people made too much noise.
+Painted plaster and brick buildings, two or three stories high, roofed with red terra-cotta tiles, overlooked the shops. They overlooked relatively clean streets, save the gutters, and the grafitti kept itself to the alleys in this district. The apartments above the shops were more spacious and structurally-sound than those found in the slums of *Old Helyopol* to the south. One thing, however, that this *Artisans' District* had in common with the slums, at least on the streets, was the endless mass of people walking them in the daylight. In fact, it was often the more crowded district, as both visitors to the city and the wealthier residents of the slums preferred to conduct their business here. And on this day in particular, to Aledonus' ear, too many people made too much noise.
 
 “Do you think Mouros might be responsible or involved somehow?” asked Lucius.
 
@@ -339,13 +336,13 @@ Further down the street, Lucius spoke, “Do you think Nadoros is the one?”
 
 ♦♦♦
 
-<>“So, Miodomo, are you going to sit by the window *all* night? N-not that I mind, mind you...” said the potter as he removed his work tunic, preparing for bed.
+“So, Miodomo, are you going to sit by the window *all* night? N-not that I mind, mind you...” said the potter as he removed his work tunic, preparing for bed.
 
 “Maybe, if I need to,” replied Aledonus.
 
 “And, uh, was supper okay?”
 
-<>“Your wife is a good cook.” He wasn't used to the Pounosian working-class tradition of eating a small meal near sundown instead of a large meal at mid-afternoon. He had shown up at the young couple's second-floor apartment introducing his aristocratic name, and with a gladius at his side and a pouch of silver in hand--five denarii: enough for a large jug full of quality olive oil, enough to have them tolerate him sitting by their window all night, and enough to have them insist he join them for supper. It was probably for the best too; he hadn't eaten since breakfast.
+“Your wife is a good cook.” He wasn't used to the Pounosian working-class tradition of eating a small meal near sundown instead of a large meal at mid-afternoon. He had shown up at the young couple's second-floor apartment introducing his aristocratic name, and with a gladius at his side and a pouch of silver in hand--five denarii: enough for a large jug full of quality olive oil, enough to have them tolerate him sitting by their window all night, and enough to have them insist he join them for supper. It was probably for the best too; he hadn't eaten since breakfast.
 
 The potter stood ready to blow out the last candle in their main room and enter his bedroom. “Should...” he said pausing, “should I blow this out or not?”
 
@@ -357,7 +354,7 @@ The potter stood ready to blow out the last candle in their main room and enter 
 
 The sky grew darker. Aledonus watched over the orphanage's front-gate across from him, across the road. Lucius was in an alley on the other side of the orphanage, watching the back-door. In the relative quiet of night, he was within yelling distance. Aledonus saw a few servants leave in the waning light of dusk, and then Mouros locked the gate behind them. Hours passed. No one else left, and no one entered.
 
-  The city noise had died down. Occasional carts or red-cloaked watchman patrols, carrying their torches and wearing their bronze helmets, were the only exception to his solitude tonight, but this solitude was not pleasant. Earlier, he had kept his mind busy with the investigation, then with sharpening his sword and doing his exercises in Nereus' courtyard, and when there was nothing left to do but there were still hours in the day, he lost himself in Nereus' library. There he read scrolls on history, of the old heroes. He had found a pristine copy of The *Redemption of Heror* by Omon, a favorite of his. Now though, he was at this stranger's window, watching in silence.
+The city noise had died down. Occasional carts or red-cloaked watchman patrols, carrying their torches and wearing their bronze helmets, were the only exception to his solitude tonight, but this solitude was not pleasant. Earlier, he had kept his mind busy with the investigation, then with sharpening his sword and doing his exercises in Nereus' courtyard, and when there was nothing left to do but there were still hours in the day, he lost himself in Nereus' library. There he read scrolls on history, of the old heroes. He had found a pristine copy of The *Redemption of Heror* by Omon, a favorite of his. Now though, he was at this stranger's window, watching in silence.
 
 *You are alone, Aledonus*. Intrusive thoughts, almost like voices. *Truly and truly alone*.  
 
@@ -379,7 +376,7 @@ They were taunting him.
 
 In his periphery, on the road, he saw the shadows dancing, and then the front gate opened, and the shadows dissipated in an instant. The subtle remaining sounds of the night went completely silent. The moonlight dimmed. Out of the gate, carrying a single flower, walked Uli. A man, carrying a large and empty sack, stepped onto the road and into Aledonus' sight.
 
- The window was too small to jump through. Aledonus sped across the room, pushing through the apartment door. He skipped down the stairs and ran onto the street. He saw Uli and the man talking, and drew his shortsword. “Back away from the child!”
+The window was too small to jump through. Aledonus sped across the room, pushing through the apartment door. He skipped down the stairs and ran onto the street. He saw Uli and the man talking, and drew his shortsword. “Back away from the child!”
 
 The man dropped the bag and darted into the narrow streets, and he disappeared before Aledonus could give chase. Uli stayed where he was, confused, and Aledonus approached him, sheathing his blade. “What are you doing out here, Uli?” he asked, kneeling and grabbing the boy's shoulders. The boy was afraid now.
 
@@ -455,7 +452,7 @@ When he was a child, he had once climbed into the old apple tree to get some fru
 
 Aledonus fell asleep, at peace for the first time in five days.
 
-
+<br>
 
 **Chapter II**\
 01-02 Early Spring IA129 
@@ -700,9 +697,9 @@ Lira backed quickly away. In the pitch dark cellar, she heard Mikhô gasp. For a
 
 She found her way out of the cellar, locked it behind her with her own keys, and slipped out of the House of Delight.
 
+<br>
 
-
-**Chapter III***\
+**Chapter III**\
 02-03 Early Spring 
 
 As he had last night, and the night before that too, Aymilyos stood watch outside of the Kholenye Gabor warehouse. It was shortly before midnight, and two things kept him awake--first, the fact that if he was caught sleeping on duty, Mudi would likely have him killed or at the very least beaten severely, and second, the amber-of-euphoria. He had smoked only a little, of course; the resin kept a man awake and alert in small doses, but anymore than that and mania followed, which was great fun but a bad idea on the job. And ever since Mudi hired him, Aymilyos considered himself something of a professional. Naturally, he still knew how to have a good time, but he was better than the lowlives who lived off of the public dole, trading whatever grain they didn't eat for a little sour wine or just enough amber for one good high. Aymilyos was a salaried man now, and when he was on the job, he had to put aside his whims, and endure the boredom to help keep the burglars from touching Mudi's cargoes.
@@ -817,7 +814,7 @@ Lalus rolled his eyes. “You're a bore, aren't you? No idea what Vares sees in 
 
 Lalus rolled his eyes again. “Report to the governor's palace at no later noon in three days. Remember that.” He stood and stretched, took one last fig, plopped it into his mouth, and approached the front door. “Have a good day,” he said, and then, with an exaggerated bow, “Miodomo.”
 
-
+<br>
 
 **Chapter IV**\
 26 Late Winter IA129 
@@ -954,7 +951,7 @@ But she did not.
 
 So he closed his and pushed. He heard her gasp, felt the spray of blood upon him. Then he withdrew it, and he turned around before he opened his eyes. He did not look back as he hurried away, across the dark room.
 
-
+<br>
 
 **Chapter V**\
 04 Early Spring IA129 
@@ -1033,7 +1030,7 @@ Then, a lantern of blue fire came onto the stage. A priestess of Gema-Gyodalye, 
 
 The woman took her brother's hand, and they ascended the stairs of the odeon, torch in-hand, and left it. The unknown man was gone from the stage. Moments later, ushers with lanterns again poured into the theater. The chorus spoke of the final redemption and deification of Heror, and the play ended.
 
-
+<br>
 
 **Chapter VI**\
 05 Early Spring IA129 
@@ -1108,7 +1105,7 @@ The commander rushed back into the mansion as Amnar and Lucius charged him. The 
 
 With the diamond in his satchel, Aledonus climbed out of the window. He hung onto its sill and then dropped into the grass below, outside of the mansion grounds. The three of them hurried to a pond elsewhere in the Golden Hills district, where they had left another cart. They cleaned hurriedly, as best they could, in the water. Then they replaced their armor with fresh attire, taking on the guise of farmers, and exited the City of the Sun.
 
-
+<br>
 
 **Chapter VII**\
 05 Early Spring 
@@ -1239,7 +1236,7 @@ He recognized the voice which called his name. “Stay behind me and be prepared
 
 Amnar laughed. “Thank you for the warning, but I think we shall go by another way. And if you follow us, Lira...I will kill you.” He motioned to Aledonus and Lucius, and they continued on their journey.
 
-
+<br>
 
 **Chapter VIII**\
 06 Early Spring IA129
