@@ -294,11 +294,13 @@ She gave him a look of feigned, sarcastic pity. “If you ruin the plan because 
 
 ♦♦♦
 
-Mezkyos was visibly tense. He and Lira sat in the walled garden behind his mansion, sharing a plate of fresh vegetables. The day was clear but very still. Lira was exhausted, and emotionally numb, after the night before. It wasn't the grotesqueness or the violence that bothered her, for she had grown used to that, but rather the moment of joy she remembered attaining and then losing. She could not recapture it, not even for an eye's blink, no matter how hard she tried. She could not even recall the object of her bygone joy. 
+Mezkyos was visibly tense. Lira sat in the walled garden behind his mansion; she picked away at a salad prepared from its freshly-harvested produce. He watched her from a balcony, hesitating to confront her. He downed the cup of wine in his hand. He had just learned that she had stolen from Mudi.
+
+The day was clear but very still. Lira was exhausted, and emotionally numb, after the night before. It wasn't the grotesqueness or the violence that bothered her, for she had grown used to that, but rather the moment of joy she remembered attaining and then losing. She could not recapture it, not even for an eye's blink, no matter how hard she tried. She could not even recall the object of her bygone joy. 
 
 She sighed.
 
-“Mudi has threatened to break the Kleoba Peace, Lira,” Mezkyos said. He could barely contain his anger, his face was flushed with red. Lira could care less for his worries, and she remained silent, shading her face from the sun with her hand. “He wants me to hand you over to him,” he continued.
+“Mudi has threatened to break the Kleoba Peace, Lira,” Mezkyos said, now suddenly before her. He could barely contain his anger, his face was flushed with red. Lira could care less for his worries, and she remained silent, shading her face from the sun with her hand. “He wants me to hand you over to him,” he continued.
 
 “Okay,” she replied.
 
@@ -331,7 +333,7 @@ Meanwhile, Amnar had spent the morning routinely combing through Nereus' network
 
 In the morning, Aledonus had briefly visited the house of Nereus--taking to the streets in disguise--to collect relevant scrolls from his study.
 
-He had found a scroll labeled* Stefanus Caeus*, the name of the high-priest of Draconus in Helyopol, and therefore the rector of the Temple where Bopor had placed the missing children. Aledonus now read the scroll. A widow had come to Nereus a year and a half ago, accusing the high-priest of killing her son. The accusation was not one of murder; the widow insisted that Stefanus had eaten her boy's soul. The other investigators in Helyopol had considered her a madwoman, delusional with grief, and none would take her meager payment to investigate one the city's most prominent cleric. Nereus, however, driven by curiosity, and perhaps also by pity, did.
+He had found a scroll labeled *Stefanus Caeus*, the name of the high-priest of Draconus in Helyopol, and therefore the rector of the Temple where Bopor had placed the missing children. Aledonus now read the scroll. A widow had come to Nereus a year and a half ago, accusing the high-priest of killing her son. The accusation was not one of murder; the widow insisted that Stefanus had eaten her boy's soul. The other investigators in Helyopol had considered her a madwoman, delusional with grief, and none would take her meager payment to investigate one the city's most prominent cleric. Nereus, however, driven by curiosity, and perhaps also by pity, did.
 
 The widow's son was fourteen at the time, a boy named Yonos; his mother had said he was pious and shy. She had said that he had often been excluded and ridiculed as a child, and that he had found solace in the tales of the gods and heroes of old--of Heror and Heregon, of Gyraldr and Amïn, of Hupatos the Conqueror and Vitus Macander. She had told Nereus of her son's wordless admiration of the great statues of Draconus and Heror, the majesty of the great marble sanctuary upon the Rock of Megalye. The only place higher in Helyopol was the Citadel-Palace itself. It was here that the city visibly earned its name. For, at noon in the summer, the sun entered the house of the god and hero, through slits in the roof, and blessed the sacred pool within the sanctuary with brilliant rays. The widow's son dreamed of serving the cult of Draconus and Heror, and of honoring the heroes who filled his heart with hope, the hope to strive for more than a resignation to the tragic fate of common men. And so, when Stefanus took note of him, both he and his mother thanked heaven, and dared to hope that their fortunes might turn.
 
@@ -1373,6 +1375,29 @@ She mourned in silence as he walked away. She spat at the ground, and cursed him
 
 When she concluded her dark meditation, clouds hid the evening sky. There was not a soul in sight in the City of the Dead. 
 
+♦♦♦
+
+The waning gibbous moon shined against the marble of Yadri's mausoleum in the Nekropol. Mezkyos stood before the entrance of his mother's tomb. He had placed a bushel of wild desert flowers from Lophica, her childhood homeland, in a stone vase by its door. He had not come here since he had this mausoleum built, and her ashes buried within, nine years ago.
+
+"Mamye," he said softly, ensuring his bodyguards were out of earshot. "I miss you. I am sorry we stopped speaking in the years before you died. Despite all of your warnings, my heart grew heavy and cold, and there was no love left in it. I know that you died amid tears which I had caused you. I am sorry, Mamye.
+
+"Since last we spoke, I have grown old and I have fallen in love. Her skin is like milk in the moonlight, and her eyes are like desert sapphires...I know, beautiful women are nothing new to me, but she has thawed my heart for reasons I do not understand. It is because of her that I am capable of conceiving visiting my dead mother, even if I think it likely that she cannot hear me from oblivion; this girl, Lira, has put in me a longing for something more than the things of this mortal realm.
+
+"In truth, it is a hopeless situation; I had her paramour murdered to make her mine, and I know she hates me for it. I hope that someday she will forget, or forgive. Perhaps it is more likely she will put a knife in my back. I should be more prudent. Prudence has, afterall, won me an empire in this city, and it has robbed me of everything I ever loved. Including you, Mamye.
+
+"Do you remember Arkadyos? Do you remember Lutkye? Of course you do. When you were not acting or dancing, and when money permitted, you treated all three of us to roasted meats fragrant with pepper and saffron, or to warm sweet-buns bathed in goat's cream, and many other such dishes. I think we stayed poor because you could not help but feed delicacies to every child in the neighborhood. We tried to make it up to you, pickpocketing as we went about those vagabond days in the streets of Helyopol.
+
+"A long time ago, I dreamt of a place where my friends and I would spend our days sharing such delights with the whole city. While Cevinus had you performing for the wealthy in Macandria City, the fates saw fit to realize my dream when I was young. Arkadyos, his rich young wife Phara, and I opened the *House of Delight*; we named it in honor of Lutkye, gods rest her soul. Those early years were such a happy time. I wish you had seen us then, Mamye.
+
+"Eventually, though, the scum of Helyopol learned of our little paradise. The Pikô Outfit had gold and curved sica blades. They wanted amber-of-euphoria and whores, and we didn't want to lose everything, so we opened our doors to them. Not that you were any Virgin of Agapa yourself, but I am loathe to confess that Arkadyos and I both developed a certain taste for vice. Unfortunately, he came to like it too much.
+
+"When he couldn't pay for all the debts that vice incurs, Maxos Pikô offerred me a simple ultimatum--kill my best friend or he'd kill all of us, and you too, Mamye. I resolved to flee this wretched city. I wasted no time in packing only the bare necessities, but Phara caught me. She begged me to kill Arkadyos...for their childrens' sake. And so, I did."
+
+He rested his forehead against the bronze doors of the mausoleum, and beat his fist against his chest. In whispers, through grit teeth, he continued, "I swore before gods I do not believe exist that I would never be so weak as to make a choice like that ever again, Mamye. And I got my vengeance. Where are the Pikô today? They are, all of them, dead. I hardened my heart, and picked up my own sica blade, and I avenged my friend. 
+
+"When all the blood had been spilt, and I had made my own justice, and all of Helyopol feared me, I had nothing left in me but the anger, though now without a target. So I did whatever the hell I wanted, and I built an empire. One-by-one, everyone I have ever cared about died, including you, Mamye. 
+
+I would trade it all to return to those early days, before Maxos Pikô entered our House of Delight."
 
 
 **Chapter XVII**\
