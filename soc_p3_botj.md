@@ -864,16 +864,14 @@ Ikra displayed her razor-teeth as she grinned in response. "I know you are, my s
 Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
 
 ♦♦♦
-<newnew>
+
 Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his Papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again. 
 
 How he had screamed in fury, blaming every one of his lieutenants and underlings for their failure, how he cursed the gods he did not believe real, and the stars above in that night sky, and all the miserable people of Helyopol, when he had received news that the Boy Macander and his companions had killed twenty of his men. It had been the largest force he could muster without pulling guards off of key interests, without disrupting business, without exposing himself to a hundred new foes--a city drowning in avarice, desperation, and petty ambition to match his own. 
 
 Perhaps, he had thought on that disastrous night, he might work together with Ilicia and Coscades to bring all the gangs of Helyopol together against Aledonus, but that curious relic which Naevius had brought him had them all afraid. Already they were delayed in delivering Nemon his tribute of children, for sacrifice to the Tridaemonium, but the red diamond's loss he would not tolerate.
 
-About a month ago, some hideous thing in scarlet robes--a denizen of the new Huporpol under Nemon--had delivered him a message from its master. As this abomination spoke, he could hear Nemon's voice in his head. He could all but see Nemon's grinning face, as though they occupied the same room, in his mind's eye. Ilicia and Mudi had been there with him.🌙
-
-;;🌙I like this paragraph, good imagery, sufficiently creepy.
+About a month ago, some hideous thing in scarlet robes--a denizen of the new Huporpol under Nemon--had delivered him a message from its master. As this abomination spoke, he could hear Nemon's voice in his head. He could all but see Nemon's grinning face, as though they occupied the same room, in his mind's eye. Ilicia and Mudi had been there with him.
 
 "I entrust the delivery of the *Heart of Chaos* to Mezkyos Ekganta, my viceregent in the City of the Sun," the abomination had said. "My pawn, Naevius, will arrive at your tavern and deliver the relic to you. You will secure it until a courier of mine arrives from Huporpol to take it to me. Know that it is precious to me, like a brother. Know that any failure on your part will be met with the most severe of punishments."
 
@@ -881,7 +879,7 @@ Once Mezkyos' anger, following Aledonus' rescue of the children, had subsided, h
 
 When Lira brought the jasmine tea, he rolled-up the papyrus and tied a bit of twine around it; then he took the unadorned white cup from her hands into his, and he drank. He saw then a flash of genuine joy alight in her eyes, and he was happy for her. Come morning, he would hand her the promissory note, and tell her to leave him and Helyopol behind forever.
 
-Then, someday very soon, he would face death. He wondered if when the moment came, he would try to run or hide or beg, or if he would accept it with a bravery he had never possessed. He wondered if anything other than oblivion awaited on the other side, and if the tales priests and commoners believed were true, how he might fare in the gray wastes of the Nedermundus. However, it was a tale his actress-mother had told him as a child that most captured his imagination concerning the afterlife.
+Then, someday very soon, he would face death. He wondered if when the moment came, he would try to run or hide or beg, or if he would accept it with a bravery he had never truly possessed. He wondered if anything other than oblivion awaited on the other side, and, if the tales priests and commoners believed were true, how he might fare in the gray wastes of the Nedermundus. However, it was a tale his mother Yadri had told him as a child that most captured his imagination concerning the afterlife.
 
 He had asked her what happens to the dead after they die, for he had been very young then. She had laughed and assured him that the dead merely sleep and do not wake, and she encouraged her little boy to enjoy life while he could, but then, she told him another story, "Our people say that there is a desert in the next life, not unlike the one they live in, but far more vast. They say that in this ghastly desert, there is but one oasis, where a tribe of dog-men live, and the gods have there a grand tent where they judge all men. Thirst inevitably drives the dead to this oasis, and there, the dog-men share water and dates aplenty with any who visit, but they require all to go into the tent. 
 
@@ -889,7 +887,7 @@ He had asked her what happens to the dead after they die, for he had been very y
 
 Now that Mezkyos knew death to be so immanent, he saw no value in his long-hardened and heavy heart, even if his mother's tale were just a tale. Perhaps such a heart had earned him piles of gold, and the respect of thousands, and mansions and the women to fill those mansions, but none of that would be weighed against his heart.
 
-He had betrayed his childhood friend, Akradyos, once, to escape death for a while longer, and for wealth and power. When he could, he betrayed those for whom he had betrayed Arkadyos, and hoped that it would suffice as repayment for his earlier sin. He was not sure. For years, he had ensured that Arkadyos' wife was provided for, until the day she killed herself. Mezkyos hoped it would suffice as repayment. But he was not sure. Perhaps if he died, that would suffice.
+He had betrayed his childhood friend to escape death for a while longer. When he could, he betrayed those for whom he had betrayed Arkadyos, and hoped that it would suffice as repayment for his earlier sin. He was not sure. For years, he had ensured that Arkadyos' wife was provided for, until the day she killed herself. Mezkyos hoped it would suffice as repayment. But he was not sure. Perhaps if he died, that would suffice.
 
 His head ached, and a weakness suddenly overcame him. Mezkyos stood from his chair, and stumbled his way to the office couch, and there he laid his head in Lira's lap. She wore her black stola tonight, trimmed in gold. She massaged his head and neck as his mother had long ago.
 
@@ -897,16 +895,16 @@ His head ached, and a weakness suddenly overcame him. Mezkyos stood from his cha
 
 When the convulsions began to seize him, Lira held him tight, as best she could. Then his muscles locked in place, so that he could move only his eyes and his breath--and those just barely. He had ordered this upon other men, and so he knew what was happening, and he knew why.
 
-Lira spoke to him gently. "I have never loved you," she said, though she did not look at him, keeping her eyes fixed upon the candle on his desk. She sat in silence, as he stared up at her, his head still in her lap. She thought of what words might cut him deepest, but for all the rehearsals which had raced through her mind since Ilicia approached her with the idea, nothing seemed as though it would satisfy her. "I am sorry," she whispered without realizing.🌙
-
-;;🌙This was unexpected but in a good way, my expectations were subverted positively.
+Lira spoke to him gently. "I have never loved you," she said, though she did not look at him, keeping her eyes fixed upon the candle on his desk. She sat in silence, as he stared up at her, his head still in her lap. She thought of what words might cut him deepest, but for all the rehearsals which had raced through her mind since Ilicia approached her with the idea, nothing seemed as though it would satisfy her. "I am sorry," she whispered without realizing.
 
 Then, she pushed Mezkyos to the floor and stood, drawing a dagger from her side. She rolled him onto his back, and sat by his side. He could only stare at her as she rose the blade above her head.
 
 "This is for Dareon," she said, and then plunged the dagger into his heart, and withdrew it. As his life gushed from his side, he did not cease to look upon her blood-spattered face. She always had a strange sadness about her whenever she killed, and tonight was no different.
 
-Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast desert, and he would meet Arkadyos and his wife Phara, and Mezkyos would meet his mother Yadri, and Pharon, who was like an uncle to him. He would see Maxos Pikô, who had, more than any other, corrupted him. He would meet Mudi, the rival of his later years, and one by one they would enter the grand tent.
+Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast desert, and he would meet Arkadyos and his wife Phara, and Mezkyos would meet his mother Yadri, and Pharon, who was like an uncle to him. He would see Maxos Pikô, who had, more than any other, corrupted him. He would meet Mudi, the rival of his later years, and one-by-one they would enter the grand tent.
 
 A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
 
-;;This was really good I feel. The whole segment of Mezkyos remembering the dead & then the cosmic vision of the afterlife has a v strong sense of momentum to it.
+♦♦♦
+
+x
