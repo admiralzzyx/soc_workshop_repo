@@ -570,7 +570,7 @@ Some of Bopor’s men rushed out to follow him, but lost him in the crowds and a
 
 ♦♦♦
 
-Later that day, it rained in Helyopol. Purbakos had, through speed and endurance, and then later by disguising himself as a beggar, using a stolen rag as a head-cover and hunching over, made his way to the Tannery Hill district. Now, he almost enjoyed the nostalgaic smell of urine and rainy mud. He found a small yard behind a shack, built against the stone wall which separated districts. Next to a pile of discarded chicken bones and apple cores and wet moldy bread, he sat, beneath an overhanging woven-grass roof. The downpour surrounded him like a waterfall, blurring him from any Kleoba who might bother to be looking for him here.
+Later that day, it rained in Helyopol. Purbakos had, through speed and endurance, and then later by disguising himself as a vagrant, using a stolen rag as a head-cover and hunching over, made his way to the Tannery Hill district. Now, he almost enjoyed the nostalgaic smell of urine and rainy mud. He found a small yard behind a shack, built against the stone wall which separated districts. Next to a pile of discarded chicken bones and apple cores and wet moldy bread, he sat, beneath an overhanging woven-grass roof. The downpour surrounded him like a waterfall, blurring him from any Kleoba who might bother to be looking for him here.
 
 He checked his side; he still had the gold from the high priest’s idol. “I need to rescue Megalye before she becomes a sex slave; she wouldn’t like that life,” he said to himself. “And then I need to see Valiska and her father get a proper Vintyric funeral...but how now? I need some help, but Amos is dead and I don’t think Vulpus and Nelos are gonna side with me. Hmm…”
 
@@ -704,6 +704,34 @@ She, the ninety-first Khara, would become what her ninety predecessors only pret
 **Chapter XXV**\
 24 Early Spring IA129 
 
+For the price of a copper asarius, not one, but three, beggars, living in their tents and loitering at their spots right next to the tannery, had assured Purbakos that the Hero of Helyopol had been arrested by the Watch. The elderly one-eyed, one-armed, vagrant had told Purbakos that he had seen Anax Heremyos enter the city as a boy over six decades before, and that that was the last time Helyopol had ever hosted a heroic sort.
+
+"I fought for him, the old anax; lost my good eye and my good arm, and don't regret a moment of my service...not a single moment. Once I got back home and the Macandrians won, nothing interesting's gone on in this old city...not a thing of note. Just people rotting in their apartment rooms, hypnotic-like with the moonmilk or manic-like with the amber. That and coin's the only thing anyone's ever fought for around here since the old anax left. No respect for veterns, and no respect for their elders," the vagrant had said.
+
+In addition to the copper, Purbakos had bought him some dumplings from a vendor's cart. The old vagrant ate greedily, though only after thanking his donor and guest.
+
+"Though I will say," the vagrant continued, "I went to see that Macander boy when I'd heard he killed a witch, and I saw him talk like he did in the palace square. Reminded me of the way the old anax would talk. The words were all different sure, but the way he held himself, the strength in his voice. Before I could stop and think a minute about it, I had hoped the boy would make good on his words. Sadly, the boy's got himself arrested for offing Mudi, good riddance, and I don't think there's much more in his future than his severed head in a basket."
+
+"I hope you're wrong, old-timer; I really was hoping for his help. Seemed like the sort who both meant well and was strong enough for that to mean something--rare sort. Still though, I've made an enemy of the Kleoba, and I've not much to lose in hoping the Hero of Helyopol will find a way out of this bind."
+
+After slurping down the last dumpling, licking his fingers clean, and then wiping them on a dirty handkerchief, the old vagrant said, "I suppose anything's possible, and I wish you well, young man. I'm sure you know if the Kleoba counts you its enemy, you too aren't long for Mundus, but at least you won't suffer the gods' wrath when they take you out. Life is short and hard; it's not worth throwing away your soul for fear of those sorts."
+
+"If I cannot meet the Hero himself, perhaps then I might meet his friends in the city? Might you know anything about that? Who they might be?"
+
+"Hmm...all I know's that word is the High-Priestess of Agapa will be his advocate at the trial. That's what I overheard. She's the only one they'll let meet him while he's in jail awaiting his beheading. She seems a nice lady; I bet she'd let you pass the boy a message."
+
+"Thank you, I appreciate the help," Purbakos said, and patted the old man's shoulder.
+
+"Gods be with you, young man, gods be with you," the vagrant replied.
+
+Purbakos did what he could to make himself presentable and clean before he entered the Golden Hills district. He had been wearing a red-haired wig, purchased with a favor owed from an old friend of his from before his entry into Helyopol's underworld. It, combined with a hot bath, a tunic of fine wool, and a clean shave, he hoped would disguise him from any House of Delight men searching for him. 
+
+When he arrived at the Temple of Agapa, a priestess directed him to the temple's offices, and when he arrived at the offices, a secretary directed him to the temple's orphanage. Reverend-Mother Vorena had gone there today, and so Purabkos made haste to the orphanage.
+
+[wip]
+
+♦♦♦
+
 Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but then his stomach grew accustomed to lack, and lethargy replaced the pain--except in his leg. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
 
 Some of the jailers' visits were not to make clamor, but to bring food before his eyes and nostrils, and eat in his sight. In the earlier hours of his imprisonment, he ignored them, though as time continued, he found it harder to do so. Before any thought might arise in his mind to the contrary, the sight of illumination, the smell of food, and the presence of another, could not but represent hope to his body.
@@ -728,27 +756,35 @@ Aledonus replied, "I have denied you the Red Diamond."
 
 Selena shivered upon hearing him issue a command, but then hastened to regain her composure. "None of us can yet enter," she said.
 
-"Alé," Nemon said, "I will have the diamond, and the children, as is my birthright. And you can do nothing to stop me. Rest assured, for your little stunt a few days ago, I will demand eighty more to replace the eighty you denied me. However, I do not come to gloat and mock, but to offer you a gift."
+"Alé," Nemon said, "I will have the diamond, and the children, as is my birthright. However, I do not come to gloat and mock, but to offer you a gift."
 
-"I refuse it," Aledonus said.
+"Know that I refuse it," Aledonus said.
 
-"Naevius."
+"It is vengeance."
 
 Aledonus did not reply, but Nemon could see the boy Macander, ever so slightly, begin to soften in his resistance. 
 
-"Can you depart Mundus without vengeance?" Nemon continued, "I can ensure that Naevius *suffers*; I can deliver him to you. Before the gods and Heaven, I swear it to you."
+"Can you depart Mundus in peace without retribution?" Nemon continued.
 
-Aledonus found that he did not immediately decline.
+"So many have wronged you, Alé, and have stained your world with evil," said Selena, "Naevius and his treacherous Mirmidons, the noble families who plotted your family's slaughter, the cowardly and degenerate gangsters of Helyopol."
 
-"And it would be only the beginning, Alé. All those cowardly senators who delight in the massacre of your family, who trade your sister like chattel, and even now seek to kill you and your friends--I can put them beneath your heel."
+"All of them will suffer greatly, and soon," said Nemon. "Like you, I loathe them. They disgust me. The Kleoba in Helyopol I will put to the sword, every last one. The scheming senators will come to my table and beg my help as their republic collapses, and I will humiliate them, and then drag them into my abyss. And for the traitor Naevius and his co-conspirators, rest assured, I will warp their flesh into abomination and even death will not give them respite. Every moment of their long lives to follow will be agony."
 
-"Arcadia is mere wishful thinking, Alé," Selena said, "a projection of long-lost childhood memories. Death is only oblivion."
+Aledonus did not retort, nor issue commands in Draconus' name, but stood quiet.
 
-A fear not his own, but foreign and unfamiliar, occurred to Aledonus, that the demoness' claim was true. He found himself unconvinced of the truth of death as dreamless sleep, and yet still he felt afraid. *They torment me with psychic tricks and temptations.*
+"Arcadia is not for those restless of heart, Alé," Selena said. "Because of this we cannot enter, and neither yet can you. Let us assure you that, through us, Heaven will pour-out its wrath upon your enemies." Though her visible form remained monstrous, her voice was motherly and sweet, like it was when Aledonus first met her in the orphanage's gardens. 
 
-Nemon spoke. "Bow before me, and I will make you ruler of Helyopol, a revenant-emperor whom all would fear, my viceregent."
+"You do not care about justice," said Aledonus.
 
-Aledonus did not say yes, but he did not yet say no. And of that fact, he began to feel a fear which was very much his own. Then, a light like a second sun, descended from Mount Pax Nuvu, a woman of immeasurable beauty, clothed in the very rays she emanated, approached in the distance. Nemon and Selena vanished, and the brightness compelled Aledonus to close his eyes.
+"Perhaps, but I simply want you out of my way," Nemon replied. "You are the last of the bloodline which protects Mundus from me."
+
+"Whether I have justice or not, soon I will be dead. So why do you bother me?"
+
+"Because," said Nemon, "I want you, in your heart, to relinquish Mundus to me. Offer it, and all of its endless injustices and sufferings, to me...Then go, off to a better place, and be happy."
+
+Aledonus did not say yes, but he did not yet say no. He only knew that he was tired and in pain, and very soon it would be time to die. 
+
+Then, a light like a second sun, descended from Mount Pax Nuvu, a woman of immeasurable beauty, clothed in the very rays she emanated, approached in the distance. Nemon and Selena vanished, and the brightness compelled Aledonus to close his eyes.
 
 When he reopened them, Reverend-Mother Vorena stood before him, holding a lantern. Accompanying her were two men, dressed as temple guards. One he did not recognize, but the other he did--the elderly locksmith named Nadoros Eknadorou.
 
