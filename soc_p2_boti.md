@@ -95,7 +95,7 @@ Mezkyos stroked his beard. “It's an interesting gamble, but I need more than t
 
 “Think about it, Mezkyos. They're naïve. They believe they're heroes in some old legend, slaying the dragon of Helyopol. I'm going to play the part of the damsel in distress. I need them to rescue me.” Her lips curled into a wry smile.
 
-Mezkyos laughed aloud. “I like it. I like it a lot, actually.  Don't get me wrong, it is risky, but...I tried Galagos' way. That ended with an inn full of bodies to clean-up and no red diamond to show for it.” Mezkyos stood from his chair, and walked in front of his desk. He stood there, leaning against it, nothing between him and Lira. “So let's teach our visitors how things actually work in this city.”
+Mezkyos laughed aloud. “I like it. I like it a lot, actually.  Don't get me wrong, it is risky, but...I tried Galagos' way. That ended with a string of dead travelers and no red diamond to show for it.” Mezkyos stood from his chair, and walked in front of his desk. He stood there, leaning against it, nothing between him and Lira. “So let's teach our visitors how things actually work in this city.”
 
 She rose from the couch, smiling at him, staring into his eyes, biting her lip. His heart raced. “But I need something from you,” she said.
 
