@@ -499,7 +499,7 @@ Around him, brothers and servants alike scrambled. Amnar heard a horn in the dis
 
 “Impossible,” Amnar said. “How could they have caught up to us?”
 
-Vitu answered, riding by with a dozen mounted brothers at his back. “He detached his cavalry and sent them forward to stop us. I estimate there’s about three hundred of them here. They’ve caught us by surprise, Amnar. I should’ve had scouts checking our rear.”
+Vitu answered, riding by with two dozen mounted brothers at his back. “He detached his cavalry and sent them forward to stop us. I estimate there’s about three hundred of them here. They’ve caught us by surprise, Amnar. I should’ve had scouts checking our rear.”
 
 Amnar wasted no more time, returning to the wagon to put on his chainmail and helmet, to put his sword on his belt, and pick-up his shield.
 
@@ -518,7 +518,7 @@ As he could not help but do every now and again, he recalled his beginnings, in 
 
 The tenament buildings of Old Helyopol ended abruptly about half-way up Tannery Hill, giving way to an expanse of unregulated land surrounding the city’s tannery. In that land, the people who could not or would not rent an apartment down below built thousands of makeshift shacks, shoddily constructed of straw, branches, mudbrick, and mismatched pieces of discarded lumber. It bordered the aristocratic Golden Hills District, demarcated by a wall of vine-and-shrub-adorned stone. The southwestern-most slope of the Golden Hills was Tannery Hill itself, though the piece of it on the opposite side of the wall, was known by the wealthy by another name--the *Imperial Garden Heights*. None had ever built a house there, for instead there resided a small evergreen forest and fields of wildflowers, to hide the mansions beyond them from both the tannery’s smell and the eyes of the district’s denizens.
 
-But Purbakos and Amos had known a certain spot, atop a particularly tall hovel, itself adjacent to the tannery atop the hill, where one could see through the cypress pines and see into the courtyards of a handful of Golden Hills’ houses. They had actually seen the underboss Ilicia naked once, shortly after her arrival in Helyopol. Though a fond memory of that high spot, Purbakos dwelled now on another.
+But Purbakos and Amos had known a certain spot, atop a particularly tall hovel, itself adjacent to the tannery atop the hill, where one could see through the cypress pines and see into the courtyards of a handful of Golden Hills’ houses. Once, they had actually seen the underboss Ilicia bathing, shortly after her arrival in Helyopol. Though a fond memory of that high spot, Purbakos dwelled now on another.
 
 “Someday,” Amos had said to him, “We’re gonna live on the other side of this wall. We’re gonna wear silk, and eat pomegranites that cost half a gold piece a fruit, and our mistresses will wear perfume to hide the stink of this city. We’re not like the rest of these losers on this side. We’re not just gonna give up.”
 
