@@ -177,7 +177,7 @@ Zandrilos nodded. “Just so.”
 
 “So then, what’s our plan?” Pannanus asked.
 
-Amnar closed his eyes and leaned his back against the cool, stony wall behind him. “I will still leave for Aestia, and I will gather the Brotherhood of the Forgotten Heart, and return with them at my back. I need you all to help buy time.” He returned his gaze to Pannanus. “Do you think you can break Alé out?”
+Amnar closed his eyes and leaned his back against the cool, stony wall behind him. “I will still leave for Aestia, and I will gather the Brotherhood of the Forgotten Heart, and return with them at my back. I need you all to do whatever you can to free him, or at least buy time.” He returned his gaze to Pannanus. “Do you think you can break Alé out?”
 
 “I’ll certaintly try, sir,” he replied.
 
@@ -427,7 +427,7 @@ No one uttered a word for a long while after Vitu had spoken. Death was too fami
 
 “Our enemies are hunting us down; they would see us exterminated,” said Carolus.
 
-Vitu agreed. “The traitor Naevius was the beginning of these attacks, and they very well might be our final undoing, brothers. In retrospect there were warnings, but none of us foresaw...none of us wished to foresee that a master of our order would share our secrets with our most vile enemies. I was naïve to not even consider it. Draconus help us.” He paced about before continuing, “And I have yet more unfortunate news. My ears among the Legion fort at Casto Istmi have informed me that the First Legion, on the new doxe’s own orders, is preparing to march here.”
+Vitu agreed. “The traitor Naevius was the beginning of these attacks, and they very well might be our final undoing, brothers. In retrospect there were warnings, but none of us foresaw...none of us wished to foresee that a master of our order would share our secrets with our most vile enemies. I was naïve to not even consider it. Draconus help us.” He paced about before continuing, “And I have yet more unfortunate news. My ears among the Legion fort at Casto Istmi have informed me that the First Legion, on the new doxe’s own orders, is marching here.”
 
 “They would send a legion to the very home of Vitus Macander himself?” said Amnar, incredulous. “Have they no fear of the people? Have we not yet allies among the senatorial and aristocratic classes that they would do something so brazen?”
 
@@ -485,27 +485,35 @@ In the mid-afternoon, Vitu ventured to the Villa Viti and briefed Raquilus Primu
 
 At sunset, Carolus took a horse and returned for Macandria City. “I will stay near and aid the Lady Aleanna,” he had said.
 
-Just as twilight faded to night, the villagers of Tré Arbi saw a procession of horses, wagons, and marching men, torches scattered about them, passing through. Seventy-eight apprentices, one hundred and thirty-four journeymen, and five masters--in total two hundredy and seventeen men--marched. Before they had reached the village, its residents had gathered to watch them depart, and few spoke though many had gathered. Only when they had crossed the bridge to the opposite side of the River Sever, and had turned northward, marching until they appeared as a distant cluster of stars--among the countless reflected perfectly in the adjacent Lagu Asteriana--did the crowd begin to disperse.
+Just as twilight faded to night, the villagers of Tré Arbi saw a procession of horses, wagons, and marching men, torches scattered about them, passing through. Seventy-eight apprentices, one hundred and thirty-four journeymen, and five masters--in total two hundred and seventeen men--marched. Before they had reached the village, its residents had gathered to watch them depart, and few spoke though many had gathered. Only when they had crossed the bridge to the opposite side of the River Sever, and had turned northward, marching until they appeared as a distant cluster of stars--among the countless reflected perfectly in the adjacent Lagu Asteriana--did the crowd begin to disperse.
 
 The Brotherhood caravan marched throughout the night, and made camp at dawn near the highway. When they broke camp four hours later, they continued through the next day and slept only well into the night, having covered over twenty miles since their last rest. It  continued this way, uneventful, for two more days. Other travelers--mostly small merchant parties--gave them wide berth as they let them pass. Inkeepers provisioned them as they might, happy to take coin, but seemed eager to send them on their way. Amnar began to wonder if the calumnous rumor of their treason had already spread this far. It seemed that each day, the fellow citizens they encountered seemed more unhappy with their presence. The brothers’ determination and zeal had long-disappeared, at least from any outward expression. When the fourth day began, it was, again, a day of exhausted marching, under the oppressive sun. 
 
 When the caravan stopped for a brief respite--no more than a few minutes--an apprentice and a nurse-servant tended to Amnar. For the second time since their departure from the Daebariae, they cleaned his wounds with boiled water, and applied an herbal salve to his wounds as they changed his bandages. Vitu had forced Amnar to spend the bulk of the trek in a wagon, sitting or lying on a woolen blanket alongside a chest of papyri and amphorae of fish sauce. 
 
-As the travelling recommenced, as he had so often taken to doing, Amnar spent a stretch of time staring beyond the caravan’s rear, at the ever disappearing highway, at the dense forest at either side of it, at the occasional hunting lodge or logging village. Around noon on this fourth day of the journey, he spotted something new, cresting a hill some distance behind the last of the brothers. A man on horseback, clad in scaled armor, appeared on the highway on the horizon. Then another, this one carrying a lance. Then more appeared, like as though arising from the earth, all armored and wielding lance or spatha. Hundreds of legionary and auxiliary cavalry soon became visible. 
+As the travelling recommenced, as he had so often taken to doing, Amnar spent a stretch of time staring beyond the caravan’s rear, at the ever disappearing highway, at the dense forest at either side of it, at the occasional hunting lodge or logging village. Around noon on this fourth day of the journey, he spotted something new, cresting a hill some distance behind the last of the brothers. A Brother on horseback, clad in the tunic and cloak of a courier of the Republic, sped toward the caravan. Upon reaching its tail, he did not stop to say so much as a greeting to his brothers, but galloped urgently aside the marching column, eyes fixed only on the front, where Vitu and the other masters were.
 
-Around him, brothers and servants alike scrambled. Amnar heard a horn in the distance blast, and then horns far closer and more familiar blasted too. The caravan came to a halt. The servants hauled the wagons toward the center of a formation of brothers, who had begun to line up to face the enemy, swords and spears drawn and shields in hand. Amnar had hopped from his wagon and asked the first brother he could what was happening.
-
-“Legio I is here,” the apprentice replied.
+A moment later, Carolus rode by Amnar's cart. He slowed his horse to a trot and spoke. “Legio I is here."
 
 “Impossible,” Amnar said. “How could they have caught up to us?”
 
-Vitu answered, riding by with two dozen mounted brothers at his back. “He detached his cavalry and sent them forward to stop us. I estimate there’s about three hundred of them here. They’ve caught us by surprise, Amnar. I should’ve had scouts checking our rear.”
+"One of our rear scouts came across a legionary scout at an inn," Carolus replied, "In his courier's guise, he bought their scout a cup of wine, thanked him for his service, and inquired as to the Legion's business in the area. The legionary boasted that the cavalry of Legio I rode some hours behind him, and that they had no intention of allowing us to escape Aestia.
 
-Amnar wasted no more time, returning to the wagon to put on his chainmail and helmet, to put his sword on his belt, and pick-up his shield.
+"The legate detached his entire cavalry--about six hundred and forty men--and led them ahead to intercept us."
 
-“I’ve put Journeyman Cassius in charge of the infantry defense,” said Vitu. “I’d like you to fight by his side. I will lead our horsemen into the forest to do what we can. Don’t let this be the end, Amnar.”
+Amnar understood what this news meant. It meant death. In retrospect, he should have seen it coming. Legio I did not march through some war zone; there was no reason not to rush their horses ahead of the rest. Just their cavalry outnumbered the Brotherhood three-to-one. Despite their superiority as fighters, in open battle, the enemy's numerical advantage would overwhelm them, and if they were to take up some strong defensive position, so as to weaken that numerical advantage, then the cavalry of Legio I could simply besiege them. And there was no outrunning them; the Brotherhood lacked the horses.
 
-“Yes, master,” he replied.
+"A wise decision on their part," Amnar said.
+
+"Their legate is an ambitious man," Carolus replied, "destroying the Brotherhood would propel him into legend."
+
+Amnar nodded. "What are we going to do then?"
+
+"I've come to fetch you, so that you can join us--Vitu, the masters, other senior journeymen--in discussing just that."
+
+As Amnar prepared to lower himself from the cart, Carolus put a hand up to stop him.
+
+"No, Brother," Carolus said, "you need to keep resting. There is battle ahead." Then he ordered the cart's driver to make for the front of the caravan.
 
 \
 \
