@@ -1371,31 +1371,7 @@ Lucius replied, “If I'm still alive the day after, I'll give you that chance t
 
 She mourned in silence as he walked away. She spat at the ground, and cursed him. She would have her vengeance. She would make him hurt, and tear the innocence from him, and make it hers. She closed her eyes, and, in a flash, saw Nemon smiling at her, touching her cheek softly with his bloody hand. “You are mine now,” he had said. She let herself fall into his caress. These fools--Mezkyos, Bopor, Mudi, Ilicia, Vares--none of them stood a chance against that orphan-prince, Alé, but her sweet Nemon could grant her the serenity found only in revenge. Her soul would soon be at peace.
 
-When she concluded her dark meditation, clouds hid the evening sky. There was not a soul in sight in the City of the Dead. 
-
-♦♦♦
-
-The waning gibbous moon shined against the marble of Yadri's mausoleum in the Nekropol. Mezkyos stood before the entrance of his mother's tomb. He had placed a bushel of wild desert flowers from Lophica, her childhood homeland, in a stone vase by its door. He had not come here since he had this mausoleum built, and her ashes buried within, nine years ago.
-
-"Mamye," he said softly, ensuring his bodyguards were out of earshot. "I miss you. I am sorry we stopped speaking in the years before you died. Despite all of your warnings, my heart grew heavy and cold, and there was no love left in it. I know that you died amid tears which I had caused you. I am sorry, Mamye.
-
-"Since last we spoke, I have grown old and I have fallen in love. Her skin is like milk in the moonlight, and her eyes are like desert sapphires...I know, beautiful women are nothing new to me, but she has thawed my heart for reasons I do not understand. It is because of her that I am capable of conceiving visiting my dead mother, even if I think it likely that she cannot hear me from oblivion; this girl, Lira, has put in me a longing for something more than the things of this mortal realm.
-
-"In truth, it is a hopeless situation; I had her paramour murdered to make her mine, and I know she hates me for it. I hope that someday she will forget, or forgive. Perhaps it is more likely she will put a knife in my back. I should be more prudent. Prudence has, afterall, won me an empire in this city, and it has robbed me of everything I ever loved. Including you, Mamye.
-
-"Do you remember Arkadyos? Do you remember Lutkye? Of course you do. When you were not acting or dancing, and when money permitted, you treated all three of us to roasted meats fragrant with pepper and saffron, or to warm sweet-buns bathed in goat's cream, and many other such dishes. I think we stayed poor because you could not help but feed delicacies to every child in the neighborhood. We tried to make it up to you, pickpocketing as we went about those vagabond days in the streets of Helyopol.
-
-"A long time ago, I dreamt of a place where my friends and I would spend our days sharing such delights with the whole city. While Cevinus had you performing for the wealthy in Macandria City, the fates saw fit to realize my dream when I was young. Arkadyos, his rich young wife Phara, and I opened the *House of Delight*; we named it in honor of Lutkye, gods rest her soul. Those early years were such a happy time. I wish you had seen us then, Mamye.
-
-"Eventually, though, the scum of Helyopol learned of our little paradise. The Pikô Outfit had gold and curved sica blades. They wanted amber-of-euphoria and whores, and we didn't want to lose everything, so we opened our doors to them. Not that you were any Virgin of Agapa yourself, but I am loathe to confess that Arkadyos and I both developed a certain taste for vice. Unfortunately, he came to like it too much.
-
-"When he couldn't pay for all the debts that vice incurs, Maxos Pikô offerred me a simple ultimatum--kill my best friend or he'd kill all of us, and you too, Mamye. I resolved to flee this wretched city. I wasted no time in packing only the bare necessities, but Phara caught me. She begged me to kill Arkadyos...for their childrens' sake. And so, I did."
-
-He rested his forehead against the bronze doors of the mausoleum, and beat his fist against his chest. In whispers, through grit teeth, he continued, "I swore before gods I do not believe exist that I would never be so weak as to make a choice like that ever again, Mamye. And I got my vengeance. Where are the Pikô today? They are, all of them, dead. I hardened my heart, and picked up my own sica blade, and I avenged my friend. 
-
-"When all the blood had been spilt, and I had made my own justice, and all of Helyopol feared me, I had nothing left in me but the anger, though now without a target. So I did whatever the hell I wanted, and I built an empire. One-by-one, everyone I have ever cared about died, including you, Mamye. 
-
-I would trade it all to return to those early days, before Maxos Pikô entered our House of Delight."
+When she concluded her dark meditation, clouds hid the evening sky. There was not a soul in sight in the City of the Dead.
 
 \
 \
