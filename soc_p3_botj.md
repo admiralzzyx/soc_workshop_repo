@@ -95,17 +95,21 @@ The demoness’ tail touched Aledonus’ chin, and pulled his face upward to fac
 
 “Then let us do battle,” Aledonus replied.
 
-Nemon nodded in acceptance, as both he and the demoness faded into the white. Aledonus opened his eyes. His, now bandaged, leg ached and he let the pain pass through him. The sunlight shining through the slits of the window shutter to his right had begun to dim. He pushed the linens aside and pulled himself upward, so that his back was against the bed-frame, and he could sit rather than lie. There were five other beds in the high-ceilinged room, four of which were empty. Tending to Titus in a bed across the room from him, Aledonus saw the physician Theyomnon, whom he had met at Bopor’s party some days before.
+Nemon nodded in acceptance, as both he and the demoness faded into the white. Aledonus opened his eyes. His, now bandaged, leg ached; he let the pain pass through him. The sunlight shining through the slits of the window shutter to his right had begun to dim. He pushed the linens aside and pulled himself upward, so that his back was against the bed-frame, and he could sit rather than lie. The motion hurt his leg. 
+
+There were five other beds in the high-ceilinged room, four of which were empty. Tending to Titus in a bed across the room from him, Aledonus saw the physician Theyomnon, whom he had met at Bopor’s party some days before.
 
 Titus made a delighted sound through his nose, his jaw bandaged tightly.
 
-“That’s right you’re not dead,” Theyomnon said, looking at Aledonus. “And you have me to thank for it. This friend of yours dragged you to my door--to my home. He demanded I treat you. Nothing *too *unusual. At first I took the two of you for Kleoba thugs, wounded in some scuffle, but then I recognized your voice as you began mumbling in your unconscious state, Hero of Helyopol.”
+“That’s right you’re not dead,” Theyomnon said, looking at Aledonus. “And you have me to thank for it. This friend of yours dragged you to my door--to my home. He was far worse off then you. He bled everywhere. I have no idea how he persevered through that injury. 
+
+"At first I took you two for Kleoba thugs, wounded in some scuffle, but then I recognized your voice as you began mumbling in your unconscious state, Hero of Helyopol.”
 
 “Theyomnon the Physician,” Aledonus replied. “Thank you for healing me. How is Titus?”
 
 “Fortunately, his jaw-bone remained unbroken, though the blade did cut to the bone. Very painful no doubt. I sutured the flesh back together and have given him a strong analgesic--Moonmilk.” He turned to Titus, “Now be careful if you haven’t had Moonmilk before. It feels amazing, but as soon as the pain is bearable again, stop using it or you’ll become overly fond, and I assure you it’s not cheap.” Then he turned back to Aledous. “In any case, it is my pleasure to treat you two. I am guessing that you received these wounds acting on the speech you made in Zophye’s Square?”
 
-“Yes.” Aledonus said.
+“Yes,” Aledonus said.
 
 “Well, I got word this morning of a battle in the streets from last night. I was rushed to treat the handful of wounded survivors. Mezkyos himself told me that he lost around twenty men, and worse yet, the talk is that no enemy corpses have been found. Between that and the beating you gave Bopor, you and your friends really must know how to fight.”
 
@@ -119,7 +123,7 @@ Titus made a delighted sound through his nose, his jaw bandaged tightly.
 
 “I owe you my life, physician, and I will not forget that, even if I should die.”
 
-“Any time,” Theyomnon replied, “Aledonus Macander.” He grabbed a vial full of a milky substance and a simple oaken cane. He handed both to Aledonus. “When the wound further heals, the scar tissue will cause you pain, especially when you walk. The cane is for that. The Moonmilk is for when you really need it.”
+“Any time,” Theyomnon replied, “Aledonus Macander.” He grabbed a vial full of a milky substance and a simple oaken cane. He handed both to Aledonus. "The cane is to help you walk, but please don't do it much, not for a while. Hire a cart, or a mule. The Moonmilk is for when you really need it.”
 
 “Thank you again.”
 
@@ -131,11 +135,11 @@ However, on the road, his good fortune came to an end. A patrol of watchmen reco
 
 One of them stammered, “Drop your weapon…” He spotted the sword on Aledonus’ side. “...your weapons. You’re under arrest for the murder of citizen Mudi Primus.” 
 
-Aledonus allowed his cane to fall to the ground. He unbuckled his sheathed blade from his belt, and threw it down, and surrendered himself into their custody.
+Aledonus allowed his cane to fall to the ground. He unbuckled the sheathed blade from his belt, and threw it down, and he surrendered himself into their custody.
 
 ♦♦♦
 
-The fragrance of the medicinal poultice all but lulled him back into carefree slumber and, as Ariela mechanically applied it, his myriad bruises were soothed. She did not like to converse when she was working, trying to pay attention, absorbed even in the most routine of tasks. As she had agreed to heal Amnarillaeus without pay, and as he surrendered to relaxation, he would respect her preference for silence. Long ago, Ariela had a couch moved into the mortuary. There Amnar had spent the night. And it was no plain bench, but rather its frame had been carved ornately and lacquered, and its cushion was stuffed, not with straw, but with down. She had told him that it was for when work demanded she not return to her house, and she had once told him that this happened more than often enough to justify the expense.
+The fragrance of the medicinal poultice all but lulled him back into carefree slumber and, as Ariela mechanically applied it, his myriad bruises were soothed. She did not like to converse when she was working, trying to pay attention, absorbed even in the most routine of tasks. As she had agreed to heal Amnarillaeus without pay, and as he surrendered to relaxation, he would respect her preference for silence. Long ago, Ariela had a couch moved into this mortuary. There Amnar had spent the night. And it was no plain bench, but rather its frame had been carved ornately and lacquered, and its cushion was stuffed, not with straw, but with down. She had told him that it was for when work demanded she not return to her house, and she had once told him that this happened more than often enough to justify the expense.
 
 The couch was opposite the rows of coffins where she stored the corpses. The smell of embalming fluid mixed with herbal aromatics, and just a bit of the city’s smell too, permeated the dark chamber; Ariela tended to his wounds by candlelight, though it was daytime. The high windows’ shutters she always kept more closed than not.
 
@@ -153,7 +157,7 @@ Many doubtless wondered why she chose to work here. Her mother was a princess of
 
 When Amnar and Nereus came upon her father’s house, in the course of their work for the Brotherhood, they rescued her. Ever since--save for a year she had spent studying at Holtarna’s estate on Gora--she remained in Helyopol. And last night, Amnar had been glad of it. She was not the best healer in the city, but she was the one that Amnar could trust. 
 
-Her being here, spending most of her hours alone and among the dead, many miles from both her mother’s palace and her demoniac father’s lair, was a gift that Amnar and the Brotherhood had afforded her. And so, last night, Amnar had entrusted her with yet another thing, just before passing into  slumber--if she could send a message for him to the house of Pannanus, to have its owner meet him at the mortuary the next day. She did as asked, delivering it herself at the first hint of dawn. Now, knocking was heard. Ariela received Pannanus, and soon he took a seat atop a coffin too. He laid a rucksack on the floor beside him. “How are you holding up, sir?” he asked.
+Her being here, spending most of her hours alone and among the dead, many miles from both her mother’s palace and her demoniac father’s lair, was a gift that Amnar and the Brotherhood had afforded her. And so, last night, Amnar had entrusted her with yet another thing, just before passing into slumber--if she could send a message for him to the house of Pannanus, to have its owner meet him at the mortuary the next day. She did as asked, delivering it herself at the first hint of dawn. Now, knocking was heard. Ariela received Pannanus, and soon he took a seat atop a coffin too. He laid a rucksack on the floor beside him. “How are you holding up, sir?” he asked.
 
 “Far better than I expected to, brother,” Amnar replied, and he looked at the rucksack.
 
@@ -163,7 +167,9 @@ Her being here, spending most of her hours alone and among the dead, many miles 
 
 Pannanus scratched at his beard. “Lucius is at the orphanage, protecting it along with a handful of the high-priestess’ guards. As for Titus and Aledonus, all I can say is that we have not found them, and neither has anyone else. Neither corpse was found anywhere near last night’s battle.”
 
-Ariela interjected, “I’ve received no corpse of Alé’s, and if anybody dies in Old Helyopol, I quickly come to know about it.”
+Ariela interjected, “I’ve received no corpse of Alé’s, and if anybody dies in Old Helyopol, I quickly come to know about it...Amnar, you really shouldn't travel yet,” she turned to face him. "If you should become infected, I should like to be able to try and treat that, and even if not, you will likely suffer confusion, numbness, and perpetual pain in the coming days."
+
+"Be that as it may," Amnar replied, "I haven't the time to wait."
 
 They all heard another rapping on the mortuary’s door. No announcement accompanied it.
 
@@ -325,7 +331,7 @@ Coscades shook his head.
 **Chapter XXII**\
 20-27 Early Spring IA129 
 
-Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol’s two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus’ most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica *crossed the water of the Nereorum Sea, only narrowly avoiding tempest. For much of the short trip, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
+Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol’s two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus’ most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica* crossed the water of the Nereorum Sea, only narrowly avoiding tempest. For much of the short trip, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
 
 His cloak heavy and wet, he thanked the captain and the crew, bought bread and cheese for the road, and made his way to the stables at Pescagladia’s gates. He briefly considered, as he would have in the past, showing the seal of the House of Macander at the office of the Republic’s Courier Service, that he might make use of their horse relay system, but he thought better of it; he would proceed assuming that the whole of the Aestian Peninsula was as hostile territory. Instead, he bought a seat on one of the public horse-drawn carriages, and, for five long hours, endured sitting shoulder-to-shoulder and face-to-face with his countrymen, under a thin canvas canopy. The sound of iron-shod wheels rolling against stone all but deafened him to any other noises. The carriage stopped for about half-an-hour at a large tavern which sat halfway on the road to Macandria City. There he both relished the opportunity to stretch his legs, and wished that there were no such break, for every minute mattered.
 
@@ -347,7 +353,7 @@ A hand on his shoulder awakened him from a sleep he did not even notice he had e
 
 Amnar arose to his feet amid a storm of pain. He could not but groan in misery, and his first few steps toward the inn’s door, he limped.
 
-“Only a little farther,” Carolus said as he put Amnar’s hood up for him.
+“Only a little further,” Carolus said as he put Amnar’s hood up for him.
 
 The following minutes--Amnar did not know how many--passed as in a blur. Dazed, he could see only rain, and proceeded blindly, guided by his old friend through the capital’s winding streets. Slowly, he noted that brick tenements gave way to great marble structures--temples and mansions and luxury markets. Carolus sat him upon a bench under an alcove. Through the downpour, which was like a waterfall, he saw a few wandering citizens and slaves about their business, and figured that he must be on the edges of one of Macandria City’s fora. And then, he slipped again into a dreamless sleep, the back of his head resting against cold marble.
 
@@ -383,7 +389,7 @@ She stared silently into the alcove long enough almost to worry the two Brotherh
 
 Amnar received the ring and bowed, in honor of her request. “Thank you, Miadoma.”
 
-“Alas,” Aleanna said, “I have sneaked out of the Maximus Manor, and I dare not risk anymore time missing. My husband-to-be and his mother are cruel people. Know that I have the utmost confidence in you, Amnar and Carolus. I hope that we may meet again, when this nightmare passes.” She hugged both of the men, and then said goodbye and left, her hooded figure disappearing into the rain.
+“Alas,” Aleanna said, “I have sneaked out from the Maximus Manor, and I dare not risk anymore time missing. My husband-to-be and his mother are cruel people. Know that I have the utmost confidence in you, Amnar and Carolus. I hope that we may meet again, when this nightmare passes.” She hugged both of the men, and then said goodbye and left, her hooded figure disappearing into the rain.
 
 At another alcove, in the same forum, the two found a vendor--an herbalist--and purchased tincture of valerian root. They then made haste to the city gates, and near them hired a carriage for themselves. “A ring from my dead mother-in-law,” Carolus had told the driver. “Good riddance.”
 
@@ -391,9 +397,9 @@ When Amnar climbed into the carriage, he found it warm and clean and spacious. M
 
 ♦♦♦
 
-Over six hours later, the carriage had covered twenty-four of the sixty-five miles between Macandria City and the Daebariae. He had slept enough that a softly-spoken *“Amnar” *from Carolus sufficed to pull him from his sleep. The carriage had ceased moving. “We’ve just arrived at Oestriina,” Carolus said. It was a sizeable town of some two or three thousand souls--the first settlement larger than a hamlet on the northwest road out of the capital. When driver opened the door to the night-shrouded outside, the cold air which flooded gently in finished waking Amnar. The two stepped out.
+Over six hours later, the carriage had covered twenty-four of the sixty-five miles between Macandria City and the Daebariae. He had slept enough that a softly-spoken *“Amnar” *from Carolus sufficed to pull him from his sleep. The carriage had ceased moving. “We’ve just arrived at Oestriina,” Carolus said. It was a sizeable town of some two or three thousand souls--the first settlement larger than a hamlet on the northwest road out of the capital. When the driver opened the door to the night-shrouded outside, the cold air which flooded gently in finished waking Amnar. The two stepped out.
 
-Despite its proximity to Macandria City, Oestriina had little of its busy cosmopolitan air--especially once left the row of inns and shops which lined the highway. It also lacked the pungent sewage-scent which always struck one when entering a city like Macandria or Helyopol, and forced one to simply grow used enough to it not to notice anymore. Instead, Oestriina’s air carried the comparatively pleasant hints of livestock manure. Indeed, all but feral pigs could often be seen scurrying down the town’s streets, especially in the alleys near the highway, where countless travelers left countless scraps of discarded food.
+Despite its proximity to Macandria City, Oestriina had little of its busy cosmopolitan air--especially once one left the row of inns and shops which lined the highway. It also lacked the pungent sewage-scent which always struck one when entering a city like Macandria or Helyopol, and forced one to simply grow used enough to it not to notice it anymore. Instead, Oestriina’s air carried the comparatively pleasant hints of livestock manure. Indeed, all but feral pigs could often be seen scurrying down the town’s streets, especially in the alleys near the highway, where countless travelers left countless scraps of discarded food.
 
 Door-side lanterns and bottom-floor windows left the highway illuminated even at midnight, and for Amnar and Carolus, that very hour approached, an almost-half-moon hovering almost directly above their heads. However, tonight, the sight of hearthfire and the promise of a hot meal would have to be ignored. The two Brotherhood men would have to sustain themselves on biscuits, old goat’s cheese, and watered-down wine from skins on their belts. They proceeded to the stables.
 
@@ -401,11 +407,11 @@ Though Amnar’s seal of the House of Macander would be risky to use, Carolus po
 
 Through the rest of the night, they rode hard. The stars became like comets and the wind like icy needles against their cheeks. At the plentiful relay stations, they traded tired horses for fresh horses, and when the first hints of the dawn crept over the Central Aestian Mountains, they crossed the bridge from the highway and arrived in Tré Arbi--a village in the south of the Daebariae Macandrorum. On high, its back against a wall of mountain granite, the Fortress-Academy of the Brotherhood of the Forgotten Heart overlooked the village. Its sight allowed the two to relax some; they greeted those citizens and slaves who had already gone about their day, and then they slowly trotted up the winding road to the Academy’s gates. 
 
-They could see the terracotta-tile roof of the grand barracks peaking from behind the facade of stone walls, which left and right curled into the mountainside, as though a mere extension of it. The gatehouse stood tall in its center. Amnar recalled what lay past its iron-reinforced oaken gates--a dark but wide corridor followed, its ceiling arched and its floor a gradual stairway. At its end, one emerged into a great domed chamber, illumined by a circle of hanging lanterns, and at one’s feet laid a mosaic-map of the whole known world. 
+They could see the terracotta-tile roof of the grand barracks peaking-out from behind the facade of stone walls, which left and right curled into the mountainside, as though a mere extension of it. The gatehouse stood tall in its center. Amnar recalled what lay past its iron-reinforced oaken gates--a dark but wide corridor followed, its ceiling arched and its floor a gradual stairway. At its end, one emerged into a great domed chamber, illumined by a circle of hanging lanterns, and at one’s feet laid a mosaic-map of the whole known world. 
 
 After an enthusiastic greeting by the apprentice-brothers on sentry duty, and it had not been so long that Amnar did not recognize them, he entered and recollection became reality. A handful of apprentices, clad in their gray cloaks, passed through the chamber--no doubt the last stragglers on their way to the training yard from lauds at the pantheon shrine. Carolus caught one and tasked him with finding and fetching Vicemaster Vitu Tizho, the rector of this academy. After a moment of nervous surprise, the young man rushed off to do so. 
 
-Pressed against the wall opposite the entrance, Amnar watched the half-circle of stairs which led to the gatehouse’s upper floors. After some minutes, a long-bearded man, old and familiar, wearing a hooded onyx-black chasuble marked with the red-and-white masters’ sigils--evocative of fire and of the World-Tree--descended those stairs. And Amnar knelt upon one knee, but the old man lowered his hood and bid his old student stand.
+Amnar watched the half-circle of stairs which led to the gatehouse’s upper floors; it pressed against the wall opposite the entrance. After some minutes, a long-bearded man, old and familiar, wearing a hooded onyx-black chasuble marked with the red-and-white masters’ sigils--evocative of fire and of the World-Tree--descended those stairs. And Amnar knelt upon one knee, but the old man lowered his hood and bid his old student stand.
 
 “Vicemaster Vitu,” Amnar said as he obeyed.
 
