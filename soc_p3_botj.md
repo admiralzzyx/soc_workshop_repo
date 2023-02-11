@@ -738,9 +738,91 @@ After slurping down the last dumpling, licking his fingers clean, and then wipin
 
 "Gods be with you, young man, gods be with you," the vagrant replied.
 
-Purbakos did what he could to make himself presentable before he entered the Golden Hills district. He had been wearing a red-haired wig, purchased with a favor owed from an old friend of his from before his entry into Helyopol's underworld. It, combined with a hot bath, a tunic of fine wool, and a clean shave, he hoped would disguise him from any House of Delight men searching for him. 
+Purbakos did what he could to make himself presentable before he entered the Golden Hills district. He had been wearing a red-haired wig, purchased with a favor owed from an old friend of his, from before his entry into Helyopol's underworld. It, combined with a hot bath, a tunic of fine wool, and a clean shave, he hoped would disguise him from any House of Delight men searching for him. 
 
 When he arrived at the Temple of Agapa, a priestess directed him to the temple's offices, and when he arrived at the offices, a secretary directed him to the temple's orphanage. Reverend-Mother Vorena had gone there today, and so Purabkos made haste to go there himself.
+
+The orphanage sat there, encased in its tall brick fence, on the border between the tenements of Old Helyopol and the houses of merchants and master craftsmen. He had been in the area before, as Mezkyos provided protection against vandals and thieves to those houses which paid for it, and to those who did not, off-duty burglary or extortion was sanctioned. Purbakos had done his share of such crimes not far from this orphanage, and though he never hurt anyone he hadn't orders to, he felt apprehension at approaching the reverend-mother.
+
+Purbakos took hold of the large brazen knockers at the orphanage's gate, and, after one last deep breath, he knocked. For what seemed too long, no response came. He knocked again, and then a male voice on the other side asked, "What is your business here, sir?"
+
+"Uhmm..." Purbakos replied, surprised by the suddenness of the question, "I...I seek an audience with the excellency...with the high-priestess."
+
+"Who are you, and what is the nature of the meeting?" the voice asked.
+
+"My name is Purbakos, and she has a friend I need to get a message to; I was hoping she could help me."
+
+"Are you Kleoba?"
+
+For a moment, shock paralyzed Purbakos; how had the man behind the gate known? He replied, "Well...not anymore, sir. I quit."
+
+The voice failed to suppress a laugh. "You quit?! You quit the Kleoba?"
+
+"Uhm...well, yes, sir. I did quit. They're not happy about it."
+
+"I'd imagine not. Come then, Purbakos of Helyopol, if you agree to surrender any weapons you have on your person, I shall let you in."
+
+"Thank you, good sir, I am deeply grateful," Purbakos said. Then the large wood and iron gate opened, revealing a verdant and flowering spring garden, and somehow the smell of dew and grass and lavender came upon him like a wave, and the omnipresent stench of the city--which he had grown so used to her forgot it was there--was gone.
+
+Several temple guardsmen stood before Purbakos, in the courtyard garden. There stood also another man, not dressed as the others, but armored in a boiled leather breastplate, with a sheathed gladius hanging at his side. When this man spoke, Purbakos recognized his voice as the one who had just been speaking with him. This man said, "I am Lucius, and I am pleased to make your acquaintence. After we search you, I would be happy to escort you to the high-priestess' office."
+
+"Yes...of course," Purbakos replied. The temple guardsmen patted him down, and before they could find it, Purbakos told them he had a curved blade hidden in the folds of his tunic, for his own protection against his former employers. They took custody of it, promising to return to it upon his departure.
+
+After the search, the gates closed, and Lucius along with two others guards escorted Purbakos across the courtyard garden, along a graveled path. They entered the main, L-shaped building, and proceeded almost immediately up a staircase. At its top, Purbakos saw a door, and imagined it to be their only possible destination, but then Lucius veered right, about halfway up, into a short hallway. They proceeded down it, and then passed through a small archway, into an unexpectedly spacious library.
+
+The cieling was not high; Purbakos could almost touch it if he extended his arm and stood on this toes, but that the right side of the library openly overlooked the grand entrance hall of the orphanage, prevented it from feeling cramped. 
+
+The guards, Lucius, and Purbakos proceeded through shelves of scrolls and codeces, and passed by small chairs surrounding small tables, their surfaces covered in a mix of manuscripts and toys. In the back of the library there were several doors, and upon the centermost of these, Lucius knocked. "Are you busy, your excellency? There is a man here requesting an audience."
+
+"Yes, of course," came a feminine voice from within whatever room that door concealed, "just give me a few minutes to finish writing this letter."
+
+"You heard that, yes?" asked Lucius, "just a moment longer. Tell me, Purbakos, what has brought you here. Why have you deserted the Kleoba?"
+
+"Truth is, Miodomo," he chose this word because this Lucius had an aristocratic air about him, but Lucius put up a hand immediately, and with a smile interrupted him.
+
+"I am no noble, simply a freedman, but please, continue."
+
+"Oh, of course, sorry Mio--sir...anyhow, I stole something from a wicked man, who apparently had the friendship of my bosses. They found out about it, and then they killed my best friend, and they kidnapped his lover and want to make her a sex slave, though she is a free woman. I need help, and so I want to find the Hero of Helyopol, and I heard her excel--"
+
+"Aledonus?" Lucius asked, again interrupting him. "Is that correct, you seek-out Aledonus Macander?"
+
+"Macander...yes, that sounds right. The Hero of Helyopol, who spoke at the Square of Zophye and killed Mudi. I want to offer him my fealty and ask he rescue my friend and help me bury my girl and her father."
+
+Lucius' expression suddenly grew sullen. "Aye, I know Aledonus," he said, "He is...indisposed at the moment. I'm not sure he'll be able to help you."
+
+"I know he's in jail, sir, and that they mean to execute him," Purbakos said, "but the gods are with him, sir. He's a hero."
+
+Lucius flashed a slight grin, and then he looked into Purbakos' eyes, carefully investigating them. This man had killed and robbed, and yet, he saw not even a glint of malice.
+
+The door to Reverend-Mother Vorena's temporary office swung open, and the high priestess stood before it. She smiled at Purbakos, and he became elated at her sight, like a young boy whose mother has returned after a long absence. Then, he came to his senses, and felt a pang of shame, of unworthiness, and he removed his wig and took to a knee. "Your Excellency," he said, bowing his head.
+
+"Oh dear me, please do get up," Vorena said. "You seek Aledonus Macander?" Her face betrayed her bemusement.
+
+"I do," Purbakos replied, "You heard me explain to Freedman Lucius why, no?"
+
+"I did, but I did not catch your name," she replied.
+
+"I am Purbakos. Of Helyopol. I am a simple commoner, and have no surname, nor do I remember my father's name."
+
+Vorena nodded. "Purbakos, what message would you have me pass onto my client, to Aledonus?"
+
+"A petition, Excellency, to relay to the Hero what I have told to Lucius. I want to join his side, and to help him fight against the Kleoba."
+
+"He is in their custody, and they mean to have his head, Purabkos," Vorena reminded him.
+
+"Then I can help rescue him. I don't have the brains, but I have the brawn."
+
+"He is under heavy guard," she said.
+
+"Excellency, in Helyopol, guards are cowards and easily bribeable. Some coin, some disguises, forged paperwork, and a little intimidation goes a long way. We've got to try at the very least."
+
+Suddenly, Lucius did not feel so hopeless. The number of guards around Helyopol's jail, the rage of the Kleoba underbosses, the denouncements of the Hero of Helyopol had all convinced him that in all likelihood his best friend was doomed. He had placed his hopes in continuing Alé's work, or in going out fighting. But now, he understood that, perhaps, Purbakos saw weaknesses which he could not.
+
+Vorena pondered in silence for a moment. Then, she said, "Yesterday, Nadoros the Locksmith came by, wishing me to deliver Aledonus a gift and his gratitude. You and he could come with me to visit Aledonus, in guise of my bodyguards. Purbakos, you could deliver your message to him in person. Nadoros could get a mold of the lock on Aledonus' cell...
+
+"I have to ponder this. I will send for Nadoros. Purbakos, please stay in the orphanage for a while, and I will grant your wish."
+
+She re-entered her office, closing the door behind her. Purbakos could hear the scratching of pen against papyrus, and then Lucius and the temple guards escorted him back to the courtyard garden.
 
 [wip]
 
