@@ -403,11 +403,11 @@ Lucius had come to his side, offering him a cup of beer. He took it, downed a de
 
 “Until I am in eternity, I have matters here and now which require--”
 
-“Rest,” said Lucius. He stilled Alé’s hand by taking hold of his forearm.
+“Respite,” said Lucius. He stilled Alé’s hand by taking hold of his forearm.
 
 “I neglect neither food nor sleep, don’t worry, but we have only a few days in which to accomplish much. I ought to draft a plan before we meet with Lira tonight.”
 
-“You’re exhausted, my old friend,” replied Lucius.
+“You’re exhausted,” replied Lucius.
 
 “I admit I am more tired than is normal, though I eat and I sleep enough. But I have yet strength to push through these days. Perhaps, when our work here is done, I will rest.”
 
@@ -415,23 +415,45 @@ Lucius had come to his side, offering him a cup of beer. He took it, downed a de
 
 “No doubt, Old Holtarna shared there the timeless wisdom of Gato Pensarius, but in truth, Lucius, I fear the gods won’t let me rest until I repay them for what we did.”
 
-Lucius knew what Alé meant. Four years ago, in Thur, Aledonus and he had served the Macandrian Legion in war, both of them as cavalry officers. Aledonus had, in the war’s course, earned the rank of Decurion, and had been given--by his brother Arcturus--command of a turma of forty noble citizen-horsemen and an equal number of cavalry-auxiliaries. By the day of which he now spoke, four years ago, they had spent two years riding in battle, guarding baggage trains, conducting reconaissance, and garrisoning occupied towns.
+"It was war, Alé" Lucius said.
+
+"Soon, this too will be war," Aledonus replied.
+
+Four years ago, in Thur, Aledonus and he had served the Macandrian Legion in war, both of them as cavalry officers. Aledonus had, in the war’s course, earned the rank of Decurion, and had been given--by his brother Arcturus--command of a turma of forty noble citizen-horsemen and an equal number of cavalry-auxiliaries. By the day of which he now spoke, four years ago, they had spent two years riding in battle, guarding baggage trains, conducting reconaissance, and garrisoning occupied towns.
 
 Shortly before that day, ten of Aledonus’ riders had been ambushed and massacred while reconnoitering the Thuric countryside. It had happened in the territory called Haltyr. The local lord, the huskarls, and the men-at-arms entrusted with defending it from the Macandrian invasion had long-since surrendered, and agreed to a truce which Arcturus Macander himself had negotiated on behalf of his legate. It was some of these very same men who later violated their word and executed the ambush.
 
 Afterward, the attackers hid within a village sympathetic to their cause, long-spiteful of the invaders and of their puppet-king. The villagers prayed and made offerrings to their ancestor-spirits for the protection and victory of Astrid II, their pretender-queen.
 
-“The war was never just,” Aledonus said in the present, almost scowling. “It was nothing more than an estate-grab for the senators. Everyone knew.”
+“The war was never just,” Aledonus said in the present, almost scowling. “It was a cynical war. Everyone knew, and yet, we went.”
 
-*His father knew. *Aledonus had said as much to Lucius many times. Four years ago, the partisans responsible for the ambush were successfully tracked by Arcturus, at head of a detachment of their legion’s best infantry and cavalry, to their village. Aledonus and Lucius had marched among them. The village would not surrender the partisans. And so, Tribune Arcturus issued his order. There would be no mercy for those who had broken the truce, and who still, when given a second chance, would not yield to the Legion. 
+"Miodomo Almius had his reasons; you were an obedient son. I was an obedient servant of the House of Macander. They killed our men after pretending to surrender."
+
+Four years ago, the partisans responsible for the ambush were successfully tracked by Arcturus, at head of a detachment of their legion’s best infantry and cavalry, to their village. Aledonus and Lucius had marched among this detachment. When they arrived, the village would not surrender the partisans. And so, Tribune Arcturus issued his order. There would be no mercy for those who had broken the truce, and who still, when given a second chance, would not yield to the Legion.
+
+"They were fighting as they could for their soil, for their homes," Aledonus said.
 
 Every last man was put to the sword, along with the women who had fought. Those women who had not, and the children too, were enslaved and sold in the Republic. The livestock, and what little goods the villagers owned, were taken by the legionaries as spoils. He and Aledonus had donned their iron masks, and hardened their hearts, and to any they encountered, they showed no mercy.
 
-“If it had been a just war,” said Aledonus now, “then such would be a just fate for murderers who violated their own word, and refused to surrender. But it was not just.” He downed the rest of the beer, carefully set aside the cup, and rose to his feet. It was now dark out. Staring into Pannanus’ hearthfire, he told Lucius, “He said that he had sent us--Arcturus and me--because he had to make us strong...that our family had enemies…” Aledonus threw his back against the wall, and slid to the floor, where he sat again.
+"What were we fighting for, Lucius?" Aledonus asked, his voice steady, his tone even.
 
-Lucius did likewise. For a while, Aledonus said nothing more, and continued to watch the flames as they warmed their faces from afar. And then, the son of Almius Macander could stay awake no longer. He fell asleep on Lucius’ shoulder.
+"Our Republic," he replied.
 
-Through the open doorway, through the trellised courtyard cieling, Lucius could see a sliver of stars above. As he did nearly every night, he asked Agapa to forgive them both, and Arcturus too, and he prayed that the innocents they killed on that day, four years ago, might be well and joyful in her realm of Arcadia. 
+“If it had been a just war,” said Aledonus, “then such would be a just fate for murderers who violated their own word, and refused to surrender. But it was not just.” He downed the rest of the beer, carefully set aside the cup, and rose to his feet. It was now dark out. He stared into the roaring flames of Pannanus’ hearthfire. 
+
+Lucius said, "He sent you, and Arcturus, and me because he had to make us strong...the House of Macander had...has...too many enemies, and our grander cause is just. We did what we did for love of our house, and the love of our people."
+
+“I simply wish the price had not been so high. A part of me died in Haltyr, and I do not think I shall ever get it back.” 
+
+"That part of me as well," said Lucius.
+
+For a while, Aledonus said nothing more, and continued to watch the flames as they warmed their faces. And then, the son of Almius Macander clenched his fists, and locked his jaw, and then he spoke once more. "While I yet live, they will not steal that from the little ones of Helyopol, even if I should never find peace for the rest of time, wandering the Gray Wastes until the end of all things."
+
+Lucius showed him a determined look, and nodded once in reply.
+
+Then, Alé loosened his hand, relaxed his body, and he wished his friend goodnight, before retreating to his bedroom.
+
+Through the open doorway, through the trellised courtyard cieling, Lucius could see a sliver of the stars above. As he did nearly every night, he asked Agapa to forgive them both, and Arcturus too, and he prayed that the innocents they killed on that day, four years ago, might be well and joyful in her realm of Arcadia.
 
 ♦♦♦
 
