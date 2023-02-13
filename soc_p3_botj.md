@@ -820,11 +820,45 @@ Suddenly, Lucius did not feel so hopeless. The number of guards around Helyopol'
 
 Vorena pondered in silence for a moment. Then, she said, "Yesterday, Nadoros the Locksmith came by, wishing me to deliver Aledonus a gift and his gratitude. You and he could come with me to visit Aledonus, in guise of my bodyguards. Purbakos, you could deliver your message to him in person. Nadoros could get a mold of the lock on Aledonus' cell...
 
-"I have to ponder this. I will send for Nadoros. Purbakos, please stay in the orphanage for a while, and I will grant your wish."
+"I have to ponder this. I will send for Nadoros. Purbakos, please stay in the orphanage for a while, and I will grant your request."
 
-She re-entered her office, closing the door behind her. Purbakos could hear the scratching of pen against papyrus, and then Lucius and the temple guards escorted him back to the courtyard garden.
+She re-entered her office, closing the door behind her. Purbakos could hear the scratching of pen against papyrus, and then Lucius and the temple guards escorted him back to the courtyard garden; there, they kept their eyes on him, but allowed him to wander freely for a while.
 
-[wip]
+After strolling quietly among the gardens for a time, and taking a nap upon an oaken bench, and then waking from that nap, Purbakos overheard the muffled sound of a crowd of children bursting into laughter. A couple dozen of them sat together, tightly-packed, legs criss-crossed, in the shade of a blooming olive tree. Her back against the tree's bark, an stout and aging priestess--at once stern and yet radiating kindness--taught the orphans.
+
+Quietly, Purbakos approached them until he could hear clearly the priestess-teacher, making sure to look around in all directions, so as to give those watching him the idea that his wandering was utterly aimless.
+
+"Now, serious answers only please. Who can tell me who *Heregon* is?" the teacher asked.
+
+Several children rose their hands eagerly, but she picked a girl in the back who only shyly half-rose hers.
+
+"He's the first anax, from very long ago, Reverend-Sister," she answered.
+
+The teacher nodded, well-pleased. Then she lectured. "After the first man and the first woman betrayed Pader Celanu, and the whole cosmos suffered the wound of the Protopatricide, their children lived in generation after generation of darkness, for no sun warmed the sky. 
+
+Though Agapa had given them comfort, though Draconus had shown them clemency, they could not be made content. They continued in their ever-more sinful ways. They forgot the god-archons and paid tribute to demons. Quassus came down from the Nube Diorum to live among men, and guide them, but in time the evil the sons of men had courted corrupted him too. It was in this age, so long ago, that Heregon was born."
+
+One boy, among the oldest, interjected, "I heard that Heregon was born because Draconus saw his mother, a woman so beautiful, it drove the Lion-Dragon mad with desire, and so he forced Heregon's mother to be his bride and bear his son."
+
+"Nonsense," replied the teacher. "Though that tale is often told, and is indeed an old tale, Draconus is a harsh but just lord, not some beast driven by his passions. It is not but an old folk tale.
+
+"In the days of Heregon's life, men and women had forgotten the memory of Pader Celanu amid a thousand years of blasphemy. Enraged, the Lion-Dragon withdrew his protection, and the Abyss poured-forth into both Mundus and Nedermundus--the realms of both the living and the dead. This calamity is called the *Black Deluge*. It swallowed all. 
+
+"But one man, alone, stood against the blasphemers and sinners of his day. He would not cavort with demons; he would not deal with devils. This man was Heregon.
+
+"The gods were amazed by his piety, by his zeal for all that is Good, and True, and Beautiful--even in a time when all of Mundus was full of wickedness, lies, and ugliness. And so, Taulus, the God of the Golden Mask, guided his hand in the construction of a great argent ship, made to sail not only water, but the blackness of the void itself. 
+
+"Just before the Black Deluge reached him, Heregon completed the ark; he and his wife, and his seven sons, and their wives and offspring and kin, along with seeds of grain and many animals, boarded. Within, they took refuge, and for many days endured. 
+
+"At last, the ark came upon a barren islet--a peak so high that even the greatest swell of the deluge could not overcome it. Here, Heregon made landfall. With nowhere else in all of the cosmos beneath the home of the gods not submerged, he prayed and made offerring for light and heat, that his seeds might grow into crops, and that his kin might live.
+
+"Then, the crab-deity, Caber, emerged and approached Heregon. He bore in his claw a small lamp, in which burnt a small fire, and he spoke thus to Heregon, 'I come bearing a gift and message, they are not mine to give, but were given to me. Take this lamp; this is the hidden fire from the deepest depths, from beyond the stars, where it alone burns. It turns rust to gold, charcoal to diamond. The fire by which the bread grows. The fire which is water, for it is a fountain which douses all other flames. It is death to death and life to the dead. It is yours, O noble Heregon, who has not forgotten.'"
+
+Purbakos suddenly realized he had wandered to the very edge of the circle of children, who had barely noted his presence. The priestess paused her tale and stared sternly at Purbakos until, in the distance, she saw Lucius nodding his head. Purbakos backed a way a bit and then sat, crossing his legs, and apologized under his breath.
+
+The priestess-teacher finished, "Then Heregon touched Caber's lamp's flame. It engulfed him, but it did not consume him; there was no burning pain. He rose into the sky, and he became a second sun, the great Sublime Emperor of Man; his fire spread across the endless black, diluvian ocean, and burned it all away. Life returned to the world." She extended her arm upward, pointing to the sun through the branches of the olive tree. "Caber's flame--Heregon's fire--still burns to this day, and warms and illumines all of Mundus and even the Nedermundus, some say. But Heregon himself is, alas, missing. Though that is a tale for another time."
+
+As the children did likewise, Purbakos returned to his feet. He thought to approach the teacher, and explain his presence, but in the distance, the Reverend-Mother Vorena beckoned him return inside.
 
 ♦♦♦
 
