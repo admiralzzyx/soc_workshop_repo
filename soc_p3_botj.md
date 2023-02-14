@@ -862,7 +862,7 @@ As the children did likewise, Purbakos returned to his feet. He thought to appro
 
 ♦♦♦
 
-[wip]
+[wip: Aledonus & Almius argue about the war.]
 
 Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but then his stomach grew accustomed to lack, and lethargy replaced the pain--except in his leg. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
 
@@ -1074,5 +1074,50 @@ Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast dese
 A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
 
 ♦♦♦
+
+In Mezkyos' office, she had stashed a fresh dress. She removed her bloody garments, washed in Mezkyos' water basin, and put on the clean clothing. In a linen sack, she stored her stained black dress, along with what gold and silver coin and trinkets she could find in the office. Then, she departed the House of Delight.
+
+In heavy silence she sat at the window of a street eatery, not touching the hot food sitting on the counter before her, rain pounding the canvas canopy sheltering her. Lanterns in the kitchen, and two more hanging aside the window, made this place seem an island of warmth amid the half-moon night.
+
+Dawning a large-hooded cloak, Ilicia took her seat next to Lira. She spoke softly, "Is it done?"
+
+Lira nodded, and Ilicia handed her a pouch of coin. She noticed the sudden presence of several bronze-helmed watchmen guarding them from the shadows. The cook offered Ilicia wine, or a meal, on the house, but she declined.
+
+"One last task, and you are forever free, Lira," Ilicia said.
+
+"Spit it out, and let's be done with all of this," Lira replied.
+
+"Our Ratulic friend sent an assassin to Gora on...unrelated...business, and there is very good reason to believe that a certain red gem is being kept on the island--a certain gem which would keep our city safe, which would keep us alive, Lira."
+
+"Where on the island is it?"
+
+"The Brotherhood are keeping it at the estate of one of their masters, an elder named Holtarna, according to Ikra's agent. At the very least, this estate will serve as a place to start."
+
+"You want me to retrieve it then?" Lira picked idly at her food with her fork.
+
+"I want you to retrieve it," Ilicia answered.
+
+"What makes you so sure it's there?"
+
+"Ikra's agent could feel the presence of something powerful, some artifact of immense preternatural energy. Frankly, I don't know what to make of that, but one of his victims was none other than Nereus Balbus. Who else would have taken the diamond, and where else could he have gone in the time since the robbery of Mezkyos' house? It is, admittedly, an estimate, but it is a good one, and we do not have the luxury of time."
+
+"What makes you think I can get it? Why not have one of Ikra's lackeys try? I'm just some girl."
+
+"Such modesty," said Ilicia, almost smiling, "the Ratul refuse; they do not fear Nemon's bandit army. They will likely join it should it arrive. No, Lira, you are the most talented thief and spy I know, and one of the few I trust."
+
+"You shouldn't trust me," Lira said.
+
+"Well, perhaps I should rephrase. It is not you that I trust; I trust no one. It is your motives. You want to survive; you want to be free; you like money. I can give you all of that...I just need one more little favor."
+
+For a while, Lira sat in silence, not responding. She didn't want to do this, not now especially. She just wanted to be left alone for a while. She wanted a little peace. "When's the ship for Gora leaving?" she asked.
+
+Ilicia could no longer contain her grin. "Oh Lira, what relief I feel already. There's a lembus waiting for you, already paid for, in the Kholenye Gabor Harbor; it will depart tonight, just as soon you arrive at it."
+
+Saying nothing more, Lira stood from her stool, and left her plate to grow cold. Then, she went home to pack her things for the trip.
+
+\
+\
+**Chapter XXVII**\
+26 Early Spring IA129
 
 [wip]
