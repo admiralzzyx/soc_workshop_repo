@@ -205,25 +205,25 @@ Here, in this holy pit of darkness and muck, Aledonus now anticipated the throne
 
 As hot gold is poured into a mold, so did approaching torchlight fill the jail’s hallway. A man in a tin mask, cloaked in red, and a hooded woman, approached. She was his aunt, the Kleoba underboss, Ilicia.
 
-“I’ve never liked you,” she said when she stopped before his cell, and when Aledonus did not respond and the silence grew awkward to her, she continued. “Not you, nor your father, nor your mother. None of you gave me a chance. I was not but degenerate new money to you--an actress playing at nobility.” Again, no reply. Instead, he sat, cross-legged, and did not so much as glance at her. “Do you have nothing to say to me?” Tears began to well in her eyes.
+“I’ve never liked you,” she said when she stopped before his cell, and when Aledonus did not respond and the silence grew awkward to her, she continued. “There are things I need to know from you, and whether you like it or not, you *will* tell me.” Again, no reply. Instead, he sat, cross-legged, and did not so much as glance at her. “Do you truly have nothing to say?”
 
 “I have sent word that the Diamond be moved to a new location, one which neither I, nor any of my companions in this city, know,” Aledonus said.
 
 The tin-masked jailer spoke. “He lies, miadoma. It is but a ploy to spare him and his friends, when we inevitably capture them, from torment.”
 
-Ilicia wiped her tears at that, and giggled as she sniffled. The giggle grew into a hearty laugh, and when she regained her breath such that she could speak again, she said, “Alé, even if it were true, I simply must have you tortured. It would not do for the crowd to see you at trial, defiant and proud. You must be broken, you arrogant little shit.” She turned to the jailer. “Pecunio, do as you’ve been told.” And before she could hear Aledonus’ lack of a reply, she hurried back the way she came. The jailer she left behind. He took a keyring from his belt, found the key he needed, and as he touched it to the cell door’s lock, Aledonus said, “Pecunio, if you enter, I will kill you.” 
+Ilicia giggled at that thought. The giggle grew into a hearty laugh, and when she regained her breath such that she could speak again, she said, “Alé, even if it were true, I simply must have you tortured. It would not do for the crowd to see you at trial, defiant and proud. You must be broken.” She turned to the jailer. “Pecunio, do as you’ve been told.” And before she could hear either Aledonus’ rebut or his silence, she hurried back the way she came. The jailer she left behind. He took a keyring from his belt, found the key he needed, and as he touched it to the cell door’s lock, Aledonus said, “Pecunio, if you enter right now, I will kill you.” 
 
 Pecunio rescinded the key. A pause, and then he too laughed. “That would doubtless help you at trial.” He put the keyring back on his belt. “Very well, Macander, I will return later with more men, and we will hold you down, and we will see how long this stoic, brave, act of yours lasts. For now, though, we will just chat. Do you know what awaits you?”
 
 But Aledonus turned his back.
 
-Pecunio snarled. “I humble the proud, and make low the mighty! Do you think you are the first defiant man? I break men like you, men who think they have dignity and wealth. But in here, they have nothing. Nothing, but me. In time, Macander, I will be your entire world. When you awake, I will be there with my instruments, and when you sleep, I will be there in your nightmares. You are mine. So turn the fuck around and look at me!”
+Pecunio snarled. “Look at me! Do you think you are the first defiant man who has been locked in these cells? I break men like you, men who think they have dignity and strength. But in here, they have nothing. Nothing, but me. In time, Macander, I will be your entire world. When you awake, I will be there with my instruments, and when you sleep, I will be there in your nightmares. You are mine. So turn the fuck around, and look at me!”
 
 He did not.
 
 “Know this, hero. I will be back soon, and I will wipe that smirk from you.” Then Pecunio left, and Alé dreamed of the Villa Viti, of his brother, and mother, and father. He yearned to return home--to the home her had known before Sister Selena, before the massacre, before the war in Thur, before his family had moved to the capital.
 
-He had played his part as best he could, and secured his father’s red diamond, and done what he could for the innocents of Helyopol. Draconus had heard his prayer--the one he made on the morning he slew Selena. He had done his duty to the Lion-Dragon, and now, only a short time in this dungeon purgatory remained before the peace of death. Indeed, when he closed his eyes, he could see Arcadia from his jail cell; he could see the Villa Viti.
+He had played his part as best he could, and secured his father’s red diamond, and done what he could for the innocents of Helyopol. Draconus had heard his prayer--the one he made on the morning he slew Selena. He had done his duty to the Lion-Dragon, and now, only a short time in this dungeon-purgatory remained before the peace of death. Indeed, when he closed his eyes, he could see Arcadia from his jail cell; he could see the Villa Viti.
 
 He could see the mist-shrouded mountaintops from the gardens around his childhood home. The tallest peak, in whose shadow he had lived, was that of Mount Pax Nuvu. Near its peak, ice-wraiths, like flying serpents formed of frost, swirled about. Geneverus, the freedman who tended the fig trees for his mother, had once said that the wraiths guard the mountain, so that none too curious for their own good should visit the peak, where an unknown god lives in a palace built of compacted snow. 
 
@@ -866,15 +866,15 @@ As the children did likewise, Purbakos returned to his feet. He thought to appro
 
 Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but then his stomach grew accustomed to lack, and lethargy replaced the pain--except in his leg. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
 
-Some of the jailers' visits were not to make clamor, but to bring food before his eyes and nostrils, and then eat it in his sight. In the earlier hours of his imprisonment, he ignored them, though as time continued, he found it harder to do so. Before any thought might arise in his mind to the contrary, the sight of illumination, the smell of food, and the presence of another, could not but represent hope to his body.
+Some of the jailers' visits were not to make clamor, but to bring food before his eyes and nostrils, and then eat it in his sight. In the earlier hours of his imprisonment, he ignored them, though as time continued, he found it harder to do so. Before any thought might arise in his mind to the contrary, the sight of illumination, the smell of food, and the mere presence of another, could not but represent hope to his body.
 
 Most of the time, however, there was only darkness and solitude. He endured by the knowledge that he would soon die. It was his consolation. His enemies would have their victory, and dance before the mausolea of the Macandri, but then they too would die. Doubtless, Nemon and his bandit army would, sooner or later, descend upon Helyopol, and many would die. 
 
-The long march through the gray wastes of the Nedermundus awaited most of them, and he made no judgment as to who would find their way to Arcadia, who would spend the remainder of time in the Gray City of Filicia, and who would be cast into the Abyss. He only knew that he would not be alone in death, and he wondered whom he might encounter on his own way to Arcadia.
+The long march through the gray wastes of the Nedermundus awaited most of them, and he made no judgment as to who would find their way to Arcadia, who would spend the remainder of time in the Gray City of Filicia, and who would be cast into the Abyss. He only knew that he would not be alone in death, and he wondered whom he might encounter there.
 
 *Those souls who fell by my sword in Thur,* he thought, *I will show those lost in the wastes the way to Agapa's Valley.*
 
-He wondered what would become of friends who survived him, and of Aleanna. *I am sorry sister, may the Brotherhood save you from your own imprisonment.* He hoped that Amnar and Lucius would leave Helyopol, and would not be foolish enough to try and continue his work. At trial, he determined to tell them not to, through whatever advocate might be given him. 
+He wondered what would become of friends who survived him, and of Aleanna. *I am sorry sister, may the Brotherhood save you from your own imprisonment.* He did not know whether he prefered that Amnar and Lucius leave Helyopol, and not continue his work, or that they stay and fight the Kleoba--likely unto death. At trial, through whatever means possible, he determined to tell them that, at the very least, they had no obligation to this work once he was gone.
 
 Again, he could see the river that separated Mundus from Arcadia, and on the opposite side, in the distance, he could see its version of the Villa Viti, of Tré Arbi, and of the Brotherhood's Fortress-Academy. They appeared as they had appeared to him in his childhood, before everything changed, when he was still innocent.
 
@@ -884,13 +884,13 @@ Aledonus replied, "I have denied you the Red Diamond."
 
 "No worry, as I tear the Brotherhood apart, I am sure someone will tell me where it is hiding."
 
-"So you come to gloat and mock. I have nothing to say to you. Stand aside!"
+"I have nothing to say to you. Stand aside!"
 
 Selena shivered upon hearing him issue a command, but then hastened to regain her composure. "None of us can yet enter," she said.
 
-"Alé," Nemon said, "I will have the diamond, and the children, as is my birthright. However, I do not come to gloat and mock, but to offer you a gift."
+"Alé," Nemon said, "I will have the diamond, and the children, as is my birthright. However, I do come neither to gloat nor to mock, but to offer you a gift."
 
-"Know that I refuse it," Aledonus said.
+"I refuse it," Aledonus said.
 
 "It is vengeance."
 
@@ -902,9 +902,9 @@ Aledonus did not reply, but Nemon could see the boy Macander, ever so slightly, 
 
 "All of them will suffer greatly, and soon," said Nemon. "Like you, I loathe them. They disgust me. The Kleoba in Helyopol I will put to the sword, every last one. The scheming senators will come to my table and beg my help as their republic collapses, and I will humiliate them, and then drag them into my abyss. And for the traitor Naevius and his co-conspirators, rest assured, I will warp their flesh into abomination, and even death will not give them respite. Every moment of their long, long lives will be agony."
 
-Aledonus did not retort, nor issue commands in Draconus' name, but stood quiet.
+Aledonus did not retort, nor issue commands in Draconus' name, but stood quiet. He endured an unwelcome pleasure at the thought of Nemon's words; if only they had been anyone else's.
 
-"Arcadia is not for those restless of heart, Alé," Selena said. "Because of this we cannot enter, and neither yet can you. Let us assure you that, through us, Heaven will pour-out its wrath upon your enemies." Though her visible form remained monstrous, her voice was kindly and sweet, like it was when Aledonus first met her in the orphanage's gardens. 
+"Arcadia is not for those restless of heart, Alé," Selena said. "Because of this we cannot enter, and neither yet can you. Let us assure you though that, through us, Heaven will pour-out its wrath upon your enemies." Though her visible form remained monstrous, her voice was kindly and sweet, like it was when Aledonus first met her in the orphanage's gardens. 
 
 "You do not care about justice," said Aledonus.
 
@@ -932,9 +932,9 @@ With an elbow, Nadoros chastised him.
 
 "I am permitted to visit you as your advocate," Vorena replied, "and these have been permitted to join me as my bodyguards, though, I confess, neither truly is. This silver-haired gentleman tells me you two are acquainted; he is Nadoros the Locksmith. And this brawny young man says he...well I'll let him tell you himself, in a moment. They both sought an audience with you, Aledonus, if you'd believe it."
 
-Alé chuckled. "Is that so? The gods surprise me yet."
+Alé chuckled, bemusedly. "Is that so? The gods surprise me yet."
 
-"Unfortunately," said Vorena, "no lawyer of any ability in Helyopol is willing to take-up your advocacy. In such cases, the Temple of Agapa has been known to advocate for those whom otherwise would be without. Normally, it would be strange that none would represent a noble--the son of a former doxe even--at trial, but none wish enmity with the Kleoba."
+"Unfortunately," said Vorena, "no lawyer of any ability in Helyopol is willing to take-up your advocacy. In such cases, the Temple of Agapa has been known to advocate for those who otherwise would be without. Normally, it would be strange that none would represent a noble--the son of a former doxe even--at trial, but none wish enmity with the Kleoba."
 
 "That is understandable," replied Aledonus, "but why have you chosen my advocacy? Did my ravings in the gardens of the Golden Hills move you so?"
 
@@ -950,17 +950,17 @@ Vorena shrugged. "I prayed on it to the goddess. It seemed the right thing to do
 
 Aledonus paused in surprise, staring at the man. "I apologize, Pounosian," he said, regaining his composure. "I've not heard many use that title, but you're the first to say it not in jest. What might I call you?"
 
-"I am Purbakos of Helyopol," he said, adding upon realizing his impropriety, "Miodomo."
+"I am Purbakos of Helyopol," he said, adding, upon realizing his impropriety, "Miodomo."
 
 "Purbakos," Aledonus said, "what would you have me do? Even if I wanted to, I am here, in my enemy's dungeon. I have done what I could, and the gods have done as they have willed."
 
 "You speak prematurely," said Vorena. "Heaven's will is not yet played-out. You yet live."
 
-"Yes, Miodomo, you're not dead yet. Hell, I've been in situations just as sticky, and I pulled through," said Purbakos. "Please don't give up now, I need your help."
+"Yes, Miodomo, you're not dead yet. Hell, I've been in situations just as sticky, and I pulled through," said Purbakos. "Please don't give up now; I need your help."
 
-"And how could I possibly help you?"
+"And how could I help you?"
 
-Purbakos knelt upon on knee, and bowed his head. "I am ashamed to admit it, but I have spent my life serving evil men, O Noble Macander. But the gods have given me a mission--two now actually--and I must do them to repent for my lifetime of sin. 
+Purbakos knelt upon on knee, and bowed his head. "I am ashamed to admit it, but...I have spent my life serving evil men, O Noble Macander. But the gods have given me a mission--two now actually--and I must do them to repent for my lifetime of sin. 
 
 "A very smart man I know, Gaius the Thinker, said you are descended from Anax Hupatos the World-Conqueror, that means you are the Anax of Helyopol, I think."
 
@@ -968,7 +968,7 @@ Purbakos knelt upon on knee, and bowed his head. "I am ashamed to admit it, but 
 
 Purbakos stood again, as his knee began to ache against the stone floor. He said, confused, "Wasn't your father our ruler before he...passed, Miodomo?"
 
-"I suppose that much is true, but neither my father nor I have any power here. I possess no scepter and no crown. Nor do does anyone, save you, recognize my claim to the office."
+"I suppose that much is true, but neither my father nor I have any power here. I possess no scepter and no crown. Nor does anyone, save you, recognize my claim to the vacant throne."
 
 "But you killed the sorceress-priestess, and I heard of how you and three companions slew twenty of our men--"
 
@@ -986,19 +986,19 @@ Purbakos bowed his head in shame. "I confess it, yes, Miodomo! I was. But I reno
 
 "This news saddens my heart, Purbakos, but still, I cannot escape. They have me under heavy guard. I wish I could help you, but, I am neither the hero nor the anax of Helyopol."
 
-"You're wrong, Miodomo," Purbakos replied, returning to his feet, and looking Aledonus in the eye. "If you want to escape, the gods will make it so."
+"You're wrong, Miodomo," Purbakos replied, returning to his feet, and looking Aledonus in the eye. "If you want to escape, the gods will make it so. It is not so hard as you might imagine."
 
-"Though I cannot yet explain why," Vorena said, "I agree."
+"Though I cannot yet explain why," Vorena said, "I agree. Somehow, this is your choice to make."
 
-"You brought my granddaughter back, in defiance of even Nemon, from the bowels of a dungeon no doubt similar to this one," said Nadoros. "I refuse to believe this ends here. No, I'm not letting go of my newfound hope so quickly. You've got to regain your strength; Helyopol needs you." The locksmith reached into his linothorax cuirass, withdrawing something wrapped in waxed parchment. "Smoked fish, Miodomo. I wanted to thank you for bringing my little girl back."
+"You brought my granddaughter back, in defiance of even Nemon, from the bowels of a dungeon no doubt similar to this one," said Nadoros. "I refuse to believe this ends here. No, I'm not letting go of my newfound hope so quickly. You've got to regain your strength; Helyopol needs you." The locksmith reached into his linothorax cuirass, withdrawing something large wrapped in waxed parchment. "Smoked fish, Miodomo. I wanted to thank you for bringing my little girl back."
 
-Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, once he could see and smell the food, he devoured it. As he picked at the flesh with his fingers, and ate, between bites he spoke. "Apologies. I have not eaten in days."
+Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, once he could see and smell the food, he devoured it. As he picked at the flesh with his fingers, and ate, between bites as he spoke. "Apologies. I have not eaten in days."
 
 Nadoros then handed him a waterskin, and Aledonus drank deeply.
 
-"Though there is no hope in a legal victory," Vorena said, "There is value in using this trial to win the public to your side, and there are other machinations at play. Your friends in Helyopol have not forgotten you, Aledonus. Lucius has not given up on you."
+"Though there is no hope in a legal victory," Vorena said, "There is value in using this trial to win the public to your side, and there are other machinations at play. Your friends in Helyopol have not forgotten you, Aledonus. Lucius has not given up on you. Nor have we."
 
-Aledonus sat in his cell, bemused at how food and drink, and the company of those not his enemies, blunted his grimness. 
+Aledonus sat in his cell, wondering at how food and drink, and the company of those not his enemies, blunted his grimness. 
 
 "Please, promise me only this if nothing else," said Vorena, "that if a chance at escape appears, you will not refuse it."
 
@@ -1120,4 +1120,65 @@ Saying nothing more, Lira stood from her stool, and left her plate to grow cold.
 **Chapter XXVII**\
 26 Early Spring IA129
 
-[wip]
+Blood, old and dry, like rust, stained every surface of the foul room. He could feel it against his bare feet. The air held a sour, rancid taste. His hands bound by iron, four men--including Pecunio--led Aledonus into the chamber's center. They hung the chain between his cuffs on a heavy chain, descending from the cieling, and when their hands released him, he fell to his knees. By means of a mechanism behind him, which he could not see for he had been blindfolded, they raised the chain until he could only just barely touch the floor if he extended his toes downward.
+
+Pecunio removed his blindfold. He saw the tin-masks before him--Pecunio wore no such mask--and a table upon which several surgical instruments laid. Another jailer removed his trousers, and he hung naked. From a drawer beneath the table, Pecunio withdrew a glass bottle and uncorked it. A white liquid swashed about within the glass, and Pecunio drank of it.
+
+"I know that you don't know where the diamond is," Pecunio said as he returned his elixir to its drawer. "I don't need that information from you. Ilicia figured it out; we know where you Brotherhood men are keeping it. I don't need any information from you, actually. This isn't an interrogation as a matter-of-fact."
+
+He examined Aledonus' face for any hint of fear, or unease, but saw only exhaustion. When he stared directly into his eyes, it seemed as though no one was there.
+
+Pecunio continued, "It is a request. Ilicia only needs you to do one thing for her. She needs you to apologize for what you have done in this city since your arrival--for killing Mudi and accusing her and her associates' organizations of devilry. And she needs you to beg for your life, all publicly, of course."
+
+For a while it seemed as though Aledonus had not so much as heard him.
+
+"Do you understand?" asked Pecunio. "I need to know you understand."
+
+"I won't do it," said Aledonus.
+
+"You will," Pecunio replied. "I'm going to hurt you today, Aledonus Macander. I'm going to hurt you really bad. Then, at trial, you're going to do what Ilicia asks, because if you don't, after you're back in here with me, I'm going to hurt you really *really* bad."
+
+"You drink moonmilk," Aledonus said, "Do you need to calm your nerves before your hurt me?"
+
+Pecunio smiled wryly; a flash of hatred came forth from his eyes. "Ilicia spoke to me at length about you--just another self-righteous hypocrite, nothing more. I do what is necessary, and, yes, that takes its toll." He began to wrap his wrists and hands with a roll of linen cloth.
+
+"Everybody breaks, Macander," Pecunio continued. "Even if your spirit holds, your body will betray you. The memory of pain in your flesh will render you obedient. All this pride will not serve you." He finished the wrapping, and then struck Alé hard in the ribs, then kneed his groin, and uppercut into his core. Then he covered Aledonus' mouth and pinched and nose, and held him firm as he squirmed for air.
+
+At last, Pecunio let his victim breath, and Aledonus gasped desperately for air, nauseated, but thankful for the momentary reprieve.
+
+"Do you feel heroic?" Pecunio asked. "Do you feel stoic? Look at how quickly a proud composure vanishes. I assure you, no matter what romantic tales might be told by poets or commoners, your family spent their last moments begging for the pain to stop. In the end, the pain's all that matters--not the Republic, not their dictatorial ambitions, and not you. We cannot help it."
+
+"Spare me your adolescent rambling," said Aledonus.
+
+"Ah, no brave silence? You're beginning to crack," laughed Pecunio.
+
+Aledonus lifted his head and gazed directly into Pecunio's eyes. He was no longer absent. "Get on with it!" he roared.
+
+For no more than a second, Pecunio stood paralyzed with surprise, but then he resumed his beatings. In between blows, he would tease Aledonus with asphyxiation, as he had before. When at last, Pecunio grew tired and relented, Aledonus convulsed and vomitted.
+
+After catching his breath, resting himself by sitting against the edge of the table, Pecunio spoke more. "Why are you in Helyopol?"
+
+"I came for the red diamond, and I stayed to save the children," Aledonus replied once he could do so.
+
+"The first, I can make sense of, but I don't believe the second," Pecunio said. "You knew it would never work. Once you decided not to leave with Nereus...you came here to die, didn't you?"
+
+Aledonus didn't respond.
+
+"You wanted to die, and you want others to die too. You want this city to burn, you spiteful shit. 'Saving the children.' Don't use them as an excuse. You want *bad guys* like me and Mudi to pay for what we do, no matter who gets hurt. But the world doesn't work that way."
+
+"You will pay," Aledonus said.
+
+"Surely, I will suffer, but I will not pay. There is no such thing as justice," Pecunio replied. "You think I like what happens to those children? But if we didn't do it, do you know how many more would die? Even you must have done that arithmetic.
+
+"And don't give me any of that shit about ideals. Morality is calculated; you Brotherhood types call it discernment. I'm not a villain just because I put real human lives above ideals...Isn't that exactly what you did in Thur?"
+
+Aledonus sighed. 
+
+Pecunio turned away, and examined the instruments arranged on the table--forceps, a vial and dropper of oil of vitriol, a scalpel, a hand-drill, a long and thin copper rod, and others. "As you suffer," he said, "I want you to know that you deserve every moment of it."
+
+He then tortured Aledonus, for hours. He ensured that he did not prematurely lose consciousness, and that he could at least passively sit at trial the next day, and that he did not die. However, beyond these three restraints, there was no limit to Pecunio's cruelty. Whenever he could, Alé prayed to Filicia the Clement. 
+
+As time in that foul chamber slowly passed, Pecunio became as silent as Aledonus had been; something alien replaced him, and hatred gave way to mechanistic ritual. Twice more amid the torture, Pecunio drank moonmilk, and as his humanity faded he did worse and worse, until at last, Aledonus swore to the gods that he would do as Ilicia had asked.
+
+♦♦♦
+
