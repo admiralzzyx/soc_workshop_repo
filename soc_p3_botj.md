@@ -695,7 +695,7 @@ Before he could say anything, she gave him a hungered look, against which he cou
 
 Before noon, Phyebe and a small party of companions departed the grand temple, and then the city, of Dogor. They had dressed in boiled leather armor and common cloaks, and Phyebe had died her hair black; those who noticed them at all thought them no more than pilgrims returning home. Toward the mountains of the Lyhevic border they traveled afoot. 
 
-Only three accompanied Phyebe. At the front was Naevius, who served foremost as her bodyguard. Then, behind him walked Yokasteya, the trusted spy and a courtesan-friend of the high-priestess who had arrived in Dogor before dawn. She had skill with her thin dueling blade, almost on par with her horsemanship. Last in line was Shemyr, a Lyhevic eunuch whom both Naevius and Phyebe trusted and loved; he could fight, but more importantly, he could speak both Pounosian and Lyhevic fluently. In front of him walked Phyebe herself. The fourth companion she held within a pouch secured to her belt--the ancient puzzlebox. Therein lived the spirit called Aster, who would guide them to Egdiljalu.
+Only three accompanied Phyebe. At the front was Naevius, who served foremost as her bodyguard. Then, behind him walked Yokasteya, the trusted spy and a courtesan-friend of the high-priestess who had arrived in Dogor before dawn. She had skill with her thin dueling blade almost on par with her horsemanship, having entertained Dorepol both in the arena and on the steppe. Last in line was Shemyr, a Lyhevic eunuch whom both Naevius and Phyebe trusted and loved; he could fight, but more importantly, he could speak both Pounosian and Lyhevic fluently. In front of him walked Phyebe herself. The fourth companion she held within a pouch secured to her belt--the ancient puzzlebox. Therein lived the spirit called Aster, who would guide them to Egdiljalu.
 
 Each of the four carried what provisions they could in their rucksacks, for Phyebe intended to purchase further supplies and the mules to bear them in a town at the foot of the mountains, four days’ travel to the southeast. Therefore, a non-trivial portion of the weight in her own ruck consisted of gold and silver coin. When they encountered a patrol of horse-borne rangers, Phyebe remained unrecognized, and a little share of the silver sent them happily on their way.
 
@@ -1182,3 +1182,24 @@ As time in that foul chamber slowly passed, Pecunio became as silent as Aledonus
 
 ♦♦♦
 
+Filicia was near. He could feel it. He had lost so much blood. Aledonus felt cold, and very tired. As ever, no light shined anywhere in his cell. There was only impenetrable darkness here, day and night. 
+
+Aledonus smiled in that darkness. He would go home soon. He would awake in his bed, the sun piercing the holes of his bedroom window's curtains, gently calling him from sleep. He would smell the morning loaves and sizzling pork Iocasta had just prepared. In the atrium, his father and Lucius' father, Raquilus, would be discussing matters concerning the upkeep of the villa estate and of the governance of the Daebariae. His mother would be helping Aleanna with her hair before the day's lessons began. Lucius would be already awake, listening in on his father's conversation, attentive and quiet.
+
+Outside, he would hear old Vermidian Coscades and his men tending to the flower beds, olive orchards, and vegetable gardens which immediately surrounded the villa house. Mengus would pass by with his aging, thick-necked mastiff, as he went about his morning patrol. Soon, after breakfast, Amnar and Tsane, or perhaps Holtarna, would stop by and they would teach him something new about the world, and he would listen, hungering for wisdom.
+
+He would not yet have moved to Macandria City with its ever-present urban stench, its stiff social protocols, its endless two-faced intriguing. He would not yet have enlisted in the cavalry of the Macandrian Legion, and spilt blood for reasons he did not understand, in the cold north, far from home and peace. His body--whatever that meant in Arcadia--would be able to relax without his willing it so, as though it were a natural state and not a habit needing constant re-learning. There would be no more shaking hands whenever the silence might invite unpleasant memories.
+
+Alé remember Mount Pax Nuvu, always overlooking that old villa house, its ever-cloudy peak the home of that unknown mountain god, and he wondered if it had been the isle upon which, in eons past, Heregon had made landfall and received the Hidden Fire from Caber the Crab. He resolved to climb it first thing upon reaching Arcadia, once he had rejoiced at rejoining his family again.
+
+Some unpleasant air, disturbed his dreams of anticipation, like some annoying squawking blackbird, who had intruded upon his garden, interrupting a beautiful day. Though Aledonus could not see him, he could detect Nemon's presence.
+
+"My offer from the other day...Do you want vengeance?" said Nemon's invisible voice.
+
+"Justice is neither yours to give, nor yours to deny; I reject your offer. Begone, Liar," replied Aledonus. Nemon said nothing more, and then a pulse of purest hatred shook the cell for but a moment, before his presence dissipated, and it did not return.
+
+Justice was no longer his concern. He would not live in the world much longer, and he had done what he could. He had retrieved the diamond. He had exposed Helyopol's villainy, and he had done everything he could for its innocents. On the first day of the month, he had offered Draconus a bargain--the fulfillment on one last duty, and, in exchange, a good death. He had done more than that duty, and now the King of the Gods prepared to do his part.
+
+His mind wandered to what had transpired hours earlier, and only just briefly touched the edges of that fresh memory. His body recoiled, and, for a flash, recollection became reliving; he almost cried-out in agony, but he withdrew his mind's eye immediately. He could not think about what he would do at trial, before the people of Helyopol. He knew what he ought to do, but to think of that became to remember, and that became reliving. If he thought about it too much, he feared that he would not do as he ought, and so he decided to think on it no more. Whatever might happen come the next day, he would soon be home.
+
+[wip]
