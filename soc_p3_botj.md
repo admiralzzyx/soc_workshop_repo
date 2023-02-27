@@ -274,7 +274,7 @@ Perhaps many counted such numbness as a gift, but Bopor had a restless heart, an
 
 A woman in a lewd gown of black and rose-pink, and skin like ivory, appeared before him--Ikra, the madame of the House of White Roses and one of its co-owners, the other being Ilicia Argentus. Further, she was a witch and priestess of the mystery cult, Kurbo Kôzor, and she had initiated both Bopor and Ilicia into its lurid rites years ago. 
 
-Just as was now happening for Bopor, all the darkness of human excess had become routine for Ikra. She had confided as much to him in the remote past, though at the time, he could not imagine how such a thing might be possible. She had explained to him then, seeing his incredulity, that she was *Ratul*--someone somewhere between humanity and vampirism--who had been alive for over a century and a half. Though she had need for blood as one needs food, she had always been kind to Bopor; she was always kind to everybody. For this, and so much more, she had always attracted Bopor, a mystery to be unraveled, and a bridge between the mundane and the preternatural. 
+Just as was now happening for Bopor, all the darkness of human excess had become routine for Ikra. She had confided as much to him in the remote past, though at the time, he could not imagine how such a thing might be possible. She had explained to him then, seeing his incredulity, that she was *Ratul*--someone somewhere between humanity and vampirism--who had been alive for over a century and a half. Though she had need for blood as one needs food, she had always been kind to Bopor; she was always kind to everybody. For this, and so much more, she had always attracted Bopor, a mystery to be unraveled, and a bridge between the mundane and the preternatural.
 
 “A pity I could not catch you before you partook of my house’s gifts, I should have enjoyed drinking from you while excitement still flowed in your veins,” Ikra said to him.
 
@@ -292,7 +292,9 @@ And then she pulled her fangs from his neck, and laid his dazed form back upon t
 
 “No,” she said. “Get up. Come with me.” Her back turned to him, she left through the circle of pillars by which she had entered. The two brazen nymphs on either side of her path wore empty expressions.
 
-After a moment, Bopor arose, groaning, and followed Ikra. She took him through dark hallways, only dimly lit by ensconced red candles. They climbed a flight of stairs, and she opened the door to a new room. The lantern-light within was like daylight in comparison to the halls. The decoration within was far more sober than in the rest of the bordello-complex; it was elegant, but plain. A large ebony desk sat behind an arrangement of white couches, and on a short table in their center, porcelain cups filled with exotic coffee sat before three guests--Ilicia Argentus, Coscades of Mudi’s Outfit, and Lira Serva Nedui.
+After a moment, Bopor arose, groaning, and followed Ikra. She took him through dark hallways, only dimly lit by ensconced red candles. One would invariably become lost in these corridors if not guided; doors seemed to open to different rooms at different times, going up stairs might lead one to a lower floor or vice-versa, and the interior of the brothel seemed too large for what its exterior suggested.
+
+The two of them climbed a flight of stairs, and she opened the door to a new room. The lantern-light within was like daylight in comparison to the halls. The decoration within was far more sober than in the rest of the bordello-complex; it was elegant, but plain. A large ebony desk sat behind an arrangement of white couches, and on a short table in their center, porcelain cups filled with exotic coffee sat before three guests--Ilicia Argentus, Coscades of Mudi’s Outfit, and Lira Serva Nedui.
 
 “Sit,” said Ikra, and Bopor silently obeyed.
 
@@ -1186,7 +1188,7 @@ Filicia was near. He could feel it. He had lost so much blood. Aledonus felt col
 
 Aledonus smiled in that darkness. He would go home soon. He would awake in his bed, the sun piercing the holes of his bedroom window's curtains, gently calling him from sleep. He would smell the morning loaves and sizzling pork Iocasta had just prepared. In the atrium, his father and Lucius' father, Raquilus, would be discussing matters concerning the upkeep of the villa estate and of the governance of the Daebariae. His mother would be helping Aleanna with her hair before the day's lessons began. Lucius would be already awake, listening in on his father's conversation, attentive and quiet.
 
-Outside, he would hear old Vermidian Coscades and his men tending to the flower beds, olive orchards, and vegetable gardens which immediately surrounded the villa house. Mengus would pass by with his aging, thick-necked mastiff, as he went about his morning patrol. Soon, after breakfast, Amnar and Tsane, or perhaps Holtarna, would stop by and they would teach him something new about the world, and he would listen, hungering for wisdom.
+Outside, he would hear old Vermidian Cosca and his men tending to the flower beds, olive orchards, and vegetable gardens which immediately surrounded the villa house. Mengus would pass by with his aging, thick-necked mastiff, as he went about his morning patrol. Soon, after breakfast, Amnar and Tsane, or perhaps Holtarna, would stop by and they would teach him something new about the world, and he would listen, hungering for wisdom.
 
 He would not yet have moved to Macandria City with its ever-present urban stench, its stiff social protocols, its endless two-faced intriguing. He would not yet have enlisted in the cavalry of the Macandrian Legion, and spilt blood for reasons he did not understand, in the cold north, far from home and peace. His body--whatever that meant in Arcadia--would be able to relax without his willing it so, as though it were a natural state and not a habit needing constant re-learning. There would be no more shaking hands whenever the silence might invite unpleasant memories.
 
@@ -1202,4 +1204,55 @@ Justice was no longer his concern. He would not live in the world much longer, a
 
 His mind wandered to what had transpired hours earlier, and only just briefly touched the edges of that fresh memory. His body recoiled, and, for a flash, recollection became reliving; he almost cried-out in agony, but he withdrew his mind's eye immediately. He could not think about what he would do at trial, before the people of Helyopol. He knew what he ought to do, but to think of that became to remember, and that became reliving. If he thought about it too much, he feared that he would not do as he ought, and so he decided to think on it no more. Whatever might happen come the next day, he would soon be home.
 
-[wip]
+♦♦♦
+
+As midnight approached, the small tavern glowed like a candle amid the relative dark and quiet of Helyopol's Artisans' District. It was little more than an alcove built into the side of a large house, lacking even a door. Two elderly, drunken men played a board game on a table all but set-up on the street. A handful of patrons chatted; one slept at the bar counter, drained cup in hand. The tavernkeep was absent, somewhere on the other side of the door behind the counter, and had to be actively summoned at this hour.
+
+Lucius sat at a table in the tavern's innermost and darkest corner. Shortly after Purbakos' visit to the orphanage, Lucius began perusing Nereus' records and dossiers. As dusk fell, Pannanus and Zandrilos closed their shop, and they joined Lucius in questioning Nereus' various informants, and then questioning people those informants pointed to. All of this they did in search of the handful of men who served as the tin-masked jailer-priests at the House of the Justiciar.
+
+In previous days they had scouted the jail, and found its exterior under heavy guard by the City Watch. What Lucius now needed was information about the interior. To that end, he now awaited the arrival of one of the jailers--Bladomor. Through a friend of this Bladomor's, Lucius had, at the cost of a bribe, arranged to meet at this tavern at this hour.
+
+When Bladomor arrived, he wasted no time in asking Lucius to buy him a drink, and with no hesitation, Lucius did so, waking up the sleeping patron as he knocked hard on the bar to get summon the tavernkeep. Only once the cup and carafe of strong wine arrived did Bladomor speak.
+
+"So, what are you, some kind of investigator? Who for?" he asked. Then, he poured and drank.
+
+Lucius noticed the milky color of his left eye; he had been told that Bladomor was half-blind, the consequence of a childhood infection. Lucius replied, "Yes, I'm an investigator, in the employ of the Temple of Agapa, at the moment. Your friend told me you were a jailer-priest at the House of--"
+
+"I am that, yes. Why did you want to meet?"
+
+"I want to know about the star prisoner, the Hero of Helyopol; the Temple is taking up his advocacy and I'm inquiring as to the prisoner's conditions. What are they like?" Lucius asked.
+
+Bladomor smirked as he drained his first cup. "They're lovely," he said. "He sleeps on silken pillows stuffed with gosling down, and we bring him whores from  the House of White Roses to suck his prick every morning."
+
+Lucius smiled politely. "I'm prepared to offer you considerable compensation for any valuable information. Is he being fed? Is he sleeping? Is he being tortured?"
+
+"How much compensation?"
+
+"You like silver, yes?"
+
+"Water is wet, yes?" Bladomor replied with a chuckle.
+
+"Don't they pay you tin-masks well?"
+
+"Well enough, I suppose, but I've got expensive tastes."
+
+Lucius nodded. "I know Ilicia paid you to buy children for her, from desperate or greedy parents."
+
+Bladomor pulled the refilled cup from his lips, and all but slammed it onto the table. "Bullshit. How would you know?"
+
+"My companions and I know a lot of things. There's witnesses, including some of the children you bought, who are now safe at the orphanage, as well as guilt-ridden parents. You have distinctive features."
+
+Bladomor did not reply. He sat in silence.
+
+"You live two lives, Bladomor. To your mother, your wife, and your boss Pecunio, you're the servant of the Justiciar, a hard-working, moral man. But, deep into the night, you like to have fun. You like to be crass, and cruel, and indulge your every sinful whim. And you'll do anything to pay for that. Tell me what I want to know, and those two lives will remain separate, at least for a while longer."
+
+Bladomor took the carafe and topped-off his cup. He smelled the strong wine and drank deeply. His hands shook, but as he downed the last dregs, they steadied. "What is it you want to know again?"
+
+Lucius told him, and for the next half-hour, the jailer detailed what had happened to Aledonus, including his part in the torture earlier that very day. He said that forty jailer-priests worked the House of the Justiciar in three shifts. In time, informing became confessing. Bladomor told Lucius of the regular abuse of prisoners, the casual taking of bribes, and of the weaknesses of his co-jailers, including Pecunio's moonmilk habit.
+
+\
+\
+**Chapter XVIII**\
+27-28 Early Spring IA129
+
+[wip: planning + The Battle of Tullian's Inn]

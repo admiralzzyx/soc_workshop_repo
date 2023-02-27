@@ -1418,9 +1418,9 @@ As his nerves released his bodily pain, an anxiety took hold in his heart. He th
 
 Once ready, Bopor left his house and hurriedly walked through the dusk-time streets of the Stadium District. The road-brick was white. The plaster that lined the workshops and houses was white. His tunic was white. Plain, and clean, and boring white. Bopor put a pewter cup to his lips and shook it that the sleet within, a mix of crushed ice and wine, would slide into his mouth and down his throat. Many vendors sold it from carts on hot days. Fewer had today.
 
-He walked alone. There was no war between the gangs. His underlings would meet him at the entrance to the citadel-palace. How he yearned for a palanquin and some strong slaves. It was humid; he felt the heat on his swollen bruises. They retained heat like patches of tar on his skin. And his feet hurt; the shoes he wore were too small. He just wanted to return home and rest. But he needed money. Bopor closed his eyes to escape into his imagination as he walked, but nothing came to him, for he suffered too much persistent aching and discomfort to think of anything but relief. He groaned. The way was long yet--another mile and a half of this. *Gods-damnit Mezkyos* he thought. *I need rest, to hell with him.* And so he sat on a broad but short decorative brick fence, under the canopy of a lemon tree whose branches and leaves hung over the edge of a walled garden.
+He walked alone. There was no war between the gangs. His underlings would meet him at the entrance to the Citadel-Palace. How he yearned for a palanquin and some strong slaves. It was humid; he felt the heat on his swollen bruises. They retained heat like patches of tar on his skin. And his feet hurt; the shoes he wore were too small. He just wanted to return home and rest. But he needed money. Bopor closed his eyes to escape into his imagination as he walked, but nothing came to him, for he suffered too much persistent aching and discomfort to think of anything but relief. He groaned. The way was long yet--another mile and a half of this. *Gods-damnit Mezkyos* he thought. *I need rest, to hell with him.* And so he sat on a broad but short decorative brick fence, under the canopy of a lemon tree whose branches and leaves hung over the edge of a walled garden.
 
-He could relax for only seconds before he felt another sit next to him. He tensed, annoyed, and opened his eyes to confront this bothersome stranger. Then, a chill spread through him, from his heart, into his fingertips. *Aledonus Macander. *He collected himself and stood; he put his hand around the hilt of his sword, readying to draw it. 
+He could relax for only seconds before he felt another sit next to him. He tensed, annoyed, and opened his eyes to confront this bothersome stranger. Then, a chill spread through him, from his heart, into his fingertips. *Aledonus Macander.* He collected himself and stood; he put his hand around the hilt of his sword, readying to draw it.
 
 “We've everything ready,” said Aledonus, remaining seated, “The wagons, the horses, the men. You will come with me, now. Then, you will tell the temple guards that we are under your command, and that we have come to take the children as per usual. You will tell Mezkyos' men that we are on loan from Ilicia, and after we have taken the children from the temple, your role is done.”
 
@@ -1438,7 +1438,7 @@ The lion-dragon-embossed coins drew and held Bopor’s gaze with a fierce streng
 
 His heart beat slowed as he considered the prospect. He was not sure how to respond and yet not seem as a desperate beggar, grateful even to have his enemies' crumbs. As he hesitated to answer, Aledonus handed him one of the draci, and Bopor readily received it. Then, Aledonus said, “You'll receive the rest when your role is done.”
 
-Bopor simply nodded, his eyes fixed on the gold in his hand.
+Bopor simply nodded, his eyes fixed on the gold in his hand, and in his mind, he swore he would get revenge for this humiliation.
 
 ♦♦♦
 
