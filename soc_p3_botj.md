@@ -1081,7 +1081,7 @@ In Mezkyos' office, she had stashed a fresh dress. She removed her bloody garmen
 
 In heavy silence she sat at the window of a street eatery, not touching the hot food sitting on the counter before her, rain pounding the canvas canopy sheltering her. Lanterns in the kitchen, and two more hanging aside the window, made this place seem an island of warmth amid the half-moon night.
 
-Dawning a large-hooded cloak, Ilicia took her seat next to Lira. She spoke softly, "Is it done?"
+Donning a large-hooded cloak, Ilicia took her seat next to Lira. She spoke softly, "Is it done?"
 
 Lira nodded, and Ilicia handed her a pouch of coin. She noticed the sudden presence of several bronze-helmed watchmen guarding them from the shadows. The cook offered Ilicia wine, or a meal, on the house, but she declined.
 
@@ -1255,4 +1255,145 @@ Lucius told him, and for the next half-hour, the jailer detailed what had happen
 **Chapter XVIII**\
 27-28 Early Spring IA129
 
-[wip: planning + The Battle of Tullian's Inn]
+"All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, matriarch of all Macandria, followed him into the privy council chamber.
+
+With a hand gesture, Lancus bid his ministers sit. He said nothing as he took his seat at the head of the long mahogany table. Mother remained standing, just behind him; she was not a part of his privy council, and yet, all the same, here she stood. He scanned the chamber. The old turkey-necked grand admiral and his aquiline nose, the balding and ever-tired president of the quaestorial council, his own baby-faced adviser of religious matters, and the grotesquely rotund grand legate of the Republic's armies. He stuffed figs and olives into his mouth from the platter of refreshments the Senatorial Temple's servants had set out beforehand. No one else touched it--too nervous or too polite, but Grand Legate Florian Baluta had no such compuction, even as the straps of his under-sized gilded general's helm strained against his second chin. He had never seen combat, not a single day's campaigning; he had never stepped foot in Thur.
+
+These men, Lancus could plainly see, were a pathetic bunch, strivers who'd sell their sisters for a ceremonial title and cowards who had never bled for what they have. They had not been chosen for their merit, but for their ability to be controlled. *Loyalty* some might, incorrectly, call it. The only exception among them was the director of the Manus Ascondito--the Republic's stoic spymaster--Zarekos Myekanadyi. Scars marred his face, and he wore an eyepatch. And he spoke little, but when he did speak, his words mattered. So unlike the others in this room.
+
+"Honored citizens, respected servants of the Republic," Lancus began, "what matters warrant the doxe's attention on this day?"
+
+One of the advisers spoke first, a thin young man whose ambition far outpaced his skill, and whose name escaped Lancus. "Aledonus Macander is in Governor Flavius' custody, awaiting execution, Your Excellency."
+
+"Well isn't that great news?" Hadria said. "A splendid way to open such a meeting. Daris, please have my best wishes sent to Ilicia, and ask her to tell at once when the Macander Boy is dead."
+
+"Of course, Miodoma," the adviser replied.
+
+"There is also the matter of worsening inflation, Excellency," said the quaestor-president.
+
+"I have no intention of discussing fiscal policy today, nor price controls, nor imposing interest rate limits on the merchant associations, nor any of such business. Have your fellow quaestors put more tin in the coin, and less silver, and hopefully it can be the next doxe's problem," said Lancus.
+
+"In the aftermath of the Macander Manor tragedy, how would you guage sentiment among the populace, Thaddaeus?" Hadria asked, looking at the baby-faced adviser. His small eyes ever looked at once nervous and hungry. He lusted after Hadria, a thin and bony woman of seventy who, at best, could be said to harbor a faint reminder of former beauty upon her face. And yet, Thaddaeus' gaze always lingered on her in that unsubtle way.
+
+"The nobility remains mostly aligned with the Optimate cause, the mercantile classes are more-or-less evenly split, and everyone else...leans Populist," Thaddaeus replied. "The only thing that has changed since the...tragedy...is that those who dislike us, dislike us more. Many, unfortunately, blame our government for what the Brotherhood did."
+
+Lancus smirked. They knew to watch their tongues, of course, but those among them who had been a part of the conspiracy, or had at least deduced the truth, always seemed quite proud of their little murderous scheme. 
+
+"But do they fear us, Thaddaeus?" Lancus asked. He had led armies and occupied lands during his bid as a legate in Thur. As a matter of practicality, he valued fear far more than love. The latter was fickle, shallow, but the former was reliable, and it testified to the truth. Even brothers might betray one another, but the terrified never betrayed the object of their terror.
+
+"Yes, Excellency," Thaddaeus said. "With the Macandri gone, a sense of resignation and despair has spread among the Populists."
+
+"Good," said Lancus.
+
+"Well, we must ensure that the Brotherhood of the Forgotten Heart pays for their treason; in time, I'm sure the people will come to realize their mistaken judgement," said Hadria.
+
+The grand legate turned his eyes downward.
+
+"And you, Legate Baluta," Lancus said, "What have you to say?"
+
+"Your Excellency, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the Doran mountains, the Zealots raid and agitate against our allied government. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
+
+"From what manpower pool?" Thaddaeus interjected. "Shall we arm a hundred thousand more Populist-sympathizing peasants and then pay them in debased coins?"
+
+"We could promise them land upon retirement," Florian said.
+
+"I'm sure that'd make the aristocrats overjoyed. Less land for the estates so an illiterate drunkard can mismanage perfectly good fertile land," Thaddaeus said.
+
+"To be fair," the quaestor-president said, "it's not hard to buy up land from veterans on the cheap."
+
+"It still means you have a shit-heap of disgruntled veterans who either feel cheated of their pensions, or feel they were underpaid for their land," the grand admiral said.
+
+"Indeed, it would be better to keep the citizenry here at home, content and harmless," said some other adviser.
+
+"We could raise more auxiliary cohorts," the grand legate said. "However, we do it, it is imperative we meet these rising security threats."
+
+"Of course, Florian," Hadria said. "Miidomi, let us all refrain from such pointed language, we are all on the same side here. Let us also be frank. Our resources are limited, and so we must use them wisely. For reasons already mentioned, we cannot simply raise more legions, and we simply can't pay for many more auxiliaries. For the forseeable future, our power must be in how we are perceived."
+
+"Rhetoric is reality," said Thaddaeus, smiling fondly at Hadria.
+
+"Exactly, Thaddaeus, we must strike hard at the enemies of our republic. Only when our hold over the people is iron-clad, can we begin to meaningfully pass reforms and improve their lives, as is our duty," Hadria said.
+
+"If that is the strategy we are to prusue," Zarekos spoke now, "then I am happy to announce that both Grandmaster Sericles of the Brotherhood, and Governor Pharegyus of Taurom, are dead."
+
+The privy council sat in silence a moment. Hadria smiled, teeth showing, her eyes alive for the first time since entering the chamber. "That is an unexpected, but most welcome surprise, Zarekos," Hadria said.
+
+Indeed, Lancus thought, with Pharegyus gone, his heirs would squabble among themselves for his inheritance, and a new governor of Taurom could bring a heavy hand to the provincials before they could rally around a successor to the impetuous House of Kaylakôlophô. "We must appoint a new governor at once," Lancus said.
+
+"Indeed," Hadria said, toying with her son's hair. "And let us send an envoy to Governor Septimus of Lihevica Salvate, along with his beloved daughter, long kept hostage by the Macandri, and offer to recognize him as the new Lyhevic King-of-Kings if he so wishes it. We could turn a threat into an ally."
+
+"Make it so, fetch a courier," Lancus said to the lictor.
+
+"That leaves the matter of the Brotherhood in the Daebariae Macandrorum," said Thaddaeus. "What news, Grand Legate? Last we heard, you had dispatched Legio I to bring them to justice."
+
+The Grand Legate looked downward again, quiet. He spoiled the mood with that. Hadria released Lancus' hair. Her grin vanished. "Florian?" she asked.
+
+In almost a mumble, he replied, "The Brotherhood made an exodus out of the Daebariae before we could arrive."
+
+After he hesitated over-long to continue, the grand admiral, ever Florian's rival, spoke, displaying a wrinkly smirking countenance. "Please, legate, tell your doxe the rest."
+
+He did so. "Knowing of their small fleet docked in Vuus, I feared they would escape, and so I sent the first legion's cavalry forward to stop them. And, well, they...failed. The exodus has departed the peninsula."
+
+"I see that my old friend is a touch shy today," the grand admiral said. "We were both chatting in my manor, a little over an hour ago, when one of Florian's men arrived. The tribune tasked with occupying the Daebariae had sent him to his legate, with news to report--"
+
+"Now, hold on, I can explain myself--" Florian interrupted.
+
+"Shut up," Lancus said. "The grand admiral will finish. Everyone else will listen."
+
+"This soldier--a Galdienman, one of the mounted auxiliaries--did not look well. He trembled, and many of his words, he stuttered. Nonetheless, he had something of a poetic sense, and I had my learned slave transcribe his testimony." The admiral produced a scroll, opened it, and began to read. 
+
+"The horses were cut loose, the watchmen and their torches stopped moving; we later saw that arrows had silenced them. No alarm was raised. Tents' ropes were cut. Sleeping men became trapped beneath canvas. I went to the big tent to warn the tribune-commander. He was dead. His aides and staff were dead. The decurions were dead. I went back outside. Confused men wandered about the camp. Arrows whistled and downed some at random. 
+
+"Then, a horn blared from the dark treeline. We had not bothered to build pallisades. Men, like iron beasts, emerged from the earth. They wore dirt and brush. Their faces were as black as the night. Neither spear nor sword deterred them. They said nothing. Some of my tribesmen, and some of the noble horsemen, had formed small formations. I was drunk. I was confused. The beast-men cut down any who charged them. They stabbed their blades into the fallen tents' canvas, into the flailing forms within. Citizen and Galdienman alike lost their nerve. We fled. Arrows felled some of us as we ran. Black riders rode forth from the wood and felled more of us. I survived."
+
+The grand admiral closed the scroll, and returned it to its leather case. He continued speaking. "A detachment of six hundred and forty men sent ahead, ambushed in their camp at night. It is almost certain the majority died. Of those who sruvived, only ten have returned to reunite with the rest of their legion."
+
+Lancus restrained himself, and retained a sullen expression at this report, but he admired the Brotherhood's work on occaisions such as these. He had seen them in action in Thur. The Vintyrmen feared them. For all of their lofty philosophy and pretensions of piety, Lancus understood that the Brotherhood of the Forgotten Heart consisted of the Republic's most ruthless, unfeeling, and efficient killers. Lancus thanked the gods that there were not so many of them.
+
+"You grotesque mound of shit," said Hadria, at last breaking the silence in the privy council chamber. "You permitted the slaughter of over six hundred Macandrian soldiers in the Aestian Peninsula? In the middle of the fucking Republic's heartland? In fucking peacetime? I knew you were stupid, but this..."
+
+The grand legate tried to defend himself. "I had them outnumbered, Miodoma, three-to-one, cavalry to their infantry, complete control of the supply--"
+
+"Indeed," Hadria said, "You had every conceivable numerical, tactical, and logistical advantage, and yet you *lost*. And worse, you lost in such a way as to *humiliate* me! You have humiliated the Republic!" She extended a bony finger at his round face. "You are no longer my grand legate. You are no longer a legate, or an officer, or a soldier at all. You will relinquish all regalia and insignia of office, and you will leave my presence at once. And if you have any honor left in you, you will fall on your sword tonight!"
+
+Florian's eyes began to water, his lower lip trembled as he stammered. "Y-you can't...y-you..." In all his career he had commanded one wartime action--no other battles or sieges. And it was this one. A long stretch of decadent inaction punctuated by a failure of historical proportions.
+
+Lancus allowed himself to smile. "Mother has spoken my will," he said, "Florian, get out."
+
+The Mirmidon guards had to escort him out of the Senatorial Temple, bawling. He would later, that night, fall on his sword.
+
+After Florian's removal, Hadria had sent for a courier to fetch the remaining tribunes of Legio I. With Lancus' upcoming marriage to Aleanna Macander, the House of Maximus would inherit authority over the Daebariae Macandrorum. Hadria wanted to ensure that the legion now occupying it would send a message to its denizens. They would be punished for the Brotherhood's atrocities. They would come to understand that despite Florian's failure, the Legion and the Republic were far from weak.
+
+When at last, his mother had cooled, Lancus spoke to the grand admiral. "What are our prospects for intercepting and sinking the Brotherhood's ships?"
+
+"I've already sent the order to prepare for such a pursuit, Your Excellency," the admiral said. "However, without knowing their destination, it will be...difficult...to catch them at sea."
+
+"They are going to Helyopol," Zarekos said. "The Macander princeling is there."
+
+Lancus nodded. "Good. That's a good place to start. I will make offerrings for the success of our ships, Admiral."
+
+The grand admiral thanked him.
+
+"I think, Miidomi, I should like to end this meeting. It has been...heavy. I am sure we could all use a bit of rest just now." He stood from his chair, rushed through a closing prayer to Draconus and to their forebears, and then left the chamber. As he walked down the hallway of the doxe's annex of the Senatorial Temple, upon its black-and-white checkered floor, stained in twilight color pouring through its windows, Hadria caught up to him and took hold of his arm.
+
+"Mother," Lancus said. "I intend to go to the Daebariae, to direct its occupation in the name of our house. I can trust no other in the task. You, as ever, and Secundor Nixus will have my full proxy here in the capital. The people will know that we are yet strong."
+
+"Bored here in Macandria City, Lancitus?" she replied.
+
+"I hate it here, yes," he said. "And this way, I can stay out of your way, dear mother."
+
+"You could never be *in my way*, my boy. But I think this decision of yours wise in light of Florian's failure. Though it will leave me a lonely old woman here, I shall send your cousin Caradus to aid you."
+
+"I should love to have him at my side," he replied. Then, he proceeded alone to his private quarters within the annex.
+
+"To aid me? No, to spy on me," Lancus whispered once he was assured of his solitude. His eternal sycophant of a cousin would be dismissed from her bed at last. "She must be growing tired of him...or is keeping me ever under her eye and thumb really that damned important?" Either way, he would enjoy the time away from this city and from his mother.
+
+He removed his silken toga, allowing it to fall to the floor, and he climbed onto the white linens of the bed, and laid on his back. As he stared at the ceiling above, he wondered briefly if Doxe Almius had lied on this very mattress when business demanded he stay close to the senate, in the final nights of his life. If there was one thing he liked about the late Almius' daughter, it was that, unlike Hadria, she was quiet. 
+
+Then, Lancus napped.
+
+\
+\
+**Chapter XXIX**\
+28 Early Spring - 02 Mid-Spring IA129
+
+[wip: Naevius and Co.]
