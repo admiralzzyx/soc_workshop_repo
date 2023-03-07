@@ -37,7 +37,7 @@ The servant brought the children water, and they sat in silent thought for some 
 “Yes, young master,” said Holtarna nodding, “It is the light.” He paused to collect his thoughts, “The story I will tell to you today, children, is about the light. For in the beginning, there was only darkness, but before that, there was the light.”
 
 ***The Cosmogony***\
-“Before the beginning, the One Who Is sang the eternal song, and he beheld his song, and it was perfect. It had need of nothing. But, infinite love, he sang a new song regardless, that we might come to be. He created the heaven and the gods, and greatest among them he made the most brilliant sun, the brightest fire, who illumined the day and rested in the night. This first sun was named Icnionus, the flame-bearer, and his father loved him dearly.
+“Before the beginning, the One Who Is sang the *Carmenna Carmenarum*--the eternal song, and he beheld his song, and it was perfect. It had need of nothing. But, infinite love, he sang a new song regardless, that we might come to be. He created the heaven and the gods, and greatest among them he made the most brilliant sun, the brightest fire, who illumined the day and rested in the night. This first sun was named Icnionus, the flame-bearer, and his father loved him dearly.
 
 “The One Who Is then made the air, and in the air and for the air he made the birds, as he had made the gods for heaven. Then he made the water, and in the water and for the water, he made the fish. And then he made the earth, whom he shaped after Agapa, his beloved daughter, wise and fair above all, to be as a mother and to nurture. From her, he made all the creatures of the earth. Last among them, he made the small child of clay.
 
