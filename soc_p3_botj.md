@@ -864,7 +864,39 @@ As the children did likewise, Purbakos returned to his feet. He thought to appro
 
 ♦♦♦
 
-[wip: Aledonus & Almius argue about the war.]
+He met his father, Almius, on the balcony of the Macander Manor. He had just arrived, on horseback and then by carriage, in the capital city, his tour of duty completed. Aledonus had rehearsed what he intended to tell his father. When the balcony doors opened, Almius turned around, a warm smile upon his wrinkled face. "Alé? Is that you?" he asked, but when he saw his son's eyes, the wrath in them, he became stern.
+
+Two desires clashed within Aledonus then. He had wrestled with his anger all the long journey from Thur, and even before that. Now he wrestled with his love for the quiet, strong man who stood before him, who had raised him. Justice and love contested one another.
+
+Aledonus meant to speak, but when he opened his lips, not a word came forth. So, Almius spoke. "Why did I do it?"
+
+Alé nodded.
+
+"Arcturus did not ask, but I feared you would--that you would not understand."
+
+"I thought we were good people, father. Noble people..."
+
+"It broke my heart to send you and your brother on that senators' war," Almius said.
+
+"Then why did you send us?"
+
+"My answer, son, is a terrible one, but true all the same. Necessity."
+
+"You've never been to war," Aledonus said, a flash of fury overcame him, but he restrained himself as best he could. "Why...what necessity?"
+
+"You are right," Almius replied. "I was too young for the Heremyoic Wars, and your uncle Faustus bid me stay when he led the Lyhevic Invasion. I have never tasted combat, nor the weariness of campaigning, nor the stench of human death; throughout my life I loved peace, and I tried so hard to pass that on to you, and Arcturus, and Aleanna. I too wish we had never come to this damned city.
+
+"But we have many enemies, Alé, and ours is an ancient and royal line. It is not for us to hide away in idyll all the days of our life, but it is our duty to *rule*. Now you have tasted the horror of our divine mandate, in a way that I can only imagine." His heart ached, as he saw the excruciating pain of lost innocence within his boy, the same inquisitive boy who had loved to learn and explore, who had spent his life so proud to be a Macander, who now stood before him unable to make sense of all that he had endured. And Almius could not relate. "I needed you and your brother to be stronger than I ever was."
+
+"Was there no other way?" Alé asked, almost whispering his question.
+
+"Once my efforts failed to prevent the senate's declaration of war against King Aerik of Thur, no...there was no other way--not without abandoning our people, or giving an unaffordable advantage to our enemies within the Republic."
+
+"Father," Aledonus said, the heat of his anger cooled, and a great sorrow rising to take its place, "I feel as though I have lost my soul. What...necessity...demanded of me. I do not find beauty in things like I once did. I do not feel a warmth which had once permeated all things; the snow of Thur has never left, not in summertide, not in southern lands. Even when I am with others, I have never felt so alone, and worst of all...I know in my heart that I deserve this..."
+
+"You are not lost!" Almius said. "You are still Alé, my son, and you yet have much good to do, and beauty to behold in this world. No matter what happened, no matter what you did, you are not lost."
+
+Breathing deeply, Aledonus regained his composure. "I am quite tired, father. I will sleep, and consider all these things. Right now, it is all too much and I am so weary." He had slept afterward, and he did not stay long in Macandria City after that; he left his family for the University of Gora, and poured himself into history, philosophy, myth, astronomy, and naturalism. He had sought that which he had lost in Thur, and though he encountered hints of it in his studies, in its manifold reflections in the created order, in truth, he never found it.
 
 Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but then his stomach grew accustomed to lack, and lethargy replaced the pain--except in his leg. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
 
