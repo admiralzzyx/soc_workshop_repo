@@ -623,17 +623,17 @@ She was still somewhat enraptured by the ox, but she knew that Rahuq knew that s
 
 So Rahuq continued, “You are dear to me Little Mistress, and so I would like to share with you a secret that my teacher, Damulos the Darumite, shared with me. It is knowledge akin to the rarest gem, so listen attentively. I speak of the *Paradise-Dream*, which is like a light in the endless darkness of the Cosmos. It is a city, Phyebe, where even the lowliest tramp wants for nothing. All that his body desires, he sates. All that his senses crave, he provides. Even his desires themselves, the source of eons of torment among men, are his to shape as he wishes. His dreams are as real as this waking life, and, unless he so desires to, he never suffers the slightest nightmare.
 
-“And in this paradise none are lonely, for as we talk, sharing our minds with one another by speech, the Paradisians share thought seemlessly. For they are not a city as you and I know cities, made of brick and held together by word; they are a city as a single body, and each member knows the other as intimately as he knows himself, so there are no feuds. Indeed, it would be no easy question if one were to ask of the Paradise-Dream, is it one or is it many?
+“And in this paradise none are lonely, for as we talk, sharing our minds with one another by speech, the Paradisians share thought seemlessly. For they are not a city as you and I know cities, made of brick and held together by spoken or written word; they are a city as a single body, and each member knows the other as intimately as he knows himself, so there are no feuds. Indeed, it would be no easy question if one were to ask of the Paradise-Dream, is it one or is it many?
 
 “We, men of Mundus, are a small island adrift in their ocean. And all of our world, is as a grain of sand on one of their beaches. As the Cosmos slowly proceeds toward ultimate Chaos, shall we not ride out the eons to come in such joy as science and artifice can grant us?”
 
-Phyebe tentatively pet the ox as it finished its steam-powered dance. She turned her eyes to her tutor, and asked, “Why is it, teacher, that these citizens of the Paradise-Dream have not visited their gifts upon us here on Mundus?”
+Phyebe tentatively touched, and then petted, the ox as it finished its steam-powered dance. She turned her eyes to her tutor, and asked, “Why is it, teacher, that these citizens of the Paradise-Dream have not visited their gifts upon us here on Mundus?”
 
-He replied, “What are we to them? They neither love nor despise us, as you neither love nor despise a line of ants crawling across the street. Unless you were to pay them particular attention--and why would you--you would not even notice them. No, the Paradisians are not like the mythical goddess Agapa, filled with compassion for her lessers. Such is not the way of nature; the Paradise-Dream pays us no mind. It is on us to reach out as they pass by, and touch the hem of their cloak, and receive a taste of all that they enjoy.”
+He replied, “What are we to them? They neither love nor despise us, as you neither love nor despise a line of ants crawling across the street. Unless you were to pay them particular attention--and why would you--you would not even notice them. No, the Paradisians are not like the mythical goddess Agapa, filled with compassion for lesser beings. Such is not the way of nature; the Paradise-Dream pays us no mind. It is on us to reach out as they pass by, and touch the hem of their cloak, and receive a taste of all that they enjoy.”
 
 Phyebe asked, “Teacher, by what means are we to do such a thing?”
 
-He replied, “Damulos spoke often to me of a great obsidian monolith far to the northeast of here, in the Eguzke Steppe. The Vaerici nomads there worship this monolith as a goddess, and name it *Egdiljalu*. Damulos went inside once. Yes, it contains within it rooms. Some, he claimed, are disproportionately larger on the inside than its exterior dimensions would allow. Damulos found himself at a loss for words at the marvels he had found inside; they were as miracles, but each of them was the product of *reason* applied to matter--*te**k**hne*--and nothing more.
+He replied, “Damulos spoke often to me of a great obsidian monolith far to the northeast of here, in the Eguzke Steppe. The Vaerici nomads there worship this monolith as a goddess, and name it *Egdiljalu*. Damulos went inside once. Yes, it contains within it rooms. Some, he claimed, are disproportionately larger on the inside than its exterior dimensions would allow. Damulos found himself at a loss for words at the marvels he had found inside; they were as miracles, but each of them was the product of *reason* applied to matter--*tekhne*--and nothing more.
 
 “Damulos tasted the Paradise-Dream, Phyebe, he tasted it. It shared with him much secret knowledge, some of which he managed to share with me before we parted ways. Yet still, there remained a secret that it would not share with him, in the lowest levels of Egdiljalu, for it claimed that the time was not yet right to reveal it. That monolith contains within it a sample of their paradise, and even this sample we have not yet exhausted. I hope that you can visit Egdiljalu someday, Phyebe, and see what even Damulos could not.”
 
@@ -697,9 +697,9 @@ Before he could say anything, she gave him a hungered look, against which he cou
 
 Before noon, Phyebe and a small party of companions departed the grand temple, and then the city, of Dogor. They had dressed in boiled leather armor and common cloaks, and Phyebe had died her hair black; those who noticed them at all thought them no more than pilgrims returning home. Toward the mountains of the Lyhevic border they traveled afoot. 
 
-Only three accompanied Phyebe. At the front was Naevius, who served foremost as her bodyguard. Then, behind him walked Yokasteya, the trusted spy and a courtesan-friend of the high-priestess who had arrived in Dogor before dawn. She had skill with her thin dueling blade almost on par with her horsemanship, having entertained Dorepol both in the arena and on the steppe. Last in line was Shemyr, a Lyhevic eunuch whom both Naevius and Phyebe trusted and loved; he could fight, but more importantly, he could speak both Pounosian and Lyhevic fluently. In front of him walked Phyebe herself. The fourth companion she held within a pouch secured to her belt--the ancient puzzlebox. Therein lived the spirit called Aster, who would guide them to Egdiljalu.
+Only three accompanied Phyebe. At the front was Naevius, who served foremost as her bodyguard. Then, behind him walked Yokasteya, the trusted spy and a courtesan-friend of the high-priestess who had arrived in Dogor before dawn. She had skill with her buckler and khopesh, almost on par with her horsemanship, having entertained Dorepol both in the arena and on the steppe. Last in line was Shemyr, a Lyhevic eunuch whom both Naevius and Phyebe trusted and loved; he could fight, but more importantly, he could speak both Pounosian and Lyhevic fluently. In front of him walked Phyebe herself. The fourth companion she held within a pouch secured to her belt--the ancient puzzlebox. Therein lived the spirit called Aster, who would guide them to Egdiljalu.
 
-Each of the four carried what provisions they could in their rucksacks, for Phyebe intended to purchase further supplies and the mules to bear them in a town at the foot of the mountains, four days’ travel to the southeast. Therefore, a non-trivial portion of the weight in her own ruck consisted of gold and silver coin. When they encountered a patrol of horse-borne rangers, Phyebe remained unrecognized, and a little share of the silver sent them happily on their way.
+Each of the four carried what provisions they could in their rucksacks, for Phyebe intended to purchase further supplies and the mules to bear them in the town of Sela at the foot of the mountains, four days’ travel to the southeast. Therefore, a non-trivial portion of the weight in her own ruck consisted of gold and silver coin. When they encountered a patrol of horse-borne rangers, Phyebe remained unrecognized, and a little share of the silver sent them happily on their way.
 
 At dusk, the party made camp on the open prairie, finding a spot where the grass did not grow too tall. Naevius and Shemyr set-up the small tent they would all share, and Yokasteya prepared the campfire. For supper, they ate flatbread, dried meat, and a thin broth, of which they partook as the darkness descended upon the Doran Steppe.
 
@@ -1428,4 +1428,98 @@ Then, Lancus napped.
 **Chapter XXIX**\
 28 Early Spring - 02 Mid-Spring IA129
 
-[wip: Naevius and Co.]
+Where the grasses ended, and pine trees began to sprout, in the hills beneath the Doro-Lyhevic Mountains, six prospectors came across hot springs in their search for gold over one hundred years ago. There, they established a hamlet, for the water was not too hot, and the climate not too cold, and it was a beautiful place. Other prospectors, miners, trappers, and lumbermen would stop by to bathe in the springs. When word spread of this spot, merchants and women began to arrive, and then after them, artisans and clerks. In time, the hamlet became a town of over two thousand, and it is to this day called Sela.
+
+After four days in the prairie, Phyebe, Naevius, Yokasteya, and Shemyr arrived at Sela, and passed through its palisade gates. Inside, sat buildings of brick and plaster, with tiled roofs--a town built in the Pounosian fashion. Its main avenue was broad, and lined with vendors and storefronts, all leading to the great bathhouse at the very center of everything.
+
+The party's first stop was one of the inns next to the bathhouse, but there they only purchased lodgings, and dropped-off their rucksacks and other belongings in their rooms, behind lock and key. Then, they proceeded to the bathhouse.
+
+It was a colonnaded square structure surrounding an open courtyard in which the hot springs lay. The party placed their clothing upon a long wall of wooden shelves; theirs sat side-by-side with those of other patrons, nothing to separate them save for numerals carved into the shelves. The bathhouse's staff promised to keep watch. 
+
+Then, they entered the courtyard, wrapped in large towels like robes, for the air was cold, and disrobed only at the very last moment, before entering the hot water. Though both men and women bathed in the springs, the Mirmic Monolatrists of Dora considered the Pounosian custom of social nudity immodest. Here in Sela, the wearing of bathing attire was mandatory, as per municipal law. The party had not come prepared for this, but instead had had to purchase briefs and breast wraps.
+
+Gardens, young pine trees and mountain flowers, adorned the courtyard, but most of it had been paved with stone tiles. Benches and tables lined the pools, where patrons might drink, eat, or read. On one such bench, situated next to a brazier, Naevius spotted a man receiving a massage from a young attendant.
+
+Naevius was smitten by the youth, and found him beautiful, and, at the same time, the youth reminded him of a student of his--an apprentice he had brought into the Brotherhood of the Forgotten Heart years ago named Xanthos. He had been the first of several; he had been the best. It had been Phyebe's idea. Once Master Carolus Aquavita had vouched for him, as a friend and mentor, the Brotherhood had entrusted Naevius with recruitment. He had shared with Phyebe during one of their many trysts, before she became a priestess, and he had thought little of it, but she had recognized an opportunity. And so, beginning with young Xanthos, Naevius began to groom a clique of his own within the Brotherhood.
+
+Yokasteya caught Naevius, lost in recollection, staring at the attendant, and teased him. She knew that his tastes were not exclusive to women, and had attended several symposia with him, where such desires were indulged, often introducing him to young men. "You know, Naeve," Yokasteya said, "even among the Monolatrists, it is not unheard of--not at all--that the company of bath attendants can be purchased for the right price."
+
+"Perhaps later, Yoa," Naevius replied. "The boy is handsome, but I did not mean to gawk. I became lost in memories. He reminds me of Xanthos, do you see the resemblance?"
+
+She squinted, and then smiled. "Ah, I think I see it now, yes. He was a lovely boy, kind-hearted, and always so considerate. He was so shy when you first brought him to the Kukô Nokhyom; it was adorable."
+
+"He was the first," Naevius said, idly allowing himself to slip back into memory. "The first of our infection of the Brotherhood, and, for now, the only one remaining among their ranks. The rest of our little coterie were with me when I...did what had to be done to the Macandri. He though, I did not want to risk his life that night; I couldn't bring myself to do it."
+
+She took hold of his arm, seeing the sorrow and confusion upon his face as he gazed skyward. "Do not think of such things. A hard journey awaits us tomorrow; tonight is for respite, for joy and beauty on the eve of trial."
+
+He willed himself to smile for her, to show her the confident fighter she knew him to be. "The Brotherhood teaches that leisure is as important as labor, even more-so, in a sense. For leisure is to remind the soul why it labors. It is wherein we affirm to the soul that life is worth living."
+
+"There are some things that they got right," Yokasteya said.
+
+"And so much that they got wrong," Naevius replied. "Their way of life is impossible. They think they can just bottle up desires, and meditate them or exercise them or pray them away. But it was so easy to shape traitors from that bottled-up desire. This error has now cost them everything."
+
+"The world will be better without them," Yokasteya said. "I've heard that they have beautiful chanting though, like what the priestesses in Dogor sing every dawn and dusk. I've heard that the wind would carry their voices through field and village, and fill the valley with their music."
+
+Naevius looked at her now. "That's hyperbole, but it's somewhat true." He remembered lauds with the other brothers, when ancient songs would break open their lips, and they would, together, greet the sun rising over the Daebariae. He recalled how their voices would become like strands of silk conjoining to form a single, elegant, chord, and how both he and his voice would melt away into the choir, and the brothers would become as one angelic singer. "I miss that much," he confessed.
+
+Seeing the pain return to his face, she said, "In time, in the Paradise-Dream, we will sing our own song."
+
+"I apologize, Yoa," Naevius said. "Today and tonight should not be about painful memories. They are a celebration. We are alive, and we are free. I intend to seize the night, and..." He started caressing her. "I hope you intend to join the fun."
+
+She nodded, biting her lip, but then Naevius withdrew from her. "But, for now," he said, "I need a hot bath, some wine, and a decent meal."
+
+And, with a giggle, Yokasteya left him to unwind.
+
+Later, the four companions sat at a table in the courtyard, their towels again donned. They shared a meal and a pitcher of wine. As they ate, an the others chatted, Phyebe considered the journey ahead. Before their departure, and more than once as they traversed the prairie, the party had considered its options. 
+
+The more well-traveled roads out of Dora, lines with inns and towns aplenty, would be expecting her, and they would be expecting her to be in disguise. She considered the risk of the authorities seeing through any deception she might conjure as too high. Alternatively, a long trek across the grasslands would avoid any checkpoints, but nomadic herdsmen and horse-borne bounty hunters would be looking for her. Across the Doro-Lyhevic Mountains, however, she had an ally--all but another student of Rahuq, and a fellow visionary. He had traveled the world, staying a year in Dorepol, before returning home to ascend his family's throne. This young man had recently succeeded his father as the turnish of Azor--the ruler of a city and a lake.
+
+The journey to the shores of Lake Azor was not without its risks. They would have to hike for two weeks through obscure mountain paths. And in the mountains, winter had not yet ended; this served as both blessing and curse. Lastly, the Doran Zealots made camp in these mountains, from which they raided both herdsmen on the Doran side and farmers on the Lyhevic. 
+
+Naevius, who had traveled these mountains in the course of his work for the Brotherhood, however, knew a path by which they could avoid the Zealots, who preferred to stay in the more resource-rich valleys. They were unlikely to search higher paths. Having brought abundant money, Phyebe was sure that they could buy the food and supplies needed for the journey.
+
+"Aren't the Zealots still led by Rozô Nepos?" Yokasteya inquired, shaking Phyebe from her thoughts. "I thought him your ally, Phyebe; why should we be so worried about them?"
+
+"An ally of convenience, love," Phyebe replied. "There's no telling what he will do once he realizes I'm the Doran government seeks my arrest."
+
+"Make no mistake," Shemyr said, "Rozô's Zealots, for all their religious and nationalistic pretense, are just common bandits, as opportunistic and cruel as any other."
+
+"Cruel indeed," said Naevius. "They've tortured children, just to demoralize their opponents. They're particularly fond of rape. I've had run ins, and...it would be best if we did not."
+
+"Yikes. Okay, okay, just asking," chuckled Yokasteya. "He just seemed, so...normal...back at the Kukô Nokhyom. But then, I never took him on as a client..."
+
+"Of course, I know it was just a question," Phyebe said, "And I was just clarifying. Sorry to scare you, love. It should be trivial to avoid them; Naevius knows the mountain paths."
+
+♦♦♦
+
+Deep into the night, Naevius awoke suddenly. A terrible cold seized his heart, and burned its flesh. He had slept almost dreamlessly after the evening of excess, but just before awakening, he saw a glimpse of the late Helena Macander, her skin as ivory, her countenance still and passionless, and yet he could feel...no, he knew, the otherworldly depth of her hatred for him. Even now, as he sat up in his bed, that bath attendant sleeping at his side, he believed in earnest that she had not yet departed. And in both his mind and heart he understood, in the same way that one understands that he is himself, that he was damned.
+
+How he hated her; how he hated that family. "You are dead, witch," Naevius said under his breath, hissing more than whispering. He felt the pit in his gut; he needed something in him, anything--food, wine, amber. He looked about the spacious room that they had rented, illuminated by moonlight and the embers in the fireplace.
+
+Yokasteya slept peacefully, in the arms of some young man she had met at the bathhouse, whose name Naevius had not bothered to remember. Shemyr had joined them for a while, but preferred quiet evenings, and Naevius recalled his leaving early for a room of his own. Phyebe, however, who had very much partaken of their revelries, was also absent.
+
+Naevius stood, and made his way across a floor strewn with their rucksacks and their clothes to a corner table where some scraps of cheese and fruit, and his goblet, remained. Silently, he fed himself, and then drank the dregs of what wine remained. Nonetheless, they comforted him--a reminder that he yet lived.
+
+However, he hungered for more. So, he dressed and departed the room, careful not to wake the others as opened and closed the door. He would find some tavern, and forget, all over again, that flash of a nightmare and the lady Helena. In the inn's hallway, he secured his cloak's broche, and in the near-empty lobby, he spotted Phyebe, sitting upright on a couch, reading from a scroll. He went to her, and sat across from her.
+
+"Still up?" Naevius asked as a sort of greeting.
+
+"I slept enough." Phyebe rolled closed the scroll, and smiled at Naevius. "You know I have never needed much sleep."
+
+"I guess I woke up too then," he said. 
+
+She could see the pain, poorly hidden, upon his face. "What's wrong?" she asked.
+
+"Just growing pains," he said. "Ghosts of the past, prodding me. Nagging doubts in the back of my mind."
+
+"It seems that no matter what path we choose, we doubt. You doubted as a Brother of the Forgotten Heart. Now, you doubt as their enemy. Certainty is a rare gift, but Naevius, dear, this pain will pass. In time, you will heal."
+
+"I believe that, I do, Phyebe," Naevius said. "Don't worry about me. I'm...peckish...thinking of finding a tavern. Would you care to join me on a nighttime walk about the town?"
+
+"Naeve," Phyebe said, locking eyes with him, "Your role, in the great things we have yet to do, is vital. I need you, and I love you more than anything. Don't doubt any of that." She could see the tension in his shoulders ease, the worry in his eyes still, as she spoke. "Let us walk under the stars, and if you truly are hungry, we will eat."
+
+She interlocked her arm with his as they left the inn. The streets of Sela were empty, save only for the occasional cart, and the splendor of the heavens shone above them. The Nube Diorum, the Cloud of the Gods, flowed across the night sky, like a river of light. And the thousand thousand sparkling homes of the Paradise-Dream seemed as though they looked upon Mundus, upon Naevius and Phyebe, serene. And for the rest of that night, Naevius was happy enough.
+
+♦♦♦
+
+[wip]
