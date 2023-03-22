@@ -10,7 +10,7 @@ The uncommon tranquility of the scene at first caught Naevius by surprise. He ha
 
 He took one last glance at the engraving of the First Khara; though far from naturalistic, she somehow exuded a certain elegant beauty. He would soon see, by nightfall, the ninety-first Khara--his Phyebe. She was the current high-priestess of the Kharaxite people, the president of the Archon Council of the Republic of Dora, and the love of his life. The quietly joyful eyes of the First Khara reminded him suddenly and with a jolt of terror--as though a flash of lightning--of Helena Macander. “How will you ever find peace?” she had said. 
 
-“With my Phyebe,” he now replied, calming himself. She was his reason. She was why he had betrayed the Brotherhood and the House of Macander. A month ago, he had fled from Macandria City in the night for Helyopol after failing to find Aledonus. He had handed that accursed *Red Diamond* to Mezkyos Ekganta and wasted little time in leaving the city the next morning. In the port of Reba in Aestia, he had met with Zarekos Myekanadyi, who had awarded him with a ship full of gold ingots for his retrieval of the diamond and murder of the Macandri. Then he had traveled to Tainsget, where he purchased from its jol, Lain IV, a noble title--the *Saindom of Enhënfil*. 
+“With my Phyebe,” he now replied, calming himself. She was his reason. She was why he had betrayed the Brotherhood and the House of Macander. A month ago, he had fled from Macandria City in the night for Helyopol after failing to find Aledonus. He had handed that accursed *Red Diamond* to Mezkyos Ekganta and wasted little time in leaving the city the next morning. In the port of Reba in Aestia, he had met with Zarekos Myekanadyi, who had awarded him with a ship full of gold ingots for his retrieval of the diamond and murder of the Macandri. Then he had traveled to Tainsget, where he purchased from its jol, Lain IV, a noble title--the Saindom of Enhënfil. 
 
 “But we cannot marry, my love, while you are yet a commoner in the sight of our law,” Phyebe had written to him.
 
@@ -534,7 +534,7 @@ As he could not help but do every now and again, he recalled his beginnings, in 
 
 The tenament buildings of Old Helyopol ended abruptly about half-way up Tannery Hill, giving way to an expanse of unregulated land surrounding the city’s tannery. In that land, the people who could not or would not rent an apartment down below built thousands of makeshift shacks, shoddily constructed of straw, branches, mudbrick, and mismatched pieces of discarded lumber. It bordered the aristocratic Golden Hills District, demarcated by a wall of vine-and-shrub-adorned stone. The southwestern-most slope of the Golden Hills was Tannery Hill itself, though the piece of it on the opposite side of the wall, was known by the wealthy by another name--the *Imperial Garden Heights*. None had ever built a house there, for instead there resided a small evergreen forest and fields of wildflowers, to hide the mansions beyond them from both the tannery’s smell and the eyes of the district’s denizens.
 
-But Purbakos and Amos had known a certain spot, atop a particularly tall hovel, itself adjacent to the tannery atop the hill, where one could see through the cypress pines and see into the courtyards of a handful of Golden Hills’ houses. Once, they had actually seen the underboss Ilicia bathing, shortly after her arrival in Helyopol. Though a fond memory of that high spot, Purbakos dwelled now on another.
+But Purbakos and Amos had known a certain spot, atop a particularly tall hovel, itself adjacent to the tannery atop the hill, where one could see through the cypress pines and see into the courtyards of a handful of Golden Hills’ houses. Once, they had actually seen a noblewoman bathing in her courtyard. Though a fond memory of that high spot, Purbakos dwelled now on another.
 
 “Someday,” Amos had said to him, “We’re gonna live on the other side of this wall. We’re gonna wear silk, and eat pomegranites that cost half a gold piece a fruit, and our mistresses will wear perfume to hide the stink of this city. We’re not like the rest of these losers on this side. We’re not just gonna give up.”
 
@@ -669,7 +669,7 @@ Gently, she withdrew her hand and turned her back to him. “After all you’ve 
 
 “What do you mean…” Naevius stuttered.
 
-She turned back to him; his color had fled, and a pale and hollow face pleadingly looked back at her. His knees subtly shook. His breath could not be heard. His heart pounded so that even Phyebe could hear it. She said, “They’re coming for me. The Doran First Magistrate has signed a warrant condemning me for blasphemy, witchcraft, and whatever else the moktoyoy could conjure up. Both Doran and Macandrian troops will arrive her soon to depose and imprison me.”
+She turned back to him; his color had fled, and a pale and hollow face pleadingly looked back at her. His knees subtly shook. His breath could not be heard. His heart pounded so that even Phyebe could hear it. She said, “They’re coming for me. The Doran First Magistrate has signed a warrant condemning me for blasphemy, witchcraft, and whatever else the moktoyoy could conjure up. Both Doran and Macandrian troops will arrive here soon to depose and imprison me.”
 
 He gripped tight the hilt of his sheathed sword; some of his resolve and steadiness returned. “I will not let them take you.”
 
@@ -699,7 +699,7 @@ Before noon, Phyebe and a small party of companions departed the grand temple, a
 
 Only three accompanied Phyebe. At the front was Naevius, who served foremost as her bodyguard. Then, behind him walked Yokasteya, the trusted spy and a courtesan-friend of the high-priestess who had arrived in Dogor before dawn. She had skill with her buckler and khopesh, almost on par with her horsemanship, having entertained Dorepol both in the arena and on the steppe. Last in line was Shemyr, a Lyhevic eunuch whom both Naevius and Phyebe trusted and loved; he could fight, but more importantly, he could speak both Pounosian and Lyhevic fluently. In front of him walked Phyebe herself. The fourth companion she held within a pouch secured to her belt--the ancient puzzlebox. Therein lived the spirit called Aster, who would guide them to Egdiljalu.
 
-Each of the four carried what provisions they could in their rucksacks, for Phyebe intended to purchase further supplies and the mules to bear them in the town of Sela at the foot of the mountains, four days’ travel to the southeast. Therefore, a non-trivial portion of the weight in her own ruck consisted of gold and silver coin. When they encountered a patrol of horse-borne rangers, Phyebe remained unrecognized, and a little share of the silver sent them happily on their way.
+Each of the four carried what provisions they could in their rucksacks, for Phyebe intended to purchase further supplies and the mule to bear them in the town of Sela at the foot of the mountains, four days’ travel to the southeast. Therefore, a non-trivial portion of the weight in her own ruck consisted of gold and silver coin. When they encountered a patrol of horse-borne rangers, Phyebe remained unrecognized, and a little share of the silver sent them happily on their way.
 
 At dusk, the party made camp on the open prairie, finding a spot where the grass did not grow too tall. Naevius and Shemyr set-up the small tent they would all share, and Yokasteya prepared the campfire. For supper, they ate flatbread, dried meat, and a thin broth, of which they partook as the darkness descended upon the Doran Steppe.
 
@@ -1285,7 +1285,7 @@ Lucius told him, and for the next half-hour, the jailer detailed what had happen
 \
 \
 **Chapter XVIII**\
-27-28 Early Spring IA129
+30 Early Spring IA129
 
 "All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, matriarch of all Macandria, followed him into the privy council chamber.
 
@@ -1426,7 +1426,7 @@ Then, Lancus napped.
 \
 \
 **Chapter XXIX**\
-28 Early Spring - 02 Mid-Spring IA129
+01-02 Mid-Spring IA129
 
 Where the grasses ended, and pine trees began to sprout, in the hills beneath the Doro-Lyhevic Mountains, six prospectors came across hot springs in their search for gold over one hundred years ago. There, they established a hamlet, for the water was not too hot, and the climate not too cold, and it was a beautiful place. Other prospectors, miners, trappers, and lumbermen would stop by to bathe in the springs. When word spread of this spot, merchants and women began to arrive, and then after them, artisans and clerks. In time, the hamlet became a town of over two thousand, and it is to this day called Sela.
 
@@ -1474,7 +1474,7 @@ Later, the four companions sat at a table in the courtyard, their towels again d
 
 The more well-traveled roads out of Dora, lines with inns and towns aplenty, would be expecting her, and they would be expecting her to be in disguise. She considered the risk of the authorities seeing through any deception she might conjure as too high. Alternatively, a long trek across the grasslands would avoid any checkpoints, but nomadic herdsmen and horse-borne bounty hunters would be looking for her. Across the Doro-Lyhevic Mountains, however, she had an ally--all but another student of Rahuq, and a fellow visionary. He had traveled the world, staying a year in Dorepol, before returning home to ascend his family's throne. This young man had recently succeeded his father as the turnish of Azor--the ruler of a city and a lake.
 
-The journey to the shores of Lake Azor was not without its risks. They would have to hike for two weeks through obscure mountain paths. And in the mountains, winter had not yet ended; this served as both blessing and curse. Lastly, the Doran Zealots made camp in these mountains, from which they raided both herdsmen on the Doran side and farmers on the Lyhevic. 
+The journey to the shores of Lake Azor was not without its risks. They would have to hike for thirteen or fourteen days through obscure mountain paths. And in the mountains, winter had not yet ended; this served as both blessing and curse. Lastly, the Doran Zealots made camp in these mountains, from which they raided both herdsmen on the Doran side and farmers on the Lyhevic. 
 
 Naevius, who had traveled these mountains in the course of his work for the Brotherhood, however, knew a path by which they could avoid the Zealots, who preferred to stay in the more resource-rich valleys. They were unlikely to search higher paths. Having brought abundant money, Phyebe was sure that they could buy the food and supplies needed for the journey.
 
@@ -1522,4 +1522,65 @@ She interlocked her arm with his as they left the inn. The streets of Sela were 
 
 ♦♦♦
 
-[wip]
+The party spent much of their second day in Sela--until mid-afternoon--purchasing supplies and otherwise preparing for their trek. They purchased a mule and loaded it with enough smoked meat, cheese, flour, dried fruits and vegetables, nuts, and lard to comfortably feed them for the next two weeks. They also purchased tents, blankets, weapons, rope, plenty of warm clothing, and a myriad of other small items. And none of it was cheap, nonetheless, Phyebe had spent not even a fifth of the money she carried.
+
+She had awaken on a strange rooftop, on a makeshift bed, formed of a Lyhevic cotton rug and a few sacks of flour serving as pillows, in her paramour's arms. After their stroll about the town, they had passed through some tavern--where Naevius did not eat--and up winding stairs to the roof of a four-story apartment building. There, they smoked hashish, and then fell asleep, stargazing, idly chatting and telling little jokes. 
+
+When the sun first pulled her from sleep, she cringed, and threw her cloak over her eyes, and slept some more. And when she awoke again, she gently freed herself from Naevius' arm, gathered her things, and left for the agora. There, she first visited a money changer's stall. Flanked by two heavy-set and muscular guards, the money changed himself sat quietly and attentively. He had the wiry gray hair and sagging eyes of an elderly moktoyos, and he wore the flat-topped hats that faithful Monolatrist men wore. When Phyebe placed before him a bar of blood-red orichalcum, he gazed upon it in surprise and awe. Then, he looked at Phyebe.
+
+"High-Priestess Khara," he said with a bow of his head. "You honor our town."
+
+Phyebe worried that, somehow, news of her disavowal by the Moktoyoy Assembly or of her pending arrest had reached this old money changer's ears. She forced herself to respond, as naturally as possible; there was no could know yet. "The honor is mine," she said.
+
+With the hint of a smile, he placed the bar on a scale, and then, after taking note of its weight, tested the material for authenticity. Afer a while, he asked, "Would you prefer gold coins or promissory notes?" He made sure to show her a stamp bearing the seal of the Eksyebu Merchants' Association, to assure her that his notes would not be mere scraps of parchment.
+
+"Gold, please," she replied. While he wrote something in his ledger, he said, "Unusual seeing you away from Dogor without much of a retinue. If it is none of my business, Holiness, please just say so, but I must confess my curiosity. What brings you to Sela?"
+
+Phyebe did not like the question, and feared he would send immediate word to the Doran authorities of her visit to this town. "A short get-away with some dear friends, nothing more," she said.
+
+Once again, the money changer offered only that hint of a smile before disappearing into the building behind his stall. When he eventually emerged, he did so with a third guard. Larger than the others, this guard gave her a blank stare as he approached. Phyebe panicked for a moment, her body twitched, readying her to run, but then she saw the pouch of coin in his hand and calmed.
+
+"Be careful," the money changer said, "it's heavier than it might look." The guard placed it on the stall's counter and then returned to the building, saying not one word.
+
+Phyebe took the gold, put it in her rucksack, and then politely bid the money changer farewell. She returned to the inn, where her companions--including Naevius--ate breakfast.
+
+♦♦♦
+
+They departed Sela by its eastern gate. A road of brick soon gave way to a winding dirt path, still wide enough and smooth enough for an oxcart to pass over it. In a logging hamlet this dirt road terminated, and the party, following Naevius, walked into the forest, trodding upon an endless bed of wet leaves, behind a lumberman's hut and his wife's chicken pen.
+
+The further they walked, the thicker the forest grew, and not just the trees, but the coiling underbrush and lichen-stained rocks and gnarled, exposed roots, all of which interrupted their path. As slowly as a crawling babe, the party hiked ever uphill, until the sun's light faded nearly to pitch black. On the flat of a large boulder which jutted outward from the mountain slope, Naevius and Phyebe set-up one tent, and Shemyr and Yokasteya set-up the other. They tied their mule to a sturdy tree.
+
+Instead of driving tent pegs into the ground, they weighed down their supporting ropes with heavy rocks. They ate a simple but gratifying meal around a short-lived fire, and then they slept until the dawn. Thus ended the first day of their trek, and the second was not so different, though it was much longer. 
+
+On the second night, they camped at the edge of a small meadow, where a goatherd grazed his animals. They made no effort to hide themselves, and the goatherd made no effort to speak to them, though the two stared at one another a while under the twilight sky. 
+
+Yokasteya massaged and warmed her feet by the campfire. Nicks covered her hands and arm, from when they had to squeeze by a thorny shrub, and her toes were red and a little swollen; she had not walked so much in a long time. Phyebe and Shemyr were in similar condition. Such trifling trials, annoying though they were, enhanced the comfort of their evenings and even the savoring of their food. And so, none complained.
+
+As the third night approached, the party selected a relatively flat spot, not far from a stream, to set-up camp. The sun had only just set, and plenty of dusklight yet remained. Yokasteya and Shemyr took the mule to the stream. As the animal drank and rested, the two idly chatted, and then they smelled a rancid scent and heard a piercing and bestial scream.
+
+On the other side of the narrow, shallow creek, a *kobalos* faced them, swinging a wooden club wildly about the air as he screeched. It vaguely resembled a short and stout man, more hairless than most beasts, but its skin had a grayish-pink and sickening hue. It shined slightly, smeared, as was their way, in the raw fat of some dead creature. Its bulging muscles signified a might which exceeded that of most men, and were it not wielding a club, it might walk on its knuckles. 
+
+For a moment, only a moment, Shemyr and Yokasteya watched it, paralyzed. Shemyr let go of the mule's reins and backed away. Then, Yokasteya did likewise. When the beast saw the terror in their eyes, he paused his screaming only to smile cruelly at them; they saw an almost man-like joy flash in its black eyes.
+
+When the kobalos began to charge them, water splashing as it crossed the stream, Shemyr scrambled for his crossbow. Yokasteya ran away, drew her khopesh, and wished that she had her buckler and stronger armor. She had faced a kobalos before, in the arena, years ago, but that one had been younger and smaller, and she had had all of her armaments, and had not been surprised by it.
+
+The mule tried to run too, but the kobalos had chosen it as its target. With powerful legs, it pounced upon the mule, clubbing its head. Soon thereafter, the mule fell, dragged to the ground by its hunter. It began to rummage through the party's saddlebags, forcing them open by pulling and biting at the leather straps. 
+
+From behind a tree, Shemyr loosed a bolt, striking the kobalos' chest. It shrieked again, reeling in sudden pain, and then it set its eyes upon Shemyr, enraged. It put down the haunch of smoked meat it had been ravenously feeding on, and proceeded to charge the eunuch.
+
+Shemyr ran again, immediatelty abandoning all hope of reloading in time. However, as he ran, he could not resist the urge to look back, to know how close the beast was, and in doing so, he stumbled. The kobalos climbed atop him and bared its large, yellow teeth. As it raised the club to kill Shemyr, however, Yokasteya sliced open its arm with her khopesh. It dropped the club, and turned to face his new foe.
+
+Yokasteya swung again, creating another gash in the kobalos' arm, which it had raised to defend itself. Though it screamed in pain, the beast did not relent, but became determined to fight for its life. It charged her, diving low, and grabbed her leg. It threw her thusly to the ground, and then gripped her sword arm so tightly, that she cried out, and released her khopesh; it had fractured her forearm. Then the kobalos began to yank at her arm, intent on ripping it from its socket, and that it accomplished.
+
+She began to plead with the kobalos, knowing it would not care; yet still, she begged it for mercy. And then, much to her surprise, it darted off, back across the creek and into the brush, leaving a trail of blood behind it.
+
+Yokasteya cried, relief mixed with mind-shatterring pain. She heard Shemyr say something about fetching the others, and she hated him then for leaving her alone on the forest floor. In time, however, he returned with Phyebe and Naevius, who reset her arm, and then bound it to a stick, bandaging it tightly. He held her, and, by the campfire, helped her bring some herbal brew to her lips, to deaden the pain. When she had sufficiently regained her strength, he cooked for her griddle cakes, sweetened by butter and honey.
+
+As Yokasteya ate, she saw Phyebe, sitting across from her, on the other side of the fire. Her blue eyes stared anxiously into the darkening night, and she responded to everything Yoa said to her tersely, though she tried to remain polite and pleasant. Earlier, she and Naevius had fought over the corpse of the mule, and though she had eventually relented, and apologized to him for her temper, for the rest of the evening, nothing he said could ease her worry. She did not eat that night.
+
+\
+\
+**Chapter XXX**\
+27 Early Spring IA129
+
+[wip: Aledonus' trial]
