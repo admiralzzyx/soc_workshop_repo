@@ -1295,13 +1295,13 @@ These men, Lancus could plainly see, were a pathetic bunch, strivers who'd sell 
 
 "Honored citizens, respected servants of the Republic," Lancus began, "what matters warrant the doxe's attention on this day?"
 
-One of the advisers spoke first, a thin young man whose ambition far outpaced his skill, and whose name escaped Lancus. "Aledonus Macander is in Governor Flavius' custody, awaiting execution, Your Excellency."
+One of the advisers spoke first, a thin young man whose ambition far outpaced his skill, and whose name escaped Lancus. "Aledonus Macander is in Governor Flavius' custody, awaiting execution, Your Serene Highness."
 
 "Well isn't that great news?" Hadria said. "A splendid way to open such a meeting. Daris, please have my best wishes sent to Ilicia, and ask her to tell at once when the Macander Boy is dead."
 
 "Of course, Miodoma," the adviser replied.
 
-"There is also the matter of worsening inflation, Excellency," said the quaestor-president.
+"There is also the matter of worsening inflation, Serenity," said the quaestor-president.
 
 "I have no intention of discussing fiscal policy today, nor price controls, nor imposing interest rate limits on the merchant associations, nor any of such business. Have your fellow quaestors put more tin in the coin, and less silver, and hopefully it can be the next doxe's problem," said Lancus.
 
@@ -1313,7 +1313,7 @@ Lancus smirked. They knew to watch their tongues, of course, but those among the
 
 "But do they fear us, Thaddaeus?" Lancus asked. He had led armies and occupied lands during his bid as a legate in Thur. As a matter of practicality, he valued fear far more than love. The latter was fickle, shallow, but the former was reliable, and it testified to the truth. Even brothers might betray one another, but the terrified never betrayed the object of their terror.
 
-"Yes, Excellency," Thaddaeus said. "With the Macandri gone, a sense of resignation and despair has spread among the Populists."
+"Yes, Serenity," Thaddaeus said. "With the Macandri gone, a sense of resignation and despair has spread among the Populists."
 
 "Good," said Lancus.
 
@@ -1323,7 +1323,7 @@ The grand legate turned his eyes downward.
 
 "And you, Legate Baluta," Lancus said, "What have you to say?"
 
-"Your Excellency, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the Doran mountains, the Zealots raid and agitate against our allied government. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
+"Your Serene Highness, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the Doran mountains, the Zealots raid and agitate against our allied government. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
 
 "From what manpower pool?" Thaddaeus interjected. "Shall we arm a hundred thousand more Populist-sympathizing peasants and then pay them in debased coins?"
 
@@ -1397,7 +1397,7 @@ After Florian's removal, Hadria had sent for a courier to fetch the remaining tr
 
 When at last, his mother had cooled, Lancus spoke to the grand admiral. "What are our prospects for intercepting and sinking the Brotherhood's ships?"
 
-"I've already sent the order to prepare for such a pursuit, Your Excellency," the admiral said. "However, without knowing their destination, it will be...difficult...to catch them at sea."
+"I've already sent the order to prepare for such a pursuit, Your Serene Highness," the admiral said. "However, without knowing their destination, it will be...difficult...to catch them at sea."
 
 "They are going to Helyopol," Zarekos said. "The Macander princeling is there."
 
@@ -1554,7 +1554,7 @@ Instead of driving tent pegs into the ground, they weighed down their supporting
 
 On the second night, they camped at the edge of a small meadow, where a goatherd grazed his animals. They made no effort to hide themselves, and the goatherd made no effort to speak to them, though the two stared at one another a while under the twilight sky. 
 
-Yokasteya massaged and warmed her feet by the campfire. Nicks covered her hands and arm, from when they had to squeeze by a thorny shrub, and her toes were red and a little swollen; she had not walked so much in a long time. Phyebe and Shemyr were in similar condition. Such trifling trials, annoying though they were, enhanced the comfort of their evenings and even the savoring of their food. And so, none complained.
+Yokasteya massaged and warmed her feet by the campfire. Nicks covered her hands and arm, from when they had to squeeze by a thorny shrub, and her toes were red and a little swollen; she had not walked so much in a long time. Phyebe and Shemyr were in similar condition. All of them ached everywhere, from the neck on down. Such trials, annoying though they were, enhanced the comfort of their evenings and even the savoring of their food. And so, none complained.
 
 As the third night approached, the party selected a relatively flat spot, not far from a stream, to set-up camp. The sun had only just set, and plenty of dusklight yet remained. Yokasteya and Shemyr took the mule to the stream. As the animal drank and rested, the two idly chatted, and then they smelled a rancid scent and heard a piercing and bestial scream.
 
@@ -1583,4 +1583,12 @@ As Yokasteya ate, she saw Phyebe, sitting across from her, on the other side of 
 **Chapter XXX**\
 27 Early Spring IA129
 
-[wip: Aledonus' trial]
+Atop the limestone steps which led up to the Citadel-Palace's grand entrance, at the edge of the now-crowded Square of Zophye, in the shadow of gargantuan columns of black marble, arcane guardian-warriors carved at its capital, the the judgement seat of the governor sat empty. The Lyhevic spearmen--provincial auxiliaries and palatial guards--stood at its side, and so did Procurator Vares. In two rows of chairs to the governor's right, sat the twelve aristocratic jurors, each hand-picked by Ilicia, who would declare Aledonus Macander guilty at the trial's conclusion.
+
+Across from the governor's seat, at the foot of the stairs, the people of Helyopol, and no doubt many visitors to the city, filled much of the square. At the opposite end of it, the gap between two semi-circular wings of the Citadel-Palace formed a wide entrance-way. Through it, he could see all of Helyopol, even to the fields and hamlets beyond the Lithiklean Walls. More immediately before him, stood two podiums, each flanking a cage, large enough only for one man, which the laborers had erected the day before.
+
+In that entrance gap, the crowd made way for a mule-drawn carriage, armored and windowless. It slowly made its way down the center of the Square of Zophye, swerving only once, and only slightly, to avoid the obelisk in the square's center. At last the driver stopped the carriage at the foot of the stairs. Two of the Lyhevic auxiliaries made their way down to it as a tin-mask who had been sitting at the driver's side hopped off and, when the auxiliaries met him, unlocked the carriage's back door. 
+
+Out climbed Aledonus, bruised, reeking, and emaciated. His clothes were hempcloth rags, stained and sticky with blood. His hair was disheveled and greasy. His right eye had swollen shut. The crowd began to quiet. The auxiliaries and the tin-mask led him up the stairs, and as Vares watched, they locked him in the cage. For a while, the Square of Zophye was still and silent. Then, a horn sounded, and an officer--the auxiliary prefect--announced the arrival of his excellency, Flavius Valerius, governor of Poenica. The governor proceeded to his seat, and the trial commenced.
+
+[wip]
