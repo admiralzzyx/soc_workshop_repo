@@ -1295,13 +1295,13 @@ These men, Lancus could plainly see, were a pathetic bunch, strivers who'd sell 
 
 "Honored citizens, respected servants of the Republic," Lancus began, "what matters warrant the doxe's attention on this day?"
 
-One of the advisers spoke first, a thin young man whose ambition far outpaced his skill, and whose name escaped Lancus. "Aledonus Macander is in Governor Flavius' custody, awaiting execution, Your Serene Highness."
+One of the advisers spoke first, a thin young man whose ambition far outpaced his skill, and whose name escaped Lancus. "Aledonus Macander is in Governor Flavius' custody, awaiting execution, Your Most Serene Highness."
 
 "Well isn't that great news?" Hadria said. "A splendid way to open such a meeting. Daris, please have my best wishes sent to Ilicia, and ask her to tell at once when the Macander Boy is dead."
 
 "Of course, Miodoma," the adviser replied.
 
-"There is also the matter of worsening inflation, Serenity," said the quaestor-president.
+"There is also the matter of worsening inflation, *Serenisimus*," said the quaestor-president.
 
 "I have no intention of discussing fiscal policy today, nor price controls, nor imposing interest rate limits on the merchant associations, nor any of such business. Have your fellow quaestors put more tin in the coin, and less silver, and hopefully it can be the next doxe's problem," said Lancus.
 
@@ -1313,7 +1313,7 @@ Lancus smirked. They knew to watch their tongues, of course, but those among the
 
 "But do they fear us, Thaddaeus?" Lancus asked. He had led armies and occupied lands during his bid as a legate in Thur. As a matter of practicality, he valued fear far more than love. The latter was fickle, shallow, but the former was reliable, and it testified to the truth. Even brothers might betray one another, but the terrified never betrayed the object of their terror.
 
-"Yes, Serenity," Thaddaeus said. "With the Macandri gone, a sense of resignation and despair has spread among the Populists."
+"Yes, Serenisimus," Thaddaeus said. "With the Macandri gone, a sense of resignation and despair has spread among the Populists."
 
 "Good," said Lancus.
 
@@ -1323,7 +1323,7 @@ The grand legate turned his eyes downward.
 
 "And you, Legate Baluta," Lancus said, "What have you to say?"
 
-"Your Serene Highness, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the Doran mountains, the Zealots raid and agitate against our allied government. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
+"Serenisimus, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the Doran mountains, the Zealots raid and agitate against our allied government. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
 
 "From what manpower pool?" Thaddaeus interjected. "Shall we arm a hundred thousand more Populist-sympathizing peasants and then pay them in debased coins?"
 
@@ -1397,7 +1397,7 @@ After Florian's removal, Hadria had sent for a courier to fetch the remaining tr
 
 When at last, his mother had cooled, Lancus spoke to the grand admiral. "What are our prospects for intercepting and sinking the Brotherhood's ships?"
 
-"I've already sent the order to prepare for such a pursuit, Your Serene Highness," the admiral said. "However, without knowing their destination, it will be...difficult...to catch them at sea."
+"I've already sent the order to prepare for such a pursuit, Serenisimus," the admiral said. "However, without knowing their destination, it will be...difficult...to catch them at sea."
 
 "They are going to Helyopol," Zarekos said. "The Macander princeling is there."
 
