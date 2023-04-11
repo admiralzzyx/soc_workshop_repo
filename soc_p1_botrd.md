@@ -82,9 +82,17 @@ The servant brought the children water, and they sat in silent thought for some 
 
 The icon of the Lion-Dragon stared back at Aledonus with fierce eyes, but he saw the divine sorrow there too. “Was it done so that I might know your pain? What it is like to lose a father?” The icon remained silent. “But it was not enough to sate your anger with us. You let them take not just my father, whom I loved as dearly as you yours, but also my mother, and my brother, and to my sister you permitted even worse--to be a hostage, as chattel in the house of our enemies. You could have at least shown her pity, and killed her, but now she must be the prisoner of those who detest her very name. You could've at least killed me too.
 
-“O vengeful god, you take far more than is yours to take, and yet even your mercies are cruel. I demand to know, and I do not care if it is not my place to do so, but I demand to know, as your own blood, why you have kept me in this rotting, dying world, and worse yet why have you delivered me to the very heart of darkness--to this city, *Helyopol*?”
+“O vengeful god, you take far more than is yours to take, and yet even your mercies are cruel. I demand to know, and I do not care if it is not my place to do so, but I demand to know, as your own blood, why you have kept me in this rotting, dying world, and worse yet, delivered me to the very heart of its darkness--to *Helyopol*?”
 
-Aledonus looked at Draconus' gold-scaled hands, handing to his forefather, Vitus, that red diamond--that cursed and enigmatic relic, whose mystery at once drew him in and enraged him. “Was it that I should fulfill one last duty for you, O Dragon-God? That I recover the prized gem stolen from your horde?” Tears threatened to overtake him for a moment, but he collected himself, and met eyes once again with the icon of the king of the gods. “Let us do a trade," he said, "If I recover your red diamond, that forgotten heart, as is both your will and that of my father in the Hidden Valley of Heroes, you must grant me death.”
+Helyopol, the microcosm-city at the center of the world. Callousness, greed, lust, cowardice, despondency, death--ever since Aledonus had left the tranquil vale which was his childhood home, these marred every place he went. They marred every person he met. Bit by bit, they marred him too. And with each passing year, it worsened, until one day, they started taking away everything and everyone he loved.
+
+Aledonus looked at Draconus' gold-scaled hands, handing to his forefather, Vitus, that red diamond--that cursed and enigmatic relic, whose mystery at once drew him in and enraged him.
+
+Tears threatened to overtake him for a moment, but he collected himself, and met eyes once again with the icon of the king of the gods. “Was it that I should fulfill one last duty for you, O Dragon-God? That I recover the prized gem stolen from your horde?” 
+
+The icon did not respond. 
+
+“Let us do a trade," Aledonus said, "If I recover your red diamond, that forgotten heart, as is both your will and that of my father in the Hidden Valley of Heroes, you must grant me death.”
 
 He sat in silence, meditating for a few minutes. These past five days, he had eaten only a little bread, and drank too much wine. He had been asleep more than he had been awake. His dreams had been worse than nightmares, for they had been full of fond memories of better times, remembrances of home. The good times were those that echoed into eternity. That is why they, and not the various anxieties and arguments of the past, haunted his dreams. 
 
@@ -559,7 +567,7 @@ She chuckled to herself, but with a note of melancholy. “My neighbor. My elder
 
 ♦♦♦
 
-His eyes had been torn from him. He swam blind in an endless black ocean under starless night sky. In the distance, a flicker appeared, not more than an ember. With all his might, he swam toward it; the water became thick like pitch. Slowly, he approached and it grew brighter, and as the waters drained him of his strength, he could faintly see what the ember truly was: a tree alight with fire.       
+His eyes had been torn from him. He swam blind in an endless black ocean under starless night sky. In the distance, a flicker appeared, not more than an ember. With all his might, he swam toward it; the water became thick like pitch. Slowly, he approached and it grew brighter, and as the waters drained him of his strength, he could faintly see what the ember truly was: a tree alight with fire.
 
 *Awaken, Aledonus*.
 
@@ -637,7 +645,7 @@ Vorena shook her head in silence, and Lucius was confused. “Excellent!” said
 
 On the road back to the house of Nereus, Lucius asked Aledonus, “Why did you accept the procurator's offer? You know that the high priestess was right--this can only set them up for disappointment, Alé.”
 
-At the edge of the Golden Hills district, just before the city proper began, Aledonus stopped and rested on a stone bench. Lucius sat with him. “Selena played a cruel game with the orphans. Crueler than the monsters in the stories Old Holtarna would tell us as children. She didn't just have demons torment them. She didn't just have them kidnapped and tortured. She played the part of their protector--*played*. She turned hope itself into her plaything. And even in death, she laughs from the realms beyond the flesh, at all those shocked that kind and sweet Selena was not so.” He watched the sunset. “That is what Helyopol, the *City of the Sun*, is doing to her people. Its rulers offer the phantom of hope, while its criminals terrorize them. But the two are in league, bound together by an evil which neither understands. An evil which feeds off of despair, and a despair which depends on that phantom of hope.
+At the edge of the Golden Hills district, just before the city proper began, Aledonus stopped and rested on a stone bench. Lucius sat with him. “Selena played a cruel game with the orphans. Crueler than the monsters in the stories Old Holtarna would tell us as children. She didn't just have demons torment them. She didn't just have them kidnapped and tortured. She played the part of their protector--*played*. She turned hope itself into her plaything. And even in death, she laughs from the realms beyond the flesh, at all those shocked that kind and sweet Selena was not so.” He watched the sunset. “That is what Helyopol, the *City of the Sun*, is doing to her people. Its rulers offer the phantom of hope, while the Kleoba preys upon them. But the two are in league, bound together by an evil which neither understands--an evil which feeds off of despair, and a despair which depends on that phantom of hope.
 
 “But I am the blood of Macander. In my veins, flows the ancient life of hope. It dispelled Selena's magic. It is the tool by which hope, true hope, will be resurrected. I accepted Vares' award ceremony because it is there that I will begin to fulfill the duty which my blood has given to me. Whereas the procurator will offer empty promises to appease the people, subtly feeding the devil of despair, I will tell the people the truth and they will not like me for it, and I will bleed for it, Lucius...but I aim to kill despair as I killed Selena.” His thoughts turned to the red diamond. *I must find it*.
 
@@ -790,7 +798,7 @@ Ramye entered the study. “Miodomo, a man has arrived and has asked to meet you
 
 Aledonus nodded. “Tell him I'll be there shortly.”
 
-He put the scrolls back on the shelves and walked through the peristyle surrounding the courtyard garden before entering the atrium. A lanky man in a sleeveless long-tunic of silk, oiled hair elaborately adorned, sat next to a bowl of figs. He reclined on a couch by the pool in the center of the atrium. He played with the water with his foot, a lone sandal on the floor, off to the side. “Aledonus Macander?” he asked, without taking his eyes off of the pool. His face was oddly plump and his voice was effeminate.
+He put the scrolls back on the shelves and walked through the peristyle surrounding the courtyard garden before entering the atrium. A lanky man in a sleeveless long-tunic of silk, oiled hair elaborately adorned, sat next to a bowl of figs. He reclined on a couch by the pool in the center of the atrium. He played with the water with his foot, a lone sandal on the floor, off to the side. “Aledonus Macander?” he asked, without taking his eyes off of the pool. His face was oddly plump and his voice was almost that of a young woman.
 
 “I am he. Do you come about the award ceremony?” said Aledonus.
 
@@ -802,15 +810,19 @@ Lalus took his foot from the pool and placed it back into the sandal. He faced A
 
 “This is not my house, and I am not your host,” said Aledonus. “What have you come to tell me?”
 
-Lalus rolled his eyes. “You're a bore, aren't you? No idea what Vares sees in you. Anyhow, the ceremony is to happen in three days--that is, the sixth day of Early Spring--at three hours past noon. It will happen on the grand balcony of the gubernatorial palace before an audience gathered in the Square of Zophye. It won't be a long and drawn out affair so don't worry. First, we'll make you look nice, and then Vares will give his little speech, and then he'll introduce you. Governor Flavius will present you with a ceremonial sword of some sort, I don't know quite what. After that, you'll make your speech.” He handed Aledonus a papyrus. “It's something nice, written by a very witty slave the province owns--hero's words to uplift the people and all of that. Anyway, after you've made your little speech, you will salute the people and exit, and...that's about it for you. The governor's wife will be hosting a little banquet after, but that's just hand-shaking. You'll probably want to be gone before the actual fun starts.”    
+Lalus rolled his eyes. “You're a bore, aren't you? No idea what Vares sees in you. Anyhow, the ceremony is to happen in three days--that is, the sixth day of Early Spring--at three hours past noon. It will happen on the grand balcony of the gubernatorial palace before an audience gathered in the Square of Zophye. It won't be a long and drawn out affair so don't worry. First, we'll make you look nice, and then Vares will give his little speech, and then he'll introduce you. Governor Flavius will present you with a ceremonial sword of some sort, I don't know quite what. After that, you'll make your speech.” He handed Aledonus a papyrus. “It's something nice, written by a very witty slave the province owns--hero's words to uplift the people and all of that. Anyway, after you've made your little speech, you will salute the people and exit, and...that's about it for you. The governor's wife will be hosting a little banquet after, but that's just hand-shaking. You'll probably want to be gone before the actual fun starts.”
 
- Aledonus read the written speech without comment.
+Aledonus read the written speech without comment.
 
 “Any questions?” asked Lalus.
 
 “Is there anything else?”
 
-Lalus rolled his eyes again. “Report to the governor's palace at no later noon in three days. Remember that.” He stood and stretched, took one last fig, plopped it into his mouth, and approached the front door. “Have a good day,” he said, and then, with an exaggerated bow, “Miodomo.”
+Lalus rolled his eyes again. "Given your surname, I thought you'd be more fond of the adoration of the mob. This is your chance to slake that Macander powerlust, just a little." He smirked. 
+
+"Do you speak with everyone so brazenly, slave?"
+
+"Only the handsome ones," Lalus replied. "At any rate, report to the governor's palace at no later noon in three days. Remember that.” He stood and stretched, took one last fig, plopped it into his mouth, and approached the front door. “Have a good day,” he said, and then, with an exaggerated bow, “Miodomo.”
 
 <br>
 
@@ -857,7 +869,7 @@ He approached. “May your spirit find its way to the gentle meadows of Arcadia,
 
 Naevius swung; Aledonus dodged, and Arcturus grabbed Naevius' leg and brought him to the ground. “Alé, flee!” He pulled Naevius' body toward his, and Naevius drove his sword into Arcturus.
 
-*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. “Go!” he repeated, screaming in agony. Naevius chopped hard into Arcturus' skull. Blood and shattered bone; his eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and wrested himself free of Arcturus' dead grip. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the garden and jumping over the walls and onto the streets of Macandria City.
+*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. “Go!” he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; his eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and wrested himself free of Arcturus' dead grip. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the garden and jumping over the walls and onto the streets of Macandria City.
 
 ♦♦♦
 
@@ -915,13 +927,13 @@ But Amnar said only, “I must think a moment.” He repeated the third word in 
 
 Amnar looked into the boy's eyes and became afraid. Part of him too questioned the wisdom of the gods tonight. “Come with me, and I will see that that happens,” he said to Aledonus, and the young master let go of him, and nodded his head.
 
-“I will go with you to recover the diamond,” said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria City and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by fastship to the city of Helyopol. Amnarillaeus then arranged for a fastship of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, and traveled with Aledonus to the City of the Sun.   
+“I will go with you to recover the diamond,” said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria City and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by fastship to the city of Helyopol. Amnarillaeus then arranged for a fastship of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, and traveled with Aledonus to the City of the Sun.
 
 ♦♦♦
 
-Naevius and his five conspirators were now Naevius alone. Three had fallen to Arcturus' blade, and the fourth and fifth had left with a drugged and bound Aleanna. By a mix of bribery, assassination, and the use of his office, he had ensured that only the conspirators would be anywhere near the manor now. Excepting the casualties--and Aledonus, but it would be easy enough to find him before the night's end in the city--his plan had worked. The Oracle of Pozrô had been mistaken; the boar entrails had yielded only a strange promise from the lips of the blind seeresses. *You chose death, you chose silver. And death will find you before you can defile that which you seek*.
+Naevius and his five conspirators were now Naevius alone. Three had fallen to Arcturus' blade, and the fourth and fifth had left with a drugged and bound Aleanna. By a mix of deception, assassination, and the use of his office, he had ensured that only the conspirators would be anywhere near the manor now. Excepting the casualties--and Aledonus, but it would be easy enough to find him before the night's end in the city--his plan had worked. His tyrannicide had succeeded. The Oracle of Pozrô had been mistaken; the boar entrails had yielded only a strange promise from the lips of the blind seeresses. *You chose death, you chose silver. And death will find you before you can defile that which you seek*.
 
-He had only to find that red diamond, and he would escape fate. He entered the manor's basement. There he opened the hidden door and descended the secret staircase. A candle in his hand revealed an empty room as far as he could see. In the center of the room on a marble stand, sat a strongbox--iron and teak--opened. The black silk padding within held nothing. It was empty.   
+He had only to find that red diamond, and he would escape fate. He entered the manor's basement. There he opened the hidden door and descended the secret staircase. A candle in his hand revealed an empty room as far as he could see. In the center of the room on a marble stand, sat a strongbox--iron and teak--opened. The black silk padding within held nothing. It was empty.
 
 Hearing breathing in the corner, he found Helena, sitting beneath a shelf holding a figurine of Agapa, and Helena held *it* in her hands.
 

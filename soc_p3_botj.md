@@ -10,7 +10,7 @@ The uncommon tranquility of the scene at first caught Naevius by surprise. He ha
 
 He took one last glance at the engraving of the First Khara; though far from naturalistic, she somehow exuded a certain elegant beauty. He would soon see, by nightfall, the ninety-first Khara--his Phyebe. She was the current high-priestess of the Kharaxite people, the president of the Archon Council of the Republic of Dora, and the love of his life. The quietly joyful eyes of the First Khara reminded him suddenly and with a jolt of terror--as though a flash of lightning--of Helena Macander. “How will you ever find peace?” she had said. 
 
-“With my Phyebe,” he now replied, calming himself. She was his reason. She was why he had betrayed the Brotherhood and the House of Macander. A month ago, he had fled from Macandria City in the night for Helyopol after failing to find Aledonus. He had handed that accursed *Red Diamond* to Mezkyos Ekganta and wasted little time in leaving the city the next morning. In the port of Reba in Aestia, he had met with Zarekos Myekanadyi, who had awarded him with a ship full of gold ingots for his retrieval of the diamond and murder of the Macandri. Then he had traveled to Tainsget, where he purchased from its jol, Lain IV, a noble title--the Saindom of Enhënfil. 
+“With my Phyebe,” he now replied, calming himself. She was his reason. She was why he had betrayed the Brotherhood and the House of Macander. A month ago, he had fled from Macandria City in the night for Helyopol after failing to find Aledonus. He had handed that accursed *Red Diamond* to Mezkyos Ekganta and wasted little time in leaving the city the next morning. In the port of Reba in Aestia, he had met with Zarekos Myekanadyi, who had awarded him with a ship full of gold ingots--payment for his retrieval of the diamond and for his tyrannicide. Then he had traveled to Tainsget, where he purchased from its jol, Lain IV, a noble title--the Saindom of Enhënfil.
 
 “But we cannot marry, my love, while you are yet a commoner in the sight of our law,” Phyebe had written to him.
 
@@ -351,7 +351,7 @@ Carolus smiled. “Then we musn’t waste anymore time here. I will grab money a
 
 The inn’s ambience was calm; the place was not crowded, and its patrons enjoyed light wine and a few small desserts. No musicians played here tonight; no dancers danced, only the muffled patter of rain outside. Amnar all but collapsed onto the couch. Every joint pulsed, and every muscle ached; he was so tired. He knew he needed rest, and he coveted it, but it would have to wait, and it would have to wait a long while. Indeed, he thought to himself, it would have to wait until the victory of the Boy Macander, or until his own death.
 
-A hand on his shoulder awakened him from a sleep he did not even notice he had entered. Carolus spoke. “Come, journeyman, it is time to proceed.”
+A hand on his shoulder awakened him from a sleep he did not even notice he had entered. Carolus spoke. “Come, sentinel, it is time to proceed.”
 
 Amnar arose to his feet amid a storm of pain. He could not but groan in misery, and his first few steps toward the inn’s door, he limped.
 
@@ -411,7 +411,7 @@ Through the rest of the night, they rode hard. The stars became like comets and 
 
 They could see the terracotta-tile roof of the grand barracks peaking-out from behind the facade of stone walls, which left and right curled into the mountainside, as though a mere extension of it. The gatehouse stood tall in its center. Amnar recalled what lay past its iron-reinforced oaken gates--a dark but wide corridor followed, its ceiling arched and its floor a gradual stairway. At its end, one emerged into a great domed chamber, illumined by a circle of hanging lanterns, and at one’s feet laid a mosaic-map of the whole known world. 
 
-After an enthusiastic greeting by the apprentice-brothers on sentry duty, and it had not been so long that Amnar did not recognize them, he entered and recollection became reality. A handful of apprentices, clad in their gray cloaks, passed through the chamber--no doubt the last stragglers on their way to the training yard from lauds at the pantheon shrine. Carolus caught one and tasked him with finding and fetching Vicemaster Vitu Tizho, the rector of this academy. After a moment of nervous surprise, the young man rushed off to do so. 
+After an enthusiastic greeting by the novice-brothers on sentry duty, and it had not been so long that Amnar did not recognize them, he entered and recollection became reality. A handful of novices, clad in their gray cloaks, passed through the chamber--no doubt the last stragglers on their way to the training yard from lauds at the pantheon shrine. Carolus caught one and tasked him with finding and fetching Vicemaster Vitu Tizho, the rector of this academy. After a moment of nervous surprise, the young man rushed off to do so. 
 
 Amnar watched the half-circle of stairs which led to the gatehouse’s upper floors; it pressed against the wall opposite the entrance. After some minutes, a long-bearded man, old and familiar, wearing a hooded onyx-black chasuble marked with the red-and-white masters’ sigils--evocative of fire and of the World-Tree--descended those stairs. And Amnar knelt upon one knee, but the old man lowered his hood and bid his old student stand.
 
@@ -455,7 +455,7 @@ Amnar spoke. “Our enemies within the Republic have shattered the rules by whic
 
 “Tell me, my friend, what praxis have you in mind,” said Vitu.
 
-“We escape the Daebariae, indeed, and we do it before the next sunrise. Every brother here, every apprentice, we march and sail to Helyopol. There, we free Alé, and we seize the city for him. Then, from there, we wage war on the United Republics of Aestia.”
+“We escape the Daebariae, indeed, and we do it before the next sunrise. Every brother here, every novice, we march and sail to Helyopol. There, we free Alé, and we seize the city for him. Then, from there, we wage war on the United Republics of Aestia.”
 
 “Three options--desperate and dangerous--from which to choose,” said Vitu. “Starvation, nigh-hopeless insurgency, or nigh-hopeless civil war.”
 
@@ -475,7 +475,7 @@ Amnar spoke. “Our enemies within the Republic have shattered the rules by whic
 
 “You and I both, Carolus, know the minds of evil men. Naevius, who we counted as a brother, as a fellow master of our order, slit the Lady Helena’s throat as she sat. He swore to protect her; she did not resist; and yet he murdered her. Why?” Vitu’s wrinkled face curled into a scowl. “He did it because he could bear neither shame nor guilt. 
 
-“In addition to whatever strategic threat our mere survival poses to our enemies, we are a reminder that they are usurpers, murderers, and liars. They cannot bear the sight of us. That they now resort to such rash action...they are desperate to have us gone.” Vitu then smiled, and Amnar could see that it was not bitter, but heartfelt. The Vicemaster turned to his old student. “Amnar, I shall call the brothers and apprentices to the pantheon shrine. We will mourn Nereus and Sericles. Then, I will inform them of our situation, and offer each the choice to follow us to Helyopol, or to leave peacibly and amicably for their homes--with severance pay of course.
+“In addition to whatever strategic threat our mere survival poses to our enemies, we are a reminder that they are usurpers, murderers, and liars. They cannot bear the sight of us. That they now resort to such rash action...they are desperate to have us gone.” Vitu then smiled, and Amnar could see that it was not bitter, but heartfelt. The Vicemaster turned to his old student. “Amnar, I shall call the brothers and novices to the pantheon shrine. We will mourn Nereus and Sericles. Then, I will inform them of our situation, and offer each the choice to follow us to Helyopol, or to leave peacibly and amicably for their homes--with severance pay of course.
 
 “We have a duty to the House of Macander, to the Red Diamond, and to the protection of the people of the Republic from unnatural evils. This alone is our mandate. The way I see it, the best hope we have of fulfilling it is to bring war to Macandria. 
 
@@ -483,7 +483,7 @@ Amnar spoke. “Our enemies within the Republic have shattered the rules by whic
 
 ♦♦♦
 
-Carolus had Amnar fetch the other masters in the academy, and they concurred with Vitu after some discussion. Then, by the vicemaster’s order, classes and drills abruptly ended. Half-an-hour after the three left the parlor, the journeymen and apprentices all gathered in the pantheon shrine. In haste, Vitu consulted with those brothers who held the appropriate priesthoods, and then they held a funeral for Sericles and Nereus, though their bodies were not present and no eulogies were recited. Incense burned for Filicia’s favor, and four coins sat offered on the altar for Severius the Wanderer’s payment, that he may guide the two masters to Arcadia. Then the brothers sang psalms, and became bemused when the priests brought in a ram and several encaged turtledoves, and slaughtered them. They burned the sacrifices in holocaust, offerring their aroma to Ludonia and Quassus, asking for safe travels.
+Carolus had Amnar fetch the other masters in the academy, and they concurred with Vitu after some discussion. Then, by the vicemaster’s order, classes and drills abruptly ended. Half-an-hour after the three left the parlor, the sentinels and novices all gathered in the pantheon shrine. In haste, Vitu consulted with those brothers who held the appropriate priesthoods, and then they held a funeral for Sericles and Nereus, though their bodies were not present and no eulogies were recited. Incense burned for Filicia’s favor, and four coins sat offered on the altar for Severius the Wanderer’s payment, that he may guide the two masters to Arcadia. Then the brothers sang psalms, and became bemused when the priests brought in a ram and several encaged turtledoves, and slaughtered them. They burned the sacrifices in holocaust, offerring their aroma to Ludonia and Quassus, asking for safe travels.
 
 After the ceremonies, Vitu addressed the brothers. He spoke to them plainly--the government of their republic had branded them criminals and traitors, and an army now marched against them. He announced their plan to flee, no later than nightfall, to the port city of Vuus in the north of Aestia, where a Brotherhood agent maintained a shipyard and a handful of vessels. Vitu announced that he intended to sail them to Helyopol, to rescue and reunite with the heir of the House of Macander. When he offered to release any unwilling brother from service, amicably and without penalty of any sort, none took his offer--not then, nor at any point throughout the rest of that day.
 
@@ -493,11 +493,11 @@ In the mid-afternoon, Vitu ventured to the Villa Viti and briefed Raquilus Primu
 
 At sunset, Carolus took a horse and returned for Macandria City. “I will stay near and aid the Lady Aleanna,” he had said.
 
-Just as twilight faded to night, the villagers of Tré Arbi saw a procession of horses, wagons, and marching men, torches scattered about them, passing through. Seventy-eight apprentices, one hundred and thirty-four journeymen, and five masters--in total two hundred and seventeen men--marched. Before they had reached the village, its residents had gathered to watch them depart, and few spoke though many had gathered. Only when they had crossed the bridge to the opposite side of the River Sever, and had turned northward, marching until they appeared as a distant cluster of stars--among the countless reflected perfectly in the adjacent Lagu Asteriana--did the crowd begin to disperse.
+Just as twilight faded to night, the villagers of Tré Arbi saw a procession of horses, wagons, and marching men, torches scattered about them, passing through. Seventy-eight novices, one hundred and thirty-four sentinels, and five masters--in total two hundred and seventeen men--marched. Before they had reached the village, its residents had gathered to watch them depart, and few spoke though many had gathered. Only when they had crossed the bridge to the opposite side of the River Sever, and had turned northward, marching until they appeared as a distant cluster of stars--among the countless reflected perfectly in the adjacent Lagu Asteriana--did the crowd begin to disperse.
 
 The Brotherhood caravan marched throughout the night, and made camp at dawn near the highway. When they broke camp four hours later, they continued through the next day and slept only well into the night, having covered over twenty miles since their last rest. It  continued this way, uneventful, for two more days. Other travelers--mostly small merchant parties--gave them wide berth as they let them pass. Inkeepers provisioned them as they might, happy to take coin, but seemed eager to send them on their way. Amnar began to wonder if the calumnous rumor of their treason had already spread this far. It seemed that each day, the fellow citizens they encountered seemed more unhappy with their presence. The brothers’ determination and zeal had long-disappeared, at least from any outward expression. When the fourth day began, it was, again, a day of exhausted marching, under the oppressive sun. 
 
-When the caravan stopped for a brief respite--no more than a few minutes--an apprentice and a nurse-servant tended to Amnar. For the second time since their departure from the Daebariae, they cleaned his wounds with boiled water, and applied an herbal salve to his wounds as they changed his bandages. Vitu had forced Amnar to spend the bulk of the trek in a wagon, sitting or lying on a woolen blanket alongside a chest of papyri and amphorae of fish sauce. 
+When the caravan stopped for a brief respite--no more than a few minutes--a novice and a nurse-servant tended to Amnar. For the second time since their departure from the Daebariae, they cleaned his wounds with boiled water, and applied an herbal salve to his wounds as they changed his bandages. Vitu had forced Amnar to spend the bulk of the trek in a wagon, sitting or lying on a woolen blanket alongside a chest of papyri and amphorae of fish sauce. 
 
 As the travelling recommenced, as he had so often taken to doing, Amnar spent a stretch of time staring beyond the caravan’s rear, at the ever disappearing highway, at the dense forest at either side of it, at the occasional hunting lodge or logging village. Around noon on this fourth day of the journey, he spotted something new, cresting a hill some distance behind the last of the brothers. A Brother on horseback, clad in the tunic and cloak of a courier of the Republic, sped toward the caravan. Upon reaching its tail, he did not stop to say so much as a greeting to his brothers, but galloped urgently aside the marching column, eyes fixed only on the front, where Vitu and the other masters were.
 
@@ -517,7 +517,7 @@ Amnar understood what this news meant. It meant death. In retrospect, he should 
 
 Amnar nodded. "What are we going to do then?"
 
-"I've come to fetch you, so that you can join us--Vitu, the masters, other senior journeymen--in discussing just that."
+"I've come to fetch you, so that you can join us--Vitu, the masters, other senior sentinels--in discussing just that."
 
 As Amnar prepared to lower himself from the cart, Carolus put a hand up to stop him.
 
@@ -641,19 +641,19 @@ She now held the ox in her hands, beaming at her tutor, she placed it back upon 
 
 ♦♦♦
 
-He had arrived in her study. It was spacious and nearly empty save a few shelves and the desk, itself carved of the same sandstone as the rest of the grand temple. Across from where she might sit to study ancient texts, or meet dignitaries, or sign decrees, a line of columned arches stood in place of a wall. Beyond it lived hanging gardens, and beyond it, the open sky above Dogor. Among those gardens, a path led visitors into the study, where they might meet the high-priestess. 
+He had arrived in her study. It was spacious and nearly empty save a few shelves and the desk, itself carved from the same sandstone as the rest of the grand temple. Across from where she might sit to study ancient texts, or meet dignitaries, or sign decrees, a line of columned arches stood in place of a wall. Beyond it lived hanging gardens, and beyond it, the open sky above Dogor. Among those gardens, a path led visitors into the study, where they might meet the high-priestess. 
 
 Now he stood beneath the central bluestone arch. He held a scroll-case, and he wore a shirt of scaled armor; strands of his shaggy hair clung to his forehead, and he smelled of sweat and dirt. Naevius smiled at her as though her sight was a daydream.
 
-“The Ambassador from Tainsget,” Phyebe said. “Please, come in.” She then dismissed any attendants and guards, maintaining her composure until they had left. And when they did, Naevius seized her, and brought her lips to his.
+“The Ambassador from Tainsget,” Phyebe said, smiling. “Please, come in.” She then dismissed any attendants and guards, maintaining her composure until they had left. And when they did, Naevius seized her, and brought her lips to his.
 
-She could feel his breath against her cheek when he broke the kiss long enough to say anything. “I have missed you so much,” he whispered.
+She could feel his breath against her cheek when he broke the kiss and spoke. “I have missed you so much,” he whispered.
 
 She cupped his face with her hands and made his eyes meet hers. She said nothing, but searched those eyes.
 
 “It is done, Phyebe, I am free to live but one, authentic, life now,” Naevius said.
 
-For a moment more, she remained silent, but then spoke. “What you did, love, was no easy thing. I fear it will eat at you, but know that for all its barbarism, the world is better without them in it.”
+For a moment more, she remained silent, but then spoke. “What you did, love, was no easy thing. I fear it will eat at you, but know that the world is better without them in it.”
 
 “So you know…” he let her go, and cast his eyes downward.
 
@@ -663,7 +663,11 @@ For a moment more, she remained silent, but then spoke. “What you did, love, w
 
 “There is nothing I would not do to protect you, Naevius,” she said. “Zarekos is an old acquaintence, and as soon as I pieced together what happened, I met with him in Dorepol, and I made sure you would not suffer for what you have done.”
 
-He smiled at her, and took her hand into his. “I am a nobleman now, the *Sain of Ënhënfil*, a lord of Tainsget. Marry me, Phyebe.”
+"Phyebe, I do not regret my act. Beneath the surface, they were tyrants. Each of them, arrogantly, sought to rule transform the Republic into their monarchy. For my whole life, as long as I can remember, they have suffocated me with their rules, controlling me like a puppet with guilt and religion. They really did think the gods had chosen them--"
+
+"And now they're dead, my dear," Phyebe said.
+
+He smiled at her, and took her hand into his. “I am a nobleman now, the *Sain of Ënhënfil*, a lord of Tainsget. Let us hide our love no longer. Marry me, Phyebe.”
 
 Gently, she withdrew her hand and turned her back to him. “After all you’ve been through, oh how I hate to disappoint you again. If you must hate me, I understand.” She could feel the air grow cold and still behind her, as though a beating heart had suddenly stopped.
 
@@ -691,7 +695,7 @@ His eyes widened.
 
 “You delivered it to a servant of his, but a few days ago, Naevius. It was not I who solved the puzzlebox, but *you*.” 
 
-Before he could say anything, she gave him a hungered look, against which he could not but be silent in anticipation. As again they passionately embraced, she had confessed that she had manipulated the very threads of fate themselves to have him betray everything he had given his life to, and far from  horrified, he was overjoyed, near to burst with ecstatic delight. “How could any doubt that you are a goddess?” he whispered, his gaze piercing through her auburn hair, through the hanging gardens’ leaves, to the endless expanse of heaven above the sacred city.
+Before he could say anything more, she gave him a hungered look, against which he could not but be silent in anticipation. As again they passionately embraced, she had confessed that she had manipulated the very threads of fate themselves to have him betray everything he had given his life to, and far from  horrified, he was overjoyed, near to burst with ecstatic delight. “How could any doubt that you are a goddess?” he whispered, his gaze piercing through her auburn hair, through the hanging gardens’ leaves, to the endless expanse of heaven above the sacred city.
 
 ♦♦♦
 
@@ -884,7 +888,7 @@ Alé nodded.
 
 "You've never been to war," Aledonus said, a flash of fury overcame him, but he restrained himself as best he could. "Why...what necessity?"
 
-"You are right," Almius replied. "I was too young for the Heremyoic Wars, and your uncle Faustus bid me stay when he led the Lyhevic Invasion. I have never tasted combat, nor the weariness of campaigning, nor the stench of human death; throughout my life I loved peace, and I tried so hard to pass that on to you, and Arcturus, and Aleanna. I too wish we had never come to this damned city.
+"You are right," Almius replied. "I was too young for the Heremyoic Wars, and your uncle Faustus bid me stay when he led the Lyhevic Invasion. I have never tasted combat, nor the weariness of campaigning, nor the stench of human death; throughout my life I loved peace, and I tried so hard to pass that on to you, and Arcturus, and Aleanna. Son, I too wish we had never come to this damned city.
 
 "But we have many enemies, Alé, and ours is an ancient and royal line. It is not for us to hide away in idyll all the days of our life, but it is our duty to *rule*. Now you have tasted the horror of our divine mandate, in a way that I can only imagine." His heart ached, as he saw the excruciating pain of lost innocence within his boy, the same inquisitive boy who had loved to learn and explore, who had spent his life so proud to be a Macander, who now stood before him unable to make sense of all that he had endured. And Almius could not relate. "I needed you and your brother to be stronger than I ever was."
 
@@ -892,11 +896,11 @@ Alé nodded.
 
 "Once my efforts failed to prevent the senate's declaration of war against King Aerik of Thur, no...there was no other way--not without abandoning our people, or giving an unaffordable advantage to our enemies within the Republic."
 
-"Father," Aledonus said, the heat of his anger cooled, and a great sorrow rising to take its place, "I feel as though I have lost my soul. What...necessity...demanded of me. I do not find beauty in things like I once did. I do not feel a warmth which had once permeated all things; the snow of Thur has never left, not in summertide, not in southern lands. Even when I am with others, I have never felt so alone, and worst of all...I know in my heart that I deserve this..."
+"Father," Aledonus said, the heat of his anger cooled, and a great sorrow rising to take its place, "I feel as though I have lost my soul. What...necessity...demanded of me. I do not find beauty in things like I once did. I do not feel a warmth which had once permeated all; the snow of Thur has never left, not in summertide, not in southern lands. Even when I am with others, I have never felt so alone, and worst of all...I know in my heart that I deserve this..."
 
-"You are not lost!" Almius said. "You are still Alé, my son, and you yet have much good to do, and beauty to behold in this world. No matter what happened, no matter what you did, you are not lost."
+"You are not lost!" Almius said. "You are still Alé, my son, and you yet have much good to do, and beauty to behold in this world. No matter what happened, no matter what you did, you are not lost. Heaven can do all things. You will heal."
 
-Breathing deeply, Aledonus regained his composure. "I am quite tired, father. I will sleep, and consider all these things. Right now, it is all too much and I am so weary." He had slept afterward, and he did not stay long in Macandria City after that; he left his family for the University of Gora, and poured himself into history, philosophy, myth, astronomy, and naturalism. He had sought that which he had lost in Thur, and though he encountered hints of it in his studies, in its manifold reflections in the created order, in truth, he never found it.
+Breathing deeply, Aledonus regained his composure. "I am quite tired, father. I will sleep, and consider all these things. Right now, it is all too much and I am so weary." He had slept afterward, and he did not stay long in Macandria City after that; he left his family for the University of Gora, and poured himself into history, philosophy, myth, astronomy, and naturalism. He had sought that which he had lost in Thur, and though he encountered hints of it in his studies, in its manifold reflections in the created order, in truth, he never found it again.
 
 Aledonus awoke to the fourth day without food. In complete darkness, the hours passed without measure, and any sense of time melted away. He had hurt with hunger for a while, but then his stomach grew accustomed to lack, and lethargy replaced the pain--except in his leg. Somehow, whenever he might sleep, one of Pecunio's tin-masked priests would ring a hand-bell, or drag an iron rod across the bars of his cell. There seemed no regularity to their visits, which marked the only time he saw any light.
 
@@ -1284,7 +1288,7 @@ Lucius told him, and for the next half-hour, the jailer detailed what had happen
 
 \
 \
-**Chapter XVIII**\
+**Chapter XXVIII**\
 30 Early Spring IA129
 
 "All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, matriarch of all Macandria, followed him into the privy council chamber.
@@ -1301,9 +1305,9 @@ One of the advisers spoke first, a thin young man whose ambition far outpaced hi
 
 "Of course, Miodoma," the adviser replied.
 
-"There is also the matter of worsening inflation, *Serenisimus*," said the quaestor-president.
+"There is also the matter of worsening inflation, *Serenisimus*," said the quaestor-president, looking at Lancus.
 
-"I have no intention of discussing fiscal policy today, nor price controls, nor imposing interest rate limits on the merchant associations, nor any of such business. Have your fellow quaestors put more tin in the coin, and less silver, and hopefully it can be the next doxe's problem," said Lancus.
+"I have no intention of discussing fiscal policy today, nor price controls, nor imposing interest rate limits on the merchant associations, nor any such business. Have your fellow quaestors put more tin in the coin, and less silver, and hopefully it can be the next doxe's problem," said Lancus.
 
 "In the aftermath of the Macander Manor tragedy, how would you guage sentiment among the populace, Thaddaeus?" Hadria asked, looking at the baby-faced adviser. His small eyes ever looked at once nervous and hungry. He lusted after Hadria, a thin and bony woman of seventy who, at best, could be said to harbor a faint reminder of former beauty upon her face. And yet, Thaddaeus' gaze always lingered on her in that unsubtle way.
 
@@ -1323,7 +1327,7 @@ The grand legate turned his eyes downward.
 
 "And you, Legate Baluta," Lancus said, "What have you to say?"
 
-"Serenisimus, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the Doran mountains, the Zealots raid and agitate against our allied government. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
+"Serenisimus, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the mountains, the Zealots raid and agitate against our allied government in the Republic of Dora. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
 
 "From what manpower pool?" Thaddaeus interjected. "Shall we arm a hundred thousand more Populist-sympathizing peasants and then pay them in debased coins?"
 
@@ -1353,7 +1357,7 @@ Indeed, Lancus thought, with Pharegyus gone, his heirs would squabble among them
 
 "Indeed," Hadria said, toying with her son's hair. "And let us send an envoy to Governor Septimus of Lihevica Salvate, along with his beloved daughter, long kept hostage by the Macandri, and offer to recognize him as the new Lyhevic King-of-Kings if he so wishes it. We could turn a threat into an ally."
 
-"Make it so, fetch a courier," Lancus said to the lictor.
+"Make it so, fetch a courier," Lancus said to a lictor.
 
 "That leaves the matter of the Brotherhood in the Daebariae Macandrorum," said Thaddaeus. "What news, Grand Legate? Last we heard, you had dispatched Legio I to bring them to justice."
 
@@ -1381,7 +1385,7 @@ The grand admiral closed the scroll, and returned it to its leather case. He con
 
 Lancus restrained himself, and retained a sullen expression at this report, but he admired the Brotherhood's work on occaisions such as these. He had seen them in action in Thur. The Vintyrmen feared them. For all of their lofty philosophy and pretensions of piety, Lancus understood that the Brotherhood of the Forgotten Heart consisted of the Republic's most ruthless, unfeeling, and efficient killers. Lancus thanked the gods that there were not so many of them.
 
-"You grotesque mound of shit," said Hadria, at last breaking the silence in the privy council chamber. "You permitted the slaughter of over six hundred Macandrian soldiers in the Aestian Peninsula? In the middle of the fucking Republic's heartland? In fucking peacetime? I knew you were stupid, but this..."
+"You grotesque mound of shit," said Hadria, at last breaking the silence in the privy council chamber. "You permitted the slaughter of over six hundred Macandrian soldiers in the Aestian Peninsula? In the middle of the Republic's fucking heartland? In fucking peacetime? I knew you were stupid, but this..."
 
 The grand legate tried to defend himself. "I had them outnumbered, Miodoma, three-to-one, cavalry to their infantry, complete control of the supply--"
 
@@ -1391,7 +1395,7 @@ Florian's eyes began to water, his lower lip trembled as he stammered. "Y-you ca
 
 Lancus allowed himself to smile. "Mother has spoken my will," he said, "Florian, get out."
 
-The Mirmidon guards had to escort him out of the Senatorial Temple, bawling. He would later, that night, fall on his sword.
+The Mirmidon guards had to escort him out of the Senatorial Temple, bawling. He would indeed, that night, fall on his sword. One of Lancus' agents made sure of it.
 
 After Florian's removal, Hadria had sent for a courier to fetch the remaining tribunes of Legio I. With Lancus' upcoming marriage to Aleanna Macander, the House of Maximus would inherit authority over the Daebariae Macandrorum. Hadria wanted to ensure that the legion now occupying it would send a message to its denizens. They would be punished for the Brotherhood's atrocities. They would come to understand that despite Florian's failure, the Legion and the Republic were far from weak.
 
@@ -1440,7 +1444,7 @@ Then, they entered the courtyard, wrapped in large towels like robes, for the ai
 
 Gardens, young pine trees and mountain flowers, adorned the courtyard, but most of it had been paved with stone tiles. Benches and tables lined the pools, where patrons might drink, eat, or read. On one such bench, situated next to a brazier, Naevius spotted a man receiving a massage from a young attendant.
 
-Naevius was smitten by the youth, and found him beautiful, and, at the same time, the youth reminded him of a student of his--an apprentice he had brought into the Brotherhood of the Forgotten Heart years ago named Xanthos. He had been the first of several; he had been the best. It had been Phyebe's idea. Once Master Carolus Aquavita had vouched for him, as a friend and mentor, the Brotherhood had entrusted Naevius with recruitment. He had shared with Phyebe during one of their many trysts, before she became a priestess, and he had thought little of it, but she had recognized an opportunity. And so, beginning with young Xanthos, Naevius began to groom a clique of his own within the Brotherhood.
+Naevius was smitten by the youth, and found him beautiful, and, at the same time, the youth reminded him of a student of his--a novice he had brought into the Brotherhood of the Forgotten Heart years ago named Xanthos. He had been the first of several; he had been the best. It had been Phyebe's idea. Once Master Carolus Aquavita had vouched for him, as a friend and mentor, the Brotherhood had entrusted Naevius with recruitment. He had shared with Phyebe during one of their many trysts, before she became a priestess, and he had thought little of it, but she had recognized an opportunity. And so, beginning with young Xanthos, Naevius began to groom a clique of his own within the Brotherhood.
 
 Yokasteya caught Naevius, lost in recollection, staring at the attendant, and teased him. She knew that his tastes were not exclusive to women, and had attended several symposia with him, where such desires were indulged, often introducing him to young men. "You know, Naeve," Yokasteya said, "even among the Monolatrists, it is not unheard of--not at all--that the company of bath attendants can be purchased for the right price."
 
@@ -1589,6 +1593,6 @@ Across from the governor's seat, at the foot of the stairs, the people of Helyop
 
 In that entrance gap, the crowd made way for a mule-drawn carriage, armored and windowless. It slowly made its way down the center of the Square of Zophye, swerving only once, and only slightly, to avoid the obelisk in the square's center. At last the driver stopped the carriage at the foot of the stairs. Two of the Lyhevic auxiliaries made their way down to it as a tin-mask who had been sitting at the driver's side hopped off and, when the auxiliaries met him, unlocked the carriage's back door. 
 
-Out climbed Aledonus, bruised, reeking, and emaciated. His clothes were hempcloth rags, stained and sticky with blood. His hair was disheveled and greasy. His right eye had swollen shut. The crowd began to quiet. The auxiliaries and the tin-mask led him up the stairs, and as Vares watched, they locked him in the cage. For a while, the Square of Zophye was still and silent. Then, a horn sounded, and an officer--the auxiliary prefect--announced the arrival of his excellency, Flavius Valerius, governor of Poenica. The governor proceeded to his seat, and the trial commenced.
+Out climbed Aledonus, bruised, reeking, and emaciated. His clothes were hempcloth rags, stained and sticky with blood. His hair was disheveled and greasy. His right eye had swollen shut. The crowd began to quiet. The auxiliaries and the tin-mask led him up the stairs, and as Vares watched, they locked him in the cage. For a while, the Square of Zophye was still and silent. Then, a horn sounded, and an officer--the auxiliary prefect--announced the arrival of His Excellency, Flavius Valerius, governor of Poenica. The governor proceeded to his seat, and the trial commenced.
 
 [wip]

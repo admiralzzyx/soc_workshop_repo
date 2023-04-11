@@ -83,7 +83,7 @@ Mezkyos heard a knock on the door. “We will finish this later, Gaius,” he sa
 
 “First of all, one of them is the idiot who addressed the Square of Zophye yesterday. Aledonus Macander, the son of the late Doxe Almius Macander,” she answered.
 
-“A big name,” said Mezkyos with a chuckle; business was good, and so, today, he was in a good mood. The speech seemed amusing to him when he had heard of it. “But one that stopped carrying any serious weight as of two weeks ago. The boy's lost his mind; he's mad with grief. Not urgent, but I am curious, so try to find out why he's mixed up in this, if you have the time. What else?”
+“A big name,” said Mezkyos with a chuckle; business was good, and so, today, he was in a good mood. The speech seemed amusing to him when he had heard of it. “But one that stopped carrying any serious weight as of two weeks ago. The boy's lost his mind; he's mad with grief. His family got themselves killed with wild ambitions, seeking to become royalty. It seems that this Aledonus is no less delusional in his ambition. Though, I confess, I'm curious. This is not urgent, Lira, but try to find out why he's mixed up in this, if you have the time. Anything else?”
 
 “I can get close to him, or to his friend Lucius at least. Lucius seems more gentle-hearted,” she said. “Either one will know where the diamond is. Really, I just need an excuse to keep spending time with them.” She paused, anticipating a response from Mezkyos. Hearing none, she cautiously continued, “I need to help them stop the Early Spring delivery to Nemon.”
 
