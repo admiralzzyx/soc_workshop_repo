@@ -1587,61 +1587,61 @@ As Yokasteya ate, she saw Phyebe, sitting across from her, on the other side of 
 **Chapter XXX**\
 27 Early Spring IA129
 
-Atop the limestone steps which led up to the Citadel-Palace's grand entrance, at the edge of the now-crowded Square of Zophye, in the shadow of gargantuan columns of black marble, arcane guardian-warriors carved at its capital, the judgement seat of the governor sat empty. The Lyhevic spearmen--provincial auxiliaries and palatial guards--stood at its side, and so did Procurator Vares. In two rows of chairs to the governor's right, sat the twelve aristocratic jurors, each hand-picked by Ilicia, who would declare Aledonus Macander guilty at the trial's conclusion.
+Atop the limestone steps which led up to the Citadel-Palace's grand entrance, at the edge of the now-crowded Square of Zophye, in the shadow of gargantuan columns of black marble, arcane guardian-warriors carved at its capital, the judgement seat of the governor sat empty. The Lyhevic spearmen--provincial auxiliaries and palatial guards--stood at its side, and so did Procurator Vares. In two rows of chairs to the governor's right, sat the twelve aristocratic jurors, each hand-picked by Ilicia, though the magistrate entrusted with selecting juries claimed that they had been drawn by lot.
 
-Across from the governor's seat, at the foot of the stairs, behind a line of red-cloaked watchmen, the people of Helyopol, and no doubt many visitors to the city, filled much of the square. At the opposite end of it, the gap between two semi-circular wings of the Citadel-Palace formed a wide entrance-way. Through it, he could see all of Helyopol, even to the fields and hamlets beyond the Lithiklean Walls. More immediately before him, stood two podiums, each flanking a cage, large enough only for one man, which the laborers had erected the day before.
+Across from the governor's seat, at the foot of the stairs, behind a line of red-cloaked watchmen, the people of Helyopol, and no doubt many visitors to the city, filled much of the square. At the opposite end of it, the gap between two semi-circular wings of the Citadel-Palace formed a wide entrance-way. Through it, he could see all of Helyopol, even to the fields and hamlets beyond the Lithiklean Walls. More immediately before the seat, stood two podiums, each flanking a cage, large enough only for one man, which laborers had erected the day before.
 
-In that entrance gap, the crowd made way for a mule-drawn carriage, armored and windowless. It slowly made its way down the center of the Square of Zophye, swerving only once, and only slightly, to avoid the obelisk in the square's center. At last the driver stopped the carriage at the foot of the stairs. Two of the Lyhevic auxiliaries made their way down to it as a tin-mask who had been sitting at the driver's side hopped off and, when the auxiliaries met him, unlocked the carriage's back door. 
+The crowd made way for a mule-drawn carriage, armored and windowless. It slowly made its way down the center of the Square of Zophye, swerving only once, and only slightly, to avoid the obelisk in the square's center. At last the driver stopped the carriage at the foot of the stairs. Two of the Lyhevic auxiliaries made their way down to it as a tin-mask who had been sitting at the driver's side hopped off and, when the auxiliaries met him, unlocked the carriage's back door. 
 
 Out climbed Aledonus, bruised, reeking, and emaciated. His clothes were hempcloth rags, stained and sticky with blood. His hair was disheveled and greasy. His right eye had swollen shut. The crowd began to quiet. The auxiliaries and the tin-mask led him up the stairs, and as Vares watched, they locked him in the cage overlooking the Square of Zophye, which was, for a moment, still and silent. Then, a horn sounded, and an officer--the auxiliary prefect--announced the arrival of His Excellency, Flavius Valerius, governor of Poenica. The governor proceeded to his seat, and the trial commenced.
 
-The governor announced, "Aledonus Macander, accused of the murder of Mudi Primus, versus the City of Helyopol. How does the defendant plea?"
+Flavius announced, "Aledonus Macander, accused of the murder of Mudi Primus, versus the United Republics of Aestia. How does the defendant plea?"
 
 Reverend-Mother Vorena spoke. "Innocent, Excellency."
 
 "Understood," the governor said, and a clerk sitting behind him jotted something down on his tablet. "The court will hear the prosecution's opening argument."
 
-Vares turned to face the crowd. He motioned his open hands toward Aledonus, as though presenting him to the people. "This man murdered Mudi in the baths under the Anax Krastor Inn. Mudi died unarmed, naked, his throat slit from behind. Many among you..." He turned to face the jury. "...perhaps hold the victim of his crime in contempt on account of his alleged involvement in illicit business. I will not lie; that is understandable. Mudi was a complicated man. But he is not on trial. He is dead. In Helyopol, in the Republic, in civilized lands, justice is not the purview of the individual, but of the law. Aledonus Macander took justice, or what he decreed to be justice, into his own hands. He violated the law."
+Vares turned to face the crowd. He motioned his open hands toward Aledonus, as though presenting him to the people. "This man murdered Mudi in the baths under the Anax Krastor Inn. Mudi died unarmed, naked, his throat slit from behind. Many among you..." He turned to face the jury. "...perhaps hold the victim of his crime in contempt on account of his alleged involvement in illicit businesses. I will not lie; that is understandable. Mudi was a complicated man. But he is not on trial. He is dead. In Helyopol, in the Republic, in civilized lands, justice is not the purview of the individual, but of the law. Aledonus Macander took justice, or what he decreed to be justice, into his own hands. He violated the law."
 
-Turning back to the crowd, Vares continued. "It is the way of the Macandri, perhaps, to see the law as beneath them. To undermine the very pillar of civilized society that they, like barbarous despots, might decide for themselves who is guilty and who is innocent. But behold," he briefly glanced at Aledonus, "It has brought them death, death at the hands of those who had sworn to protect them. For when we throw away the law, what are we left with but an ethic of might makes right.
+Turning back to the crowd, Vares continued. "It is the way of the Macandri, perhaps, to see the law as beneath them. To undermine the very pillar of civilized society that they, like barbarous despots, might decide for themselves who is guilty and who is innocent. But behold," he briefly glanced at Aledonus, "It has brought them death, death at the hands of those who had sworn to protect them. For when we throw away the law, what are we left with but an ethos of might makes right.
 
-"Many of you know that bandits roam the countryside. You remember their entrance into these walls last year. Yes, I do not deny it, did you think I would? Do you think I can simply pretend it never happened? I do not deny it. But they left. They did not loot the city. They did not kill. No, they ran off with their tails tucked between their legs. Why? Because the government of this province of the United Republics of Aestia reminded them that these people were not theirs to do with as they please, and that if one hair on one citizen's or subject's head were to be harmed, they would feel the full wrath of our Republic.
+"Many of you know that bandits roam the countryside. You remember their entrance into these walls last year. Yes, I do not deny it, did you think I would? Do you think I can simply pretend it never happened? I do not deny it. But they left. They did not loot the city. They did not kill. No, they ran off with their tails tucked between their legs. Why? Because the government of this province of the United Republics of Aestia reminded them that these people were not theirs to do with as they please, and that if one hair on one citizen's or one subject's head were to be harmed, they would feel the full wrath of our Republic.
 
-"Has this Republic not brought you a peace, decades of peace, utterly unknown during the age of the squabbling anaxizô, tyrants and usurpers each and every last one of them? This man," Vares pointed at the cage behind him, "would ruin the peace. He would upset our unity. Undermine the legitimacy of the law, of the government, and risk the safety of this city, because in his heart, like the rest of his family, he believes himself divinely appointed your ruler. When the bandit army sees that we are disuinfied, fighting among ourselves, flouting the rule of law, what do you think they will do?
+"Has this Republic not brought you a peace, decades of peace, utterly unknown during the age of the squabbling anaxizô, tyrants and usurpers each and every last one of them? This man," Vares pointed at the cage behind him, "would ruin that peace. He would upset our unity. Undermine the legitimacy of the law, of the government, and risk the safety of this city, because in his heart, like the rest of his family, he believes himself divinely appointed your ruler. When the bandit army sees that we are disuinfied, fighting among ourselves, flouting the rule of law, what do you think they will do?
 
-"I ask you, jurors," he said, now approaching the jury, "condemn this man. Put him out of his misery. Preserve the peace."
+"I ask you, jurors," he said, now approaching them, "condemn this man. Put him out of his misery. Preserve the peace."
 
 Many in the crowd roared in support. Some booed. Most remained silent. Governor Flavius called Vorena to make her opening argument.
 
-"The prosecution speaks of peace, but do you know the unspoken price of peace? Many of you do. You have felt it most intimately," the high-priestess said. She then held a codex above her head. "This is a ledger. It belonged to the recently deceased Mezkyos Ekganta. In it are listed transactions wherein parents sold their children to the House of Delight, to be enslaved and sent-off to Huporpol. The rumors of what happens to them there, I assure you, are true. You know they are true. You saw the sort of *men* who entered this city last year. You felt the darkness that entered with them. They did not run off afraid, they came hear to christen the outlaws of Helyopol as *Kleoba*.
+"The prosecution speaks of peace, but do you know the unspoken price of peace? Many of you do. You have felt it most intimately," the high-priestess said. She then held a codex above her head. "This is a ledger. It belonged to the recently deceased Mezkyos Ekganta. In it are listed transactions wherein parents sold their children to the House of Delight, to be enslaved and sent-off to Huporpol. The rumors of what happens to them there, I assure you, are true. You know they are true. You saw the sort of *men* who entered this city last year. You felt the darkness that entered with them. They did not run off afraid, as Procurator Vares claims, no, they came here to christen the outlaws of Helyopol as *Kleoba*.
 
 "Mezkyos Ekganta of the House of Delight. Ilicia Argentus," Vorena pointed at her, palanquin and strongslaves at her side, "of the Aestian Collegia, and Mudi Primus of his own, eponymous, outfit. Each of these conspired with High Priest Stefanus and Procurator Vares to--"
 
 "This is outrageous!" yelled Vares. "Objection! Governor!"
 
-"What is the nature of your objection, Procurator?" the governor asked in a neutral tone. 
+Vorena tried to continue her monologue, but stopped when the governor rose his hand. "What is the nature of your objection, Procurator?" Flavius asked in a neutral tone.
 
 "Relevance. It..." Vares scanned the crowd. Vorena's statements had usurped every ounce of their attention. She had enraptured them. "...is irrelevant. Your Excellency, I would request a short recess."
 
-Governor Flavius looked at both Vares and Vorena in-turn. He agreed to the recess.
+Governor Flavius looked at both Vares and Vorena in-turn. He rolled his eyes and then agreed to the recess.
 
-Vares confronted Vorena behind one of the black marble columns. "I will speak plainly, high-priestess," he said. "If you continue to pursue this conspiracy theory of yours, I will have you forcibly withdrawn from this case and put in jail. As a matter-of-fact, if you don't withdraw yourself from Aledonus' advocacy immediately, I will have you charged as a co-conspirator alongside him, since you are clearly so taken by his delusions. I will have you dead before I allow you incite a riot in my city."
+Vares confronted Vorena behind one of the black marble columns. "I will speak plainly, high-priestess," he said. "If you continue to pursue this conspiracy theory of yours, I will have you forcibly withdrawn from this case and put in jail. As a matter-of-fact, if you don't withdraw yourself from Aledonus' advocacy immediately, I will have you charged as a co-conspirator alongside him, since you are clearly so taken by his delusions. I will have you dead before I allow you incite a riot in my city, do you understand?"
 
 She returned only a stern look.
 
-"You know how we operate. You know you cannot sway either the jury nor Flavius to acquit Aledonus. Do not throw your life and your work away," Vares continued.
+"You know how we operate. You know you can sway neither the jury nor Flavius to acquit Aledonus. Do not throw your life and your work away," Vares continued.
 
 "You're a monster," she said.
 
-He grinned in reply. "Withdraw from the case," and then he returned to his place.
+He grimaced. "Withdraw from the case," he said, and then he returned to his place.
 
 The governor resumed the trial. "Prosecution, you had an objection to the defense's statements," he said.
 
 "No, Excellency, I withdraw my objection, and invite the defense to continue." Vares turned to Vorena, and glared at her.
 
-For a while, the high-priestess stood silently. Then, she spoke. "I must withdraw my advocacy, Your Excellency."
+For a while, the high-priestess stood silently, quivering. Then, she spoke, her voice rattled. "I must withdraw my advocacy, Your Excellency."
 
-"Why so?" Flavius asked.
+Flavius looked at her a moment, bemused. "Why so, Reverend-Mother?" Flavius asked.
 
 Vorena felt Vares' eyes on her. He expected her to invent a sufficiently believable excuse on the spot, or else. She briefly met Aledonus' eyes, but could not hold them, in light of what she now knew she had to do. She had no choice. She had been a fool to take on his advocacy, to aid in what would surely be a failed escape attempt tonight. She had risked all of her life's work, all the good she had done here, all for a moment of passionate madness. The procurator had returned her to sobriety--dry, empty sobriety. She said, "Because Aledonus admitted his guilt to me, Governor. I cannot advocate for him as I know he is guilty of the murder. I...I am sorry."
 
@@ -1649,7 +1649,7 @@ Vares smiled, and his shoulders relaxed; the tension fled his body. Governor Fla
 
 Aledonus closed his eyes and did not answer the question. The governor considered pressing the issue, but with a visible wave of his hand dismissed the idea, and simply proceeded as though Aledonus had answered affirmatively.
 
-Hours passed. Vares made more arguments, more polemics against both Aledonus and the Macandri. He called witnesses--several men and women who had bathed beneath the Anax Krastor that day, a watchman who had entered the scene afterward, and even the bodyguard of Mudi's who had left to deliver his message for Lucius' release. Vares also called Gaius the Thinker to give testimony as to the medical realities of Mudi's death, playing-up his suffering. Witnesses from Bopor's party testified to Aledonus' madness, or self-righteousness, or arrogance, or quick temper. The slave from the orphanage, Mouros, after having been nominally "tortured", testified against Aledonus' character as well.
+Hours passed. Vares made more arguments, more polemics against both Aledonus and the Macandri. He called witnesses--several men and women who had bathed beneath the Anax Krastor that day, a watchman who had entered the scene afterward, and even the bodyguard of Mudi's who had left to deliver his message for Lucius' release. Vares also called Gaius the Thinker to give testimony as to the medical realities of Mudi's death, playing-up his suffering. Witnesses from Bopor's party testified to Aledonus' madness, or self-righteousness, or arrogance, or quick temper. The slave from the orphanage, Mouros, testified against Aledonus' character as well.
 
 Aledonus, as his own advocate, said nothing and called no witnesses.
 
@@ -1661,13 +1661,13 @@ The final of Vares' witnesses was Nereus' widow, Debye Balbus. She wore an elega
 
 "As soon as you heard of Aledonus' trial," Vares said, "you rushed here, despite the overwhelming circumstances you suddenly faced, to testify against him. Please, tell the jury why."
 
-"He...he killed my husband. He put my children in danger! He is reckless, delusional, insane...murderous..."
+"He...he killed my husband," she said, "He put my children in danger. He is reckless, delusional, insane...murderous..."
 
 "And how did he do these things?"
 
-"He came to this city, and, while staying at the house where my children live, he planned and executed a robbery of one of Helyopol's most dangerous and powerful men--Mezkyos Ekganta. For the sake of some...gem...or maybe some vigilantism...or both...he painted a target on my family. And then my husband died, murdered." She burst then into tears.
+"He came to this city, and, while staying at the house where my children live, he planned and executed a robbery of one of Helyopol's most dangerous and powerful men--Mezkyos Ekganta. For the sake of some...gem...or maybe some vigilantism...or both...he painted a target on my family. And then my husband died, murdered." She burst then into tears, and Vares offered her a handkerchief.
 
-Vares put a comforting hand on her shoulder as he turned to face the crowd. When her cries calmed enough for him to be heard, he said, "Do you believe that Aledonus Macander is capable of, and has motive for, the murder of Mudi?"
+After bowing his head a moment in sympathy, Vares turned to face the crowd. When her cries calmed enough for him to be heard clearly, he said, "Good Woman, do you believe that Aledonus Macander is capable of, and has motive for, the murder of Mudi?"
 
 "Absolutely," she replied. "His self-righteous crusade comes before everything else. It's how he lives with himself after the tragedy he suffered. He just wants revenge, and it doesn't matter who dies, friend or foe."
 
@@ -1675,16 +1675,64 @@ Vares put a comforting hand on her shoulder as he turned to face the crowd. When
 
 The governor spoke. "I will give the defense one last chance to speak before breaking for the jury to deliberate. Have you anything, anything at all, to say in your defense, Macander?"
 
-Aledonus had, pain pulsing throughout his body, through every fiber and tissue, taken to sitting on the floor of his cramped cage. Slowly, grabbing onto the bars to pull himself up, amid groans, he stood. He opened the one eye he could open, and looked upon the people of Helyopol. The part given him to now play was to beg for his life before them. To confess his crimes, and, in futility, grovel for mercy. If he did not, Pecunio would skin him alive. He had cut and peeled-away, slowly, a small square of skin on Aledonus' thigh--and then dripped acid into it--to give him a foretaste. He felt the agony fresh as he recalled it.
+Aledonus had, pain pulsing throughout his body, through every fiber and tissue, taken to sitting on the floor of his cramped cage, drenched evermore in his own sweat, unable to access any shade. He spent a while looking about, confused and disoriented. The governor motioned for an aide to give Aledonus water. He took the cup offered him and, in a whisper thanked the aide. He forced himself to drink slowly, and then, he grabbed onto the bars--made hot by the sun--to pull himself up, amid groans, to standing.
 
-If he did not play his part and play it well, there would be no quarter given, no clemency shown; he would have no opportunity to kill himself. He would die a wretched death, and it would not be quick. Pecunio knew the arts of torture well. He would use pharmacy to keep Aledonus aware and conscious through all of it, and he would force-feed him potions which would awaken his nerves, and make them so sensitive that even a caress might sting.
+He opened the one eye he could open, and looked upon the people of Helyopol. The part given him to now play was to beg for his life before them. To confess his crimes, and, in futility, grovel for mercy. If he did not, Pecunio would skin him alive. Earlier, he had cut and peeled-away, slowly, a small square of skin on Aledonus' thigh--and then dripped acid into it--to give him a foretaste. He felt the agony fresh as he recalled it.
+
+If he did not play his part and play it well, there would be no quarter given, no clemency shown; he would have no opportunity to kill himself before the torture. He would die a wretched death, and it would not be quick. Pecunio knew the arts of torture well. He would use pharmacy to keep Aledonus aware and conscious through all of it, and he would force-feed him potions which would awaken his nerves, and make them so sensitive that even a caress might sting.
 
 What would he gain by defying his role now? His pride has been broken beneath Pecunio's instruments. Ego is a mere abstraction in the face of the undeniable reality of suffering. Old Holtarna, repeating the wisdom of Gato Pensarius, had once taught him that this was the very reason why the Creator had allowed suffering into his creation. Suffering can humble a man, and shed of his pride, he can better receive divinity. In suffering, man can begin to meet the Godhead.
 
-In the rancid torture chamber of the House of the Justiciar, Pecunio, and his empty eyes, numbed by moonmilk, had been the god he met amid the greatest suffering he had ever endured. And Alé knew it was folly to defy a god. Now, standing before the people of Helyopol, in rags stained with blood and stinking of his own filth, beaten to inhuman form, he wept.
+In the rancid torture chamber of the House of the Justiciar, Pecunio, and his empty eyes, numbed by moonmilk, had been the god he met amid the greatest suffering he had ever endured. And Alé knew it was folly to defy a god. Now, standing before the people of Helyopol encaged, in rags stained with blood and stinking of his own filth, beaten to inhuman form, he wept.
 
-He wept because he knew what he had to do. In a booming voice, as though crying-out, he said, "Behold, I speak truly; by the Pantheon, I swear it. In time, Heaven will confirm my testimony. The rulers of Helyopol--Governor Flavius, Procurator Vares, and each of the Kleoba underbosses--have forfeit the divine mandate. I speak as the heir of the anaxizô--of Heregon, Heror, and Hupatos. I speak as the heir of Vitus Macander. I repeat the message I shared in this very square weeks ago. Wrath approaches. None of us will escape it. They will not protect you from it. 
+He wept because he knew what he had to do. In a booming voice, as though crying-out, he said, "Behold, I speak truly; by the Pantheon, I swear it. In time, Heaven will confirm my testimony. The rulers of Helyopol--Governor Flavius, Procurator Vares, and each of the Kleoba underbosses--have forfeit their right to rule, their divine mandate. I speak as the heir of the anaxizô--of Heregon, Heror, and Hupatos. I speak as the heir of Vitus Macander. I repeat the message I shared in this very square weeks ago. Wrath approaches. None of us will escape it. They will not protect you from it. 
 
-"You have forsaken your little ones, your widows and your poor. You have mocked Heaven by your sins. They cannot protect you. Nemon approaches."
+"You have forsaken your little ones, your widows, and your poor. You have mocked Heaven by your sins. They cannot protect you. Nemon approaches."
 
-Then, he slumped suddenly, and fell again to the floor. [wip]
+Then, he slumped suddenly, and stumbled again to the floor. Neither from the people, nor from the jurors, nor the governor, nor the prosecutor, did any response--enthusiastic or fearful, mocking or critical--come. No one knew what to make of the mad and broken heir of ancient kings. Distant thunder roared; the sky grayed, and Vares moved to expedite the trial. Governor Flavius did so. He announced another recess, that the jury might deliberate, but he, and most everyone else in Helyopol, knew that they had made their decision before the trial had begun. They returned only minutes later, and pronounced Aledonus Macander guilty of the murder of Mudi.
+
+"Do you accept your guilt?" Flavius asked, as was the custom. If Aledonus had refused to, another day of trial would have to ensue. When Aledonus did not reply, Flavius asked instead, "Do you assert your innocence?" And when Aledonus said nothing again, the governor took his silence as acceptance of his guilt and whatever punishment might follow.
+
+Flavius passed the sentence then. By the authority of the Macandrian Republic, the executioner would behead the boy Macander on the very next day. In theory, Aledonus, as the scion of an aristocratic house of highest standing, might demand an appellate trial before the Senate. Although the Senate would refuse to hold such a trial, it would win him at least a couple of weeks, and likely much longer as the Senate rarely acted or communicated quickly. Such time might give his friends the chance to break him free from jail, and to continue his war against the rulers of Helyopol, and against the Kleoba.
+
+Aledonus, however, understood the futility of it. He said nothing. 
+
+As the tin-mask unlocked his cage, and the crowds in the Square of Zophye slowly began to disperse, and drizzle gradually appeared, Aledonus felt his mother's presence. For a moment, as new winds cooled him, and men led him to his carriage, he felt no fear.
+
+And then she left him. He tried to reach out, and hold on, but she had gone already, returning to the realm beyond the flesh, where the dead await the end of all things, and Aledonus began to, involuntarily, shake as the mules began to walk forward, and the wheels began to turn. Each passing moment, each breath he took, each inch they traveled, brought him closer to Pecunio's chamber in the House of the Justiciar.
+
+\
+\
+**Chapter XXXI**\
+27-28 Early Spring IA129
+
+Before dawn broke on the day of Aledonus' trial, Lucius, dressed in tunic, trousers, and boots of dark blue wool, secured a mask to his face, and pulled a hood over his head. With the help of a ladder, he surmounted the wall, and the shards of glass spread atop it, which surrounded Pecunio's house in Helyopol's Stadium District. He had come to learn that Pecunio worked late, and slept by day; so he had chosen this hour to break in. Lucius dropped gently into the courtyard, upon a bed of daisies, and though the sound made was slight, a drover's mastiff curiously followed it, and spotted the dark outline of Lucius. He growled lowly.
+
+Lucius pulled a vial from his pouch and uncorked it, and poured its contents upon a nearby shrub. The mastiff became at once fascinated with the plant, and Lucius slid by ignored. Once inside, he closed the door to the house, trapping the dog outside, and proceeded to look around. 
+
+The house consisted of four rooms surrounding a central atrium, which, beyond the pool in its center and the shrine to Naliarus in a corner, sat unadorned. In place of frescoes, simple rectangular geometries decorated the walls, painted maroon and dark green. The floor was checkered granite, black and white. The house, illuminated by a pair of hanging, tricorn, lamps, was clean and orderly. The single couch in the atrium, by the pool, showed no signs of use. No family portraits hung on the walls. No melted wax sat upon the shrine, the candles were fresh and never-burnt.
+
+Lucius peeked into a room, making his way across the atrium silently. This was Pecunio's study. He searched it. Along with ink and quill, scattered papyri and parchments laid on his desk, and yet more in its drawers. Much of it was correspondence related to his work. Other letters were those a once-betrothed had written him while he had campaigned in Thur. Pecunio had served in Legio IV; Lucius and Aledonus had served in Legio XVIII. All three of them had served in the noble cavalry. 
+
+Among the scrolls and codeces Lucius spotted in the study, he found classic works of literature and collections of poetry. There was, of course, a fine edition of the *Redemption of Heror*, as well as an account of the Great Nereorum War by an Amorian horseman, and a copy of the mystical poems of Saint Theraye, Archoness of Trapol. He had many books of myth and history, and of the military sciences, as well as plays both old and new. His tastes in reading material overlapped not a little with Alé's.
+
+What Lucius did not find anywhere in the study was the primary object of his search. So, he proceeded to the bedroom. There were two bedrooms in the house, but only one had been furnished; the other, Pecunio used as a storeroom. Within the bedroom, upon a pillar in the corner, stood a statuette of marble--a woman attired in loosely draped cloth, a breast exposed, the flower-crown of the goddess Nimfe upon her head, but the statuette's detailed likeness bore a striking resemblance to the lady Ilicia.
+
+In the drawer of the small table by the bed, Lucius found what he sought. The vial of moonmilk. Aside it, he saw the silver figurine of Draconus Miles--the Soldier Draconus--which legionaries who had demonstrated exceptional courage in battle were awarded. Lucius sighed, and lamented that he now counted this man as his enemy. He pulled a small leather bag, tightly-bound shut, from his pouch. He carefully emptied the white powder within into the moonmilk. Pecunio would not taste a thing, and then, he would not feel a thing.
+
+Then, Lucius heard the house's front door unlock and open. He slid under the bed to hide. He heard footsteps in the atrium, and then, for a while, he heard nothing at all. Moving as quietly as Lucius had, Pecunio suddenly entered his bedroom. He held a gladius in his hand. Lucius, steadily, very slowly, drew his own dagger from his belt. He wondered if he had left a drawer open in the study, or had forgotten to put back a scroll. Perhaps some neighbor had seen him climb into the courtyard and warned Pecunio as he approached his home.
+
+From the yard, the mastiff barked, and Pecunio left the bedroom. This would be Lucius' only change, as soon as Pecunio exited the room, he crawled out from under the bed. He rushed out to the atrium. He saw Pecunio's back, as he approached the courtyard door and began to open it. Lucius darted to the front door. He unlatched its lock.
+
+"Stop!" he heard Pecunio yell.
+
+Lucius turned the handle of the door; he heard splashing into the atrium pool behind him. He leaned back as he opened the door, dawn's first light poured in, and as he prepared to run out, a hand grabbed his hood and, by it, threw him back into the house. The door closed hard. Lucius fell into the pool, and dropped his dagger somewhere in its water. Pecunio stood over him, sword in hand.
+
+"Who are you?" Pecunio demanded. At the same, moment, Lucius sprung to his feet, clothing drenched, and curled his hands into fists. Pecunio smirked then. "You're one of Macander's friends. Here to kill me?"
+
+"Do you plan on torturing Aledonus?" Lucius asked.
+
+Pecunio nodded. "Such are my orders."
+
+"Then, yes, I have come to do that."
+
