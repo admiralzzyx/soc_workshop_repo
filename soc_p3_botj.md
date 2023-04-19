@@ -1704,7 +1704,7 @@ And then she left him. He tried to reach out, and hold on, but she had gone alre
 \
 \
 **Chapter XXXI**\
-27-28 Early Spring IA129
+27 Early Spring IA129
 
 Before dawn broke on the day of Aledonus' trial, Lucius, dressed in tunic, trousers, and boots of dark blue wool, secured a mask to his face, and pulled a hood over his head. With the help of a ladder, he surmounted the wall, and the shards of glass spread atop it, which surrounded Pecunio's house in Helyopol's Stadium District. He had come to learn that Pecunio worked late, and slept by day; so he had chosen this hour to break in. Lucius dropped gently into the courtyard, upon a bed of daisies, and though the sound made was slight, a drover's mastiff curiously followed it, and spotted the dark outline of Lucius. He growled lowly.
 
@@ -1734,5 +1734,45 @@ Lucius turned the handle of the door; he heard splashing into the atrium pool be
 
 Pecunio nodded. "Such are my orders."
 
-"Then, yes, I have come to do that."
+"Then, yes, I have come to kill you." Lucius kicked water at Pecunio as he lunged forward and, avoiding the gladius, tackled his foe to the ground. Lucius immediately stuck his thumbs into Pecunio's eyes, and although Pecunio thrust his blade into Lucius' side, it could not penetrate the padded armor vest he wore under his clothes.
 
+Pecunio screamed as he felt the pressure and pain quickly amassing on his eyes. He dropped the gladius, and tried in vain to wrap his hands around Lucius' throat, or grab his ears, or claw blindly at his face. At last, he grasped Lucius' wrists and, with all the will and strength he could muster, he began to pry them off of him. Everything he had, adrenaline pulsing throughout his body, augmenting him, and he felt the slight relief of pressure from his eyes. Then, Lucius' strength gave away and released his face.
+
+He then felt a sudden crushing pain in his groin. Pecunio could barely see--a blurry sliver of vision. He a gleam of sharp light, and the vague outline of his gladius, poised above him. As Lucius thrust down, Pecunio threw up his arms to block, but this only slow the blade as his inched toward his heart. Again, he put all his power into pushing Lucius back, but the earlier effort had drained him some. He panicked as he felt his strength slowly failing him.
+
+As his vision returned just a little more, Pecunio saw Lucius lift himself to pump the gladius downward into one, final, killing thrust. It was at this precise moment that Pecunio knocked the sword aside and, with his leg, forcibly rolled Lucius onto his back, and began to half-blindly punch and grab at him.
+
+Lucius tried to buck Pecunio off of him, but to no avail. Pecunio at last took hold of his enemy's hair and slammed the back of his head repeatedly into the granite floor, until Lucius stopped moving.
+
+When he caught his breath, Pecunio stood. He leaned against one of the pillars that cornered the atrium pool, and saw that Lucius still drew breath, though unconscious. He might awake in minutes, and so Pecunio went into his storeroom to grab rope. He hog-tied Lucius, and then dragged him into the study, and locked him in there. Pecunio left his house and paid a couple of boys to find and fetch for him Gaius the Thinker.
+
+In the thirty minutes it took for Gaius to arrive, Pecunio did not hear a single sound coming from his study.
+
+When Gaius did arrive, a strong-slave in tow, Pecunio led them into the study. Lucius remained breathing but unconscious. Gaius examined him. He said to Pecunio, "He is comatose. You won't be getting anything out of him, ever. In a few days, he will die."
+
+"Who is he? Is he one of Aledonus' companions?" Pecunio asked.
+
+Gaius nodded. "Yes. Lucius Raquilus; the one Mudi kidnapped on the day of his death."
+
+"Are you certain there's no chance he will come to? Ilicia would likely appreciate the opportunity to interrogate him."
+
+"I am positive. As a matter of fact, I know certain...students of anatomy...that would be very interested in a body like this one, still living yet effectively dead. They would pay for such a body, and I would happily split the proceeds with you fifty-fifty. What do you say, Pecunio?"
+
+Pecunio agreed with a nod. He trusted Gaius to follow through with his word, and beyond that, didn't care that much. Gaius' strong-slave slung Lucius over his shoulder and left with his master.
+
+Exhausted, Pecunio let his mastiff back inside, cleaned himself up, cleared the ladder from his courtyard's back wall, and double-checked the lock on his front door before retreating to his bedroom. By dusk, he would have to return to the House of the Justiciar and, if Aledonus had, by some miracle, opted not to obey Ilicia's demands, continue and instenify the torment he had inflicted on him the day before.
+
+He laid in his bed, and though he yearned for sleep, his body proved restless. Hazy memories of cutting flesh, of mutilating genitalia, of seering skin, and prying nails from digits, accosted him. He imagined, or perhaps saw, in his mind's half-asleep eye, a vision of the goddess Nimfe. Of Ilicia. She was engulfed in a heavenly aura and possessed an angelic beauty, and yet her countenance, while stunning to behold, stood cold and unmoving. At her side, Naliarus, the god whom he had sworn to serve as priest, stood with a celestial host at his back. The thought occurred to him, like a voice, that every cruelty he had inflicted upon another, he would have to endure in the Nedermundus. He bolted up, fully awake, then.
+
+Clarity returning to his mind, he understood such visions as nothing more than the arbitray motions of his imagination as he slipped into slumber. He did not relish his dark work, but Helyopol had treated him well. He had worked hard to earn his place here, and he would do *anything* to keep it safe. This Aledonus, these Macandri, led ever by delusions and powerlust, threatened everything. 
+
+Pecunio had served in Thur, and had heard, on occaision, of the exploits of Aledonus and Arcturus, and of the Brotherhood legionaries. Weeks ago, the crowds in the Square of Zophye had laughed at the promises of the *Hero of Helyopol*. The Kleoba underbosses had laughed too, and now two of them had died. Pecunio had heard Aledonus' speech. He had not laughed. He understood exactly what the mad princeling could do. Pecunio would kill him and kill his legend, swiftly.
+
+By noontide tomorrow, whether by the headsman's axe or under Pecunio's scalpel, Aledonus Macander would die. For now, Pecunio needed rest. He opened his drawer and uncorked the vial therein. He paused to look upon the moonmilk. One last time, a voice within warned him to turn around, to stop his wicked ways. He could not, Helyopol could not, afford to listen. He drank, and then he slept, and he did not wake up.
+
+\
+\
+**Chapter XXXII**\
+27-28 Early Spring IA129
+
+[wip]
