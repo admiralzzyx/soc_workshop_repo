@@ -1291,9 +1291,9 @@ Lucius told him, and for the next half-hour, the jailer detailed what had happen
 **Chapter XXVIII**\
 30 Early Spring IA129
 
-"All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, matriarch of all Macandria, followed him into the privy council chamber.
+"All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, matriarch of all Macandria, followed him into the Consilium Chamber.
 
-With a hand gesture, Lancus bid his ministers sit. He said nothing as he took his seat at the head of the long mahogany table. Mother remained standing, just behind him; she was not a part of his privy council, and yet, all the same, here she stood. He scanned the chamber. The old turkey-necked grand admiral and his aquiline nose, the balding and ever-tired president of the quaestorial council, his own baby-faced adviser of religious matters, and the grotesquely rotund grand legate of the Republic's armies. He stuffed figs and olives into his mouth from the platter of refreshments the Senatorial Temple's servants had set out beforehand. No one else touched it--too nervous or too polite, but Grand Legate Florian Baluta had no such compuction, even as the straps of his under-sized gilded general's helm strained against his second chin. He had never seen combat, not a single day's campaigning; he had never stepped foot in Thur.
+With a hand gesture, Lancus bid his ministers sit. He said nothing as he took his seat at the head of the long mahogany table. Mother remained standing, just behind him; she was not a part of his Consilium, and yet, all the same, here she stood. He scanned the chamber. The old turkey-necked grand admiral and his aquiline nose, the balding and ever-tired president of the quaestorial council, his own baby-faced adviser of religious matters, and the grotesquely rotund grand legate of the Republic's armies. He stuffed figs and olives into his mouth from the platter of refreshments the Senatorial Temple's servants had set out beforehand. No one else touched it--too nervous or too polite, but Grand Legate Florian Baluta had no such compuction, even as the straps of his under-sized gilded general's helm strained against his second chin. He had never seen combat, not a single day's campaigning; he had never stepped foot in Thur.
 
 These men, Lancus could plainly see, were a pathetic bunch, strivers who'd sell their sisters for a ceremonial title and cowards who had never bled for what they have. They had not been chosen for their merit, but for their ability to be controlled. *Loyalty* some might, incorrectly, call it. The only exception among them was the director of the Manus Ascondito--the Republic's stoic spymaster--Zarekos Myekanadyi. Scars marred his face, and he wore an eyepatch. And he spoke little, but when he did speak, his words mattered. So unlike the others in this room.
 
@@ -1351,7 +1351,7 @@ The grand legate turned his eyes downward.
 
 "If that is the strategy we are to prusue," Zarekos spoke now, "then I am happy to announce that both Grandmaster Sericles of the Brotherhood, and Governor Pharegyus of Taurom, are dead."
 
-The privy council sat in silence a moment. Hadria smiled, teeth showing, her eyes alive for the first time since entering the chamber. "That is an unexpected, but most welcome surprise, Zarekos," Hadria said.
+The Consilium sat in silence a moment. Hadria smiled, teeth showing, her eyes alive for the first time since entering the chamber. "That is an unexpected, but most welcome surprise, Zarekos," Hadria said.
 
 Indeed, Lancus thought, with Pharegyus gone, his heirs would squabble among themselves for his inheritance, and a new governor of Taurom could bring a heavy hand to the provincials before they could rally around a successor to the impetuous House of Kaylakôlophô. "We must appoint a new governor at once," Lancus said.
 
@@ -1385,7 +1385,7 @@ The grand admiral closed the scroll, and returned it to its leather case. He con
 
 Lancus restrained himself, and retained a sullen expression at this report, but he admired the Brotherhood's work on occaisions such as these. He had seen them in action in Thur. The Vintyrmen feared them. For all of their lofty philosophy and pretensions of piety, Lancus understood that the Brotherhood of the Forgotten Heart consisted of the Republic's most ruthless, unfeeling, and efficient killers. Lancus thanked the gods that there were not so many of them.
 
-"You grotesque mound of shit," said Hadria, at last breaking the silence in the privy council chamber. "You permitted the slaughter of over six hundred Macandrian soldiers in the Aestian Peninsula? In the middle of the Republic's fucking heartland? In fucking peacetime? I knew you were stupid, but this..."
+"You grotesque mound of shit," said Hadria, at last breaking the silence in the Consilium Chamber. "You permitted the slaughter of over six hundred Macandrian soldiers in the Aestian Peninsula? In the middle of the Republic's fucking heartland? In fucking peacetime? I knew you were stupid, but this..."
 
 The grand legate tried to defend himself. "I had them outnumbered, Miodoma, three-to-one, cavalry to their infantry, complete control of the supply--"
 
