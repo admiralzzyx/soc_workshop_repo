@@ -824,7 +824,7 @@ Vorena nodded. "Purbakos, what message would you have me pass onto my client, to
 
 Suddenly, Lucius did not feel so hopeless. The number of guards around Helyopol's jail, the rage of the Kleoba underbosses, the denouncements of the Hero of Helyopol had all convinced him that in all likelihood his best friend was doomed. He had placed his hopes in continuing Alé's work, or in going out fighting. But now, he understood that, perhaps, Purbakos saw weaknesses which he could not.
 
-Vorena pondered in silence for a moment. Then, she said, "Yesterday, Nadoros the Locksmith came by, wishing me to deliver Aledonus a gift and his gratitude. You and he could come with me to visit Aledonus, in guise of my bodyguards. Purbakos, you could deliver your message to him in person. Nadoros could get a mold of the lock on Aledonus' cell...
+Vorena pondered in silence for a moment. Then, she said, "Yesterday, Nadoros the Locksmith came by, wishing me to deliver Aledonus a gift and his gratitude. You and he could come with me to visit Aledonus, in guise of my bodyguards. Purbakos, you could deliver your message to him in person. Nadoros could get an impression of the lock on Aledonus' cell...
 
 "I have to ponder this. I will send for Nadoros. Purbakos, please stay in the orphanage for a while, and I will grant your request."
 
@@ -1032,7 +1032,7 @@ Purbakos bowed his head in shame. "I confess it, yes, Miodomo! I was. But I reno
 
 Aledonus took the small package, handed to him through the bars of his cell door. Though he unwrapped it slowly, with care, once he could see and smell the food, he devoured it. As he picked at the flesh with his fingers, and ate, between bites as he spoke. "Apologies. I have not eaten in days."
 
-Nadoros then handed him a waterskin, and Aledonus drank deeply.
+Nadoros then handed him a waterskin, and Aledonus drank deeply, and as he did, Nadoros inserted a small tin rod into his cell's lock and began jostling it against the pins within.
 
 "Though there is no hope in a legal victory," Vorena said, "There is value in using this trial to win the public to your side, and there are other machinations at play. Your friends in Helyopol have not forgotten you, Aledonus. Lucius has not given up on you. Nor have we."
 
@@ -1042,7 +1042,7 @@ Aledonus sat in his cell, wondering at how food and drink, and the company of th
 
 "All of you seem quite intent on my not making peace with death." Aledonus laughed a pained laugh.
 
-"Helyopol had made its peace with death too," said Nadoros, "And then you arrived."
+"Helyopol had made its peace with death too," said Nadoros, withdrawing the tin rod, "And then you arrived."
 
 \
 \
@@ -1657,13 +1657,19 @@ The final of Vares' witnesses was Nereus' widow, Debye Balbus. She wore an elega
 
 "Good Woman Balbus," Vares said to her, "I am sorry for your recent loss, my sincerest condolences. You lived with the defendant for some weeks?"
 
+*Recent loss?* Aledonus' ears perked, and he returned, for a moment, to lucidity.
+
 "I did, for just shy of three weeks from the middle of Late Winter and into Early Spring."
 
 "As soon as you heard of Aledonus' trial," Vares said, "you rushed here, despite the overwhelming circumstances you suddenly faced, to testify against him. Please, tell the jury why."
 
 "He...he killed my husband," she said, "He put my children in danger. He is reckless, delusional, insane...murderous..."
 
-"And how did he do these things?"
+Aledonus suddenly interjected, grabbing the bars of his cage, still sitting on its floor, "What happened to Nereus?"
+
+"The defendant will keep silence until his turn to speak comes!" boomed the governor.
+
+Vares continued addressing Debye. "And how did Aledonus Macander do these things?"
 
 "He came to this city, and, while staying at the house where my children live, he planned and executed a robbery of one of Helyopol's most dangerous and powerful men--Mezkyos Ekganta. For the sake of some...gem...or maybe some vigilantism...or both...he painted a target on my family. And then my husband died, murdered." She burst then into tears, and Vares offered her a handkerchief.
 
@@ -1685,9 +1691,7 @@ What would he gain by defying his role now? His pride has been broken beneath Pe
 
 In the rancid torture chamber of the House of the Justiciar, Pecunio, and his empty eyes, numbed by moonmilk, had been the god he met amid the greatest suffering he had ever endured. And Alé knew it was folly to defy a god. Now, standing before the people of Helyopol encaged, in rags stained with blood and stinking of his own filth, beaten to inhuman form, he wept.
 
-He wept because he knew what he had to do. In a booming voice, as though crying-out, he said, "Behold, I speak truly; by the Pantheon, I swear it. In time, Heaven will confirm my testimony. The rulers of Helyopol--Governor Flavius, Procurator Vares, and each of the Kleoba underbosses--have forfeit their right to rule, their divine mandate. I speak as the heir of the anaxizô--of Heregon, Heror, and Hupatos. I speak as the heir of Vitus Macander. I repeat the message I shared in this very square weeks ago. Wrath approaches. None of us will escape it. They will not protect you from it. 
-
-"You have forsaken your little ones, your widows, and your poor. You have mocked Heaven by your sins. They cannot protect you. Nemon approaches."
+He wept because he knew what he had to do. In a booming voice, as though crying-out, he said, "Mudi died for his part in the conspiracy against the innocent! You heard me speak here not long ago. I stand by my words. The rulers of this city are guilty, and they will not escape justice. Not one of you will. Nemon approaches."
 
 Then, he slumped suddenly, and stumbled again to the floor. Neither from the people, nor from the jurors, nor the governor, nor the prosecutor, did any response--enthusiastic or fearful, mocking or critical--come. No one knew what to make of the mad and broken heir of ancient kings. Distant thunder roared; the sky grayed, and Vares moved to expedite the trial. Governor Flavius did so. He announced another recess, that the jury might deliberate, but he, and most everyone else in Helyopol, knew that they had made their decision before the trial had begun. They returned only minutes later, and pronounced Aledonus Macander guilty of the murder of Mudi.
 
@@ -1768,11 +1772,109 @@ Clarity returning to his mind, he understood such visions as nothing more than t
 
 Pecunio had served in Thur, and had heard, on occaision, of the exploits of Aledonus and Arcturus, and of the Brotherhood legionaries. Weeks ago, the crowds in the Square of Zophye had laughed at the promises of the *Hero of Helyopol*. The Kleoba underbosses had laughed too, and now two of them had died. Pecunio had heard Aledonus' speech. He had not laughed. He understood exactly what the mad princeling could do. Pecunio would kill him and kill his legend, swiftly.
 
-By noontide tomorrow, whether by the headsman's axe or under Pecunio's scalpel, Aledonus Macander would die. For now, Pecunio needed rest. He opened his drawer and uncorked the vial therein. He paused to look upon the moonmilk. One last time, a voice within warned him to turn around, to stop his wicked ways. He could not, Helyopol could not, afford to listen. He drank, and then he slept, and he did not wake up.
+By noontide tomorrow, whether by the headsman's axe or under Pecunio's scalpel, Aledonus Macander would die. For now, Pecunio needed rest. He opened his drawer and uncorked the vial therein. He paused to look upon the moonmilk. One last time, a voice within warned him to turn around, to stop his wicked ways. He could not, Helyopol could not, afford to listen. He drank, and, as tingling warmth embraced him everywhere, he slipped into a deep sleep. 
 
 \
 \
 **Chapter XXXII**\
 27-28 Early Spring IA129
 
-[wip]
+Alé had no tears left to cry. He had no anger left to struggle. He had no will left to angst, as his armored and windowless carriage approached the House of the Justiciar. All that remained, as he faced a nightmare beyond imagining, in the pit-chamber at the bottom of this house, was the quiet and final appeal to the invisible powers of Heaven. It was no theatrical affair--no grovelling gestures and no poetic words--only a simple prayer, repeated until it became as breath, in and out. 
+
+The mocking and demonic voices, which had tormented him more and more as his captivity continued, silenced, banished. Instead, cold sweat and tightly-interlocked fingers, shut eyes, and an unexpected peace were all that accompanied him as all else abandoned him.
+
+The carriage stopped. Then, its door swung open and the waning sunlight gleamed bright into its darkness. Three tin-masks led him through the jail's entrance, past its front desk, past the long hallways flanked by cells and the accused within them. They led him down the stairs, and through more cell-lined halls, and down more stairs, and so on in a spiraling path until at last they reached its terminus. There, they unlocked the iron door to Pecunio's special chamber.
+
+And in that deepest chamber, dimly-lit, as solemn and quiet as he, the jailers stripped Aledonus and again hung him by his arms. Then they awaited the arrival of the torturer.
+
+Minutes turned to hours. Pecunio did not arrive. Seeing his mouth chapped and dry, a tin-mask offered Aledonus wine diluted with water, and held him steady as he put the cup to his lips.
+
+Hours more passed. Pecunio still did not arrive. At last, one of the jailers spoke to the others. "Take him down for now, but stay in here with him. I will fetch Pecunio, and let us be done with this already." He left the chamber, locking the iron door behind him before departing. The two remaining jailers shrugged, loosed Aledonus' bonds, and let him fall onto the dingy floor. Then, after waiting only a few more minutes, using their own keys, they too left.
+
+Before Aledonus, in the faded and chipped remains of an ancient and long-forgotten fresco, appeared a man covered entirely--from boots to helmet--by plates of white steel, the face behind his visor hidden in impenetrable shadow. A mist surrounded him and filled an entire wall of the chamber. Small arcs of lightning sporadically erupted throughout this mist. A halo of winged eyes encircled the man's head. In his right hand, he wielded a blue sword.
+
+"Naliare," Aledonus whispered. This torture chamber had once not been so; it had served as a shrine to Naliarus, the Justiciar-God, the patron of this jail. Here the tin-masks once prayed and chanted and made their offerings to their lord. Alé laughed caustically at the sacrilege, years of sacrilege. 
+
+♦♦♦
+
+Another windowless carriage parked in-front of the House of the Justiciar as the first departed, off to the stables as dusk began its approach. This new carriage was not the unadorned box of iron and oak the first one was. Gilded florid patterns and maroon paint covered it, and carved and lacquered panels replaced its windows. Out stepped two hooded men in masks of porcelain--one smiling the other frowning--and silk tunics beneath boiled leather breastplates, gladii hanging at their sides.
+
+They entered the jail building. In the center of a plain circular room, a tin-mask manning its front desk, a statue of Naliarus at his back, asked the two new visitors their business.
+
+"We are servants of the House of Argentus," said one.
+
+"Our mistress, the lady Ilicia, requests the presence of the Macander. She and Pecunio await him. She would meet with him one last time before his death," the other said.
+
+"I see...I should clear this with my commander," the tin-mask said.
+
+"Is he here?" asked one of the visitors.
+
+"Well...no. A couple of us went out looking for him. It will probably be a while..."
+
+"He is at the House of Argentus, like we've said."
+
+The other visitor then said, "Shall we wait for him to come down here and confirm he sent us? I'll be sure to ask him your name so that Ilicia can reward your adherence to protocol."
+
+"Well...do you have a seal or some note from Ilicia?"
+
+"If we did would you be able to recognize it?"
+
+"Well...why the masks?"
+
+"Our masks are part of the experience our mistress intends for the Macander. She has a penchant for the theatrical; she was an actress once."
+
+The other visitor then produced a single bronze key. "And look, Pecunio gave us the key to his cell."
+
+"Yes...yes. That makes sense...okay...I'll get someone to accompany you to the prisoner's cell." He did so, leaving his post for a moment before returning with another, similarly-masked.
+
+This new jailer led them through the winding dungeon halls and cell blocks. When they passed by Aledonus' cell, and saw that it was empty, the two porcelain-masked men looked at each other, briefly, and shrugged. "The cell Pecunio told us belonged to the Macander was back there, no?" one of them asked their escort.
+
+"He's in the interrogation room at the moment," he replied, and the three, reaching a stairway, continued their descent.
+
+♦♦♦
+
+Aledonus forced himself to his feet; this took some time, but once he stood, he removed the candle from one of the bronze lanterns illuminating the chamber, burning his fingers as he opened it, and placed it before the old fresco.
+
+He looked around a while, and snatched a cockroach as it scurried by. Before Naliarus, he crushed the insect and made his prayer. "How useless it is to keep my heart pure, to do what is good, and speak what is true. How the wicked prosper. They plot against and scoff at the just, and wear their pride like jewels. And never do they suffer punishment. They have no share in men's sorrows."
+
+And yet, though justice was nowhere to be found--nor purity of heart, nor truth--though he had failed in his mad quest, and a cruel death now awaited him, he could not but love those transcendent things which had abandoned him. Thus he had made his prayer in the torture room of the House of the Justiciar, that, in some way that the mind could not fathom, the threads of fate might be so moved as to bring about vengeance--for himself, for his slain family and fallen friends, for his captured sister, for the good people of Helyopol, for the thousand blasphemies done both in this city and throughout the Republic.
+
+For a long while, he made his prayer. First with his lips, and then with an empty mind, in silence, and as the candle burned its last, in darkness too. Here, he pierced the mysteries of Heaven, as though he had read a line from Taurus' forbidden codex, and he understood what becomes of the wicked.
+
+The door to the re-consecrated chamber then opened. Two men, elegantly dressed and donning porcelain theatrical masks, entered, accompanied by a jailer. None said any words, and instead shackled his hands anew. The two porcelain-masks picked him up, to his feet, and escorted him out. Throughout their ascent, up the spiraling jail, the three of them came across dozens of other tin-masks. The few who inquired as to where they were taking the prisoner asked nothing more when the jailer accompanying them dropped the names of Ilicia and Pecunio.
+
+At the front desk, said jailer departed from them, and the two porcelain-masks took Aledonus outside. When they emerged into Helyopol's Palatial Agora, it was night--clear and starry, bearing a waxing half-moon. Not a cloud obstructed Alé's view of the milky, swirling rivers of light above, like the leaves of a sparkling tree's canopy above. He remembered the Lagu Asteriana once more, the still lake which was below as above, as he entered the lone carriage in front of the House of the Justiciar.
+
+Within, he smiled, wide and bright, as the door closed behind him, using all his remaining willpower to suppress a cry of unbound joy. The two men with him took off their porcelain masks. "Pannanus," Aledonus whispered.
+
+"Aye it's me, Miodomo. Let's get you to the orphanage, rendevouz, rest, and figure out our next move, aye?" Pannanus replied. Aledonus nodded and the carriage began to move. Using one of Nadoros' skeleton keys, Pannanus unshackled Alé.
+
+"We're not really going to Ilicia's by the way," Purbakos said, grinning.
+
+Aledonus laughed at that, and said, "Thank you, I owe you more than I can ever repay, Purbakos ek Helyopoli."
+
+"No need, Miodomo," Purbakos replied. "Well...later I could use your help rescuing my ex-girlfriend and holding a proper funeral for Valiska and her father. But, other than that, I was just glad to do a good thing for a change."
+
+"You, who did not even know me, kept hope when I had lost it. I will help you with those things, and if there is ever anything else I can do for you..."
+
+Purbakos put up a hand and laughed nervously. "I ask only that, when you conquer Helyopol and reclaim the ancient throne of the anaxizô, you allow me the honor of entering into your service."
+
+"Of course," Aledonus replied. "I just need a bit of rest first." He turned to Pannanus. "I can't stay at the orphanage for long. The Kleoba won't stop hunting me, and I won't endanger the children there."
+
+"Understood, Miodomo," Pannanus said. "We'll figure all of that out very soon. Just got to meet-up with Vorena and Lucius, and we can get out of the city and wait for Amnar and the Brotherhood to arrive. Just let your mind rest a spot. You've been through a lot."
+
+"Yes," Alé grinned. "I suppose I have." He pondered the words which had been revealed to him in Pecunio's chamber, in the forgotten shrine of Naliarus. It had been his father's voice, from the realms beyond the flesh.
+
+Once, when Aledonus was a child, Almius had worn the hood and toga of an oracle, and it fell on him to foretell the gods' future will for the pastures and fields of the Daebariae. Upon a altar, built in the open air, atop a hill, he had spilled wine from a sacred chalice. It slid across the white marble like a serpent hunting its prey, and in its river-like flow, his father's eyes opened to the secrets of the divine.
+
+"A thousand thousand tales," Almius had said to him before Naliarus' fresco, "the thieves seek the gold hidden away in the night, the sailor to return to his wife's embrace, the hero to do his father's will, the villain to justify his transgression lest it drive him mad. The cosmic drama, playing itself out through our dreams and through our lives through time, in the stars and in the leaves. What beauty there is in the tears and joys of man, who yearns for that which he knows not, and he knows it all too well.
+
+"Even the clamoring motions of evil are but the same yearning which knows not what it has lost. But worry not, my son; it is impotent in the end. That yearning is not your enemy. Rather, it is your greatest friend. That yearning is the unseverable golden thread leading you home, and things have become dark, Alé, I know, and you have forgotten home, but it is so majestic a place. If only you knew what awaited you on the other side of this trial. If only you knew that all the cosmos yearned for it as you do. Reality itself cheers you on, even her in the deepest pit. Lose not hope; the night is almost over; the coast is in sight. You have become a man, and have already given your heart to him who knows not but love. Just a little longer, I promise."
+
+The carriage came to a sudden halt. The shuffling of feet could be heard outside. Pannanus knocked on the wall behind him. "Zandrilos? What's going on out there?"
+
+[wip: Ikra's interception]
+
+♦♦♦
+
+[wip: Aledonus' execution]
