@@ -1797,7 +1797,7 @@ Before Aledonus, in the faded and chipped remains of an ancient and long-forgott
 
 ♦♦♦
 
-Another windowless carriage parked in-front of the House of the Justiciar as the first departed, off to the stables as dusk began its approach. This new carriage was not the unadorned box of iron and oak the first one was. Gilded florid patterns and maroon paint covered it, and carved and lacquered panels replaced its windows. Out stepped two hooded men in masks of porcelain--one smiling the other frowning--and silk tunics beneath boiled leather breastplates, gladii hanging at their sides.
+Another windowless carriage parked in-front of the House of the Justiciar as the first departed, off to the stables as twilight drew to a close. This new carriage was not the unadorned box of iron and oak the first one was. Gilded florid patterns and maroon paint covered it, and carved and lacquered panels replaced its windows. Out stepped two hooded men in masks of porcelain--one smiling the other frowning--and silk tunics beneath boiled leather breastplates, gladii hanging at their sides.
 
 They entered the jail building. In the center of a plain circular room, a tin-mask manning its front desk, a statue of Naliarus at his back, asked the two new visitors their business.
 
@@ -1843,7 +1843,7 @@ For a long while, he made his prayer. First with his lips, and then with an empt
 
 The door to the re-consecrated chamber then opened. Two men, elegantly dressed and donning porcelain theatrical masks, entered, accompanied by a jailer. None said any words, and instead shackled his hands anew. The two porcelain-masks picked him up, to his feet, and escorted him out. Throughout their ascent, up the spiraling jail, the three of them came across dozens of other tin-masks. The few who inquired as to where they were taking the prisoner asked nothing more when the jailer accompanying them dropped the names of Ilicia and Pecunio.
 
-At the front desk, said jailer departed from them, and the two porcelain-masks took Aledonus outside. When they emerged into Helyopol's Palatial Agora, it was night--clear and starry, bearing a waxing half-moon. Not a cloud obstructed Alé's view of the milky, swirling rivers of light above, like the leaves of a sparkling tree's canopy above. He remembered the Lagu Asteriana once more, the still lake which was below as above, as he entered the lone carriage in front of the House of the Justiciar.
+At the front desk, said jailer departed from them, and the two porcelain-masks took Aledonus outside. When they emerged into Helyopol's Palatial Agora, the rainstorm and dark clouds had passed as quickly as it had arrived. It was night--clear and starry, bearing a waxing half-moon. Not a cloud obstructed Alé's view of the milky, swirling rivers of light above, like the leaves of a sparkling tree's canopy above. He remembered the Lagu Asteriana once more, the still lake which was below as above, as he entered the lone carriage in front of the House of the Justiciar.
 
 Within, he smiled, wide and bright, as the door closed behind him, using all his remaining willpower to suppress a cry of unbound joy. The two men with him took off their porcelain masks. "Pannanus," Aledonus whispered.
 
@@ -1855,11 +1855,11 @@ Aledonus laughed at that, and said, "Thank you, I owe you more than I can ever r
 
 "No need, Miodomo," Purbakos replied. "Well...later I could use your help rescuing my ex-girlfriend and holding a proper funeral for Valiska and her father. But, other than that, I was just glad to do a good thing for a change."
 
-"You, who did not even know me, kept hope when I had lost it. I will help you with those things, and if there is ever anything else I can do for you..."
+"You, who did not even know me, kept hope when I had lost it. I shall help you with those things, and if there is ever anything else I can do for you..."
 
 Purbakos put up a hand and laughed nervously. "I ask only that, when you conquer Helyopol and reclaim the ancient throne of the anaxizô, you allow me the honor of entering into your service."
 
-"Of course," Aledonus replied. "I just need a bit of rest first." He turned to Pannanus. "I can't stay at the orphanage for long. The Kleoba won't stop hunting me, and I won't endanger the children there."
+"Of course," Aledonus replied, joining in the laughter. "I just need a bit of rest first." He turned to Pannanus. "I can't stay at the orphanage for long. The Kleoba won't stop hunting me, and I won't endanger the children there."
 
 "Understood, Miodomo," Pannanus said. "We'll figure all of that out very soon. Just got to meet-up with Vorena and Lucius, and we can get out of the city and wait for Amnar and the Brotherhood to arrive. Just let your mind rest a spot. You've been through a lot."
 
@@ -1873,8 +1873,150 @@ Once, when Aledonus was a child, Almius had worn the hood and toga of an oracle,
 
 The carriage came to a sudden halt. The shuffling of feet could be heard outside. Pannanus knocked on the wall behind him. "Zandrilos? What's going on out there?"
 
-[wip: Ikra's interception]
+Aledonus felt a familiar, and unwelcome, presence. "An agent of Nemon," he said. As he exited the carriage, Pannanus handed him a dagger. Aledonus' companions then followed him out. A woman with skin as white as pearl and a man attired *entirely* in black leather stood side by side ahead of them. Both were Ratul.
+
+"Be warned, abominations, that my blood is as the rays of the sun to you," Aledonus said.
+
+"I know, heir of Heror," the woman replied. "I would prefer we not fight, but if you force me, I doubt you could protect your companions before my man would slay them. Let us briefly converse instead. I am called Ikra."
+
+"You serve Nemon," Aledonus said.
+
+"I do, though I take no joy in it," she said. "Nonetheless, he bid me watch you closely since you interrupted the flow of innocent blood. I commend your guile, but Nemon cannot allow you to live. I am truly sorry."
+
+"You're delusional if you think we will let you take him!" Pannanus roared, drawing his blade. Purbakos followed in suit.
+
+"You are here, and you are not yet attacking," Aledonus said. "You have something you believe I would trade my life for?"
+
+Ikra nodded, smiling. "I have Lucius. He succeeded in killing Pecunio, but not before losing consciousness himself. He came to my House of White Roses as a blood offering, a gift from Gaius the Thinker, in exchange for some future favor. But neither I, nor any of my kind there, drank him unto death. Instead, I used my arts to heal him, and to bind him to me as my thrall. He would have surely died otherwise. Now, in my care, he will be among the few who survive Nemon's *punishment* of this city.
+
+"If you should accept to return to the House of the Justiciar, and submit to your execution, I will swear that I will not harm him--that Lucius will live. Further, I will treat him well and protect him; he shall live in a gilded cage. If, however, you refuse, I will hand him over to my subordinates, and they will delight in their cruelty against him.
+
+"This is my offer to you, Aledonus Macander."
+
+"I know my friend," Aledonus replied. "He would rather death than to live thusly." He drew his dagger across his palm and squeezed tight his cut hand into a fist.
+
+Ikra and her guard took a step back. Her eyes, fluttered, caught by a wave of lust and fear. "Think carefully," she said, "You're in no state to fight. And my man can fell your companions with ease. You know this."
+
+"I bet I can cause you a lot of pain before you can kill us," Aledonus said. "If I agree to hand over my life, Lucius goes free. You can tell him I order him to return to Aestia if you'd like, but you will release and unbind him."
+
+Staring at the blood dripping from his fist to the ground, Ikra replied, "Nemon would not appreciate my releasing him."
+
+"Nemon won't appreciate your keeping him alive."
+
+"Very well, Aledonus, I accept your terms," she said. "I invoke the spirit of Tswangal, and the power of the voidborne Rakar Elders; in their name I swear to abide by your terms. If you should submit to your execution tomorrow, and return to the custody of the House of the Justiciar, I will free Lucius from his bond to me and release him from my captivity, and I will not cause any harm whatsoever to come to him. And if I should betray this oath, may death and the unending hunger after come unto me." With a thin blade, which she had hid in the folds of her dress, she pricked her finger, and let three drops of her black blood fall onto the streets of Helyopol. "Good enough?"
+
+Aledonus nodded.
+
+"Miodomo," asked Pannanus, "are you certain?"
+
+"You can't do this. It can't just end like this," said Purbakos, red with anger.
+
+Aledonus turned to his companions. "Justice belongs to Heaven alone. You and Lucius saved me from the tormentor, and I owe you each my life. Take Lucius, flee the city, and continue this fight. Save my republic from Nemon."
+
+Pannanus groaned and took hold of Aledonus' forearm, and brought him in for an embrace. "For Amnar's sake, I will do as you have asked. I was glad to have met you, young Macander, and I don't regret a moment of our short time together. Pray for us from the Nedermundus, yea?"
+
+"Of course," grinned Alé, "and tell Amnar I thank him, for everything he's done for me since my boyhood. I just wish I could've repaid him for it all." Pannanus nodded as Aledonus then turned to Zandrilos, and they too shared a short embrace and a quiet smile.
+
+To Purbakos, Aledonus said, "I regret we never had the chance to get to know one another. My friends will help you rescue Megalye. And our coffers are yours to ensure your friend and her father have a proper funeral, in the fashion of their ancestors. Yours is a debt I also will not get the chance to repay. I am sorry. Thank you." 
+
+Purbakos fell to his knees and hugged Aledonus at the waist; he cried into the hem of his tunic. "I refuse to believe this. It makes no sense, Miodomo...but if my anax commands it, I will do as he commands. Please, allow me to plunge my blade into the vampire whore and her manservant!"
+
+"I wish I could," Aledonus replied, "but you would die for nothing. Please, Purbakos, allow me to give my life for Lucius'. Obey me in this, please."
+
+Sniffling, Purbakos released him, and as wiped his tears on his hairy forearm, he said, "As you command, I will do. Pray for me too from Arcadia. Pray for Helyopol."
+
+Aledonus nodded. "I will." He turned back around, and began to walk toward the two Ratul. Ikra's guard threw him a rag, with which Alé wrapped his wounded hand. He accompanied them into the shadow, back to the House of the Justiciar, where he would wait until morning and then die, no longer wishing for death. 
 
 ♦♦♦
 
-[wip: Aledonus' execution]
+"How did you find me, abomination?" Aledonus asked Ikra as they proceeded toward the jail.
+
+"My agent, G'akdzwu," she replied, motioning an open hand toward her guard, "watched you during your time in jail. There is a secret entrance few, even among the priest-jailers of Naliarus, know of in the dungeon's depths, which one can reach if he knows the way through the city's sewers and catacombs.
+
+"He witnessed what Pecunio did to you in Naliarus' oratory. I am truly sorry. Like my own kind, men are capable of such cruelty. I promise you, with Pecunio's death, you will face no torture tonight. And tomorrow, your death will be by the sharpened axe, swift."
+
+"I appreciate that," Aledonus replied.
+
+"I envy you," Ikra said, smiling, her eyes black except for her shining pupils. "You will die, and you will be with your family, and beyond Nemon's reach. My kind live long lives, but when our time comes, we have only eternal hunger to look forward to."
+
+"I should like to know something, since it seems you have eyes everywhere. How did Nereus die?"
+
+G'akdzwu chuckled. "I killed him, cattle. I cut him down and drank him dry, along with his grandmaster and Pharegyus of Taurom."
+
+"Why?" Aledonus asked, ignoring the Ratul's taunting.
+
+"Ilicia asked it of me," answered Ikra, "likely on behalf of the same optimate conspirators who had your family massacred. In exchange for tolerance and blood offerings, we do her and the other rulers of Helyopol occaisional favors.
+
+"They were going to kill Nereus before you arrived, sooner or later. The entire Brotherhood was slated for death from the moment it was decided to kill the Macandri. If anything, your arrival here has given them, however small it may be, a fighting chance."
+
+Aledonus nodded and thanked her. For the rest of the way, they conversed no more. At the front desk, he returned to the custody of the tin-masks, who locked him anew in his old cell. Some time later, they brought him bedding and pillows, and a bowl of hot stew. Along with it, a vial with a clear, somewhat viscous substance, and an attached note.
+
+*Drink before sleeping. It will ease your pain and heal you. You have suffered enough.*
+
+It was signed by Ikra.
+
+Aledonus ate, and then slept. He did not recall his dreams, if he had any that night, and when morning came, the lantern light of his jailers served as the dawnlight by which he awoke. He arose, rested and restored, though old wounds still ached just a little.
+
+With no anxiety in his heart anymore, nor sorrow nor blistering anger, he followed the tin-masks outside and into their armored carriage. They did not go quite so far this time. It was not in the Square of Zophye that Procurator Vares and the other magistrates had chosen to carry out this rushed execution, but upon the sands of the great Stadium of Helyopol.
+
+When the carriage door opened again, the sun had climbed a little higher, but still it was dawn. The crowd which filled the lower tiers of the stadium's stone seats was not so large as that which had attended his trial, but neither was it small. The governor was not in attendance, and instead Vares, accompanied only by bodyguards and his body-slave, sat in the governor's box, amid the stands. 
+
+On the sand itself, a few dozen city watchmen stood in two lines, flanking the temporary wooden platform which had been set-up in the stadium's center. Upon the platform, a black-cowled priest of Naliarus awaited him, standing, axe in hand, by the chopping block. A wicker basket sat adjacent to it. Above, amid deep blue skies, a fleet of clouds like sheep's wool sailed by.
+
+As Aledonus emerged through the arched tunnel and into the stadium, he heard the band, situated among the stands, begin to play--the thumping of a giant drum, the sounding of brass horns and bone flutes. The jailers accompanying him began to march to its beat, and so did he. Though Aledonus knew Vares had set them up so that their music would drown out any last words he might attempt to give, he had not intended on saying anything. He had said what he had come to this city to say; Helyopol was now in the gods' hands.
+
+With only a slight limp, he walked by the lines of watchmen, and up the steps to the executioner. He stood now before the chopping block, and after a short cadence by some flautist, the music ceased. Before leaving the platform, one of the tin-masks then gagged him.
+
+Vares announced that Aledonus Macander was condemned to die by the authority of the United Republics of Aestia, and addressed the crowd with some oratory about the values which give us strength and the importance of the rule of law. The crowd did not listen because, high up, amid the rolling clouds, a winged serpent flew by, its head adorned as by a mane of flame.
+
+Then, the time came. The executioner tapped Aledonus' shoulder, and he knelt, and placed his head upon the block, and looked into the bottom of the empty basket. Then he closed his eyes, and smiled, and remembered long-gone better days.
+
+A woman's voice echoed in the distance, and it grew closer. It was the Reverend-Mother Vorena's. Alé opened his eyes and turned his head to see. Following her, he saw several of her temple guardsmen, and also Pannanus, Zandrilos, Purbakos, Ariela, and even Titus, with tight bandages and leather strap about his head, and a bow in his hand. And following them, another crowd poured into the stadium, curious to see what the high-priestess of Agapa had been shouting about.
+
+"He is pardoned!" screamed Vorena at the top of her lungs, again and again as she approached the executioner's platform. "Free him at once." She held high in her hands a large, encased scroll.
+
+With dozens of provincial auxiliaries in tow, and then dozens more city watch commanded by their prefect, Vares descended from the stands, and also came onto the sand. He stormed ahead of his guard, yelling, "Madwoman! Begone from here before I have you beaten like a stray dog!"
+
+Purbakos rushed out from behind Vorena and shoved Vares to the ground. "You can't talk to the high-priestess like that!" He then began to tustle with a couple of the auxiliaries until the roaring concurment of the crowd convinced them to release him and back away.
+
+Vares, furious, and refusing his body-slave's help, made it back to his feet. He snatched the scrollcase from Vorena and withdrew its contents, discarding the case as he unrolled the papyrus.
+
+"By the decree of myself, His Most Serene Highness, the Doxe Lancus Maximus, the citizen Aledonus Macander, son of Almius Macander, is to be pardoned of any and all crimes committed since the twenty-sixth of Late Winter of the 129th year of our republic's unification. He is to be released from any detention, spared any lashings, forgiven any fines, and spared execution, effective immediately," said Vorena as Vares read. "You will see there, clear in the wax, the unmistakable seal of the doxe, Procurator. Release Aledonus at once!"
+
+"This...this is a forgery!" Vares yelled as he began to tear at the document, but Pannanus and Purbakos took hold of his arms as the temple guard kept the auxiliaries and watchmen at bay. When they had pried the pardon from Vares' arms, they threw him back at his guards. The watch and the auxiliaries quickly took the procurator behind them, and formed two spear walls.
+
+"You, executioner!" Vares said, "the pardon is a forgery. Proceed to give the condemned his lawful punishment. Now!"
+
+Titus knocked an arrow in his bow and aimed it at the executioner, who threw down his axe without hesitation, hopped off the platform, and ran.
+
+"Prefect Martinus," Vares addressed the watch prefect who stood nearby him with gladius drawn, "We outnumber these rogues. I hereby charge Vorena with insurrection, with aiding-and-abetting a known criminal, and with conspiracy in the murder of Mudi. Seize her and cut down anyone who would dare intervene!"
+
+"No," Martinus replied. "We've got to get out of here." The crowd on the sand began to roar as they heard Vares' charges, and the crowd in the stands joined them, and began to descend onto the sand themselves. Stale crusts of bread, shards of pottery, womens' sandals, and other debris began to shower the shields of the watchmen and auxiliaries.
+
+The auxiliary prefect nodded in agreement with Martinus, and, despite Vares' protestations, they forcibly escorted him out of the stadium and back to the palace amid the mocking jeers of the people. The tin-masks had also long-since evacuated.
+
+Pannanus and Zandrilos helped Aledonus down from the platform, and when he had rejoined Vorena and her guards, and their friends, they all began to depart the stadium.
+
+Still alight with a newfound energy, intoxicated by a sudden wave of excitement and a hunger for vengeance, the crowds too left the stadium, and trashed the shops and vandalized the houses of the surrounding district. The city watch would spend the rest of that day putting down sporadic riots which, throughout the slum districts, arose in a growing circle radiating forth from Helyopol's stadium.
+
+After Vorena's party had passed through the arched tunnel, and back into the streets of Helyopol, the physician Theyomnon came up to them and greeted Aledonus against the background noise of cheering and stampeding crowds all around them.
+
+"Aren't you worried about Mezkyos seeing you?" Aledonus asked him.
+
+"No," replied Theyomnon, "he's dead. Bopor's leading the House of Delight now."
+
+"Huh," said Alé, "it would seem I've missed a thing or two during my detention. So, then, physician, are you coming with us?"
+
+"It's that or work for Bopor," he replied. 
+
+"Fuck Bopor," Purbakos interjected.
+
+"Would you be willing to take me on?" Theyomnon asked.
+
+"Well, we're a bit short on funds to pay you with, at least for a while. The money Nereus' left us is starting to run out," Aledonus replied, "but if you can be flexible as regards salary..." He looked Theyomnon in the eye. "Then I would be happy to have the man who saved my life in my service."
+
+Theyomnon smiled and nodded, and shook hands with Aledonus.
+
+"We need to get out of the main roads as soon as possible," Pannanus said. "These crowds are getting dangerous fast."
+
+Theyomnon then accompanied Aledonus and his friends as they made their way, along lesser-walked streets, toward the Orphanage of the Temple of Agapa, amid the crashing of windows, the collapsing of vendors' stalls, and the shouts calling for the heads of the rulers of the City of the Sun.
