@@ -891,11 +891,11 @@ Naevius swung; Aledonus dodged, and Arcturus grabbed Naevius' leg and pulling it
 
 The knocking had interrupted his sleep. Amnarillaeus opened the door and found Aledonus before him. The young man shook. "Naevius killed them," he said, and Amnarillaeus led him inside, and sat him down. "I didn't do anything to stop it. Arcturus said father would have me come here, but I shouldn't have listened. I let my family die, Amnar."
 
-Amnarillaeus poured a dark brown liquid from a vial into a cup, and placed it before Aledonus. "Tincture of valerian root. Drink it." Aledonus did so. Amnar then said, "Tell me exactly what happened as calmly as you can."
+Amnarillaeus unquarked a small clear bottle of some pale yellow liquid, poured a little into a cup, and placed it before Aledonus. "Tincture of blue scutellaria. Drink, still yourself a moment, and tell me exactly what happened."
 
-Aledonus breathed deeply. He was silent a little while. "My family is dead. My mother, my father, my brother. Naevius and some other Mirmidons killed them."
+Aledonus did drink, and he breathed deeply. He said, "My family is dead. My mother, my father, my brother. Naevius and some other Mirmidons killed them."
 
-Amnar put his hand to his face to hide it. His heart was aflame with wrath and fear. He had not expected this. Was it even true, was young Master Aledonus somehow confused? Had he but suffered a bad dream? He looked at Aledonus, who stared at the empty cup. His still face had softened. His shaking had stopped. Suddenly, he rose and rushed to the empty chamber-pot in Amnar's apartment, and he vomited. Amnar took his cup and filled it with water from a pitcher on his counter. He went over to Aledonus and helped him to the bedroom. Bringing the water, he said, "What did you see with your own eyes, hear with your own ears?"
+Amnar hid his face in his hands. His heart was aflame with wrath and fear. He had not expected this. Was it even true, was young Master Aledonus somehow confused? Had he but suffered a bad dream? He looked at Aledonus, who stared at the empty cup. His still face had softened. His shaking had stopped. Suddenly, he rose and rushed to the empty chamber-pot in Amnar's apartment, and he vomited. Amnar took his cup and filled it with water from a pitcher on his counter. He went over to Aledonus and helped him to the bedroom. Bringing the water, he said, "What did you see with your own eyes, hear with your own ears?"
 
 Aledonus drank deeply. "I saw Arcturus die after he told me what happened. He died at Naevius' hands, I saw that. Naevius himself told me that my mother was dead."
 
@@ -905,15 +905,15 @@ Aledonus drank deeply. "I saw Arcturus die after he told me what happened. He di
 
 "We will, Alé. But we need to leave this place tonight, now. Naevius may know that you've come to house of your old tutor. There is a Brotherhood master, a trusted friend of mine; he owns a small inn not far from here. He can hide you better than anyone I know, and give us shelter tonight. Can you walk?"
 
-Aledonus nodded. Amnar gathered a bag of coins and the vial of tincture. He took two cloaks, and threw one to Aledonus, and he put the other on himself. The two left at once, and Amnar led Aledonus through back alleys and narrow streets until they arrived at the inn, and knocked upon its door.
+Aledonus nodded. Amnar took only a bag of coins and a few irreplaceable things. He grabbed two cloaks, threw one to Aledonus, and put the other on himself. Then the two left at once, and Amnar led Aledonus through back alleys and narrow streets until they arrived at the inn, and knocked upon its door.
 
 A man with a thick black beard, and salt-and-pepper hair, answered, "Amnar?"
 
 "Carolus," he replied, "we need shelter."
 
-The innkeeper looked upon Aledonus, shining candlelight upon him, and recognized his face under the hood of his cloak. "Of course, come in you two. Come in." He led them to a room in the basement floor. Amnar and he exchanged brief and polite words, and then he left them alone.
+The innkeeper looked upon Aledonus, shining candlelight upon him, and recognized his face under the hood of his cloak. "Of course, come in you two. Come in." He led them to a room in the basement floor. Amnar and he exchanged brief and polite words, and then he left them alone, promising that if they had need of anything, he would provide it.
 
-"Swallow a bit of this again, you lost the other dose," Amnar handed Aledonus the vial, and he did as asked. "You mentioned earlier, your father's last wishes? That you meet with me?"
+Amnar asked Aledonus, "You mentioned earlier your father's last wishes? That you meet with me?"
 
 "My father said three words as his last--my name, your name, and the diamond. It must be a reference to our family heirloom, the Forgotten Heart. Please, Amnar, tell me how we will rescue Aleanna?"
 
