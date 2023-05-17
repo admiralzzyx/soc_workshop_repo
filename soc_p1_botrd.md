@@ -80,23 +80,15 @@ The servant brought the children water, and they sat in silent thought for some 
 **Chapter I**\
 01-02 Early Spring IA129
 
-The icon of the Lion-Dragon stared back at Aledonus with fierce eyes, but he saw the divine sorrow there too. "Was it done so that I might know your pain? What it is like to lose a father?" The icon remained silent. "But it was not enough to sate your anger with us. You let them take not just my father, whom I loved as dearly as you yours, but also my mother, and my brother, and to my sister you permitted even worse--to be a hostage, as chattel in the house of our enemies. You could have at least shown her pity, and killed her. You could have at least killed me.
+The icon of the Lion-Dragon stared back at Aledonus Macander with fierce eyes, but he saw the divine sorrow there too. Five days ago, in the night, his family had died, betrayed by their bodyguards. On that night, confusion and rage had ruled him. Forces beyond his understanding had moved his feet, and, in obedience to his father and elder brother, they had ensured his escape. Unbounded, wroth hatred thereafter took over; for himself, for the murderers, for the world. His little sister alone had been spared, taken captive, to be forcibly married to those who had slain her loved ones.
 
-"O vengeful god, you take far more than is yours to take, and yet even your mercies are cruel. I demand to know, as your own blood, why you have kept me in this rotting, dying world, and worse yet, delivered me to the very heart of its darkness--to *Helyopol*?"
+He had channeled that rage into following Amnarillaeus, his old teacher and friend to this city, Helyopol, where, as his father's dying wish, he sought a certain artifact, an heirloom, the red diamond called the *Forgotten Heart*. Lucius', his childhood friend's, uncle had given him shelter in his house in the city. For five days, he wept, and drank too much wine, and slept.
 
-Helyopol, the microcosm-city at the center of the world. Callousness and greed, lust and cowardice, despondency and death--ever since Aledonus had left the tranquil vale which was his childhood home, the world's rot marred every place he went. They marred every person he met. Gradually, they marred him too. And with each passing year, it worsened, until one day, they started taking away everything and everyone he loved.
+Gradually, he ran out of tears, and his body relaxed, for the most part. What remained was the truth of what had happened, knowledge now understood, whether passionately or dispassionately. He lived yet because he was a coward. Many times, and to the world, he had pretended otherwise--such as when he marched with the Legion in snowy, blood-soaked Thur far to the north. He had been afraid then; for years, he had been afraid. He did brave things for fear of his fear being known, but he had been afraid, and that fear had never abated.
 
-Aledonus looked at Draconus' gold-scaled hands, handing to his forefather, Vitus, that red diamond--that cursed and enigmatic relic, whose mystery at once drew him in and enraged him.
+On that night five nights ago, Amnarillaeus had promised him that his warrior-order, that Brotherhood of the Forgotten Heart, from among whom the traitors had come, would rescue his sister. It would likely not succeed. The Brotherhood itself, those who had remained loyal and true, would have their hands full. The same enemy who plotted the slaughter of the Macandri plotted the annihilation of the Brotherhood. Aleanna would marry the man they bid her marry, and Aledonus prayed she might forget her old life and find some new happiness, or, if it be her preference, that she should find a good death soon.
 
-Tears threatened to overtake him, but with a great exertion of will, he collected himself, and met eyes once again with the icon of the king of the gods. "Was it that I should fulfill one last duty for you, O Dragon-God? That I recover the prized gem stolen from your horde?" 
-
-The icon did not respond. 
-
-"Let us do a trade," Aledonus said, "If I recover your red diamond, that forgotten heart, as is both your will and that of my father in the Hidden Valley of Heroes, you must grant me death."
-
-He sat in silence, meditating for a few minutes. These past five days, he had eaten only a little bread, and drank too much wine. He had been asleep more than he had been awake. His dreams had been worse than nightmares, for they had been full of fond memories of better times, remembrances of home. The good times were those that echoed into eternity. That is why they, and not the anxieties and arguments of the past, haunted his dreams. 
-
-Aledonus knew that these sweet dreams were the comforts of his compassionate mother, sent to him from the next life. And as much as they stung him when he awoke, he dared not even think to wish them away. Even as his heart ached with loss in the morning, he felt an inner warmth too and then his mind could not but move itself to two thoughts--first, of his mother Helena, and second, of that red diamond.
+"Let us do a trade, O Divine Ancestor," Aledonus said to the icon of Draconus before him in this dark, candle-lit room. "I find your red diamond, and, in exchange, you grant me death." He felt a rush of warmth within, coursing through his blood, and he wondered if it had been Heaven's acceptance of his offer.
 
 Through his room’s door, he heard an unfamiliar woman's voice offer a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--were having their breakfast. Nereus spoke, "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. You interrupt nothing, and I am honored to have you in my house. May I offer you anything--food, drink?" 
 
@@ -826,7 +818,9 @@ Lalus took his foot from the pool and placed it back into the sandal. He faced A
 
 "This is not my house, and I am not your host," said Aledonus. "What have you come to tell me?"
 
-Lalus rolled his eyes. "You're a bore, aren't you? No idea what Vares sees in you. Anyhow, the ceremony is to happen in three days--that is, the sixth day of Early Spring--at three hours past noon. It will happen on the grand balcony of the gubernatorial palace before an audience gathered in the Square of Zophye. It won't be a long and drawn out affair so don't worry. First, we'll make you look nice, and then Vares will give his little speech, and then he'll introduce you. Governor Flavius will present you with a ceremonial sword of some sort, I don't know quite what. After that, you'll make your speech." He handed Aledonus a papyrus. "It's something nice, written by a very witty slave the province owns--hero's words to uplift the people and all of that. Anyway, after you've made your little speech, you will salute the people and exit, and...that's about it for you. The governor's wife will be hosting a little banquet after, but that's just hand-shaking. You'll probably want to be gone before the actual fun starts."
+Lalus rolled his eyes. "You're a bore, aren't you? No idea what Vares sees in you. Anyhow, the ceremony is to happen in three days--that is, the sixth day of Early Spring--at three hours past noon. Short notice, I know, but that's how it worked out. 
+
+"It will happen on the grand balcony of the gubernatorial palace before an audience gathered in the Square of Zophye. It won't be a long and drawn out affair so don't worry. First, we'll make you look nice, and then Vares will give his little speech, and then he'll introduce you. Governor Flavius will present you with a ceremonial sword of some sort, I don't know quite what. After that, you'll make your speech." He handed Aledonus a papyrus. "It's something nice, written by a very witty slave the province owns--hero's words to uplift the people and all of that. Anyway, after you've made your little speech, you will salute the people and exit, and...that's about it for you. The governor's wife will be hosting a little banquet after, but you'll probably want to be gone before the actual fun starts."
 
 Aledonus read the written speech without comment.
 
@@ -834,18 +828,18 @@ Aledonus read the written speech without comment.
 
 "Is there anything else?"
 
-Lalus rolled his eyes again. "Given your surname, I thought you'd be more fond of the adoration of the mob. This is your chance to slake that Macander powerlust, just a little." He smirked. 
+Lalus rolled his eyes again. "Given your surname, I thought you'd be more fond of the adoration of the mob. This is your chance to slake that Macander vainglory and powerlust, just a little." He smirked. 
 
 "Do you speak with everyone so brazenly, slave?"
 
-"Only the handsome ones," Lalus replied. "At any rate, report to the governor's palace at no later noon in three days. Remember that." He stood and stretched, took one last fig, plopped it into his mouth, and approached the front door. "Have a good day," he said, and then, with an exaggerated bow, "Miodomo."
+"Only the handsome ones," Lalus replied. "Oh relax; I was joking. At any rate, report to the governor's palace at no later noon in three days. Remember that." He stood and stretched, took one last fig, plopped it into his mouth, and approached the front door. "Have a good day," he said, and then, with an exaggerated bow, "Miodomo."
 
 <br>
 
 **Chapter IV**\
 26 Late Winter IA129 
 
-Dread. Aledonus was pressed into his bed by a cold, invisible hand. Its electric tendril fingers caressed and choked every fiber of his body, and Dread was in the corner staring at him, sitting on a table. Its body a writhing of worms, from its mouth tentacles hung, moving gently about in the air as if in some thick water, and from the three black eyes on either side of its head, Dread beheld Aledonus and whispered its wordless song.
+Dread. A cold, invisible hand pressed Aledonus into his bed. Its electric tendril fingers caressed and choked every fiber of his body, and Dread was in the corner staring at him, sitting on a table. Its body a writhing of worms, from its mouth tentacles hung, moving gently about in the air as if in some thick water, and from the three black eyes on either side of its head, Dread beheld Aledonus and whispered its wordless song.
 
 His door opened slowly and deliberately; he could see it open but could not hear it. A man in the segmented plate armor and purple cloak of the Mirmidon Guard entered--this man had sworn to protect the Macander family, but he was not here as a protector. The guardsman had his gladius in-hand. He approached Aledonus awkwardly, seeing in the moonlight that his mark's eyes were open, following him, and yet the body did not move.
 
@@ -867,7 +861,7 @@ Aledonus finished cutting his sheets, and began to wrap them around his brother.
 
 "I have to try. She's our sister."
 
-"Father called me to his side as he bled in his bed. He spoke but three words--your name, the name of Amnarillaeus, and *the diamond*. You must meet Amnarillaeus immediately. Flee, and meet him, and tell him these three words; it is our father's dying will. You must--"
+"Father called me to his side as he died. He spoke but three words--your name, the name of Amnarillaeus, and *the diamond*. You must meet Amnarillaeus immediately. Flee, and meet him, and tell him these three words; it is our father's dying will. You must--"
 
 Naevius arrived, in his armor, sword drawn.
 
@@ -893,7 +887,7 @@ The knocking had interrupted his sleep. Amnarillaeus opened the door and found A
 
 Amnarillaeus unquarked a small clear bottle of some pale yellow liquid, poured a little into a cup, and placed it before Aledonus. "Tincture of blue scutellaria. Drink, still yourself a moment, and tell me exactly what happened."
 
-Aledonus did drink, and he breathed deeply. He said, "My family is dead. My mother, my father, my brother. Naevius and some other Mirmidons killed them."
+Aledonus did drink, and he breathed deeply. As soon as his nerves permitted him to speak with clarity, he said, "My family is dead. My mother, my father, my brother. Naevius and some other Mirmidons killed them."
 
 Amnar hid his face in his hands. His heart was aflame with wrath and fear. He had not expected this. Was it even true, was young Master Aledonus somehow confused? Had he but suffered a bad dream? He looked at Aledonus, who stared at the empty cup. His still face had softened. His shaking had stopped. Suddenly, he rose and rushed to the empty chamber-pot in Amnar's apartment, and he vomited. Amnar took his cup and filled it with water from a pitcher on his counter. He went over to Aledonus and helped him to the bedroom. Bringing the water, he said, "What did you see with your own eyes, hear with your own ears?"
 
@@ -909,15 +903,17 @@ Aledonus nodded. Amnar took only a bag of coins and a few irreplaceable things. 
 
 A man with a thick black beard, and salt-and-pepper hair, answered, "Amnar?"
 
-"Carolus," he replied, "we need shelter."
+"Carolus," he replied, "we need shelter--some place Naevius does not know of."
 
-The innkeeper looked upon Aledonus, shining candlelight upon him, and recognized his face under the hood of his cloak. "Of course, come in you two. Come in." He led them to a room in the basement floor. Amnar and he exchanged brief and polite words, and then he left them alone, promising that if they had need of anything, he would provide it.
+The innkeeper looked upon Aledonus, shining candlelight upon him, and recognized his face under the hood of his cloak. "Of course, come in you two. Come in." He led them to a room in the basement floor, into an annex hidden behind some barrels and a false wall. Amnar and he exchanged brief and polite words, and then he left them alone, promising that if they had need of anything, he would provide it.
 
 Amnar asked Aledonus, "You mentioned earlier your father's last wishes? That you meet with me?"
 
 "My father said three words as his last--my name, your name, and the diamond. It must be a reference to our family heirloom, the Forgotten Heart. Please, Amnar, tell me how we will rescue Aleanna?"
 
-But Amnar said only, "I must think a moment." He repeated the third word in his mind, hoping to evoke some answer from it. He knew what Almius was referring to--the sacred red diamond which his brotherhood and the family Macander was to defend--but he had little idea as to the context Almius intended. Then Amnar thought of why Naevius would betray the Brotherhood and the family. What cause could he have? And then it occurred to him, and he did not know the motive, but Naevius had taken the sacred diamond. "Alé," he said, "I will speak with Carolus of the rescue of Aleanna. He is no mere innkeeper. However, the heirloom diamond is important, recall what your father and Holtarna taught you about it. He wants us to recover it, you and me by name, from the hands of Naevius, who killed your family to take it."
+But Amnar said only, "I must think a moment." He repeated the third word in his mind, hoping to evoke some answer from it. He knew what Almius was referring to--the sacred red diamond which the Brotherhood and the family Macander was to defend--but he had little idea as to the context Almius intended. Then Amnar thought of why Naevius would betray the Brotherhood and the family. What cause could he have? And then it occurred to him, and though he did not yet know the motive, he knew that Naevius had taken the diamond; he knew who desired the diamond, and who would weave such a plot to acquire it, and thus, he knew where it would go. 
+
+"Alé," Amnar said, "I will speak with Carolus of the rescue of Aleanna. You know well that he is no mere innkeeper. However, the heirloom diamond is important, recall what your father and Holtarna taught you about it. He wants us to recover it, you and me, from the hands of Naevius, who killed your family to take it."
 
 "Please, Amnar," Aledonus pleaded, "do not make me leave behind my sister as I left behind my family, not for the sake of a gem."
 
@@ -931,19 +927,19 @@ But Amnar said only, "I must think a moment." He repeated the third word in his 
 
 "It is a cruel thing what has been asked of you by fate," said Amnar. He knelt on one knee, and lowered his head below Aledonus'. "It asks you to give up everything--even your good family, whom I loved too, Master Aledonus--to fulfill a duty you barely know a thing about."
 
-"What duty?!" he cried.
+"What duty?" he asked.
 
-"Do you not remember the story your father once told you about the heirloom red diamond?" Aledonus said nothing in response, and so Amnar continued, "the Lion-Dragon himself handed it to your ancestor, Vitus, one hundred and thirty-six years ago. He commanded your ancestor to keep it safe until the day of the *Second Rapture*. 
+"Do you not remember the story your father once told you about the heirloom red diamond?" Aledonus said nothing in response, though he did remember, and so Amnar continued, "the Lion-Dragon himself handed it to your ancestor, Vitus, one hundred and thirty-six years ago. He commanded your ancestor to keep it safe until the day of the *Second Rapture*. 
 
-"That diamond, as your father said, keeps the nation of Macandria--the republic which bears your family's name--safe. And not in a mere symbolic way, but in a very real way. That is has fallen, for the first time, from the hands of your family is the darkest of omens. Indeed, a great darkness looms not far, and when it arrives death will consume the world. I can help you, Alé, but it is you who must recover the diamond. Everything is at stake. Everything. This is the will of your father, and this is the will of the gods." He paused a moment, but Aledonus remained silent. "I am so sorry."
+"That diamond, as your father said, keeps the nation of Macandria--the republic which bears your family's name--safe. And not in a mere symbolic way, but in a very real way. That is has fallen, for the first time, from the hands of your family is the darkest of omens. Indeed, a great darkness looms not far off, and when it arrives death will consume the world. I can help you, Alé, but it is you who must recover the diamond. Everything is at stake. Everything. This is the will of your father, and this is the will of the gods." He paused a moment, but Aledonus remained silent. "I am so sorry."
 
-"Damn the gods," said Aledonus. "Damn my father." He stood; Amnar remained on his knee. "I am not your king, so stop bowing. I want none of this. I am *nobody*!"
+For a long while, Aledonus looked silently ahead, wrestling within himself. His jaw clenched and loosened, and his countenance flashed with rage and then sorrow and then became blank again, until, at last, he said, all weariness suddenly gone from him, "I will do my father's will, but promise me something, Amnar."
 
-"Please, Alé," said Amnar, but Alé interrupted him.
+"Anything, Alé."
 
-"They ask too much. I would have given my blood gladly for them, but what right have they to take so much." He began to cry, and collapsed to the floor. He grabbed Amnar's tunic, "I want revenge, Amnar. I want it bad. I want to kill him. I don't care if it's not right, I want him to die, I want him to suffer and die slowly, and I want him to look into my eyes and be afraid, and I want him to never find any peace in this life or the next."    
+"Help me get revenge. I want to see Naevius choke on his own blood, I want to see the light fade from his eyes, and I want his final moments to be nothing but terror. Then, after he is dead, I want his body thrown in the sewers, that in the Gray Wastes, he should wander until the abyss swallows him."
 
-Amnar looked into the boy's eyes and became afraid. Part of him too questioned the wisdom of the gods tonight. "Come with me, and I will see that that happens," he said to Aledonus, and the young master let go of him, and nodded his head.
+Amnar looked into the young man's eyes and, for a moment, became afraid. Part of him too questioned the wisdom of the gods tonight. "Come with me, and I will see that that happens," he said to Aledonus, and the young master nodded his head.
 
 "I will go with you to recover the diamond," said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria City and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by lembus to the city of Helyopol. Amnarillaeus then arranged for a lembus of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, and traveled with Aledonus to the City of the Sun.
 
@@ -979,14 +975,16 @@ He approached her and knelt before her, placing the candle on the floor. A great
 
 But she did not.
 
-So he closed his and pushed. He heard her gasp, felt the spray of blood upon him. Then he withdrew it, and he turned around before opening his eyes. He did not look back as he hurried away, across the dark room.
+So he closed his and pushed. He heard her gasp, felt the spray of blood upon him. Then he withdrew it, and dropped it. He turned around before opening his eyes. He did not look back as he hurried away, across the dark room.
 
 <br>
 
 **Chapter V**\
 04 Early Spring IA129 
 
-Colorful canopy tents filled the Palatial Agora for the festival of the goddess Gema. With the permission of the agora magistrate, and the blessing of various priests, the wealthiest families of Helyopol had erected them to host banquets--sun or rain--in the open air, the home of the lesser goddess of sun and grain. One such family was the Family Izkyandobenyi, a long line of stonemasons whose ancestor had ruled Helyopol as a beloved dictator two centuries prior. They prepared to feast under their tent. They had invited a multitude of friends, business associates, cousins, aunts, uncles, and in-laws--a lengthy list which included Nereus, whose wife was Debye, the second-to-youngest daughter of Ramos, the Izkyandobenyi patriarch. He had been asked to bring along all the guests of his house too, for Ramos was a wealthy man with estates throughout the southern Nereorum Sea region and more guests meant more prestige. Surrounding the edges of the tent, many poor residents of the city--mostly those whose patrons were proper guests of Ramos--gathered to receive leftovers, and to overhear the songs and stories which were a staple of any feast.
+Colorful canopy tents dotted the Palatial Agora for the festival of the goddess Gema. With the permission of the agora magistrate, and the blessing of various priests, the wealthiest families of Helyopol had erected them to host banquets--sun or rain--in the open air, the home of the lesser goddess of sun and grain. One such family was the Family Izkyandobenyi--a long line of stonemasons whose ancestor had ruled Helyopol as a beloved autocrat two centuries prior. 
+
+The Izkyandobenyi prepared to feast under their tent. They had invited a multitude of friends, business associates, cousins, aunts, uncles, and in-laws--a lengthy list which included Nereus, whose wife was Debye, the second-to-youngest daughter of Ramos, the Izkyandobenyi patriarch. Nereus had been asked to bring along all the guests of his house too, for Ramos was a wealthy man with cargo ships sailing throughout the southern Nereorum Sea, and more guests meant more prestige. Surrounding the edges of the tent, many poor residents of the city--mostly those whose patrons were proper guests of Ramos--gathered to receive leftovers, and to overhear the songs and stories which were a staple of any feast.
 
 Aledonus and Lucius sat with Nereus' family, who preferred to sit in chairs, in the old fashion, over reclining on couches. Nereus himself, along with Amnarillaeus, had not yet arrived. The slaves and free servants, including Uli, had served no food, only hippocras and the good wine. In the center of the tent, Ramos with his wife stood before a statuette of Gema mounted on an ornate stand, surrounded by candles and pillows, flowers and bundles of wheat. The musicians paused, and the chattering guests quieted at his command.
 
@@ -998,7 +996,7 @@ It was sometime during Ramos' offering that Nereus and Amnarillaeus had arrived.
 
 "What did you learn?" asked Aledonus, his voice subdued relative to the surrounding chatter.
 
-"Nothing useful today, but yesterday, our informant lied about the diamond already being on its way to Nemon," replied Amnar.
+"Nothing useful today, but yesterday, our informant lied about the diamond, claiming it was already out of the city, on its way to Nemon," replied Amnar.
 
 "Do you think this informant of yours is afraid of Mezkyos?"
 
@@ -1006,55 +1004,55 @@ It was sometime during Ramos' offering that Nereus and Amnarillaeus had arrived.
 
 "I need to get inside of that house," said Aledonus.
 
-"That won't be necessary--"
+"That won't be necessary, I can--"
 
-"It will be, Amnar. You said it yourself back in Macandria City--it is my duty to reclaim the diamond. At some point, that means it falls on me to actually do it."
+"It will be, Amnar. I appreciate your concer, but you said it yourself back in Macandria City--it is my duty to reclaim the diamond. At some point, that means it falls on me to actually do so."
 
 Amnar prepared to object, but he stopped; he thought carefully about his words, and then spoke. "Nereus won't like it, but you're right. I hoped to simply hand you the diamond, but it is not my place to handle it." 
 
-Aledonus thanked him, and as Amnar nodded and took a long draft of wine, staring into the sea of tables and tents in the agora, Lucius asked him, "How will he do it?"
+Aledonus thanked him, and as Amnar nodded and took a long draught of his wine, staring into the sea of tables and tents in the agora, Lucius asked him, "How will he do it?"
 
 "I'm going to spend the rest of today doing reconnaissance, placing some key bribes, and so on," he replied. "I'll meet with you two and Nereus tonight at the house with a plan." He stood. "Today is a sacred day, Alé, Lucius. Do not forgo its celebration. We need every god on our side."
 
 ♦♦♦
 
-The Temple of the Secrets of Gema-Gyodalye, a small mystery cult of which Ramos was a member, had gained the governor's permission to use the odeon in the Palatial Agora to hold, for the public, a performance of a dramatic adaption of Omon's epic poem, *The Redemption of Heror*. After the eight courses of a Pounosian feast, then dessert wines and board games, and lastly (at the host's request) a closing prayer and libation to Gema by Aledonus, the guests of Ramos joined the Helyopolitan crowd in the odeon.
+The Temple of the Secrets of Gema-Gyodalye, a small mystery cult of which Ramos was a member, had gained the governor's permission to use the odeon in the Palatial Agora to hold, for the public, a performance of a dramatic adaptation of Omon's epic poem, *The Redemption of Heror*. After the eight courses of a Pounosian feast, then dessert wines and board games, and lastly (at the host's request) a closing prayer and libation to Gema by Aledonus Macander, the guests of Ramos joined the Helyopolitan crowd in the odeon.
 
-Aledonus took his place by Lucius and the family of Nereus; he had almost an ideal view of the stage, illumined by a ray of waning daylight shining through a small square opening in the roof far above. He saw the steep seats of the odeon filling nearly to capacity--fifteen thousand nobles, merchants, commoners, and slaves. Lanterns surrounded the sage, that the performance might continue into the oncoming night. The chattering crowd quieted to an energetic melody of flutes, a call upon both Taurus and Situs the Sun-Bearer for inspiration, and the appearance of two masked actors before them.
+Aledonus took his place by Lucius and the family of Nereus; he had almost an ideal view of the stage, illumined by a ray of waning daylight shining through a small square opening in the roof far above. He saw the steep seats of the odeon filling nearly to capacity--fifteen thousand nobles, merchants, commoners, and slaves. Lanterns surrounded the stage, that the performance might continue into the oncoming night. The chattering crowd quieted to an energetic melody of flutes, a call upon both Taurus and Situs the Sun-Bearer for inspiration, and the appearance of two masked actors before them.
 
-Both said no words, but circled one another with prop swords in-hand. One actor's mask was handsome and stoic; the other's was forever a twisted sneer. The plucking of lutes and beating of drums joined the flutes. The chorus gasped in exaggerated anticipation. The two actors rushed one another and dueled, and then one fell. The victor, the sneering villain Baxilos, then grabbed forcefully a third actor, who was hiding from the audience in the shadow--the character of Gyodalye, mother of Heror. Aledonus knew the story well, and followed the performance with a sublimated concentration.
+Both said no words, but circled one another with prop swords in-hand. One actor's mask was handsome and stoic; the other's was forever a twisted sneer. The plucking of lyres and beating of drums joined the flutes. The chorus gasped in exaggerated anticipation. The two actors rushed one another and dueled, and then one fell. The victor, the sneering villain Baxilos, then grabbed forcefully a third actor, who was hiding from the audience in the shadow--the character of Gyodalye, mother of Heror. Aledonus knew the story well, and followed the performance with the utmost concentration.
 
 He watched as Baxilos took Gyodalye as his concubine, having slain her husband and taken his city. He watched as Draconus visited her in the night in her husband's guise, and she dreamt one last happy dream, and conceived Heror. Then, the oracle of the Good Dragon warned Baxilos that Gyodalye carried in her womb a divine son, and that if he should lay hands on her in lust, or if he should harm the child, whether by his own hands or the hands under his command, he would suffer the wrath of the King of the Gods which is death and damnation. But Baxilos thought himself clever, and he sought to defy prophecy and secure his throne against this divine son. As she gave birth to Heror, Baxilos ordered Gyodalye killed, and he took her infant son into the wilds, ensuring that not a single blemish came upon him. Then, under the shade of many trees deep in the wood, he placed the babe gently upon a pit of vipers.
 
 However, not one serpent bit Heror, not through all the day or night; the chorus said that they feared the blood of the sun. In the morning, the noble lion Unelos came forth from the deep wood, and he rescued the babe and delivered him to the rocky hills of Pozrô, to the doorstep of the goatherd named Zepheros and his wife.
 
-The years passed with song and narration, and as Heror grew, great heroes from across the lands of the world came to his home led by signs in the sky, and they taught him the things they knew. From the giant Arkadyos, he learned to box and wrestle, and how to become strong without weapons or armor. From the exiled Amazon princess called Eletanye, he learned archery. From the old sage Zayus, who came from unknown lands, he learned wisdom and cleverness both. And from his own adoptive father, Zepheros, he learned justice and virtue.
+The years passed with song and narration, and as Heror grew, great heroes from across the lands of the world came to his home led by signs in the sky, and they taught him the things they knew. From the giant Arkadyos, he learned to box and wrestle, and how to become strong without weapons or armor. From the exiled Amazon princess called Eletanye, he learned archery. From the old monkey-sage Zayus, who came from unknown lands, he learned wisdom and cleverness both. And from his own adoptive father, Zepheros, he learned justice and virtue.
 
-A dwarf then walked onto the stage, his skin painted the blue of the sky. This was Hathor, the recluse smith, the forgotten son of the god Taulus and a mountain nymph, more skilled than any save perhaps his own father in the shaping of metal and gems. His scene was a short one, and he presented the youthful Heror with a sword he had shaped from a diamond fallen from above. He called it *Alithea*--truth, the light in the dark.
+A dwarf then walked onto the stage, his skin painted the blue of the sky. This was Hathor, the recluse smith, the forgotten son of the god Taulus and a mountain nymph, more skilled than any save perhaps his own father in the shaping of metal and gems. His scene was a short one, and he presented the youthful Heror with a sword he had formed from a diamond fallen from above. He called it *Alithea*--truth, the light in the dark.
 
-Night fell upon the odeon, and further torches had been lit on stage, as Heror was called by Ludonia, goddess-messenger and goddess of games, to an ancient (even for the ancients) and abandoned temple to Draconus, hidden in the folds of the northern Pounosian mountains. She told him to bring a sacrifice to him there, and on the way, in an unattended olive grove he spotted a lamb playing among the trees. He approached the lamb, but it did not try to run from him, and when Heror took it in his arms, it did not struggle. When at last he reached the vale, and he entered the forgotten temple, on the altar before the statue of the Lion-Dragon, he killed the lamb with Alithea. When its blood trickled to the foot of the statue, the statue came alive and spoke to Heror, and it revealed to him that he was his father and that he would always protect him. Draconus then told his son that he was destined for greatness, both in glory and in suffering.
+Night fell upon the odeon, and further torches had been lit on stage, as Heror was called by Ludonia, goddess-messenger and goddess of games, to an ancient (even for the ancients) and abandoned temple to Draconus, hidden in the folds of the northern Pounosian mountains. She told him to bring a sacrifice to him there, and on the way, in an unattended olive grove he spotted a lamb playing among the trees. He approached the lamb, but it did not try to run from him, and when Heror took it in his arms, it did not struggle. When at last he reached the vale, and he entered the forgotten temple, on the altar before the statue of the Lion-Dragon, he killed the lamb with Alithea. When its blood trickled to the foot of the statue, it came alive and spoke to Heror, and it revealed to him that he was his father and that he would always protect him. Draconus then told his son that he was destined for greatness, both in glory and in suffering.
 
 With this, there was a pause in the play, signaled by a familiar and gentle flute tune. Ushers with lanterns entered the theater and provided extra light to the audience during the intermission. The sound of chatter arose among the seated crowds, but it was slow to rise and did not become too loud in anticipation of the return of the drama. No food or drink would be permitted within the odeon during a sacred performance. Aledonus rested his eyes as Lucius spoke with his uncle. He looked to his left to see Uli still staring intently at the empty stage; he had been given permission to join them instead of staying behind to clean with the other servants and slaves.
 
-The play resumed. A grown Heror, an army of Pounosian men at his back, did battle with Baxilos and his army amid the ruins of an assaulted city. The hero slew the villain, and was rewarded with his choice of a bride from among the daughters of the archon of the city he had saved. The chorus was taken back by the beauty of each, but Heror turned his attention to a figure hidden again in the shadows--the reclusive lady, the half-demoness and bastard daughter called Megalye. As she stepped forward at her father's bidding into the torchlight, Heror fell to his knees, smitten. He begged the archon to marry Megalye, and the archon warned that she was born of transgression, that the gods did not favor her. Nonetheless, he could not deny the hero of his city his desired bride, and so Heror and Megalye wed.
+The play resumed. A grown Heror, an army of Pounosian men at his back, did battle with Baxilos and his army amid the ruins of an assaulted city. The hero slew the villain, and was rewarded with his choice of bride from among the daughters of the archon of the city he had saved. The chorus was taken back by the beauty of each, but Heror turned his attention to a figure hidden again in the shadows--the reclusive lady, the half-demoness and bastard daughter called Megalye. As she stepped forward at her father's bidding into the torchlight, Heror fell to his knees, smitten. He begged the archon to marry Megalye, and the archon warned that she was born of transgression, that the gods did not favor her. Nonetheless, he could not deny the hero of his city his desired bride, and so Heror and Megalye wed.
 
 A happy song harmonied with a subtle melancholy melody. The chorus knew not how to feel, but narrated, telling the audience of the happiness of Heror with his new wife, of the birth of their son Hektor, and of the building of their home--the Citadel of the Sun around which would someday rise Helyopol itself. In a dream-like-life, a twisted and agonied ghost appeared to Heror, bearing a warning from the abyss, that his beloved Megalye would consume his soul, as she had consumed so many others. He knew this could not be, and he went before her and begged her to tell him so, but she wept and confessed her hungers to him. She said that only a great soul could sate her, and in fear that she might consume him, she took a blade and raised it above her breast, but Heror stopped her. He could not bear to lose her, and so he promised her such a noble soul to eat.
 
 Megalye followed her Heror into the wilds, into the deep wood where Unelos lived. And when the noble lion appeared, Heror greeted him as a friend, but Unelos knew why he had come. "Do not do this," said the actor wearing a lion's head, "for hers is the hunger which knows not its own end." But Heror did not want to listen. Megalye jumped from the tree and upon Unelos, and she ate his soul, and he died, and a curse fell upon Heror and his wife on that day. Megalye looked upon her husband with her black eyes, and she no longer loved him. She ran deep into the forest, and he would not see her again.
 
-The stage was cleared of prop and actor, excepting Heror himself; a slave brought forth a basin full of fire, and threw into it some strange salt and it became blue. The music became slow and was at once sad and foreboding. The chorus was a mix of tears and admonitions. Heror sat next to the blue fire, his hands in his face, and the years passed. A courier came to him bearing a message from the archon of Nalyopol, whose bastard daughter had once loved him. He had called the archons and heroes of all of Pounos to gather their strength with his and sail across the Nereorum Sea to fight their enemy, of whom Baxilos had been but a vassal, of the Sorceress-Queen Helua of Taurom.
+The stage was cleared of prop and actor, excepting Heror himself; a slave brought forth a basin full of fire, and threw into it some strange salt and it became blue. The music became slow and was at once sad and foreboding. The chorus was a mix of tears and admonitions. Heror sat next to the blue fire, his hands in his face, and the years passed. A courier came to him bearing a message from the archon of Nalyopol, whose bastard daughter had once loved him. He had called the archons and heroes of all of Pounos to gather their strength with his and sail across the Nereorum Sea to fight their enemy, of whom Baxilos had been but a vassal. They would fight the Sorceress-Queen Helua of Taurom.
 
 The Pounosians elected Heror to be their war-leader, but Heror refused to accept the duty unless he consulted an oracle of Draconus, whom he asked, his being wracked with guilt, if in fighting against Helua he might secure his redemption. But no answer was given. The archons, the other heroes, and the chorus begged Heror to fight anyway, and moved by their pleas he at last relented and agreed.
 
-He traveled first to neighboring lands to gain their alliance, as Helua and those who served her had more strength than all of Pounos combined. He slew the Amazon queen and, as per their custom, they followed him. He stole a fat skin of the fire-wine of Quassus and delivered it to the Centaur elders, and they followed him. He foiled the plot of the witch-princess, the daughter of the King of Tetharon, to boil him alive and take his throne, and so gained his allegiance. He defeated the sandstorm demon which had plagued the Oasis Pygmies, and they too followed him.
+He traveled first to neighboring lands to gain their alliance, as Helua and those who served her had more strength than all of Pounos combined. He slew the Amazon queen and, as per their custom, they followed him as their leader. He stole a fat skin of the fire-wine of Quassus and delivered it to the Centaur elders, and they followed him. He foiled the plot of the witch-princess, the daughter of the King of Tetharon, to boil him alive and take his throne, and so gained his allegiance. He defeated the sandstorm demon which had plagued the Oasis Pygmies, and they too followed him.
 
 This coalition fought the armies of Taurom, which invaded Pounos. They repelled their enemy, and then took the fight to their lands, where, one-by-one, they captured and killed the remaining warlock-princes--men in the manner of Baxilos. And then, at last, the allied army besieged Helua's palace itself, the  grand pyramid of Pôzkhor.
 
-He found Helua upon her throne, surrounded by demon midwives, preparing to give birth to her son who was purest abomination. When he put his hand to the hilt of his sword, Alithea, the queen took the form of his wife Megalye. In his beloved's voice, she pleaded with him, "Please do not hurt me, please do not hurt our child." His heart swelled with pain, and he hesitated. In that moment, the devil Doleiamorius jumped him from the shadows. The costume itself was terrible to behold. The very sight of it rung like a sharp sound in Aledonus' ears. Heror and the devil did battle in her throne room, and Helua laughed and mocked Heror. Aledonus thought back to only a few nights before, and to Selena. The diamond-sword Alithea beheaded Doleiamorius.
+He found Helua upon her throne, surrounded by demon midwives, preparing to give birth to her son, who was purest abomination. When he put his hand to the hilt of his sword, Alithea, the queen took the form of his wife Megalye. In his beloved's voice, she pleaded with him, "Please do not hurt me, please do not hurt our child." His heart swelled with pain, and he hesitated. In that moment, the devil Doleiamorius jumped him from the shadows. The costume itself was terrible to behold. The very sight of it rung like a sharp sound in Aledonus' ears. Heror and the devil did battle in her throne room, and Helua laughed and mocked Heror. Aledonus thought back to only a few nights before, and to Selena. The diamond-sword Alithea beheaded Doleiamorius.
 
-Serpents poured from from between Helua's legs, and Heror rushed toward her, cutting at them as they sprang at him. He pushed Alithea through the evil queen's heart. She died in sharp laughter, and her offspring overwhelmed Heror. The torches on stage extinguished, as did the lanterns one by one. The odeon was left in the darkness of the night for several silent minutes.
+Serpents poured from from between Helua's legs, and Heror rushed toward her, cutting at them as they sprang toward him. He pushed Alithea through the evil queen's heart. She died in sharp laughter, and her offspring overwhelmed Heror. The torches on stage extinguished, as did the lanterns, one by one. The odeon was left in the darkness of the night for several silent minutes.
 
-Then, a lantern of blue fire came onto the stage. A priestess of Gema-Gyodalye, who alone was permitted to take the stage as a woman, could be seen holding it. She wore the mask of Zophye, the half-sister of Heror, and a demigoddess in her own right--the wise daughter of Taurus. Her light revealed a shivering Heror, in damp rags, staring upward into the emptiness. A metallic moaning sound came from somewhere in the odeon. The audience knew it--Mentax, the liar, the prince of the devils, the enemy of all. Zophye too became still and afraid. The chorus spoke, loud enough for all to hear but as if whispering, that this was the garden of death, where there is no hope, the abyss from which there was no escape. Then they narrated Zophye's thoughts, as Omon had done in his epic.
+Then, a lantern of blue fire came onto the stage. A priestess of Gema-Gyodalye, who alone was permitted to take the stage as a woman, could be seen holding it. She wore the mask of Zophye, the half-sister of Heror, and a demigoddess in her own right--the wise daughter of Taurus. Her light revealed a shivering Heror, in damp rags, staring upward into the emptiness. A metallic moaning sound came from somewhere in the odeon. The audience knew it--Mentax, the liar, the prince of the devils, the enemy of all. Zophye too became still and afraid. The chorus spoke, loud enough for all to hear, but as if whispering, that this was the garden of death, where there is no hope, the abyss from which there was no escape. Then they narrated Zophye's thoughts, as Omon had done in his epic.
 
 "But as despair overcame her, she heard a silent voice in her heart, and she remembered a name from a time long-forgotten. She whispered it, and a gentle, mighty wind blew through the dead garden," they said. And a tree on the stage came alight with warm fire, and from the fire appeared the man--the man who had for a thousand years been spoken and sung of, but whose name only Zophye knew. The man whose features Aledonus could not make out amid the firelight. The man who made Mentax to free Heror and Zophye from his realm.
 
@@ -1065,13 +1063,15 @@ The woman took her brother's hand, and they ascended the stairs of the odeon, to
 **Chapter VI**\
 05 Early Spring IA129 
 
-Before sunrise, Nereus had left the city for the coastal village of Luretyes some fourteen miles away by road, to the west. He had taken his wife and two children, and Uli and Ramye too, with him. They would stay at the inn there, and wait for Aledonus, Lucius, and Amnarillaeus. Then, all would depart for the island-city of Gora, where Old Holtarna would welcome them, his house a rare safe haven. First, though, Aledonus had to retrieve it--what he had come to Helyopol for; he had to take the red diamond from the house of Mezkyos.
+Before sunrise, Nereus had left the city for the coastal village of Luretyes some fourteen miles away by road, to the west. He had taken his wife and two children, and Uli and Ramye, with him. They would stay at the inn there, and wait for Aledonus, Lucius, and Amnarillaeus. Then, all would depart for the island-city of Gora, where Old Holtarna would welcome them, his house a rare safe haven--an old seaside spire-keep. First, though, Aledonus had to retrieve it--what he had come to Helyopol for; he had to take the red diamond from the house of Mezkyos.
 
 The day before, Amnarillaeus had made his preparations amid the festival of Gema. He had bribed one of Mezkyos' house-servants, while she moved about the agora, at the outskirts of Mezkyos' pavilion, dancing and chatting with the other slaves and paupers. Amnar offered her and her friends a platter of food from Ramos' feast--not leftovers, half-eaten and cold, but fresh--and a couple of silver denarii on top of that that she might help him to draw a map of the interior of her master's mansion. It was quality food and coin for her which came with little risk of discovery, and so she did help him. Later, that night, Amnar, Nereus, Lucius, and Aledonus planned their retrieval in the study in the house of Nereus. Time was short; they slept little that night.
 
 As the darkest hour of the night passed, Nereus and his household departed for the city gates. The other three departed for the house of Pannanus, who had served in the Macandrian Legion under Amnar, and sold arms and armor to whoever could afford them. For friends, like his old centurion, he offered discount prices.
 
-More hours passed, the sun rose, and then the time came. The three men traveled to the Golden Hills district. Aledonus wore the boiled leather and red cloak of a courier of the Republic of Macandria. He had a satchel strapped across his body, meant for holding papyri, but instead holding a ball-peen hammer and a chisel. He knocked on the reinforced wooden gate to the outer courtyard of the house of Mezkyos. Down the dirt path that led to the mansion, in the shade of a tree by a shrine to Agapa, Amnar and Lucius prayed amid the spring morning. They wore the sunhats and cloaks of Pounosian farmers; their cart rested nearby. They watched Alé as the gate opened, and then turned away.
+More hours passed, the sun rose, and then the time came. The three men traveled to the Golden Hills district. Aledonus wore the boiled leather and red cloak of a courier of the Republic of Macandria. He had a satchel strapped across his body, meant for holding papyri, but instead holding a ball-peen hammer and a chisel. He knocked on the reinforced wooden gate to the outer courtyard of the house of Mezkyos. 
+
+Down the dirt path that led to the mansion, in the shade of a tree by a shrine to Agapa, Amnar and Lucius prayed amid the spring morning. They wore the sunhats and cloaks of Pounosian farmers; their cart rested nearby. They watched Alé as the gate opened, and then turned away.
 
 "Who are you?" asked one of the household guards.
 
@@ -1081,7 +1081,7 @@ More hours passed, the sun rose, and then the time came. The three men traveled 
 
 "Nemon sent me."
 
-A man in a clean long-tunic poked his head out from the front door, and then walked out hurriedly. He was bald and gaunt, and his ears were pierced. "Please!" he shouted with a sudden enthusiasm. "Come in, come in. My master said you are to be treated as an honored guest." He led Aledonus into the mansion, and then into a reception room; the guard closed the gates behind them. A shy slave-girl poured Aledonus wine as the bald steward sat him on a silk-covered couch. He began to speak. "May I offer you--"
+A man in a clean long-tunic poked his head out from the front door, and then rushed out. He was bald and gaunt, and his ears were pierced. "Please!" he shouted with a sudden enthusiasm. "Come in, come in. My master said you are to be treated as an honored guest." He led Aledonus into the mansion, and then into a reception room; the guard closed the gates behind them. A shy slave-girl poured Aledonus wine as the bald steward sat him on a silk-covered couch. He began to speak. "May I offer you--"
 
 "I'm here to pick something up for Nemon. It is best that this is minimally delayed. Where is Mezkyos Ekganta?" Aledonus interrupted.
 
@@ -1091,11 +1091,11 @@ Aledonus picked up the cup of wine and examined it. "I've no need for pampering.
 
 ♦♦♦
 
-A boy in a slave's tunic ran past them. Immediately, Amnar and Lucius took their cart and moved to the gate uphill. When they were close enough, they flung off their brown cloaks and hats, revealing helmets and chainmail armor--neither ideally fitting, but they would do. Lucius removed the tarp covering the inside of their cart. The two of them slung the oval shields within onto their shoulders, and each took in-hand a handle on the small, iron-capped battering ram. It wasn't until the first strike against the gate that the guards within even noticed their presence. With Mezkyos out of the house, Amnar expected six household guards, including their commander, within. Only a few more strikes and the gate broke open for them. As they had rehearsed, Lucius and Amnar dropped the ram and readied their shields; they drew the gladii at their sides. Five guardsmen, holding blades of their own, awaited them in the outer courtyard.
+A boy in a slave's tunic ran past them. Immediately, Amnar and Lucius took their cart and moved to the gate uphill. When they were close enough, they flung off their brown cloaks and hats, revealing helmets and chainmail armor--neither ideally fitting, but they would do. Lucius removed the tarp covering the inside of their cart. The two of them slung the oval shields within onto their shoulders, and each grabbed a handle of a small, iron-capped battering ram. It wasn't until the first strike against the gate that the guards within even noticed their presence. With Mezkyos out of the house, Amnar expected six household guards, including their commander, within. Only a few more strikes and the gate broke open for them. As they had rehearsed, Lucius and Amnar dropped the ram and readied their shields; they drew the gladii at their sides. Five guardsmen, holding blades of their own, awaited them in the outer courtyard.
 
-"These two got shields and good armor, don't try to be heroic, just hold them back," said one of the guards, an older man with an authoritative voice. "Yozonelos, go inside and cover us from the second floor. Send a slave out one of the side doors to get the city watch."
+"These two got shields and good armor, don't try to be heroic, just hold them back," said one of the guards, an older man with an authoritative voice, the commander. "Yozonelos, go inside and cover us from the second floor. Send a slave out one of the side doors to get the city watch."
 
-Amnar and Lucius slowly marched inside the courtyard. "We're getting in that house, the only question is how many of you are going to die first," taunted Amnar. He struck his shield with the flat of his sword, as did Lucius. When one of the guards attempted to maneuver so that he might flank the two of them, Amnar or Lucius--whoever was closer--would rush at them and they would hurry back to their original position.
+Amnar and Lucius slowly marched inside the courtyard. "We're getting in that house, the only question is how many of you are going to die first," taunted Amnar. Several times, he struck his shield with the flat of his sword, as did Lucius. When one of the guards attempted to maneuver so that he might flank the two of them, Amnar or Lucius--whoever was closer--would rush at them and they would hurry back to their original position.
 
 "When they get at the door, we'll surround them at once," said the commander. Then he addressed the two intruders. "Your choice. Come in and die, or back out of here alive. It won't be long before the watch is here in numbers."
 
@@ -1113,25 +1113,25 @@ As he heard the crash of the courtyard gates being forced open, Aledonus shot fo
 
 Aledonus finished climbing to the second floor; he hid behind a wall, and heard the guard coming after him. The footsteps stopped just short of the top. "So, how are we going to play this one?" asked the guard.
 
-"I'm better with a blade than you, and faster. Leave," replied Aledonus.
+"I'm likely better with a blade than you, and faster. Leave," replied Aledonus.
 
 "No, I don't think I will," said the guard with a snort.
 
-Aledonus remembered that the red diamond was somewhere in Mezkyos' bedroom, and that was on the other side of the second floor, past the inner courtyard balcony. He ran for it, and the guard followed him. On a table adjacent to the archway leading to the balcony, he found a platter carrying sweetbreads and fruit. As he ran by it, he grabbed it. He looked behind him and saw the guard following him onto the balcony, and he threw the platter at his chest. Aledonus rushed into the guard as he launched the platter, and stabbed him several times through his armor.
+Aledonus remembered that the red diamond was somewhere in Mezkyos' bedroom, and that was on the other side of the second floor, past the inner courtyard balcony. He ran for it, and the guard followed him. On a table adjacent to the archway leading to the balcony, he found a platter carrying sweetbreads and fruit. As he ran by it, he grabbed it. He looked behind him and saw the guard following him onto the balcony, and he threw the platter at his chest. Aledonus rushed into the guard as he raised his arms to block the platter, and stabbed him hard, through his armor, and withdrew the blade.
 
 The guard was stunned, enraged as he bled from his torso. He dropped his sword to grab onto Aledonus' cloak, and then he sank to the floor. "I'll kill you," he gasped as he passed from consciousness, and from this life. Aledonus knelt and looked at the man, unsure of what he ought to do. There was no time. The dead man's grip held tight to the cloak, and Aledonus had to unclasp it to move on.
 
-He entered Mezkyos' bedroom. Inside was another guard, in the midst of reloading a crossbow. "Please...leave," Aledonus said. And seeing the fresh blood on his clothing, the guard dropped the bow and cautiously left the room before running downstairs.
+He entered Mezkyos' bedroom. Inside was another guard, in the midst of reloading a crossbow. "Please...leave," Aledonus said. And seeing the fresh blood on his clothing, the stained gladius in his hand, the guard dropped the bow and cautiously left the room before running downstairs.
 
-Aledonus looked around the room. He knew that Mezkyos kept it somewhere in here, but where? He looked about, and he saw two windows, the bed, its pillows, the drawers and the wardrobe, a jewelry box on a stand. *Guide me*. He whispered, and his eyes were drawn, gently tugged, to the chest at the foot of the bed. He had not seen it earlier. He knew it was within. From his satchel, he readied the hammer and the chisel. He again knelt, and he forced open the lock with a single firm blow. He opened the chest--papyri and parchments of some import on one side, ingots of silver and bags of gold coin on the other. In the center, there was the small leather pouch.
+Aledonus looked around the room. He knew that Mezkyos kept it somewhere in here, but where? He looked about, and he saw two windows, the bed, its pillows, the drawers and the wardrobe, a jewelry box on a stand. *Guide me*, he whispered, and his eyes were drawn, gently tugged, to the chest at the foot of the bed. He had not seen it earlier. He knew that it was within. From his satchel, he readied the hammer and the chisel. He again knelt, and he forced open the lock with a single, firm blow. He opened the chest--papyri and parchments of some import on one side, ingots of silver and bags of gold coin on the other. In the center, there was the small leather pouch.
 
-His hand reached out and took it. He knew it was within, but he had to see it for himself. Hold it in his own hand. It was his duty...it was his duty. He loosened the string on the pouch, and let its contents fall into his left hand, and then he took *it* with his right and held it up to the morning sun, shining through the window. He looked into its depth, and a fire came alive within his heart. It burned, painfully. He saw glimpses of home, home long-forgotten, of an old friend. He saw mother and father, and the hopes he once had for something better, oh so much better. This diamond, this forgotten heart, resplendent brilliance--the sun reflected its light--stood as white against black against the dark of Helyopol, and the filthy hands which held its weightlessness...like bread of heaven. He heard the timeless name, so faint in the distance--sweet music, an ancient song. His burning heart lept at its sound, and his soul reached out for it...      
+His hand reached out and took it. He knew it was within, but he had to see it for himself. Hold it in his own hand. It was his duty...it was his duty. He loosened the string on the pouch, and let its contents fall into his left hand, and then he took *it* with his right and held it up to the morning sun, shining through the window. He looked into its depth, and a fire came alive within his heart. It burned, painfully. He saw glimpses of home, home long-forgotten, and of an old friend. He saw Mother and Father, and the hopes he once had for something better, oh so much better. This diamond, this Forgotten Heart, resplendent brilliance--the sun reflected its light--stood as white against black against the dark of Helyopol, and the filthy hands which held its weightlessness...like bread of heaven. He heard the timeless name, so faint in the distance--sweet music, an ancient song. His burning heart lept at its sound, and his soul reached out for it...
 
 His eye caught the blood on his hand, and he felt ashamed. He placed the red diamond back in its pouch. And sorrow filled him.
 
 ♦♦♦
 
-The commander rushed back into the mansion as Amnar and Lucius charged him. The other guards in the outer courtyard lost heart and fled too. Only one remained, wounded, on the ground. Seeing that the fight had been won, Amnar and Lucius left the courtyard and awaited Aledonus beneath a window in Mezkyos' bedroom. The city watch would be here very soon. Amnar whistled. "Hurry!" he said.
+The commander rushed back into the mansion as Amnar and Lucius charged him. The other guards in the outer courtyard lost heart and fled too. Only one remained, wounded, on the ground. Seeing that the fight had been won, Amnar and Lucius left the courtyard and awaited Aledonus beneath a window in Mezkyos' bedroom. The city watch would soon arrive. Amnar whistled. "Hurry!" he said.
 
 With the diamond in his satchel, Aledonus climbed out of the window. He hung onto its sill and then dropped into the grass below, outside of the mansion grounds. The three of them hurried to a pond elsewhere in the Golden Hills district, where they had left another cart. They cleaned hurriedly, as best they could, in the water. Then they replaced their armor with fresh attire, taking on the guise of farmers, and exited the City of the Sun.
 
@@ -1144,11 +1144,11 @@ With the diamond in his satchel, Aledonus climbed out of the window. He hung ont
 
 "Among their many visitors, there was one whose face had been scarred by having survived the Red Death; he wore always a mask and hood. He arrived on a moonless night amid a storm. The traveler knocked upon the fisherman’s door, and the fisherman answered. 'Please,' said the traveler, 'I need shelter from this storm. I need food, for I have not eaten in many days. And I have heard that you turn away no man in need.'
 
-"The fisherman had no room in his house for another guest, save his own bedroll. He had no food in his house left, save his own meager supper of fish-sauce and bread. Yet these he offered to his guest, and he endured the dark night and the storm. When the morning at last arrived, the masked traveler came to him and pulled back his hood. His mask was golden, his clothing majestic; he was the god Taulus, of trust and fair dealings, and thus the god of true commerce. He said, 'I give you my blessing, and my wealth will come upon you mortal, for you have treated me well with no regard for yourself. With the gold of heaven, build here a great inn, that no traveler be turned away, a sanctuary for the weary and a home for the generous.'
+"The fisherman had no room in his house for another guest, save his own bedroll. He had no food in his house left, save his own meager supper of fish-sauce and bread. Yet these he offered to his guest, and he endured the dark night and the storm, hungry. When the morning at last arrived, the masked traveler came to him and pulled back his hood. His mask was golden, his clothing majestic; he was the god Taulus, of trust and fair dealings, and thus the god of true commerce. He said, 'I give you my blessing, and my wealth will come upon you mortal, for you have treated me well with no regard for yourself. With the gold of heaven, build here a great inn, that no traveler be turned away, a sanctuary for the weary and a home for the generous.'
 
 "It was thus that, six hundred years ago, this inn, the Fisher’s House of Luretyes, was built," said Nereus, for Uli had asked where they were.
 
-Together with his household--his wife, Debye, and his son and daughter, Caius and Debina, and his house-servant Ramye, and Uli--he sat at a large table in the common room of the Fisher’s House. It was little past noon. His friends sat there too this evening--his nephew Lucius, and Amnar and Alé. Like that night six centuries prior, there was a storm outside.
+Together with his household--his wife, Debye, and his son and daughter, Caius and Debina, and his house-servant Ramye, and Uli too--he sat at a large table in the common room of the Fisher’s House. It was mid-afternoon. His friends sat there too this evening--his nephew Lucius, and Amnar and Alé. Like that night six centuries prior, there was a storm outside.
 
 "I pray the storm subside soon," said Debina.
 
@@ -1166,7 +1166,7 @@ It was at this that Aledonus spoke. "I am going back to Helyopol." He put the le
 
 Lucius spoke. "He's not done, uncle. There is more to his duty."
 
-Debye did not look up at anyone, but she interrupted, "A curse on you, Aledonus. Has not your *duty* done enough? Was it not enough to take me from home, never to return. To make my son and my daughter into prey? I am sorry that you lost your family, but must you lose mine too? "
+Debye did not look up at anyone, but she interrupted, "A curse on you, Aledonus. Has not your *duty* done enough? Was it not enough to take me from home, never to return. To make my son and my daughter into prey? I am sorry that you lost your family, but must you lose mine too?"
 
 "Woman!" interjected Nereus.
 
@@ -1194,15 +1194,15 @@ Amnar put his hand on Nereus' shoulder, and he stood. "Come with me," he said. T
 
 "Perhaps. But Almius would haunt me unto eternity if anything happened to his last surviving son. What's to stop them from torturing him before they bother to hear any of you out?"
 
-"I will not let anything happen to him." Amnar put his hand on the hilt of his shortsword.
+"I will not let anything happen to him." Amnar put his hand on the hilt of his gladius.
 
-Nereus gazed sternly at his old friend. "Guard him, and my nephew, with your life, Amnar."
+Nereus gazed sternly at his old friend. For a while, he considered his words, and then he said, "The boy is a man, I suppose. If he is determined to stay, I will not try and stop him, but Amnar, guard him, and my nephew, with your life."
 
 "I swear it."
 
 "Then...I will take the Forgotten Heart to Holtarna."
 
-Nereus and Amnar returned to the table, and Nereus took the leather pouch, and secured it to his belt. He put his thumb to Aledonus' forehead and traced the shape of a diamond. He closed his eyes and he prayed, "May Draconus give you strength. May Heror shield you. May Zophye counsel you, and Vitus be your example. May Agapa console you, and Almius and Helena watch over you. I give you my blessing, Aledonus Macander." He opened his eyes and touched Lucius' head similarly. "And I give you my blessing, in the name of the twelve god-archons, Lucius Raquilus." He paused, to let the sacred moment pass. "I will gather the Brotherhood as soon as I can and support you however I might once I arrive at Gora."
+Nereus and Amnar returned to the table, and Nereus took the leather pouch from Aledonus, and secured it to his belt. He put his thumb to Aledonus' forehead and traced the shape of a diamond. He closed his eyes and he prayed, "May Draconus give you strength. May Heror shield you. May Zophye counsel you, and Vitus be your example. May Agapa console you, and Almius and Helena watch over you. As a master and priest of the Brotherhood of the Forgotten Heart, I give you my blessing, Aledonus Macander." He opened his eyes and touched Lucius' head similarly. "And I give you my blessing, in the name of the twelve god-archons, Lucius Raquilus." He paused, to let the sacred moment pass. "I will gather the Brotherhood as soon as I can and support you however I might once I arrive at Gora."
 
 Few further words were shared as all finished their meals. Then, all stood and prepared their bags and cloaks. Nereus left to give the innkeeper some coin for the meal. Aledonus addressed Debye, who was at the doorway, leaving the inn. "I promise you, you will see home again." She met his eyes, and walked away.
 
@@ -1244,7 +1244,7 @@ Mezkyos had sat behind his desk. He ran his hands through oiled hair, pulling it
 
 The lower heaven poured itself upon the land and the road. On their horses, which Nereus had prepared for them the night before, Amnar, Lucius, and Aledonus followed the road south, returning to Helyopol. In the rain, few traveled the roads--only those, like them, with a sense of urgency. One such rider, a woman in a leather cloak, passed them by, her horse moving at a rapid gallop. Then, she turned around. Through the rain and wind, she shouted, "Amnar!"
 
-He recognized the voice which called his name. "Stay behind me and be prepared to run," he said to Lucius and Aledonus. Then he turned his steed around to face the woman. "We were just looking for you! What is it you want, Lira?"
+He recognized the voice which called his name. "Stay behind me and be prepared to fight or run," he said to Lucius and Aledonus. Then he turned his steed around to face the woman. "We were just looking for you! What is it you want, Lira?"
 
 "Mezkyos wants the diamond back," she said. She trotted toward him, but stopped before she came close enough to threaten him.
 
@@ -1295,7 +1295,7 @@ Over a simple but elegant woolen tunic, Aledonus donned the toga. Then Lalus kno
 
 Vares was ending his speech. Aledonus walked by Lalus, ignoring him, and the palace guard let him onto the balcony when the procurator spoke his name aloud.
 
-Governor Flavius and his wife gave him bemused looks. Vares turned around and became suddenly pale. The governor guided Aledonus to the center of the balcony, and he handed him an ivory-handled gladius. Its blade was etched with his name on one side in Aestian letters, and on the other side with Pounosian letters which spelled: *Protector of Helyopol*. Aledonus bowed his head. The governor spoke a brief word of congratulations; he touched Aledonus' shoulder, and then returned to his wife's side.
+Governor Flavius and his wife gave him bemused looks. Vares turned around and became suddenly pale. The governor guided Aledonus to the center of the balcony, and handed him an ivory-gripped gladius. Its blade was etched with his name on one side in Aestian letters, and on the other side with Pounosian letters which spelled: *Protector of Helyopol*. Aledonus bowed his head. The governor spoke a brief word of congratulations; he touched Aledonus' shoulder, and then returned to his wife's side.
 
 The crowd anticipated his words in silence. He could hear the birds singing. "I am Aledonus Macander," he began. "I am the son of the late Almius Macander, your doxe." He was unsure of what he should say. He swallowed, and then cleared his throat. "A lot of innocent blood has been shed. Do not be merry; be ashamed." He paused, the audience looked at each other, and he could see their lips moving as they whispered. He saw a songbird perch, before him, on the balcony rails, and he spoke loudly. "To the fathers who did not teach and protect, but who fled into the brothels, who gambled and fornicated and drank instead...to the mothers who lost themselves in song and dance, and who sold their children to purchase intoxication...to the criminals who rule through vice and fear...to the statesmen who lie, and think themselves clever because they are two-faced...this innocent blood is on your hands.
 
