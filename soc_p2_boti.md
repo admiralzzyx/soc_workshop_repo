@@ -490,7 +490,7 @@ Then, Alé opened his clenched fists, relaxed his shoulders, and he wished his f
 Through the open doorway, through the trellised courtyard cieling, Lucius could see a narrow band of the stars above. As he did nearly every night, he asked Agapa to forgive them both, and Arcturus too, and he prayed that the innocents they killed on that day, four years ago, might be well and joyful in her realm of Arcadia.
 
 ♦♦♦
-
+🔖
 Around midnight, a knock on the door was heard.
 
 When Lucius opened the door, Lira entered the small parlor. It was part of private suite at the Anax Krastor Inn. In response to their demand, she had left the three the silver to pay for it with the dead-drop message. The room was alight with standing oil lamps and white candles. She wore a black cloak over a black stola, trimmed with gold color, and her left eye was bruised and red. She sat upon a chair, across from Aledonus and Lucius; Amnar stood.
