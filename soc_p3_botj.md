@@ -79,23 +79,7 @@ Phyebe and Naevius spent the evening feasting and talking and making love. It wa
 
 Rainbow lights swirled about him in the depth of his slumber, and as he sank downward into the sea of colors, they began to slowly meld into one--as rhizomes give way to roots give way to a single trunk--until all was white. 
 
-A parody of the lady Helena emerged before Aledonus, rising as though from milk; it was the same rat-eyed demoness that had brought him here. She wore the red dress which he often remembered his mother wearing, and she gazed coldly upon his wounded and sickly form. “It is time to stop playing, Alé; this is not a children’s tale,” she said.
-
-“It is not,” he replied.
-
-“Is it not long past time for sobriety? Let us no longer be drunk on wild dreams and false hopes; put aside this futile burden which arrogance has foisted upon you. The people of Helyopol deserve better than to have their hearts toyed with by a boy, don’t you think?” She offered a toothy smile.
-
-Aledonus, sat, legs crossed, and kept his gaze downward.
-
-She continued. “Perhaps, taking it as justification for your games, you wonder at how you have been allowed to come even this far. Who can know? Fate works in mysterious ways. In the normal course of things, one of its writhing tentacles will reach forth into the world and strike it blindly--a prophecy here, a consolation there, sometimes even a curious miracle. Strange accidents which, admittedly, are difficult to account for, and yet that they never really amount to anything, now do they?
-
-“Hands stretched forth to heaven, the widows and orphans yearn desperately, yet no bread falls, just promises...thousands of years of promises. ‘Soon,’ the blind idiot voice pours forth. One man is fortunate, and he cries out in joy, ‘How good the gods are!’ And another dies by the roadside, starved. ‘How mysterious the ways of the gods are.’ Eyes have never seen. Ears have never heard. Hearts can not even imagine, the arbitrariness of the divine logic.”
-
-The demoness’ tail touched Aledonus’ chin, and pulled his face upward to face a new man, standing at her side. It was Nemon, and he spoke, “I have a prophecy of my own for you, Macander. When you awaken, men will seize you. Beneath this city, in a dungeon, you will suffer greatly. And then, on the sixth day, you will die.”
-
-“Then let us do battle,” Aledonus replied.
-
-Nemon nodded in acceptance, as both he and the demoness faded into the white. Aledonus opened his eyes. His, now bandaged, leg ached; he let the pain pass through him. The sunlight shining through the slits of the window shutter to his right had begun to dim. He pushed the linens aside and pulled himself upward, so that his back was against the bed-frame, and he could sit rather than lie. The motion hurt his leg. 
+Aledonus opened his eyes. His leg, now bandaged, ached; he let the pain pass through him. The sunlight shining through the slits of the window shutter to his right had begun to dim. He pushed the linens aside and pulled himself upward, so that his back was against the bed-frame, and he could sit rather than lie. The motion hurt his leg. 
 
 There were five other beds in the high-ceilinged room, four of which were empty. Tending to Titus in a bed across the room from him, Aledonus saw the physician Theyomnon, whom he had met at Bopor’s party some days before.
 
@@ -916,17 +900,17 @@ He wondered what would become of friends who survived him, and of Aleanna. *I am
 
 Again, he could see the river that separated Mundus from Arcadia, and on the opposite side, in the distance, he could see its version of the Villa Viti, of Tré Arbi, and of the Brotherhood's Fortress-Academy. They appeared as they had appeared to him in his childhood, before everything changed, when he was still innocent.
 
-"But what of the innocents?" a voice from atop the river's bridge addressed him, and Aledonus' blood froze. He saw Nemon, and at his side, Selena--as the rat-eyed demoness, though dressed as the orphans' *Blue Lady*. "What have you accomplished in denying me my due for a little while?" Nemon continued.
+"But what of the innocents?" a voice from atop the river's bridge addressed him, and Aledonus' blood froze. He saw Nemon, and at his side, Selena--as the rat-eyed demoness, though dressed as a priestess of Agapa. "What have you accomplished in denying me my due for a little while?" Nemon asked.
 
-Aledonus replied, "I have denied you the Red Diamond."
+Aledonus replied, "I have denied you the Forgotten Heart."
 
-"No worry, as I tear the Brotherhood apart, I am sure someone will tell me where it is hiding."
+"It is just a symbol, an inert relic of a dead god. I am the prophet in the wilderness, the harbinger of the eternal and undying light. Besides, I will find the diamond, sooner or later."
 
-"I have nothing to say to you. Stand aside!"
+"I have no interest in your blasphemies. Stand aside!"
 
 Selena shivered upon hearing him issue a command, but then hastened to regain her composure. "None of us can yet enter," she said.
 
-"Alé," Nemon said, "I will have the diamond, and the children, as is my birthright. However, I do come neither to gloat nor to mock, but to offer you a gift."
+"Alé," Nemon said, "I will have the diamond, and the children. Both are mine, and both I will shape in my likeness, and make perfect as I am perfect, for I make all things new. However, I have not come here to gloat, nor to mock, nor to speak to you truths you are not ready to recieve, but I have come to offer you a gift."
 
 "I refuse it," Aledonus said.
 
@@ -934,19 +918,21 @@ Selena shivered upon hearing him issue a command, but then hastened to regain he
 
 Aledonus did not reply, but Nemon could see the boy Macander, ever so slightly, begin to soften in his resistance. 
 
-"Can you depart Mundus in peace without justice?" Nemon continued.
+"Can you depart Mundus in peace without justice?" Nemon asked.
 
 "So many have wronged you, Alé, and have stained your world with evil," said Selena, "Naevius and his treacherous Mirmidons, the noble families who plotted your family's slaughter, the cowardly and degenerate gangsters of Helyopol."
 
-"All of them will suffer greatly, and soon," said Nemon. "Like you, I loathe them. They disgust me. The Kleoba in Helyopol I will put to the sword, every last one. The scheming senators will come to my table and beg my help as their republic collapses, and I will humiliate them, and then drag them into my abyss. And for the traitor Naevius and his co-conspirators, rest assured, I will warp their flesh into abomination, and even death will not give them respite. Every moment of their long, long lives will be agony."
+"All of them will suffer greatly, and soon," said Nemon. "Like you, I loathe them. They disgust me. The Kleoba in Helyopol I will put to the sword, every last one. The scheming senators will come to my table and beg my help as their republic collapses, and I will humiliate them, and then drag them into the abyss. And for the traitor Naevius and his co-conspirators, rest assured, I will warp their flesh into abomination, and even death will not give them respite. Every moment of their unnaturally long lives will be agony.
 
-Aledonus did not retort, nor issue commands in Draconus' name, but stood quiet. He endured an unwelcome pleasure at the thought of Nemon's words; if only they had been anyone else's.
+"You and I share the same goals as regards both the wicked and the innocent. This world is rotten; it is, by its own choice, beyond salvation. I wish to destroy it and all who have been stained by it. The innocent, I will take into my bosom, into my ark hidden beneath Huporpol, and I will wash them clean; they shall be whiter than snow. And when the wicked have burned to ash, I will lead the little ones into my kingdom."
 
-"Arcadia is not for those restless of heart, Alé," Selena said. "Because of this we cannot enter, and neither yet can you. Let us assure you though that, through us, Heaven will pour-out its wrath upon your enemies." Though her visible form remained monstrous, her voice was kindly and sweet, like it was when Aledonus first met her in the orphanage's gardens. 
+Aledonus said nothing, but, against his will, he found Nemon's words credible, as though he spoke with undeniable authority. But in his heart, Alé yet rejected them.
 
-"You do not care about justice," said Aledonus.
+"Arcadia is not for those restless of heart, Alé," Selena said. "Because of this we cannot enter, and neither yet can you. Let us assure you though that, through us, God will pour-out His wrath upon your enemies." Though her visible form remained monstrous, her voice was kindly and sweet, like it was when Aledonus first met her in the orphanage's gardens. 
 
-"Perhaps, but I simply want you out of my way," Nemon replied. "You are the last of the bloodline which protects Mundus from me."
+"You do not care about justice," said Aledonus, almost whispering.
+
+"I am the author of justice," Nemon replied, "But I do not expect you to believe that. So, if you prefer, imagine that I simply want you out of my way. You are the last of the bloodline of the false gods which protect Mundus from me."
 
 "Whether I have justice or not, soon I will be dead. So why do you bother me?"
 
