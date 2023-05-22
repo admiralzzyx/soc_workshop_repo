@@ -333,27 +333,27 @@ Lira rested her chin on his shoulder. "Kill Mudi," she said, "by the hand of the
 **Chapter XI**\
 10-11 Early Spring 
 
-He sat on the floor, back rested against the wall, in the shade of the vine-filled trellises which roofed the courtyard of the house of Pannanus the Smith. Aledonus broke open the seal of the scroll in his hands; a little to his right, his gladius rested also, lying on the smooth stone floor.
+He sat on the floor, back rested against the wall, in the shade of the vine-filled trellises which roofed the courtyard of the house of Pannanus the Smith. Below, the smith's forge sat dromant, its chimney across from him; above, the near-cloudless late afternoon sky hovered. Aledonus broke open the seal of the scroll in his hands; a little to his right, his gladius rested also, lying on the smooth stone floor.
 
-Along with Amnarillaeus and Lucius, he had entered the house by hiding in a wagon delivering iron ingots. The entire thing had been arranged quietly and quickly, Pannanus communicating with the three through his apprentice, Zandrilos, who had met them with the wagon at the Ports District warehouse.
+Along with Amnarillaeus and Lucius, he had entered the house by hiding in a wagon delivering iron ingots. The entire thing had been arranged quietly and quickly, Pannanus communicating with the three through his apprentice, Zandrilos, who had met them with the wagon at a certain Docks District warehouse.
 
 It was now mid-afternoon, half-an-hour before dinner, and Lucius aided Zandrilos in the kitchen. Earlier, he had been in the Temple of Taulus, which served as a bank for the Merchants' Association of Prista. He had exchanged promissory notes left by Nereus for a mix of gold and silver coin--operating funds that totaled about twenty-five hundred denarii. Men, Kleoba enforcers, had attempted to tail him as he left, but they soon lost him in the crowd.
 
-Meanwhile, Amnar had spent the morning routinely combing through Nereus' network of informants, searching for anything he might learn about the Kleoba, the Temple of Draconus Solarius and Heror, or details about caravans leaving the city on the twentieth day of the month. 
+Meanwhile, Amnar had spent the morning routinely combing through Nereus' network of informants, searching for anything he might learn about the Kleoba, the Temple of Draconus Solarius and Heror, or details about caravans leaving the city on the twentieth day of the month. Twice, he too had to lose a tail.
 
-In the morning, Aledonus had briefly visited the house of Nereus--taking to the streets in disguise--to collect relevant scrolls from his study.
+In the morning, Aledonus had briefly visited the house of Nereus--taking to the streets in disguise--to fill a rucksack with relevant scrolls from his study. He had spotted a pair of Kleoba enforcers watching over the house, but snuck around them, entering through a back door which they had neglected to cover.
 
-He had found a scroll labeled *Stefanus Caeus*, the name of the high-priest of Draconus in Helyopol, and therefore the rector of the Temple where Bopor had placed the missing children. Aledonus now read the scroll. A widow had come to Nereus a year and a half ago, accusing the high-priest of killing her son. The accusation was not one of murder; the widow insisted that Stefanus had eaten her boy's soul. The other investigators in Helyopol had considered her a madwoman, delusional with grief, and none would take her meager payment to investigate one the city's most prominent clerics. Nereus, however, driven by curiosity, and perhaps also by pity, did.
+Aledonus had found there a scroll labeled *Stefanus Caeus*, the name of the high-priest of Draconus in Helyopol, and therefore the rector of the Temple where Bopor had stored the missing children. Aledonus now read the scroll. A widow had come to Nereus a year and a half ago, accusing the high-priest of killing her son. The accusation was not one of murder; rather, the widow insisted that Stefanus had eaten her boy's soul. The other investigators in Helyopol had considered her a madwoman, delusional with grief, and none would take her meager payment to investigate one the city's most prominent clerics. Nereus, however, driven by curiosity, and perhaps also by pity, did.
 
-The widow's son was fourteen at the time, a boy named Yonos; his mother had said he was pious and shy. She had said that he had often been excluded and ridiculed as a child, and that he had found solace in the tales of the gods and heroes of old--of Heror and Heregon, of Gyraldr and Amïn, of Hupatos the Conqueror and Vitus Macander. She had told Nereus of her son's wordless admiration of the great statues of Draconus and Heror, the majesty of the great marble sanctuary upon the Rock of Megalye. The only place higher in Helyopol was the Citadel-Palace itself. It was here that the city, visibly, earned its name. For, at noon in the summer, the sun entered the sacred house of the god and hero, through slits in the roof, and blessed the pool within the sanctuary with brilliant rays. 
+The widow's son was nine at the beginning of her story; his mother had said he was pious and shy. She had said that he had often been excluded and ridiculed as a child, and that he had found solace in the tales of the gods and heroes of old--of Heror and Heregon, of Gyraldr and Amïn, of Hupatos the Conqueror and Vitus Macander. She had told Nereus of her son's wordless admiration of the great statues of Draconus and Heror, the majesty of the great marble sanctuary upon the Rock of Megalye. The only place higher in Helyopol was the Citadel-Palace itself. It was here that the city, visibly, earned its name. For, at noon in the summer, the sun entered the sacred house of the god and hero, through slits in the roof, and blessed the pool within the sanctuary with brilliant rays. 
 
 The widow's son had dreamed of serving the cult of Draconus and Heror, and of honoring the heroes who filled his heart with hope, the hope to strive for more than a resignation to the tragic fate of common men. And so, when Stefanus took note of him, both he and his mother thanked Heaven, and dared to hope that their fortunes might have turned.
 
-Overtime, however, as an apprentice of the high-priest, a darkness overcame young Yonos. At first, he became more withdrawn, and then his faith and hope were snatched from him. He spoke little, and when he did, he spoke bitterly, always of matters abstract and far removed from the concerns of home. His tone and words carried a fiery confidence which his eyes and shoulders never did. His stare was blank in the daylight, lacking the passion which he kept hidden for the secret delights of the night. And then, the widow's son disappeared from home altogether, leaving, and never returning. The next she heard of her boy was months later, that he had died slicing open his arms, wearing a harlot's stola, in a brothel.
+Over time, however, as an apprentice of the high-priest, a darkness overcame young Yonos. At first, he became more withdrawn. He spoke little, and when he did, he spoke bitterly, always of matters abstract and far removed from the concerns of home. His tone and words carried a fiery confidence which his eyes and shoulders never did. His stare was blank in the daylight, lacking the passion which he kept hidden for the secret delights of the night. And then, the widow's son disappeared from home altogether, leaving, and never returning. The next she heard of her boy was months later, that he had died slicing open his arms, wearing a harlot's stola, in a brothel.
 
-Nereus and Lucius had interrogated the servants, apprentices, and priests of the Temple of Draconus Solarius and Heror. Most would not speak with them, and a few admitted a fear of doing so. It seemed that, predictably, the mad widow's claims could not be corroborated. Nereus put the case aside, and concluded that the investigation had yielded nothing that would hold-up in trial, especially against High-Priest Stefanus.
+Nereus and Lucius had interrogated the servants, acolytes, and priests of the Temple of Draconus Solarius and Heror. Most would not speak with them, and a few admitted a fear of doing so. It seemed that, predictably, the mad widow's claims could not be corroborated. Nereus put the case aside, and concluded that the investigation had yielded nothing that would hold-up in trial, especially against High-Priest Stefanus.
 
-There the report ended, and Aledonus released his tight grip of the scroll’s handle. Then he rolled it back up, and put it down.
+There, abruptly, the report ended, and Aledonus released his painfully-tight grip of the scroll’s handle. Then he rolled it closed, and laid it down.
 
 ♦♦♦
 
@@ -375,17 +375,19 @@ It began when Zandrilos asked how Amnarillaeus had come to know his teacher, and
 
 Amnar took a long draught of his beer, and setting the cup down, replied, "I wish for many, often contradictory things. I cherish what moments Tsane and I did have, and I think I should see her again when the gods decree my time has come."
 
-"I remember Tsane," Lucius said, "back when you tutored us on the Villa Viti. I was just a little boy, but she was a very kind woman. I remember she would often copy the manner and dress of the lady Helena. She wasn't a good cook either, no offense. I don't think we saw her all too often, though."
+"I remember Tsane," Lucius said, "back when you tutored us on the Villa Viti. I was just a little boy, but she was a very kind woman. I remember she would often copy the manner and dress of the lady Helena. She wasn't a good cook either...no offense. I don't think we saw her all too often."
 
-"Aye, I never did manage to domesticate her," Amnar said. "She remained a stubborn, overly-independent, and slightly spoiled chieftain's daughter her whole life. She ran an inn we owned in the neighboring town, less than an hour's walk from the villa. It kept her busy, and you'd think she'd have learned to cook for patrons, but...no."
+"Aye, I never did manage to domesticate her," Amnar said. "She remained a stubborn, overly-independent, and slightly spoiled chieftain's daughter her whole life. Even so, she meant everything to me...
+
+"She ran an inn we owned in the neighboring town, less than an hour's walk from the villa. It kept her busy, and you'd think she'd have learned to cook for patrons, but...never."
 
 "You trusted her so?" Zandrilos asked. He had taken a seat, placing the jug of beer on the table.
 
-"Aye, we Brotherhood men don't always make wise choices."
+"Aye, we Brotherhood men don't always make wise choices. Still, much to even my own surprise, she never betrayed that trust."
 
 "Well, while we're out here, enjoying a rare moment of peace," Lucius said, "tell us a story about Tsane. Or of Vitu, legate of the Macandrian Legion and Brotherhood master. Or of mountainous Vusimica."
 
-"You haven't changed a bit since childhood," Amnar said, "asking we old men for stories. The drink is good, the air is cool, and so I suppose I can share a short recollection.
+"You haven't changed a bit since boyhood," Amnar said, "asking we old men for stories. The drink is good, the air is cool, and so I suppose I can share a short recollection.
 
 "Once, King Kederd of Vusimica, sought to purchase an artifact of the Old Helyopolitan Empire from the Brotherhood, some ancient crown that the anaxes of old wore. To him, it was an item of great prestige--a symbol of divine approval for his reign. It was an understandable request, and some in the Macandrian Senate even demanded the Brotherhood sell, as it would cement his authority over the Vzymic tribes he now ruled as suzerain.
 
@@ -429,9 +431,9 @@ The others at the table concurred.
 
 Strategems for deception, negotiation, and attack all raced through his mind. He pondered on how he and his companions might interrupt the shipment of children before its departure for Huporpol. But as the day’s last slivers of light sank away, he found thought after thought wearing him down; he struggled to focus, to form a whole and ready plan tonight, but there was a weight in his throat, and an uneasiness in his gut.
 
-Lucius had come to his side, offering him a cup of beer. He took it, downed half the cup, and nestled it in his hands. Lucius noted that they shook. "Do you remember Tsane, Alé?" Lucius recalled Tsane when she had lived with Amnar and their daughter, Sara, near the Villa Viti in his childhood. He remembered how, a few times, Sara had played at cooking and sing songs with Alé’s little sister, Aleanna.
+Lucius had come to his side, offering the cup of beer he had earlier passed on. He took it, downed half the cup, and nestled it in his hands. Lucius noted that they shook a little, but it was gradually worsening. "Do you remember Tsane, Alé?" 
 
-"Sometimes, it hurts to remember better times, Lucius," Aledonus said.
+He did remember. He recalled Tsane when she had lived with Amnar and their daughter, Sara, near the Villa Viti in his childhood. He remembered how, a few times, Sara had played at cooking and sing songs with Alé’s little sister, Aleanna. "Sometimes, it hurts to remember better times, Lucius," Aledonus said.
 
 "The gods did not grant you such times simply to take them away. They have their place in eternity."
 
@@ -443,115 +445,99 @@ Lucius had come to his side, offering him a cup of beer. He took it, downed half
 
 "I recommend against it," replied Lucius.
 
-"I admit, I am more tired than normal, though I eat and I sleep enough. I've been through a lot--too much--lately. But I don't want to sit idle, with my thoughts and my memories. I have yet strength to push through these days, and help the innocent of Helyopol. Perhaps, when our work here is done, I will rest."
+"I admit, I am more tired than normal, though I eat and I sleep enough. I've been through a lot--too much I think--lately. But I don't want to sit idle, with my thoughts and my memories. I have yet strength to push through these days, and help the innocent of Helyopol. Perhaps, when our work here is done, I will rest."
 
 "Old Holtarna always taught that we restore ourselves in stilling our souls, and in doing so allow ourselves to be filled by the divine breath, and that this grants a man more in the way of energy than even the utmost exertion of the will alone."
 
-"No doubt, Old Holtarna shared there the timeless wisdom of Gato Pensarius, but in truth, Lucius, I can't rest even if I want to. I fear the gods won’t let me until I repay them for my cowardice."
+"No doubt, Old Holtarna shared there the timeless wisdom of Gato Pensarius, but in truth, Lucius, I can't rest even if I want to. I fear the gods won’t let me until I repay them."
 
 "We can't make it all right, Alé," Lucius said.
 
-"No, I suppose that's unrealistic; nonetheless, it haunts me," Aledonus replied.
+"No, I suppose that's unrealistic; nonetheless, they all haunt me," Aledonus replied. "All those whom I have failed and hurt."
 
-Lucius understood that he spoke not only of his surviving the massacre of the Macandri, but also of a particular sin in which both of them had partaken. 
+"What were we fighting for, Lucius? Back then, in the Legion, in Thur?" Aledonus asked.
 
-Four years ago, in Thur, Aledonus and Lucius had served the Macandrian Legion in war, both of them as cavalry officers. Aledonus had, in the war’s course, earned the rank of Decurion, and had been given--by his brother, the tribune Arcturus--command of a turma of forty noble citizen-horsemen and an equal number of cavalry-auxiliaries. By the day which Lucius now recalled, four years ago, they had already spent two years riding in battle, guarding baggage trains, conducting reconaissance, and garrisoning occupied towns.
+"The will of your father," he replied.
 
-Shortly before that day, five of Aledonus’ scout-riders had been ambushed and massacred while reconnoitering the Thuric countryside. It had happened in the fiefdom called Haltyr. Its local lord, the huskarls, and the men-at-arms entrusted with defending it from the Macandrian invasion had long-since surrendered, and agreed to a truce which Arcturus Macander himself had negotiated on behalf of his legate. It was some of these very same men who later violated their word and executed the ambush.
+"Do you think he was an evil man?"
 
-Afterward, the ambushers hid within a village sympathetic to their cause, long-spiteful of the invaders and of their puppet-king. The villagers prayed and made offerrings to their ancestor-spirits for the protection and victory of their pretender-queen, Astrid II.
-
-"The war was never just," Aledonus had said many times since returning from it. "It was a cynical war, a greedy war. Everyone knew that, and yet, we fought."
-
-"Miodomo Almius had his reasons; I was an obedient servant of the Macandri. And you were an obedient son," Lucius had said to him, when they discussed the war, years later, on the beaches of Gora. "They killed our men after pretending to surrender."
-
-On the day of their sin, the partisans responsible for the ambush were successfully tracked by Aledonus himself. Arcturus commanded a detachment of his legion’s best infantry and cavalry, to the ambushers' village. Aledonus and Lucius had marched in this punitive expedition. When they arrived, the village would not surrender the partisans. And so, Tribune Arcturus issued his order. There would be no mercy for those who had broken the truce, and who still, when given a second chance, would not yield to the Legion.
-
-"They were fighting as they could for their soil, for their homes," Aledonus had later said, on the beach.
-
-Every last man was put to the sword, along with the women who had resisted. Those women who had not, and the children too, were enslaved and sold in the Republic. The livestock, and what few goods the villagers owned, were taken by the legionaries as spoils. 
-
-When they saw the violent abandon of their fellow soldiers, they considered fleeing, but obedience propelled them forward. Lucius and Aledonus donned their iron masks, and hardened their hearts, and to any they encountered, they showed no mercy.
-
-"What were we fighting for, Lucius?" Aledonus asked, now in the present, in the house of Pannanus. His voice was steady, his tone even.
-
-"I do not know," he replied.
+"No, Alé, I do not think Almius was an evil man. He loved you more than anything."
 
 "And what are we fighting for now?"
 
-"The will of Heaven, Alé."
+"The will of Heaven,"
 
-For a while, Aledonus said nothing more, and continued to watch the hearthfire's flames as they warmed their faces. And then, the son of Almius Macander tensed, and he said, "Then I shall not hesitate."
+For a while, Aledonus said nothing more, and continued to watch the hearthfire's flames as they warmed their faces. And then, the son of Almius Macander tensed, and he said, "Then I shall see it through."
 
-Lucius showed him a determined look, and nodded once in reply.
+Lucius nodded in reply. "Me too. To the very end."
 
 Then, Alé opened his clenched fists, relaxed his shoulders, and he wished his friend a goodnight, before retreating to his bedroom.
 
-Through the open doorway, through the trellised courtyard cieling, Lucius could see a narrow band of the stars above. As he did nearly every night, he asked Agapa to forgive them both, and Arcturus too, and he prayed that the innocents they killed on that day, four years ago, might be well and joyful in her realm of Arcadia.
+Through the open doorway, through the trellised courtyard cieling, Lucius could see a narrow band of the stars above. As he did nearly every night, he asked Agapa to forgive them both, and Arcturus too, and he prayed that the innocents they killed in Thur, four years ago, might be well and joyful in her realm of Arcadia.
 
 ♦♦♦
-🔖
-Around midnight, a knock on the door was heard.
 
-When Lucius opened the door, Lira entered the small parlor. It was part of private suite at the Anax Krastor Inn. In response to their demand, she had left the three the silver to pay for it with the dead-drop message. The room was alight with standing oil lamps and white candles. She wore a black cloak over a black stola, trimmed with gold color, and her left eye was bruised and red. She sat upon a chair, across from Aledonus and Lucius; Amnar stood.
+Around midnight, they heard her knock.
+
+When Lucius opened the door, Lira entered the small parlor, a room of a private suite at the Anax Krastor Inn. In response to their demand, she had left the three silver to pay for it with the dead-drop message. Standing oil lamps and white candles lit the parlor. Lira's left eye was bruised and red. She sat upon a cushioned armchair, across from Aledonus and Lucius; Amnar stood, leaning against a corner.
 
 "What happened?" Lucius asked, pointing at his own eye.
 
-"I was attacked by one of Mudi's enforcers," she replied, "Luckily, the coward ran away before he could do worse when some of Mezkyos' men chased him off."
+"One of Mudi's enforcers attacked me," she replied, "Luckily, the son of a bitch ran before he could do worse when some of Mezkyos' men chased him off."
 
-"Mudi had men attack you? What about the Kleoba peace?" asked Lucius.
+"Mudi had men attack you? What of the Kleoba peace?" asked Lucius.
 
 Lira shrugged. "Maybe he stopped giving a shit."
 
-"I can answer your question, Lucius," said Amnar, grinning, his eyes on Lira. "Nereus has many scrolls in his house, in his study--dossiers about all the prominent gang members in the city, including yourself, Lira. You and Mudi have been feuding for the past three years. It began when you killed your first owner, after your mother sold you into slavery. He, your first owner and your first victim, was a pimp named Hinô--truly, a disgusting man." 
+"I can answer that question, Lucius," said Amnar, grinning, his eyes on Lira. "Nereus has many scrolls in his house, in his study--dossiers about all the prominent people in the city, including yourself, Lira. You and Mudi have been feuding for the past three years. It began when you killed your first owner, a pimp named Hinô, after your mother sold you into slavery." 
 
 "What does that have to do with--" Lira attempted to speak, but Amnar spoke over her.
 
-"This Hinô, however, was a friend and associate of Mudi. And when Mudi learned, nearly two years after the fact, that it was Lira who killed his friend and associate, he sought to kill her."
+"This Hinô, however," Amnar continued, "was a friend and associate of Mudi. And when Mudi learned, nearly two years after the fact, that it was Lira who killed his friend and associate, he sought to kill her, as a simple matter of principle."
 
-Lira was tight-lipped, angry, and stared, as if paralyzed, at Amnar. Lucius then spoke, "I'm not sure I understand the need for this sort of detail, Amnar. It's seems a tangential matter anyway. Lira, what is the meaning of your visit?" 
+Lira was tight-lipped, furious; she glared as if paralyzed at Amnar, but he ignored this. Lucius then spoke, "Let's drop the subject. Lira, what is the meaning of your visit?" 
 
-"No," she said, her voice strained. "Amnarillaeus is right. We need to trust each other, and he's telling the truth. When Mudi learned that I had killed Hinô, he asked Mezkyos to hand me over; I was just beginning to work for the House of Delight by then. Mezkyos considered it at the time, but he didn't do it."
+"No," she said, her voice strained. "Amnarillaeus is right. We should...trust each other, and he's telling the truth. When Mudi learned I had killed Hinô, he asked Mezkyos to hand me over; I had just beginning working for the House of Delight by then. Mezkyos considered it at the time, but he didn't do it."
 
 "Because that's when you stopped being his barmaid, and you became his assassin," said Amnar.
 
-"Yes," said Lira, gritting her teeth. "Mudi was not happy with that answer though. He took my little sister, Tara, from the orphanage and had her killed publicly. He had his own brat of a son hunt her down and kill her for sport. Hide and seek he called it.
+"Yes," said Lira, gritting her teeth. "Mudi was not happy with that answer though. He took my little sister, Tara, from the orphanage and had her killed. He had his own brat of a son hunt her down and kill her for sport.
 
-"So yes, I wanted to fucking kill Mudi, obviously, but a war between the House of Delight and Mudi's Outfit would be...it would be bad for business...Mezkyos said. And so we agreed to a peace of our own, with Ilicia's mediation, before the Kleoba entered Helyopol and gave peace an even stronger incentive. I was forced to speak polite words and make my own peace with Mudi, but the hatred has not subsided...not even a little."
+"So yes, we wanted to fucking kill each other, obviously, but a war between the House of Delight and Mudi's Outfit would be...it would be bad for business...Mezkyos said. And so we agreed to a peace of our own, with Ilicia's mediation, before the Kleoba entered Helyopol and gave peace a stronger incentive. Mezkyos forced me to speak polite words and make my own peace with Mudi, but the hatred has not subsided...not even a little."
 
-"Don't forget that we, you and Nereus and myself, robbed one of his warehouses recently," added Amnar.
+"Don't forget that we robbed one of his warehouses recently," added Amnar.
 
-Lira did not respond, however, instead saying, "Mudi is too dangerous to be left alive. He's mad, and I doubt he cares anymore for the Kleoba peace."
+Lira did not respond, instead saying, "Mudi is too dangerous to be left alive. He's mad, and I doubt he cares anymore for the Kleoba peace."
 
 "And what exactly happens if the Kleoba peace is broken?" asked Lucius.
 
-"The city gates are opened for a bandit army, who will come in and kill the Helyopol bosses and their lieutenants, and whoever else gets in their way. This is what Nemon promised us. It's not a bluff."
+"The city gates are opened for a bandit army, and they will kill everybody. This Nemon promised us. It's not a bluff."
 
-Amnar spoke. "Mudi's Outfit is held together by the man; if we kill him his lieutenants will likely start killing each other, and the Kleoba Peace will be broken anyway. No, killing Mudi is hardly an answer. The most prudent solution...is to hand you, Lira, over to him."
+Amnar spoke. "Mudi's Outfit is held together by the man; if we kill him his lieutenants will likely start killing each other, and the Kleoba Peace will be broken anyway. No, killing Mudi is hardly an answer. The most prudent solution..." He smiled at Lira. "...is to hand you over to him."
 
-"Amnar, stop!" Lucius interjected.
+"Amnar, stop," Lucius said.
 
-"He's right," said Lira, "but I'm counting on the idea that you are men of honor."
+"He's right," said Lira, "but I'm counting on the hope that you are men of honor."
 
-"Honor," Amnar laughed. "Where is the usual hint of mockery that accompanies that word coming from your lips?"
+"Honor," Amnar laughed. "Did you seriously just say *honor*?" He began to approach her, and she began to reach for a dagger in the folds of her stola, but Amnar put his hand on the pommel of his gladius, and she stopped.
 
 Then, Aledonus spoke; his tone was flat, but his voice firm and loud. "Lira."
 
-She turned to him, and betrayed for a moment a flash of uncertainty hidden within her.
+She turned to him, and, in the white of her eyes, betrayed a flash of the anxiety growing within her.
 
 "Tell me, what is the right thing for us to do?" Aledonus asked.
 
 "Kill Mudi," she replied.
 
-"No, you already admitted Amnar was right; it carries the risk of war. What would be best for the people of Helyopol?"
+"No, you already admitted Amnar was right; it carries the risk of war. What would be best for the people of Helyopol? Do not try to be clever."
 
-She paused, but the words came from her lips with little thought, and she spoke them almost in a whisper. She said, "hand me over."
+She paused, but the words that then came from her lips came forth without thought, and she spoke them almost in a whisper. She said, "hand me over."
 
-Aledonus nodded.
+Aledonus nodded. "Yes."
 
-"But Mezkyos will kill you if--"
+She began to shake. She stammered, "Mezkyos will kill you. Mezkyos will--"
 
-"Quiet," Aledonus said, and she stopped, worried. "We will not hand you over, Lira. I will negotiate with Mudi."
+"Quiet," Aledonus said, and she stopped, and stared at him. "We will not hand you over, Lira. I will negotiate with Mudi."
 
 \
 \
@@ -731,15 +717,15 @@ Then, Purbakos remembered his sins, all the people he had hurt. He remembered th
 **Chapter XIII**\
 14 Early Spring IA129 
 
-The baths beneath the Anax Krastor Inn were warm and dark, illuminated by slit-windows high on the walls and by numerous red candles, scented with cinnamon, held up on shelves--many of which were held in the hands of statue nymphs lining the perimeter of the central pool. The ceiling was vaulted, its tiles barely visible, but Aledonus could make out the mosaic, a tangled dance of serpents. Men and women mingled in the pool; there were no separate hours for men and women as there were in Aestia. In the entrance chamber, Mudi's two bodyguards made sure he stripped completely--save for an ivory talisman of the justiciar-god, Naliarus, around his neck--before an attendant handed him a linen towel, which he wrapped around his waist. Amnarillaeus had entered the baths earlier, and now sat in the pool, scraping dirt and sweat from his skin with a strigil. 
+The baths beneath the Anax Krastor Inn were warm and dark, illuminated by slit-windows high on the walls and by numerous red candles, scented with cinnamon, held up on shelves--many of which were held in the hands of marble nymphs lining the perimeter of the central pool. The ceiling was vaulted, its tiles barely visible, but Aledonus could make out the mosaic, a tangled dance of serpents. Men and women mingled in the pool; there were no separate hours for men and women as there were in Aestia. In the entrance chamber, Mudi's two bodyguards made sure he stripped completely--save for an ivory talisman of the justiciar-god, Naliarus, around his neck--before an attendant handed him a linen towel, which he wrapped around his waist. Amnarillaeus had entered the baths earlier, and now sat in the pool, scraping dirt and sweat from his skin with a strigil. 
 
-The bodyguards led Aledonus into the central pool area, around it, on a tiled walkway, and into the steam bath chamber. Within, Mudi awaited, his smiling teeth reflecting the flickering candle-light within.
+The bodyguards led Aledonus into the central pool area, around it, on a tiled walkway, and into the steam bath chamber. Within, Mudi awaited, his smiling pearl-white teeth reflecting the flickering candle-light within.
 
 "Aledonus Macander," he said with a hearty laugh. "At last we meet."
 
-"At last," Aledonus repeated back. The two bodyguards took their places outside the door. A boy stood in the steam room as well, thick kohl encircling his eyes; he held a silver pitcher.
+"At last," Aledonus repeated back. The two bodyguards took their places outside the door. A slender boy stood in the steam room as well, thick kohl encircling his eyes; he held a silver pitcher.
 
-"Before we begin our dicussion, may I offer you a cup of hippocras, or anything else?" Mudi gestured toward the boy. Aledonus shook his head. "Very good then. You may go, slave. Leave the wine. And don't close the door behind you." The boy obeyed. "When Ilicia told me that the Hero of Helyopol had a promising offer for me, I could not refuse to hear him out," Mudi continued. "And so, Aledonus, I ask, what is this offer?"
+"Before we begin our dicussion, may I offer you a cup of hippocras?" Mudi gestured toward the boy. Aledonus shook his head. "Very good then," Mudi continued. "You may go, slave. Leave the wine. And don't close the door behind you." The boy obeyed. "When Ilicia told me that the Hero of Helyopol had a promising offer for me, I could not refuse to hear him out," Mudi said. "And so, Aledonus, I ask, what is this offer?"
 
 "A trade," he replied. "I want you to drop your vendetta against Lira--"
 
@@ -751,25 +737,33 @@ Mudi pursed his lips and rubbed his stubbled chin, nodding his head sarcasticall
 
 "I'll answer the latter question first," he replied. "For the same reason you moved against the Pikô Crime Family seven years ago, when they ruled this city. You, Mudi, bow to no man--"
 
-"Ha! Flattery! I bow if I must to survive; Nemon has a network of spies in this city and *at least *twenty thousand men across the provinces of Poenica and Murmidonia ready to crush me at any time."
+"Ha! Flattery! I bow if I must to survive; Nemon has a network of spies in this city and *at least* twenty thousand men across the provinces of Poenica and Murmidonia ready to crush me at any time."
 
 Aledonus continued, "As I was saying, you bow to no man, and that is why you are subject to the whims of tyrants. You do what is best for your survival, as you did back then, seven years ago. You ought to rebel against the Kleoba now, and not because you can take Nemon's throne, but because it is only a matter of time before that bandit army marches into this city and kills you, and your son, anyway--once you are no longer useful to Nemon. What I am offering you, in exchange for your pardon of Lira, is long-term survival, but I will need you to bow *to me*."
 
 Mudi burst out in laughter, from deep inside his chest. Without rising from the stone bench, he mockingly bowed a couple of times. "Oh yes, I swear fealty to you, son of a dead man and scion of a fallen house."
 
-"To answer the first of your two questions," said Aledonus, "my aid is worth the profits of the estates of the noble house of Macander."
+"To answer the first of your two questions," said Aledonus, "I am a skilled fighter and commander. I fought effectively in the Legion during the Thuric war, conducting several reconaissance missions, and commanding a turma of forty noble cavalry."
 
-"Estates which are in the control of your enemies," countered Mudi.
+"Oh, yes, Aledonus, I know all about your adventures in the north. I know that you killed women and under-fed farmers."
 
-"That's true...in all provinces except for one--Taurom. There, Governor Pharegyus remains not only popular among the island's people, but firmly loyal to my family name. Further, the same assassins who murdered my family killed his pregnant daughter, my brother's wife. Pharegyus is, as you lot like to say with bitterness, a man of honor. The Macander estates on Taurom are rightfully mine now, and I need but write Pharegyus to collect.
+"Women and farmers who ambushed and killed dozens of Macandrian legionaries. We gave them several chances to surrender; when they did not, we did not show mercy. Even in my short time here in Helyopol, I have shown myself and my companions to be superior in arms to the thugs you call your soldiers."
 
-"You know that Nemon will devour you in time. Your fear of him is wise, but your submission to him is useless. He will kill you," said Aledonus.
+"Those were the limp-wristed catamites the House of Delight hires to save copper asarii. My men are boxers, gladiators, veterans, raised on the streets of Zotiripol. They could wipe the floor with a pampered noble son like you."
+
+Aledonus ignored his insults. "My help is also worth the profits of the estates of the noble house of Macander. I am no noble son anymore; I am the head of a noble house, and I have deep coffers."
+
+"Bah! These are estates which are in the control of your enemies," countered Mudi.
+
+"That's true...in all provinces except for one--Taurom. There, Governor Pharegyus remains not only popular among the island's people, but firmly loyal to my family name. Further, the same assassins who murdered my family killed his pregnant daughter, my brother's wife. Pharegyus is, as you lot like might say mockingly, a man of honor. The Macander estates on Taurom are rightfully mine now, and I need but write Pharegyus to collect.
+
+"Make no mistake, Mudi, Nemon will devour you in time. Your fear of him is wise, but your submission to him is useless. He will kill you," said Aledonus.
 
 Mudi did not laugh.
 
 ♦♦♦
 
-Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight shining through her window. Aledonus, Amnar, and Lucius had visited her apartment to receive from her ledgers from Mezkyos' accountant, Gaius, listing children sold to him by their debtor parents in the past three months. After Alé and Amnar had left for the Anax Krastor Inn, Lucius had remained behind to listen and to speak with her, for he saw the sorrow in her eyes, a sorrow she had been keen to show him. 
+Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight shining through her window. Aledonus, Amnar, and Lucius had visited her apartment to receive from her ledgers from Mezkyos' accountant, Gaius, listing children sold to him by their debtor parents in the past three months. After Aledonus and Amnar had left for the Anax Krastor Inn, Lucius had remained behind to listen and to speak with her, for he saw the sorrow in her eyes, a sorrow she had been keen to show him. 
 
 "I was once innocent you know, but no one rescued me; no gods; no heroes," Lira had said.
 
@@ -783,9 +777,11 @@ Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight s
 
 "I'll go then," Lucius said. "Until next time, Lira."
 
-"Wait," she said, like a whisper; he turned around. "Can you stay, just until I fall sleep?" She wasn't sure why she had asked.
+"Wait," she said, like a whisper; he turned around. "Can you stay, just until I fall sleep?"
 
-Lucius sat again. And as Lira let herself relax, and sleep began to overcome her, softly, she sang, almost under her breath.
+Lucius sat again. "Okay, Lira." 
+
+As she let herself relax, and sleep began to overcome her, softly, she sang, almost under her breath.
 
 	Father kept a little inn
 	Beneath the sparrow's nest,
@@ -810,11 +806,15 @@ Lucius sat again. And as Lira let herself relax, and sleep began to overcome her
 
 Then, she had drifted off to sleep.
 
-Lucius’ heart was now uneasy; it had been since the night Aledonus faced Selena. The truth was, they--Alé, Amnar, and himself--were all in great danger, with only a sliver of withheld information protecting them from death at the hands of ruthless, cruel men. It was a foolish adventure, and yet, in Lucius there was no regret. He had lived in Helyopol for years, longer than Alé had, and yet he too knew that the unspeakable evils done in this city would continue, tolerated, until not a single innocent was left to give testimony to the light of which Old Holtarna once spoke--*for in the beginning, there was only darkness, but before that, there was the light.*      
+Lucius’ heart was now uneasy; it had been since the night Aledonus faced Selena. The truth was, they--Alé, Amnar, and himself--were all in great danger, with only a sliver of withheld information protecting them from death at the hands of ruthless, cruel men. It was a foolish adventure, and yet, in Lucius there was no regret. He had lived in Helyopol for years, far longer than Alé had, and yet he too knew that the unspeakable evils done in this city would continue, tolerated, until not a single innocent was left to give testimony to the light of which Old Holtarna once spoke--*for in the beginning, there was only darkness, but before that, there was the light.*
 
-Lucius noticed he was staring, and turned his eyes instead to her window, to the apartment complex's courtyard outside it. Several women--some old, some young--stood around the overgrown patio chatting. The weeds had broken through the old stone flooring and dandelions grew in the cracks. He thought of Lira. He wondered, with a pang of sorrow, slight but sharp, when it was that this city stole her vision of the light. He wondered if there was a time when her life was not a game of intrigues, spinning always her webs of lies and schemes, a game whose end was simply to survive another day. He wondered if she ever had dreamt, or if, perhaps, she continued now to dream, laying on that couch, of something more. Lucius caught himself looking at her again; she was beautiful. *She is a liar*. He could not help but feel some strange affection for her, and yearned to rescue her from this abyss--to venture into the darkness and pull her from it, as Quassus had hoped to do with Mele, as Zophye had done with Heror. But, he reminded himself, *she is a liar.*
+Lucius noticed he was staring at Lira, and turned his eyes instead to her window, to the apartment complex's courtyard outside it. Several women--some old, some young--stood around the overgrown patio chatting. The weeds had broken through the old brick flooring and dandelions grew in the cracks. 
 
-There was a knock at the door. "Who is it?" Lira shouted, annoyed at being woken.
+He thought of Lira. He wondered, with a pang of sorrow, slight but sharp, when it this city had stolen her light away. He wondered if there ever was a time when her life was not a game of intrigues, spinning always her webs of lies and schemes, a game whose end did not exceed mere survival. He wondered if she ever had dreamt, or if, perhaps, she continued now to dream, laying on that couch, of something more. 
+
+Lucius caught himself looking at her again; she was beautiful. *She is a liar*. He could not help but feel some strange affection for her, and yearned to rescue her from this abyss--to venture into the darkness and pull her from it, as Quassus had hoped to do with Mele, as Zophye had done with Heror. But, he reminded himself, *she is a liar.*
+
+There was a knock at the door. "Who is it?" Lira shouted, annoyed at being awoken.
 
 "Courier!" came a shout. "Here to deliver a message from Mudi."
 
@@ -822,17 +822,17 @@ Lucius reached for his blade.
 
 "What is it?!" Lira asked, now alert with fear.
 
-"Papa wants you his guest," replied the voice. "Open the door or we do this the nasty way."
+"Papa wants you as his guest," replied the voice. "Open the door or we do this the nasty way."
 
-Lucius did not reply. He drew his shortsword.
+Lucius did not reply. He drew his gladius.
 
 "Last chance!"
 
-"Alright, fine, I'm coming!" she knew that lie would not buy much time. Lucius and Lira both entered her bedroom. She was loading a crossbow. He heard a loud crash, and then approaching footsteps. Her window was barred. Lucius looked at Lira and pointed at the bed, mouthing for her to hide under it.
+"Alright, fine, I'm coming!" she knew that lie would not buy much time. Lucius and Lira both entered her bedroom. She loaded a crossbow. He heard a loud crash, and then approaching footsteps. Her window was barred. Lucius looked at Lira and pointed at the bed, mouthing for her to hide under it.
 
 "Stop wasting my time and get out here!" said the voice now in her apartment.
 
-Lucius peaked through the keyhole. He spotted five enforcers, armored and armed with curved blades and handaxes, led by an adolescent boy wearing an angry smirk--Mudi's son, Theadoron. Lucius knew he would not win this fight. He dropped the blade and left the room, hands raised. "She's already escaped out the--"
+Lucius peaked through the keyhole. He spotted five enforcers, armored and armed with curved sicas and handaxes, led by an adolescent boy wearing an angry smirk--Mudi's son, Theadoron. Lucius knew he would not win this fight. He dropped the blade and left the room, hands raised. "She's already escaped out the--"
 
 Theadoron punched Lucius in the gut, making him keel over, knocking the wind out of him. "Yeah...very likely." He then motioned for two of his men and pointed at the bedroom door. "Look in there. Remember, papa said alive." The two enforcers entered; a moment later, Lucius heard the release of a bolt and another thud. One enforcer rushed out of the room, slamming the door behind him, breathing heavily.
 
@@ -842,7 +842,7 @@ Theadoron punched Lucius in the gut, making him keel over, knocking the wind out
 
 "Well, go get her before she reloads, imbecile."
 
-The bedroom door opened. Lira emerged, her hands raised. "Let's get this over with."
+The bedroom door re-opened. Lira emerged, her hands raised. "Let's get this over with."
 
 "Tie both of their hands behind them and put bags over their heads," ordered Theadoron.
 
@@ -852,15 +852,17 @@ The bedroom door opened. Lira emerged, her hands raised. "Let's get this over wi
 
 "But I don't think he's dead."
 
-"I'm in charge, damn it!" yelled Theadoron. "Tie them up and forget that idiot!"
+"Are you questioning me!" yelled Theadoron. "Tie them up and forget that idiot!"
 
 One of the enforcers, visibly the oldest, ordered one of the others to stay with and help Kemnon, and then told the rest to do as Mudi's son commanded.
 
 Theadoron's men led Lucius and Lira through the streets of Helyopol, pushing them from behind. Lucius could not see anything through the burlap sack over his head. The immediate sense of fear wore off, turning into a slow-burning dread throughout the full time of the walk. Lira had audibly expressed her pain in grunts and yelps several times as street debris cut at her feet; her sandals hadn't been returned to her. "Where are we going?" Lucius had asked.
 
-"Quiet," was the only response.
+"Quiet!" was the only response.
 
-Eventually, he heard the sound of an opening latch, and then he was led down a staircase. It became much darker, as if day turned suddenly to night. The sound of flint and steel, and then the door above closed. The bags were removed from their heads. Theadoron stood before the both of them, beside an enforcer holding a lantern. The room was full of barrels and crates and empty unadorned amphorae, the floor was dirt, the walls brick; a moth stood atop a crate and stared back, at the edge of the light. Lucius looked over at Lira. Her feet were covered in cuts, and the hem of her stola was torn. She spat at Theadoron. And as he wiped his face, he replied to that, saying, "Save it. You'll be dead soon, bitch."
+Eventually, he heard the sound of an opening latch, and then he was led down a staircase. It became much darker, as if day turned suddenly to night. The sound of flint and steel, and then the door above closed. The bags were removed from their heads. Theadoron stood before the both of them, beside an enforcer holding a lantern. Barrels, crates, and empty unadorned amphorae filled the room; the floor was dirt, the walls brick. At the edge of the light, a moth stood atop a crate and stared at them, at the edge of the light. 
+
+Lucius looked over at Lira. Her feet were covered in cuts, and the hem of her stola was torn. She spat at Theadoron. And as he wiped his face, he replied to that, saying, "Save it. You'll be dead soon, bitch."
 
 "Murderer," she said.
 
@@ -872,7 +874,7 @@ Theadoron grinned. "You know, Lira, you ought to be more polite to me. Maybe I'l
 
 Lira rose to her feet and rushed at Theadoron, hands tied behind her back, but an enforcer shoved her back against the wall.
 
-Theadoron continued, "Papa told me to kill her, so I took her into papa's mansion, with all of its many rooms and its hallway mazes, and I cut her bonds. I told little Tara, 'Go and hide. I will count to ten, and then I will come.' Of course, I made sure every door and window to the outside was locked. I remember how her terrified orphan eyes were fixed on the sharp cleaver in my hand. She was good sport. She made it almost an hour before I found her."
+Theadoron continued, "Papa told me to kill her, so I took her into papa's mansion, with all of its many rooms and its hallway mazes, and I cut her bonds. I told little Tara, 'Go and hide. I will count to ten, and then I will come.' Of course, I made sure every door and window to the outside was locked. I remember how her terrified orphan eyes were fixed on the cleaver in my hand. She was good sport. She made it almost an hour before I found her."
 
 Lira stared at Theadoron, silent but seething.
 
@@ -888,7 +890,7 @@ Lucius laughed. "You speak of butchering a child as if it were an accomplishment
 
 Coming to, Lucius saw an enforcer holding back Theadoron. His nose was bleeding and crushed. Flesh from of his ear was gone, and he was grasping a dagger tightly. "I'll fucking kill you, gods-damned bitch. Cunt. Whore!" He swung at the air. "Let me go, Coscades! I don't care what papa said; he's going to kill her anyways!" His voice was shrill, his face beet red.
 
-"Mudi said he wanted them both alive for now, miodomo please, calm down," said Coscades. The older enforcer had thinning white hair, his weathered face covered in wrinkles.
+"Mudi said he wanted them both alive for now, Miodomo please, calm down," said Coscades. The older enforcer had thinning white hair, his weathered face covered in wrinkles.
 
 "I don't fucking care!"
 
@@ -898,7 +900,7 @@ One of the enforcers, held his hand over his own broken nose. He stared at Luciu
 
 "Later," said Coscades from the stairs. "One of you, stand guard outside the cellar door, and the other go tell Mudi it is done."
 
-They were left alone, no light save the slits of dusk which slipped through the wood of the cellar door. It was quiet. The muffled ambience of the city outside. Their breathing. "Are you alright?" asked Lucius.
+They were left alone, no light save the slits of waning daylight which slipped through the wood of the cellar door. It was quiet. The muffled ambience of the city outside. Their breathing. "Are you alright?" asked Lucius.
 
 Lira did not respond.
 
@@ -918,13 +920,13 @@ She chuckled, but then groaned with pain. "We're going to die you know."
 
 "You pity me; you think you're better."
 
-"No."
+"Not so."
 
 "You think you're the first man to pity me?" she asked.
 
 He said nothing.
 
-For a while, she said nothing too, but then she spoke. "You know plenty of others pitied me back in Hinô's brothel." She turned to look at him as best she could in the darkness. "Gentle men, most of them young, like you. They'd caress my bruised body; other clients liked it rougher. They'd say nice things to me. I would let them be my hero for a few minutes, as they fucked me. Afterward, some would talk of rescuing me, treating me like their princess, and protecting me from evil. I would play along; it was all part of the game we played. Of course you want something, Lucius." When she spoke his name, there was a feigned sweetness to her voice. "Everybody just wants something."
+For a while, she said nothing too, but then she spoke again. "You know plenty of others pitied me back in Hinô's brothel." She turned to look at him as best she could in the darkness. "Gentle men, most of them young, like you. They'd caress my body, bruised by other, rougher, clients. They'd say nice things to me. I would let them be my hero for a few minutes, sometimes just a few seconds, as they fucked me. Afterward, some would talk of rescuing me, treating me like their princess, and protecting me from evil. I would play along; it was all part of the game we played. Of course you want something, Lucius." When she spoke his name, there was a feigned sweetness to her voice. "Everybody just wants something."
 
 She continued, "the only real thing in this world is desire. Every man desires something. Some want a moment's pleasure, again and again, but most want to live some fantasy. They want to be heroes, or saints, or kings, all in their heads. They want to *feel* powerful; they want to *feel* loved. I've survived by making men feel however they wish--"
 
@@ -942,13 +944,13 @@ She continued, "the only real thing in this world is desire. Every man desires s
 
 "You were always going to die, Lira."
 
-More silence. A minute passed. Lira rested her head on Lucius' shoulder.
+More silence. Minutes passed, though neither could count the passing of time here. Both of them stopped fearing for what would happen next. They understood there was nothing to be done. Lira scooted closer to Lucius, and rested her head on his shoulder.
 
-"I'm sorry," she whispered. And quietly, in the darkness, tears flowed from her eyes onto his shoulder.   
+"I'm sorry," she whispered. And quietly, in the darkness, tears flowed from her eyes onto him.
 
 ♦♦♦
 
-Terracotta pipes breathed the hot steam into the chamber. A single candle held above her head by a life-sized marble statue of a lake nymph provided a light amid the mist. Mudi poured himself another cupful of hippocras. "Allow me to make a counter-proposal," he said to Aledonus. "Hand me Lira, and I will back you fully in ending the Kleoba's child-collection operation."
+Terracotta pipes breathed the hot steam into the chamber. A single glass-enccased candle, held by a life-sized statue of a lake nymph, provided a light amid the mist. Mudi poured himself another cupful of hippocras. "Allow me to make a counter-proposal," he said to Aledonus. "Hand me Lira, and I will back you fully in ending the Kleoba's child-collection operation."
 
 "She's valuable to me for now, and would serve your ends as well as mine, better, alive," he responded.
 
@@ -958,7 +960,7 @@ Terracotta pipes breathed the hot steam into the chamber. A single candle held a
 
 "How so?" Mudi asked.
 
-"If she dies at your hands, Mezkyos will almost certainly attack you."
+"If she dies at your hands, Mezkyos will certainly attack you."
 
 "Bah! Ilicia will join against the peace-breaker."
 
@@ -968,13 +970,13 @@ Terracotta pipes breathed the hot steam into the chamber. A single candle held a
 
 "It's an obvious bluff," replied Aledonus. "You're interested in survival even more than you are in revenge. A dead man cannot enjoy his vengeance. This threat of war against Mezkyos is just a ploy, albeit a risky one."
 
-The steam room door opened. An enforcer, not one of the two bodyguards, whispered into Mudi's ear, and the underboss smiled, showing his white teeth. "You are sharp, Aledonus," he said, "but you are not so sharp as you think."
+The steam room door opened. An enforcer, not one of the two bodyguards, but a third, whispered something into Mudi's ear, and the underboss smiled, showing his white teeth. "You are sharp, Aledonus," he said, "but you are not so sharp as you think."
 
 Aledonus raised an eyebrow.
 
 "I have captured Lira, and as a pleasant surprise, Lucius too."
 
-Despite the humid warmth of the chamber, Aledonus was shocked with a burst of cold from within. Then the rush of adrenaline. He suppressed both, so as not to betray his surprise to Mudi. He focused. From that moment, he understood what he'd have to do.
+Despite the humid warmth of the chamber, a burst of cold shot through Aledonus. Then the rush of adrenaline. He suppressed both as best he could, so as not to betray his surprise to Mudi. He focused. From that moment, he understood what he'd have to do.
 
 "Where is the red diamond," Mudi said.
 
@@ -996,17 +998,19 @@ Aledonus' nostrils flared, his fists clenched, veins swelling in his hands.
 
 Releasing his fists, opening his hands, palms turned upward, Aledonus took a slow and heavy breath. "If you release Lucius, I will tell you what you wish to know."
 
-Mudi's eyes grew wide with anticipation; he spoke in a loud whisper. "Swear it. Swear here and now before the gods you treasure, before Draconus and Heror, before Taurus and Naliarus, before Agapa and Filicia, that you will speak the truth to me of where the red diamond is, if I order him released. You will not deceive me."
+Mudi's eyes grew wide with anticipation; he spoke in a loud whisper. "Swear it. Swear here and now before the gods you treasure, before Draconus and Heror, before Taurus and Naliarus, before Agapa and Filicia, that you will speak the truth to me of where the red diamond is, if I order him released. You will not deceive me!"
 
-"I swear, on my ancestors, on Vitus Macander and Heror, and on the god-archons--Draconus the Lion-Dragon, Taurus the Keeper of Knowledge, Naliarus the Justiciar, on Agapa and Filicia--that I will, if you order the release of Lucius, tell you the full truth of the location of the red diamond which Mezkyos and Nemon seek," said Aledonus. "I swear it so and if I should fail to speak the truth to you, may Lucius die in agony and darkness, never to know peace again."
+"I swear, on my ancestors, on Vitus Macander and Heror, and on the god-archons--Draconus the Lion-Dragon, Taurus the Keeper of Knowledge, Naliarus the Justiciar, on Agapa and Filicia--that I will, if you order the release of Lucius, tell you the full truth of the location of the red diamond which Mezkyos and Nemon seek," said Aledonus. "I swear it so and if I should fail to speak the truth to you, may Lucius and I both die in agony and darkness, never to know peace again."
 
 Mudi smiled again. "And swear to pledge to me the treasures of House Macander which are still yours to pledge."
 
 "I swear by the gods that you shall have every last coin which I can give you from the Macander estates."
 
-With a laugh, Mudi turned to his enforcer. "Go and have Lucius released. Go with haste." The enforcer ran off. Mudi turned to Aledonus. "So where is it?"
+With a laugh, Mudi turned to his enforcer. "Excellent. Go and have Lucius released. Go with haste." The enforcer ran off. Mudi turned to Aledonus. "So where is it?"
 
-Aledonus took a moment to steady his breathing, that he might speak clearly. "Nereus delivered it to the house of Holtarna, in the city of Gora." He said this in a whisper. He had told the truth, as he had sworn. Mudi turned to leave, satisfied. 
+Aledonus took a moment to steady his breathing, that he might speak clearly. "Nereus delivered it to the house of Holtarna, in the city of Gora." He said this in a whisper. He had told the truth, as he had sworn. 
+
+Mudi spat on him. "Pathetic insect. You presumed to speak with me as an equal, and now look at yourself, *hero*." He then turned to leave, satisfied.
 
 "Wait!" 
 
@@ -1016,17 +1020,19 @@ Mudi turned back around.
 
 "Don’t worry," he smirked, "She will die, and the peace will remain intact." Then his expression became serious again. "Once Lucius and you are reunited, leave my fucking city."
 
-"Thank you," whispered Aledonus as Mudi left. And then, he grabbed the silver pitcher, half-full of hippocras, and slammed it, hard, into the back of Mudi's head. The underboss fell. Aledonus threw the pitcher at one bodyguard as he entered the steam room, and lept over Mudi, to grapple with him. The second bodyguard, just behind the first, reached for his sica sword, but struggled to draw it as Aledonus shoved both guards back into the narrow walkway around the pool. One fell in, slipping as he finally drew his sica. Aledonus grabbed the first guard's dagger before he could, and stabbed him in the gut, under the armor, several times, before releasing him. Amnarillaeus had drowned the bodyguard who had fallen into the pool.
+"Thank you," whispered Aledonus as Mudi left. And then, Aledonus grabbed the silver pitcher, half-full of hippocras, and slammed it, hard, into the side of Mudi's head as he turned around, hearing movement. The underboss fell. Aledonus threw the pitcher at one bodyguard as he entered the steam room, and lept over Mudi, to grapple with him. The second bodyguard, just behind the first, reached for his sica sword, but struggled to draw it as Aledonus shoved both guards back into the narrow walkway around the pool. One fell in, slipping as he finally drew his sica. Aledonus grabbed the first guard's dagger before he could, and stabbed him in the gut, under the armor, several times, before releasing him. Meanwhile, Amnarillaeus drowned the bodyguard who had fallen into the pool.
 
 Aledonus re-entered the steam room, blade in hand. There, Mudi struggled to get back to his feet, but Aledonus kicked him so that he fell again. He pushed his knee into Mudi's back, and pried back his head by his nostrils. As Mudi, dazed, flailed his arms about futilely behind him, Aledonus slit his throat.
 
 Mudi resisted only a little longer as he bled-out. Aledonus stood again, watching as he fastened his towel back around his waist. With one hand and his legs, Mudi pushed against the floor, that he might lift himself to his feet. Then his arm gave out. His legs flailed a little, each movement weaker than the last. The people outside were still screaming and fleeing. Mudi stopped moving. 
 
-Two watchmen entered the baths, armed with clubs and donning their red cloaks and bronze helms. They saw the two Kleoba armored bodyguards' corpses--one lying in a pool of blood, and the other floating face-down in the water. They saw two other men, alive, breathing, skin stained with fresh blood, blades in hand. "Get reinforcements," Amnar shouted at the watchmen. And they left to do so.
+Two watchmen entered the baths, armed with clubs and donning their red cloaks and bronze helms. They saw the two Kleoba armored bodyguards' corpses--one lying in a pool of blood, and the other floating face-down in the water. They saw two other men, alive, breathing, skin stained with fresh blood, blades in hand. "Get reinforcements!" Amnar shouted at the watchmen. And they left to do so.
 
-Amnar and Aledonus rushed through a long corridor into the baths' latrine room. There, they entered the sewers, prying the lids from the latrines, and dropping into the putrid darkness. The tunnel beneath the inn was too short to stand in, and there was no light there whatsoever. Blind, through the muck they crawled until they found a broader, taller tunnel. The smell was foul and stung at Aledonus' eyes and the inside of his nose; he struggled even to draw breath. Aledonus felt his way along the sewer, wading through filth, sharp refuse poking at him throughout. He heard only the flowing waste water and the squeaking of rats. His hands felt only the texture of slimy brick walls. He searched for iron handles leading up to a manhole. A swimming rat bit at his calf, and then rushed off when he jerked in response.
+Amnar and Aledonus rushed through a long corridor into the baths' latrine room. There, they entered the sewers, prying the lids from the latrines, and dropping into the putrid darkness. The tunnel beneath the inn was too short to stand in, and there was no light there whatsoever. Blind, through the muck they crawled until they found a broader, taller tunnel. 
 
-It seemed as though for hours, but Aledonus had no real sense of how long, that they continued to blindly wade through the rancid water. The adrenaline and terror dulled into discomfort and vague anxiety--the occaisional thought that they might never find their way to the surface. Aledonus feared he might go blind if he did not at least imagine some sight other than feces and muck and rats. He thought of the red-haired girl-scribe he had met amid his studies at the University of Gora, of how she put his dictated words to papyrus--a history of their own half of the world, the Tiera Media. He recalled a warm and comparatively dry library, carved into the oceanside cliff, with columned archways by which he could, in memory, look upon the Great Nereorum Sea. It smelled of salt water and of her perfume, though he had to strain to recall it amid his present circumstance.
+Even breathing through their mouths, the smell was foul and stung at Aledonus' eyes and the inside of his nose; he struggled even to draw breath. Aledonus felt his way along the sewer, wading through filth, sharp refuse poking at him throughout. He heard only the flowing waste water and the squeaking of rats. His hands felt only the texture of slimy brick walls. He searched for iron handles leading up to a manhole. A swimming rat bit at his calf, and then rushed off when he jerked in response.
+
+It seemed as though for hours, but Aledonus had no sense of how long, that they continued to blindly wade through the rancid water. The adrenaline and terror dulled into unending discomfort and vague anxiety--the occaisional thought that they might never find their way to the surface. Aledonus feared he might go blind if he did not at least imagine some sight other than feces and muck and rats. Mustering all his power of imagination, he thought of the red-haired girl-scribe he had met amid his studies at the University of Gora, of how she put his dictated words to papyrus--a history of their own half of the world, the Tiera Media. He recalled a warm and comparatively dry library, carved into the oceanside cliff, with columned archways by which he could, in memory, look upon the Great Nereorum Sea. It smelled of salt water and of her perfume; he strained to keep the smell of shit out of his memory.
 
 "Here!" Amnar shouted, "I’ve found an exit!" He guided Aledonus’ hands to it, and Aledonus felt the slick and rusted ladder handle. Amnar climbed first, and then Aledonus. A circular light--the light of dusk--appeared above him, and then Amnar offered his hand. Alé took it, and emerged into the waning day. The watch would be searching for them, and they reeked of blood and waste; the towel around Aledonus' waste was soaked with waste. He breathed in as much fresh air as his lungs could carry.
 
@@ -1036,13 +1042,15 @@ It seemed as though for hours, but Aledonus had no real sense of how long, that 
 
 Nodding, Amnar said, "We go to the house of Pannanus then."
 
-The walk to the warehouse where Zandrilos then carted them to the house of Pannanus took nearly a quarter-hour; Amnar and Aledonus, stinking, caught the stares of onlookers all along the way. 
+The walk to the warehouse where Zandrilos then carted them to the house of Pannanus took nearly a quarter-hour; Amnar and Aledonus, stinking, caught the stares of onlookers all along the way.
 
 Pannanus took them in, and gave them shelter in his cellar. Zandrilos provided them with hot water--heated by the forge--and olive oil, and hyssop. Amnar had bathed first, and then Alé. He scraped the sludge from his skin, and rinsed his hair with steaming water. Zandrilos helped treat the scrapes and small cuts in his flesh, applying a medicinal poultice, and then wrapping them in bandages. He had hung bunches of mint-leaf from the cellar ceiling.
 
-For a while, Alé relaxed in the tub. He had thought the red-haired girl-scribe attracted to him, for they had spent long hours together both in work and leisure. They had walked the University’s extensive gardens, and, over drinks, she had shared with him her poetry--terse, unadorned, and bizarre as it was. And then Lucius visited, and she could not take her eyes from him. As far as Aledonus could at the moment recall, that had been the only time he and his best friend had ever fought. It had all but ruined one of only a handful of visits Lucius made to him after they returned from the Thuric War. But as he departed at last for the Goran docks, to take ship back to Helyopol and back to Nereus, Alé could see that this girl made his friend happy, and he apologized.
+For a while, Alé relaxed in the tub. Back in Gora, he had thought the red-haired girl-scribe, Ariela, attracted to him, for they had spent long hours together both in work and leisure. They had walked the University’s extensive gardens, and, over drinks, she had shared with him her poetry--terse, unadorned, and bizarre as it was. He had come to trust her with the memories of war that burdened his own soul, and she had come to trust him with her own dark memories. And then Lucius visited, and she could not take her eyes from him. As far as Aledonus could at the moment recall, that had been the only time he and his best friend had ever fought. It had all but ruined one of only a handful of visits Lucius made to him after they returned from the Thuric War. But as Lucius departed at last for the Goran docks, to take a ship back to Helyopol, back to Nereus, Alé could see that Ariela made his friend happy, and he apologized.
 
 An unexpected and muffled voice upstairs, at the door to the cellar, jolted him back to the present moment; he rose from the tub, and, keeping silent, slipped over his head a clean and white tunic of fine-spun wool. He armed himself with a ball-peen hammer, and slowly proceeded up the steps; the voice continued. Then, he heard, more clearly now, his friend's voice. He dropped the hammer and rushed up into the main room, pushing past Pannanus. Lucius was bruised, bleeding, half of his face purple and swollen. Alé went to him and grabbed his forearm. Lucius returned the gesture, and then Alé brought his friend to his breast, and hugged him tightly.
+
+They spent the rest of the evening drinking mulled wine and eating, and speaking of what had happened, and then of old times, and they made stupid jokes and discussed history and politics and whatever else came to their drunken minds until, deep into the night, they fell asleep.
 
 \
 \
