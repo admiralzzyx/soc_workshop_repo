@@ -453,9 +453,7 @@ He did remember. He recalled Tsane when she had lived with Amnar and their daugh
 
 "We can't make it all right, Alé," Lucius said.
 
-"No, I suppose that's unrealistic; nonetheless, they all haunt me," Aledonus replied. "All those whom I have failed and hurt."
-
-"What were we fighting for, Lucius? Back then, in the Legion, in Thur?" Aledonus asked.
+"No, I suppose that's unrealistic; nonetheless, they all haunt me," Aledonus replied. "All those whom I have failed and hurt...Back then, in the Legion, in Thur, what were we fighting for? What were we killing for?" Aledonus asked.
 
 "The will of your father," he replied.
 
