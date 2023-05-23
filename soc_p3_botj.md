@@ -1593,7 +1593,7 @@ Turning back to the crowd, Vares continued. "It is the way of the Macandri, perh
 
 "Many of you know that bandits roam the countryside. You remember their entrance into these walls last year. Yes, I do not deny it, did you think I would? Do you think I can simply pretend it never happened? I do not deny it. But they left. They did not loot the city. They did not kill. No, they ran off with their tails tucked between their legs. Why? Because the government of this province of the United Republics of Aestia reminded them that these people were not theirs to do with as they please, and that if one hair on one citizen's or one subject's head were to be harmed, they would feel the full wrath of our Republic.
 
-"Has this Republic not brought you a peace, decades of peace, utterly unknown during the age of the squabbling anaxizô, tyrants and usurpers each and every last one of them? This man," Vares pointed at the cage behind him, "would ruin that peace. He would upset our unity. Undermine the legitimacy of the law, of the government, and risk the safety of this city, because in his heart, like the rest of his family, he believes himself divinely appointed your ruler. When the bandit army sees that we are disuinfied, fighting among ourselves, flouting the rule of law, what do you think they will do?
+"Has this Republic not brought you a peace, decades of peace, utterly unknown during the age of the squabbling anaxes, tyrants and usurpers each and every last one of them? This man," Vares pointed at the cage behind him, "would ruin that peace. He would upset our unity. Undermine the legitimacy of the law, of the government, and risk the safety of this city, because in his heart, like the rest of his family, he believes himself divinely appointed your ruler. When the bandit army sees that we are disuinfied, fighting among ourselves, flouting the rule of law, what do you think they will do?
 
 "I ask you, jurors," he said, now approaching them, "condemn this man. Put him out of his misery. Preserve the peace."
 
@@ -1843,7 +1843,7 @@ Aledonus laughed at that, and said, "Thank you, I owe you more than I can ever r
 
 "You, who did not even know me, kept hope when I had lost it. I shall help you with those things, and if there is ever anything else I can do for you..."
 
-Purbakos put up a hand and laughed nervously. "I ask only that, when you conquer Helyopol and reclaim the ancient throne of the anaxizô, you allow me the honor of entering into your service."
+Purbakos put up a hand and laughed nervously. "I ask only that, when you conquer Helyopol and reclaim the ancient throne of the anaxes, you allow me the honor of entering into your service."
 
 "Of course," Aledonus replied, joining in the laughter. "I just need a bit of rest first." He turned to Pannanus. "I can't stay at the orphanage for long. The Kleoba won't stop hunting me, and I won't endanger the children there."
 
