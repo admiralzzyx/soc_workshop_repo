@@ -5,7 +5,7 @@
 
 Four stories in height, forty-times-four luxury suites catering to the comfort of wealthy merchants, of every color and from across the known world--from the fair-haired Vintyrmen of the north, to black-skinned Orumites of the south of the island of Taurom, and from the oiled mustaches of the Lyhevland in the east to the eye-folds of the Jade Landers on the other side of the Grand Vitae Sea--the *Anax Krastor Inn* was an island of splendor amid the warehouses, tenements, shacks, and foundries of Helyopol's Port District. Rotations of city watchmen were responsible for its security, but--like the inn itself--they too were under Kleoba ownership.
 
-The *Anax Krastor* was the property of Ilicia Argentus. She was an actress turned Kleoba underboss, the chairwoman of the Aestian Collegia in Helyopol, and (formerly) Aledonus' aunt by her marriage to his uncle, the late Doxe Faustus. When she and Faustus had divorced in scandal, the Macander family's distrust of her turned into open hostility; they sent her away from Macandria City, and she hated them for it. Between Ilicia and Aledonus there was no friendliness, but she was not Mezkyos either, and would not take kindly to his enforcers setting foot in her building uninvited. Amnarillaeus, Aledonus, and Lucius had rented a room elsewhere--at a cheap sailors' inn--under false names.
+The *Anax Krastor* was the property of Ilicia Argentus. She was an actress turned Kleoba underboss, the chairwoman of the Aestian Collegia in Helyopol, and (formerly) Aledonus' aunt by her marriage to his uncle, the late Doxe Faustus. When she and Faustus had divorced in scandal, the Macander family's distrust of her turned into open hostility; they sent her away from Macandria Urbecora, and she hated them for it. Between Ilicia and Aledonus there was no friendliness, but she was not Mezkyos either, and would not take kindly to his enforcers setting foot in her building uninvited. Amnarillaeus, Aledonus, and Lucius had rented a room elsewhere--at a cheap sailors' inn--under false names.
 
 On this morning, the three of them waited to meet Lira in the lavishly-decorated lobby of the inn. The ceiling twenty feet above was a mosaic depicting Hupatos the Conqueror--the legendary father of Vitus Macander and son of Krastor--charging Lyhev barbarians, on the back of his black horse, lance in-hand, his helmet a lion of bronze aflame. Bowls of olives and glass pitchers of honeyed ice water sat on short tables, amid every assemblage of couches and chairs. The three men wore tasteful tunics of fine linen, but under them, shirts of chainmail. And they carried daggers on their belts.
 
@@ -1065,7 +1065,7 @@ Under an archway of white blossoms--flocks of them dancing about in the breeze, 
 
 "I am glad to hear it," replied Aledonus. "And, have priests of Naliarus yet visited to cleanse it of dark spirits?"
 
-"Of course. They arrived a few days ago from Macandria City, just before the workers began renovations on the overseer's quarters." 
+"Of course. They arrived a few days ago from Macandria Urbecora, just before the workers began renovations on the overseer's quarters." 
 
 Aledonus nodded in approval, gently smiling as they walked.
 
@@ -1159,7 +1159,7 @@ The old man chuckled. "You wouldn't be lying to me now would you?"
 
 ♦♦♦
 
-As night fell upon the City of the Sun, Reverend-Mother Vorena stood upon a raised platform in the sanctuary of Agapa, across from her, there was the marble statue of her patroness, in whom she had lost faith, and at Agapa's feet was the sacred hearthfire of Helyopol. It had been brought to the city from Macandria City by the priestesses when they first arrived after the Republic's victory in the Second Heremyoic War, forty-five years ago, when Helyopol formally became part of Macandria. Like all sacred fires, it was never to perish, perpetually fed by the virgin-priestesses. Vorena poured, from her gold-plated ladel, olive oil onto the flame, standing atop a platform and reciting the daily vesper prayers to the hearth-mother. Another priestess, below, placed a log into the hearth itself.
+As night fell upon the City of the Sun, Reverend-Mother Vorena stood upon a raised platform in the sanctuary of Agapa, across from her, there was the marble statue of her patroness, in whom she had lost faith, and at Agapa's feet was the sacred hearthfire of Helyopol. It had been brought to the city from Macandria Urbecora by the priestesses when they first arrived after the Republic's victory in the Second Heremyoic War, forty-five years ago, when Helyopol formally became part of Macandria. Like all sacred fires, it was never to perish, perpetually fed by the virgin-priestesses. Vorena poured, from her gold-plated ladel, olive oil onto the flame, standing atop a platform and reciting the daily vesper prayers to the hearth-mother. Another priestess, below, placed a log into the hearth itself.
 
 Vorena whispered under her breath, at the conclusion of the vespers, her secret prayer hidden by the roaring of the fire, "Compassionate Mother, please protect Aledonus and the innocent ones." The flames jumped, and they startled Vorena; she nearly fell from the platform, but the other priestess grabbed onto her. 
 

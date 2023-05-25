@@ -633,7 +633,7 @@ Vares spoke. "Neither the governor's office nor anyone else has opted to charge 
 
 "A hero? Or do you mean a spectacle?"
 
-"If you insist, your excellency, I can speak cynically. I will succeed Flavius as governor someday. That is not a secret. And when I do, I will need the votes of the senate in Macandria City. The popular approval of the governor and his procurator goes a long way toward that support. So, yes I mean a spectacle. But what does it matter my intentions? If I draw attention to the orphanage, donations will follow, and the people of Helyopol will have hope, something which they need desperately."
+"If you insist, your excellency, I can speak cynically. I will succeed Flavius as governor someday. That is not a secret. And when I do, I will need the votes of the senate in Macandria Urbecora. The popular approval of the governor and his procurator goes a long way toward that support. So, yes I mean a spectacle. But what does it matter my intentions? If I draw attention to the orphanage, donations will follow, and the people of Helyopol will have hope, something which they need desperately."
 
 "People need real hope, not false hope. The kind that uplifts, not the kind that disappoints. And I know, all to well, that you know, Vares, either kind purchases the short-term political capital you want," said Vorena. "I do not suppose that in addition to giving the people a 'hopeful' spectacle, you will also do something about the actual problem--the Kleoba?"
 
@@ -879,7 +879,7 @@ He approached. "May your spirit find its way to the gentle meadows of Arcadia, M
 
 Naevius swung; Aledonus dodged, and Arcturus grabbed Naevius' leg and pulling it, brought him to the ground. "Alé, flee!" He pulled Naevius' body toward his, and Naevius drove his sword into Arcturus.
 
-*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and wrested himself free of Arcturus' dead grip. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the garden and jumping over the walls and onto the streets of Macandria City.
+*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and wrested himself free of Arcturus' dead grip. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the garden and jumping over the walls and onto the streets of Macandria.
 
 ♦♦♦
 
@@ -941,7 +941,7 @@ For a long while, Aledonus looked silently ahead, wrestling within himself. His 
 
 Amnar looked into the young man's eyes and, for a moment, became afraid. Part of him too questioned the wisdom of the gods tonight. "Come with me, and I will see that that happens," he said to Aledonus, and the young master nodded his head.
 
-"I will go with you to recover the diamond," said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria City and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by lembus to the city of Helyopol. Amnarillaeus then arranged for a lembus of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, and traveled with Aledonus to the City of the Sun.
+"I will go with you to recover the diamond," said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria Urbecora and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by lembus to the city of Helyopol. Amnarillaeus then arranged for a lembus of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, and traveled with Aledonus to the City of the Sun.
 
 ♦♦♦
 
@@ -1006,7 +1006,7 @@ It was sometime during Ramos' offering that Nereus and Amnarillaeus had arrived.
 
 "That won't be necessary, I can--"
 
-"It will be, Amnar. I appreciate your concer, but you said it yourself back in Macandria City--it is my duty to reclaim the diamond. At some point, that means it falls on me to actually do so."
+"It will be, Amnar. I appreciate your concern, but you said it yourself back in the Urbecora--it is my duty to reclaim the diamond. At some point, that means it falls on me to actually do so."
 
 Amnar prepared to object, but he stopped; he thought carefully about his words, and then spoke. "Nereus won't like it, but you're right. I hoped to simply hand you the diamond, but it is not my place to handle it." 
 
