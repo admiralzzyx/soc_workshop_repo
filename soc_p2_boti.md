@@ -361,7 +361,7 @@ After dinner, Amnar and Lucius sat in the courtyard as the daylight waned. Panna
 
 It began when Zandrilos asked how Amnarillaeus had come to know his teacher, and of the Brotherhood of the Forgotten Heart.
 
-"After my training in the Fortress-Academy," answered Amnar, "the grandmaster assigned me to service in a legion under the command of a Brotherhood master, in the client-kingdom of Vusimica. Our primary mission was turning a mob of squabbling tribesmen into an organized army for King Kederd. Because of my membership in the order, I quickly was given the rank of centurion. Pannanus was my optio, and though he, like most in that legion, was no Brotherhood man, but he was an excellent second-in-command, and a natural friend."
+"After my training in the Temple-Academy," answered Amnar, "the grandmaster assigned me to service in a legion under the command of a Brotherhood master, in the client-kingdom of Vusimica. Our primary mission was turning a mob of squabbling tribesmen into an organized army for King Kederd. Because of my membership in the order, I quickly was given the rank of centurion. Pannanus was my optio, and though he, like most in that legion, was no Brotherhood man, but he was an excellent second-in-command, and a natural friend."
 
 "Why did he not join your order?" Zandrilos asked.
 
