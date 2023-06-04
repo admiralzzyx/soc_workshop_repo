@@ -82,17 +82,17 @@ The servant brought the children water, and they sat in silent thought for some 
 
 The icon of the Lion-Dragon stared back at Aledonus Macander with fierce eyes, but he saw the divine sorrow there too. Five days ago, in the night, his family had died, betrayed by their bodyguards. On that night, confusion and rage had ruled him. Forces beyond his understanding had moved his feet, and, in obedience to his father and elder brother, they had ensured his escape. Unbounded, wroth hatred thereafter took over; for himself, for the murderers, for the world. His little sister alone had been spared, taken captive, to be forcibly married to those who had slain her loved ones.
 
-He had channeled that rage into following Amnarillaeus, his old teacher and friend to this city, Helyopol, where, as his father's dying wish, he sought a certain artifact, an heirloom, the red diamond called the *Forgotten Heart*. Lucius', his childhood friend's, uncle had given him shelter in his house in the city. For five days, he wept, and drank too much wine, and slept.
+He had channeled that rage into following Amnarillaeus, his old teacher and friend to this city, Helyopol, where, as his father's dying wish, he sought a certain artifact--an heirloom, the red diamond called the *Forgotten Heart*. To this point in his life, he had only ever caught glimpses of it, and he did not understand. Nonetheless, in pursuit of it he went. And Lucius', his childhood friend's, uncle had given him shelter in his house--this house--in the city. For five days, he wept, and drank too much wine, and slept.
 
 Gradually, he ran out of tears, and his body relaxed, for the most part. What remained was the truth of what had happened, knowledge now understood, whether passionately or dispassionately. He lived yet because he was a coward. Many times, and to the world, he had pretended otherwise--such as when he marched with the Legion in snowy, blood-soaked Thur far to the north. He had been afraid then; for years, he had been afraid. He did brave things for fear of his fear being known, but he had been afraid, and that fear had never abated.
 
-On that night five nights ago, Amnarillaeus had promised him that his warrior-order, that Brotherhood of the Forgotten Heart, from among whom the traitors had come, would rescue his sister. It would likely not succeed. The Brotherhood itself, those who had remained loyal and true, would have their hands full. The same enemy who plotted the slaughter of the Macandri plotted the annihilation of the Brotherhood. Aleanna would marry the man they bid her marry, and Aledonus prayed she might forget her old life and find some new happiness, or, if it be her preference, that she should find a good death soon.
+On that night five nights ago, Amnarillaeus had promised him that his warrior-order, the Brotherhood of the Forgotten Heart--whose traitors had killed the Macandri--would rescue his sister. It likely would not succeed. The Brotherhood itself, those who had remained loyal and true, would have their hands full. The same enemy who plotted the slaughter of the Macandri plotted the annihilation of the Brotherhood. Aleanna would marry the man they bid her marry, and Aledonus prayed she might forget her old life and find some new happiness, or, if it be her preference, that she should find a good death soon.
 
 "Let us do a trade, O Divine Ancestor," Aledonus said to the icon of Draconus before him in this dark, candle-lit room. "I find your red diamond, and, in exchange, you grant me death." He felt a rush of warmth within, coursing through his blood, and he wondered if it had been Heaven's acceptance of his offer.
 
 Through his room’s door, he heard an unfamiliar woman's voice offer a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--were having their breakfast. Nereus spoke, "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. You interrupt nothing, and I am honored to have you in my house. May I offer you anything--food, drink?" 
 
-"And I am honored to be your guest, if only just briefly. The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long," replied the high-priestess of Agapa. "I come to you, as one in need, for I rely on your services. I need an investigator of skill and discretion. There have in recent nights disappeared children from the temple's orphanage here in Helyopol."
+"And I am honored to be your guest, if only just briefly. The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long," replied the high-priestess of Agapa. "I come to you, as one in need, for I rely on your services. I need an investigator of skill and discretion. It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, some from my temple's orphanage here in the city have been among them."
 
 Aledonus walked into the atrium. With a bow of his head he said, "Your Excellency." He then sat down, noticing the two temple guardsmen standing behind her at attention, and Lucius passed him a cup of breakfast wine, diluted with water.
 
@@ -653,7 +653,7 @@ At the edge of the Golden Hills district, just before the city proper began, Ale
 
 Lucius grinned. "So you have a plan."
 
-The corner of his lips curled upward. Aledonus said, "Yes, I have a plan."
+The corner of his lips curled upward. Aledonus said, "Yes, I have a plan. I'm no longer afraid."
 
 And then the two of them continued their journey home.
 
@@ -1174,7 +1174,7 @@ Debye did not look up at anyone, but she interrupted, "A curse on you, Aledonus.
 
 "You see, I actually intended on taking you to safety too, Alé," said Nereus.
 
-"No one else is going to help those children," he replied. "The Kleoba are still kidnapping them, delivering them to Nemon. I have to protect them."
+"No one else is going to help those children," he replied. "The Kleoba are still kidnapping them, delivering them to Nemon. I have to protect them. I'm not going to run away this time."
 
 "You won't protect a soul if you're dead, boy. Mezkyos will have you killed."
 
@@ -1299,6 +1299,6 @@ Governor Flavius and his wife gave him bemused looks. Vares turned around and be
 
 The crowd anticipated his words in silence. He could hear the birds singing. "I am Aledonus Macander," he began. "I am the son of the late Almius Macander, your doxe." He was unsure of what he should say. He swallowed, and then cleared his throat. "A lot of innocent blood has been shed. Do not be merry; be ashamed." He paused, the audience looked at each other, and he could see their lips moving as they whispered. He saw a songbird perch, before him, on the balcony rails, and he spoke loudly. "To the fathers who did not teach and protect, but who fled into the brothels, who gambled and fornicated and drank instead...to the mothers who lost themselves in song and dance, and who sold their children to purchase intoxication...to the criminals who rule through vice and fear...to the statesmen who lie, and think themselves clever because they are two-faced...this innocent blood is on your hands.
 
-"Divine chastisement approaches. I come to you, the sacred blood of Macander, bearing a message from heaven. Not one more child is to be taken to Nemon to be tormented and butchered and sacrificed to the darkness. The little ones will not be forgotten, and I will bring to light the crimes of those who have snatched them away in the night. I am speaking of the Kleoba members behind the kidnapping, transporting, and support of these crimes against your children. This will stop, and they will answer for what they've done. I swear it."
+"Divine chastisement approaches. I come to you, the sacred blood of Macander, bearing a message from Heaven. Not one more child is to be taken to Nemon to be tormented and butchered and sacrificed to the darkness. The little ones will not be forgotten, and I will bring to light the crimes of those who have snatched them away in the night. I am speaking of the Kleoba members behind the kidnapping, transporting, and support of these crimes against your children. This will stop, and they will answer for what they've done. I swear it."
 
 He turned around, and saw a furious Vares, flanked on each side by a guard. "Get out of *my* palace you gods-damned moron." Aledonus did so, escorted by one of the guards. He heard the crowd behind him laughing hysterically. He heard them jeer *Hail! The Hero of Helyopol!* amid their laughter. They did not stop for a long time.
