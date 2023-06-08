@@ -80,7 +80,9 @@ The servant brought the children water, and they sat in silent thought for some 
 **Chapter I**\
 01-02 Early Spring IA129
 
-The icon of the Lion-Dragon stared back at Aledonus Macander with fierce eyes, but he saw the divine sorrow there too. Five days ago, in the night, his family had died, betrayed by their bodyguards. On that night, confusion and rage had ruled him. Forces beyond his understanding had moved his feet, and, in obedience to his father and elder brother, they had ensured his escape. Unbounded, wroth hatred thereafter took over; for himself, for the murderers, for the world. His little sister alone had been spared, taken captive, to be forcibly married to those who had slain her loved ones.
+The icon of the Lion-Dragon stared back at Aledonus Macander with fierce eyes, but he saw the divine sorrow there too. Five days ago, in the night, his family had died, betrayed by their bodyguards, who had conspired with their rivals in the Senate to violently seize control of the Republic. 
+
+In one night, he had turned from the son of the doxe of the United Republics of Aestia, into a fugitive. On that night, confusion and rage had ruled him. Forces beyond his understanding had moved his feet, and, in obedience to his father and elder brother, they had ensured his escape. Unbounded, wroth hatred thereafter took over; for himself, for the murderers, for the world. His little sister alone had been spared, taken captive, to be forcibly married to those who had slain her loved ones.
 
 He had channeled that rage into following Amnarillaeus, his old teacher and friend to this city, Helyopol, where, as his father's dying wish, he sought a certain artifact--an heirloom, the red diamond called the *Forgotten Heart*. To this point in his life, he had only ever caught glimpses of it, and he did not understand. Nonetheless, in pursuit of it he went. And Lucius', his childhood friend's, uncle had given him shelter in his house--this house--in the city. For five days, he wept, and drank too much wine, and slept.
 
@@ -645,17 +647,21 @@ Turning from Vares, he looked toward the translucent glass of the office window.
 
 Vorena shook her head in silence, and Lucius was confused. "Excellent!" said Vares. "I will make arrangements at once; it should only be a few days. Watch for a message from me sometime tomorrow." He then offered his hand to Aledonus, but that Aledonus did not accept.
 
-On the road back to the house of Nereus, Lucius asked Aledonus, "Why did you accept the procurator's offer? You know that the high priestess was right--this can only set them up for disappointment, Alé."
+On the road back to the house of Nereus, Lucius asked Aledonus, "Why did you accept the procurator's offer? You know that the high priestess was right--this can only set them up for disappointment."
 
-At the edge of the Golden Hills district, just before the city proper began, Aledonus stopped and rested on a stone bench. Lucius sat with him. "Selena played a cruel game with the orphans. Crueler than the monsters in the stories Old Holtarna would tell us as children. She didn't just have demons torment them. She didn't just have them kidnapped and tortured. She played the part of their protector--*played*. She turned hope itself into her plaything. And even in death, she laughs from the realms beyond the flesh, at all those shocked that kind and sweet Selena was not so." He watched the sunset. "That is what Helyopol, the *City of the Sun*, is doing to her people. Its rulers offer the phantom of hope, while the Kleoba preys upon them. But the two are in league, bound together by an evil which neither understands--an evil which feeds off of despair, and a despair which depends on that phantom of hope.
+At the edge of the Golden Hills district, just before the city proper began, Aledonus stopped and rested on a stone bench. Lucius sat with him. "Selena played a cruel game with the orphans," he said, watching the sun set. "She was even worse than the monsters in Old Holtarna's stories, the ones he told us as children. Those monsters would frighten and kill, but Selena dangled false hope in front of those orphans. She would have hope become her plaything, and in doing so mock Heaven.
 
-"But I am the blood of Macander. In my veins, flows the ancient life of hope. It dispelled Selena's magic. It is the tool by which hope, true hope, will be resurrected. I accepted Vares' award ceremony because it is there that I will begin to fulfill the duty which my blood has given to me. Whereas the procurator will offer empty promises to appease the people, subtly feeding the devil of despair, I will tell the people the truth and they will not like me for it, and I will bleed for it, Lucius...but I aim to kill despair as I killed Selena." His thoughts turned to the red diamond. *I must find it*.
+"Helyopol does likewise. Her rulers invoke the names of gods, of virtues, and all good things to prevent her people from reaching the realities those names represent. They keep the spirit of the people fixated on phantasms as the Kleoba preys upon them. They have become as livestock, and false hope is how both Selena and Helyopol control their herd. 
 
-Lucius grinned. "So you have a plan."
+"But hope has a voice, and a will, of its own, and I am Macander, the son of Heror, the son of Draconus. In my veins, flows the ancient life-blood of hope. It dispelled Selena's magic. It will dispell Helyopol's. The procurator and his ilk will offer their empty promises. I will tell the truth, for the truth now wishes to be known. I witnessed it last night; the long-forgotten intends to return, and it will see the land restored, beginning with Helyopol, my birthright." As the fading sky reddened, his thoughts turned to the diamond. *I must find it*.
 
-The corner of his lips curled upward. Aledonus said, "Yes, I have a plan. I'm no longer afraid."
+Lucius grinned; a new spirit had strengthened his friend. "So you have a plan."
 
-And then the two of them continued their journey home.
+The corner of his lips curled upward. Aledonus said, "Yes, I have a plan...I'm not going to run from my duty this time. I will find the diamond. At the award cermony, I will make myself known to this city. And I will protect the innocent." He then turned from the sunset to Lucius. "I would ask your help. You, Amnar, and Aleanna are all I really have left. Are you in?"
+
+"To the very end, Alé," Lucius replied.
+
+And then the two of them rose from the bench and continued their journey home.
 
 ♦♦♦
 

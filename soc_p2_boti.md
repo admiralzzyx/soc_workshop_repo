@@ -240,7 +240,7 @@ His breathing was rapid yet strained. He mumbled gibberish until his daze passed
 
 Bopor tried to shake free, and Aledonus cut his cheek before putting the blade again to his throat.
 
-"Fuck you!" he screamed. He opened his eyes--the water of Tswangal had worn off and they were now red and tearful--and he stared at the concrete floor, enraged but for the moment powerless.  
+"Fuck you!" he screamed. He opened his eyes--the water of Tswangal had worn off and they were now red and tearful--and he stared at the concrete floor, enraged but for the moment powerless.
 
 "Listen, there is not much time," said Aledonus. "You're an evil man, and you know it. You're proud of it. So, this is my ultimatum. Either I kill you right now, go upstairs, deface your demonic artwork, and piece together what you won't tell me. Or, you answer my questions, and I kill you on another day." Lira stood at a distance.
 
@@ -266,13 +266,17 @@ Aledonus replied, "Do not joke. Answer my questions."
 
 "Mezkyos wants to make sure the shipment is safe, so he has a small army guarding it. A couple of dozen armed enforcers at any given time--"
 
-Aledonus inserted the tip of the thin dagger into Bopor's ear, causing a shiver. Bopor lost control of his bladder then. He begged for Aledonus not to, and swore to tell the truth. Aledonus said, "Don't lie to me again. The location is protected by deception, not force. How many Kleoba guards outside?"
+Aledonus inserted the tip of the thin dagger into Bopor's ear, eliciting an immediate shiver. 
 
-"Two men per shift!" he gasped. He stuttered a little as he continued. "They're disguised as temple guards, and stand at the door to the sub-basement."
+"Stop! Stop!" Bopor shrieked as he felt the steel nearing his eardrum. He lost control of his bladder then. He swore to tell the truth. 
 
-"Who's inside the sub-basement, other than the children."
+Aledonus said, "Don't lie to me again. The location is protected by deception, not force. How many Kleoba guards outside?"
 
-"Sometimes another couple of guards, and up to seven or eight nannies--mainly just whores Mezkyos owns. Most of the time, they're in there alone. I think the older kids take care of the babies."
+"Just one!" he replied. He stuttered a little as he continued. "It's a man the high-priest himself chose. He is huge, and always covered in a hood and cloak. We've nicknamed him the *Warden*; he creeps my men out, and I've never heard him speak. That's all I know; I swear."
+
+"Who's inside the sub-basement, other than the children?"
+
+"No one. Stefanus says the Warden goes in from time to time to keep an eye on them, and to give them food and water. Most of the time though, they're in there alone. The older kids take care of the babies."
 
 "How do you transport the children to Huporpol?"
 
@@ -280,15 +284,17 @@ Aledonus inserted the tip of the thin dagger into Bopor's ear, causing a shiver.
 
 "More details, now."
 
-"Okay, okay. There's four of them; they're covered. We put up to twenty-five kids in each. We have papers showing we're just transporting slaves and other legal cargo. It doesn't matter; they don't care. Ilicia has most of the guards paid off so they don't check when they know we're Kleoba."
+"Okay, okay. There's four of them; they're covered. We put up to twenty-five kids in each. I show up with some of my men, and the Warden leads the children into our carts. I don't know what lie he tells them, but they always cooperate. He plays some flute too, each time. Maybe the music keeps the kids calm. 
+
+"When the carts get to the city gates, we have papers showing we're just transporting slaves and other legal cargo. It doesn't matter; they don't care. Ilicia has most of the watch paid off so they don't check when they know we're Kleoba."
 
 "What time do the ox-carts show up on the twentieth?" Aledonus withdrew the dagger from Bopor's ear.
 
-Bopor tried to look around, his neck twisting this way and that until his eyes settled on Lira.
+Bopor relaxed his body a little, and then tried to look around, his neck twisting this way and that until his eyes settled on Lira.
 
-"Look at the floor!" said Aledonus, and Bopor obeyed.
+"Look at the floor!" commanded Aledonus, and Bopor obeyed. "What time?"
 
-He answered, "about three hours after midnight."
+"About three hours after midnight."
 
 Aledonus arose. Bopor tried to too, pushing himself onto his feet, but as soon as he stood, he collapsed, dazed and bloody. His kohl had been smeared down his cheeks. Aledonus took one last look at Lira, and then began to walk away.
 
@@ -419,9 +425,9 @@ Then his mind returned to his quest. He joined Zandrilos, Lucius, and Amnar at t
 
 Then, Amnar spoke, now facing Aledonus. "I'm fairly certain that both Lira and Bopor spoke the truth as regards the Kleoba child-trafficking. I corroborated his claims with Nereus' informants in the city watch. They had seen or had colleagues who had seen the ox-drawn carts full of children passing out of the city gates monthly. Procurator Vares had issued the order not to investigate further, and so, they did not. 
 
-"Later, I questioned witnesses around the Temple--servants, acolytes, deacons. It took some denarii, but they revealed that, indeed, Kleoba men guarded the sub-basement, and that in the early morning of the twentieth, for the past three months, four ox-drawn wagons have visited the temple.
+"Later, I questioned witnesses around the Temple--servants, acolytes, deacons. It took some denarii, but they revealed that, indeed, some large man guards the sub-basement. Some called this guard a beast, but none had, for fear, approached him. Apparently this *Warden* takes his orders only directly from the high-priest. 
 
-"The truth is, among both the Watch and those who work at the Temple of Draconus and Heror, these crimes are something of an open secret. To the rest of the city, they are just dark rumors among many others."
+"The witnesses also confirmed that, in the early morning of the twentieth, for the past three months, four ox-drawn wagons have visited the temple. The truth is, among both the Watch and those who work at the Temple of Draconus and Heror, these crimes are something of an open secret. To the rest of the city, they are just dark rumors among many others."
 
 "Then we have nine days to prepare a rescue plan," said Aledonus.
 
@@ -1062,11 +1068,7 @@ Pannanus took them in, and gave them shelter in his cellar. Zandrilos provided t
 
 For a while, Alé relaxed in the tub. Back in Gora, he had thought the red-haired girl-scribe, Ariela, attracted to him, for they had spent long hours together both in work and leisure. They had walked the University’s extensive gardens, and, over drinks, she had shared with him her poetry--terse, unadorned, and bizarre as it was. He had come to trust her with the memories of war that burdened his own soul, and she had come to trust him with her own dark memories. And then Lucius visited, and she could not take her eyes from him. As far as Aledonus could at the moment recall, that had been the only time he and his best friend had ever fought. It had all but ruined one of only a handful of visits Lucius made to him after their return from the Thuric War. But as Lucius departed at last for the Goran docks, to take a ship back to Helyopol, back to Nereus, Alé could see that Ariela made his friend happy, and he apologized.
 
-An unexpected and muffled voice upstairs, at the door to the cellar, jolted him back to the present moment; he rose from the tub, and, keeping silent, slipped over his head a clean and white tunic of fine-spun wool. He armed himself with a ball-peen hammer, and slowly proceeded up the steps; the voice continued. Then, he heard, more clearly now, his friend's voice. He dropped the hammer and rushed up into the main room, pushing past Pannanus. Lucius was bruised, bleeding, half of his face purple and swollen. Alé went to him and embraced him.
-
-They spent the rest of the evening drinking mulled wine and eating, and speaking of what had happened, and then of old times, and they made stupid jokes and discussed history and politics and whatever else came to their inebriated minds.
-
-[Politics: good governance facilitates those bonds through which love flourishes (e.g., family, friendship, clan) rather than seeking to replace them. This is good for both the individual, as it fulfills him, and the collective, for the collective is composed of individuals. Its opposite is the predatory, and cancerous, arrangement, wherein the members of the body are in competition with the head, and vice-versa.]
+An unexpected and muffled voice upstairs, at the door to the cellar, jolted him back to the present moment; he rose from the tub, and, keeping silent, slipped over his head a clean and white tunic of fine-spun wool. He armed himself with a ball-peen hammer, and slowly proceeded up the steps; the voice continued. Then, he heard, more clearly now, his friend's voice. He dropped the hammer and rushed up into the main room, pushing past Pannanus. Lucius was bruised, bleeding, half of his face purple and swollen. Alé went to him, and they embraced.
 
 \
 \
@@ -1107,23 +1109,23 @@ She nodded. "I can ensure that there are enough priestesses, servants, and suppl
 
 "Thank you, your excellency. I should warn you," Aledonus said, "that the orphanage will become, in effect, besieged by the Kleoba. I don't imagine it will be very hard for them to find some legal excuse from the governor's office to shut the orphanage down and then recapture the children. I am asking, reverend-mother, not only that you be ready on the night of the nineteenth, but that you be willing to protect the orphanage as long as you can."
 
-For a while, there came no response from the high priestess. They continued to saunter through the gardens, but slowed. And then, Vorena asked, "Where are the children being held?"      
+For a while, there came no response from the high priestess. They continued to saunter through the gardens for a while, but in an unpleasant silence. And then, Vorena asked, "Where are the children being held?"
 
 Aledonus replied, "They are in the sub-basement of the Temple of Draconus and Heror. High Priest Stefanus knows, and he is complicit."
 
-Three sparrows fluttered their wings vigorously in the water of a birdbath. Vorena stopped at a stone bench near it, and sat. She closed her eyes. "I confess that I have spent my religious career as a politician," she said. "Cynicism has become old and familiar, and I have seen the victory of the darkness in the hearts of men. I was young, really young, when I first learned that words inspiring and beautiful can be just that--words. I learned that men can pour forth wisdom from their lips, and then, when they think none are looking, give themselves over to evil. Wisdom meant nothing to them. 
+Three sparrows fluttered their wings vigorously in the water of a birdbath. Vorena stopped at a stone bench near it, and sat. Aledonus remained standing, across from her. She closed her eyes. "I confess, I have spent my religious career as a politician," she said. "Cynicism has become old and familiar. I was young, really young, when I first learned that words inspiring and beautiful can be just that--words. Words cannot sustain. Men can pour forth wisdom and piety and love from their lips, and then, when they think none are looking, give themselves over to evil. None of it meant a thing to them.
 
-"I've learned in my long years that there is no depth, no height, to which corruption won't sink or climb. And there are forces, Aledonus, which control us by controlling access to that darkness which so many of us secretly yearn for. Whether it is perverse sex, or the illusion of love, or a promise of power, or some dream of paradise...Like the rest of the Republic, Helyopol is run by this economy of temptation, seduction, and blackmail, from the rulers to the destitute."      
+"I've learned in my long years that there is no depth, no height, to which corruption won't sink or climb. And there are forces, Aledonus, which control us by controlling access to that darkness which so many of us secretly yearn for. Whether it is perverse sex, or the illusion of love, or a promise of power, or some dream of paradise...Like the rest of the Republic, Helyopol is run by this economy of temptation, seduction, and blackmail, from the rulers to the destitute."
 
-"And you, reverend-mother? Are you bought by the darkness?" Aledonus asked.
+"And you, Reverend-Mother? Are you bought by the darkness?" Aledonus asked.
 
-"Yes," she whispered. Then she spoke. "I sold myself because I thought it the only way to ensure I could provide for the sick, the poor, the innocent." She turned to Aledonus. "*They* know my sins. I cannot help you. I would lose my life, my reputation, and not one child would be saved for it."
+She cast her eyes to the ground, and as though the word had been pried forth from within her, she whispered, "Yes." Then she spoke. "I sold myself because...it was the only way to ensure I could provide for the sick, the poor, the innocent." She turned to Aledonus. "*They* know my sins. I do not think I can help you against Stefanus. I would lose my life, my reputation, and not one child would be saved for it. I am sorry."
 
- He had listened to her. He stood over her sitting form on the bench. The sun shone through the blossoms and embraced him. As though flame, he stood before her, his face hidden by the light. His tunic was crimson, like blood, and it reached to his knees. He wore a breastplate of hardened leather, and upon it the brazen lion with a solar mane was his face. She thought he could see him roar at her, and she flinched. He spoke, "If you have sold yourself, then go forth and, like a thief, steal back what you have sold. I have not come to this city to trade in its markets--offering moral concessions for permission to do good deeds. I have come here to plunder and raze it. And I do not care about your sins. If you seek redemption, then fight with me, Reverend-Mother Vorena. If not, then perish with the city."
+He had listened to her. He stood over her sitting form on the bench. The sun shone through the blossoms and embraced him. As though flame, he stood before her, his face all but hidden by the light. His tunic was crimson, like blood, and it reached to his knees. He wore a breastplate of hardened leather, and upon it a brazen lion with a solar mane. He drew a dagger from his belt, and, as she flinched, he tossed it to the ground, at her feet. "If you have sold yourself, then go forth, and steal back what you have sold. I have not come to this city to trade in its markets--offering moral concessions for permission to do good deeds. I have come here to plunder and raze it. And I do not care about your sins. If you seek redemption, then fight with me, Reverend-Mother Vorena. If not, then perish with the city."
 
-She looked at him, bemused. Unsure of how she ought to respond, she said only, and softly, "I will consider your proposal, Aledonus Macander."
+She looked at him, bemused. Unsure of how she ought to respond, after some pause, she said only, and softly, "I will consider your proposal, Aledonus Macander."
 
-He said, "if you change your mind, send word to the house of Pannanus the Smith. Thank you for your aid thus far, and for your time today...Excellency" And then he left her alone on the stone bench.
+He said, "If you change your mind, please send word to the house of Pannanus the Smith. Thank you for your aid thus far, and for your time today...Excellency." He bowed his head, and then he left.
 
 ♦♦♦
 
@@ -1139,7 +1141,20 @@ Coscades stood aside and motioned to the stairs. "You're free to go. Do you need
 
 Lira shook her head. "No...I'll be fine. Thank you." Slowly, she put one bruised and cut-up foot before the other, and re-entered the city. Coscades had followed.
 
-"One more thing," he said. She froze at those words, a spike of fear piercing her. This was a trick, a cruel trick. She should've known better. Her eyes wide, she turned to face him. "You'll want to put these on," he said. In his hands, a pair of leather sandals. She took them. "Alright," Coscades continued, "I'm going to go now. Again, please, put in a good word with Mezkyos. And get home safely." She nodded, and as he left, she sat on the street-side and put on the sandals. 
+"One more thing," he said. She froze at those words, a spike of fear piercing her. This was a trick, a cruel trick. She should've known better. Her eyes wide, she turned to face him. "You'll want to put these on," he said. In his hands, a pair of leather sandals. She took them, glancing at her cut-up feet. "Alright," Coscades continued, "I'm going to go now. Again, please, put in a good word with Mezkyos. And get home safely." She nodded, and as he left, she sat on the street-side and put on the sandals.
+
+♦♦♦
+
+<!--Aledonus & Amnar train in the house of Pannanus, and then talk. They talk about the corruption of the Republic, the Brotherhood, and the possibility of the Brotherhood usurping control of Helyopol, and they talk about the traitors within the Brotherhood, led by Naevius.-->
+
+Under the House of Pannanus, through an archway and corridor, opposite the cellar, there was an almost empty room. Within a single, large reed mat sat upon its floor and a handful of training dummies, formed of wood and rolled-up hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. Here Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
+
+A spring shower had suddenly come upon Helyopol, and both its sound and smell penetrated into the room. Both men wore linothoraxes, and wielded round shields and oaken rudés, twice the weight of a normal gladius. Sweat drenched Aledonus, his face reddened, his breathing had become heavy, though his eyes remained focused, determined. Amnarillaeus, on the other hand, had retained his composure, and had not exhausted at all. 
+
+"You are fast, but I have seen you faster," Amnar said. "You neglected your training while at the University of Gora. You move like an athlete or a veteran, but not like a Brotherhood man. Quicken the pace of your mind, and your body will follow. Now parry." Amnar thrust forth his rudis, and, before his vision could register its motion, Aledonus felt its point smack into his linen armor, and he fell; again, he had failed to dodge, or raise his shield or sword in time.
+
+<!--Aledonus is too slow because he is neglecting the daily prepatory meditation Brotherhood men do in order to quicken their perception and cognition to nigh-superhuman levels. He is not at peace in silence, and this is hampering his ability as a fighter.-->
+[wip]
 
 ♦♦♦
 
