@@ -1145,16 +1145,75 @@ Lira shook her head. "No...I'll be fine. Thank you." Slowly, she put one bruised
 
 ♦♦♦
 
-<!--Aledonus & Amnar train in the house of Pannanus, and then talk. They talk about the corruption of the Republic, the Brotherhood, and the possibility of the Brotherhood usurping control of Helyopol, and they talk about the traitors within the Brotherhood, led by Naevius.-->
-
 Under the House of Pannanus, through an archway and corridor, opposite the cellar, there was an almost empty room. Within a single, large reed mat sat upon its floor and a handful of training dummies, formed of wood and rolled-up hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. Here Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
 
 A spring shower had suddenly come upon Helyopol, and both its sound and smell penetrated into the room. Both men wore linothoraxes, and wielded round shields and oaken rudés, twice the weight of a normal gladius. Sweat drenched Aledonus, his face reddened, his breathing had become heavy, though his eyes remained focused, determined. Amnarillaeus, on the other hand, had retained his composure, and had not exhausted at all. 
 
-"You are fast, but I have seen you faster," Amnar said. "You neglected your training while at the University of Gora. You move like an athlete or a veteran, but not like a Brotherhood man. Quicken the pace of your mind, and your body will follow. Now parry." Amnar thrust forth his rudis, and, before his vision could register its motion, Aledonus felt its point smack into his linen armor, and he fell; again, he had failed to dodge, or raise his shield or sword in time.
+"You are fast, but I have seen you faster," Amnar said. "You neglected your training while at the University of Gora. You move like an athlete or a veteran, but not like a Brotherhood man. Quicken the pace of perception and thought, and your muscles will follow. Now parry." Amnar thrust forth his rudis, and, before his vision could register its motion, Aledonus felt its point smack into his linen armor, and he fell; again, he had failed to dodge, or raise his shield or sword in time.
 
-<!--Aledonus is too slow because he is neglecting the daily prepatory meditation Brotherhood men do in order to quicken their perception and cognition to nigh-superhuman levels. He is not at peace in silence, and this is hampering his ability as a fighter.-->
-[wip]
+"I can see that you have maintained your body since your return from Thur," Amnar said, "but you have neglected your mind. Many a Brother has, with time, withered for that reason. If you wish to avenge your family, to rescue the innocent, to seize Helyopol, you must not falter!"
+
+He always had spoken harshly during training; he had always demanded perfection of his students. Even so, Aledonus agreed with his prognosis. "You are correct, teacher," he said, "On most days, I have avoided the meditation. I was not at peace with my thoughts, and dreaded the silence." He rose again to his feet.
+
+"And you sought to substitute our meditation with exertion of the will in technical and physical training alone, no?" Amnar asked.
+
+"Yes," Aledonus replied.
+
+Amnar's demeanor softened. "I made the same error many times in my own youth," he said. "Recall what I, and Old Holtarna for that matter, have taught you as concerns this error, of the hierarchy of human powers."
+
+"Willpower supercedes whim," Aledonus began saying before Amnar could repeat the same, "Foresight supercedes willpower, habit supercedes foresight, and inspiration supercedes habit." Each power had its purpose, but the hierarchy began with the most immediate motion of the will, and each tier extended the will in time, until the very last, wherein a man became receptive to that will which is eternal.
+
+"Our daily meditation," Amnar said, "makes a habit of keeping the mind receptive to inspiration, such that we might move with the Logos. When we are facing Mezkyos' thugs, habit, willpower, and foresight do suffice, but Nemon has far greater threats in store, and for these too we must be prepared."
+
+"I will try my best," Aledonus replied.
+
+"The pain you feel in the silence, when you sit still, and try to clear your mind...it does pass, sooner or later, and even in enduring that unquiet there is great value."
+
+Aledonus nodded. "Shall we continue?" He tapped his rudis against his shield.
+
+"Not anymore today," Amnar replied with a smile. "You've trained the body enough. Your training will continue in the hour before you sleep, when you will do today's meditation. For now, training is done, Miodomo." He bowed, formally marking his student's dismissal.
+
+During training, Aledonus deferred to Amnar as his teacher. Afterward, Amnar deferred to Aledonus as the son of (and now the new) *Protector* of his Brotherhood, a mostly-ceremonial title which the heads of the Macandri had held hereditarily since the time of Vitus.
+
+Aledonus undid the leather straps holding together his sweat-drenched linothorax and then removed it, placing it neatly against the wall of the training room. Amnar did likewise, and the two of them proceeded out of the humid, over-warm basement room, through the even worse forge where Pannanus was working, and up two flights of stairs to the cool of the courtyard, where Zandrilos had just set out a pitcher of mint-infused ice water and cups.
+
+Zandrilos excused himself, and returned to the forge. Lucius sat on a bench in the shade, though easily within earshot of the others. He continued to write something into a wax tablet, an open codex laying at his side, stopping only to greet his friends as they sat to drink. He had earlier spent hours doing a healing meditation which Amnar had long ago taught them, and the swelling and bruises on his face had already visibly reduced.
+
+"So, Alé, what is the extent of your ambition here in Helyopol, or even beyond," Amnar said, pouring the both of them a cup. "I know you seek to rescue the children in the Temple sub-basement, and you seek revenge, and to seize this city, but how do you see these all coming together?"
+
+"To be perfectly honest," he replied, "these aspirations are like separate pieces of a puzzle; they came to me, perhaps by whim, or perhaps by inspiration, at different times and for different reasons. Yet, I do indeed desire to accomplish them. To make matters even worse, I do not intend to stop at Helyopol, for the rot is hardly isolated to this city.
+
+"I intend to add weight to my words at the Square of Zophye by this month's rescue. The people here have heard plenty of rhetors with nothing to show for their words, so I don't blame them for their laughter; successful action will quiet at least some of that laughter. 
+
+"Then, I would, as Protector, call the Brotherhood to Helyopol. With a few hundred such men, I don't imagine taking the city by force will be hard. Before such a coup, as soon as I could establish a sufficient bodyguard, I would meet with and broker agreements with the various key people of the city--magistrates, high priests, guild leaders, neighborhood elders, and so on. After Helyopol is mine, and is consolidated, then we will have a civil war to fight. Therein, I will avenge my father, and wrest this republic from his enemies' hands."
+
+Amnar nodded, and drank a little from his cup. "You understand, no doubt, that that could bring death to hundreds of thousands, more likely millions, including many innocents--women, children, old men."
+
+"Yes," Alé replied. He remembered Thur; he remembered what war was, starvation and blood and pestilence. War opened the gates of the abyss upon the Earth. He had partaken of that bitter cup; he had blood and sin, unwashable, upon his hands already. He dreaded partaking again. But last time, the war had been unjust. "There is but one alternative to such a war."
+
+"And it is not peace," said Amnarillaeus.
+
+"There can be no peace when injustice reigns," Lucius chimed in. He closed his tablet, sliding the stylus into its hempen spine. "The spirit of man will not forever bear it. If he does not rebel against his abuser, he will wage war upon another, or, if that is not possible, upon himself and upon Heaven."
+
+"Helyopol is like the Urbecora, and dozens of other cities in the Republic," said Aledonus. "And most of the villa plantations, which dominate the countryside, are little better. Free men are as slaves, and slaves are as beasts. The optimates neither remember nor care; they ignore their duty to their subjects--both free and slave."
+
+"They own many millions of acres, but do not till their own soil, nor do they know those who work their land on their behalf," said Amnar. "Knowing neither the work, nor the men, it is easy to forget that man is not a mere tool, to be manipulated by sophistry and coercion to unnatural ends."
+
+"From slaves they steal the years of their life in harsh treatment and too much toil; from free men, they steal land and purpose, and what have they become that they have earned a right to do so? Gods? No, the furthest thing from it," Aledonus said.
+
+Lucius again opened his tablet. "I have been thinking on this very topic this afternoon; I have been thinking on it since we spoke," he turned to Aledonus, "in the Golden Hills, on our way out of the Temple of Agapa." He began to read aloud. "The archon is head of the body politic. Ideally, the head coordinates the members of the body to the benefit of both the particular members, and also the whole body. The flourishing of the vassal is thus the flourishing of the polity, and so it is the flourishing of the archon. The wise archon facilitates the love within the family, and the love within the village and tribe, for such manifold love is that by which the polity is bound together."
+
+Lucius was paraphrasing the political writings of both Gato Pensarius and the philosopher Ramos. He continued, "The foolish archon believes his captaincy self-sustaining, and so, with lies and threats, seeing the flourishing of those beneath him as contrary to his own, he plays the parasite. He seeks to replace the natural loving bonds, with loving bonds only to himself. However, men cannot love outside of their nature, and love cannot be forced, and deception can only mean love of that which is not. Therefore, the self-seeking archon weakens his polity at every level, and brings death upon it, and even upon himself." He closed the tablet. "So long as we act in accord with the will of the gods, we do no evil by waging war against the wicked."
+
+"The aristocrats, the sort who killed my family, are degenerate and cruel, and so," said Aledonus, "As is my bloodline's ancient right and duty, as heirs of the anaxes of old, I aim to decapitate this republic. If I do not act, or if I should fail, then another, far worse, will ascend in my place."
+
+"Indeed," Amnar said, "such chaos is already upon Helyopol and the whole republic. Offering *him* tribute is neither righteous nor efficacious." He drank deeply, and then wiped his mouth on his hairy forearm. "But such lofty political acts are some time away. For now, we have a few dozen children to rescue from Nemon's grasp."
+
+Lucius nodded in agreement.
+
+"Amnar," Aledonus said, looking at his teacher, "Do you know why Naevius betrayed us?"
+
+<!--Pivot to speaking of Naevius the Traitor, and the rot within even the Brotherhood.-->
 
 ♦♦♦
 
