@@ -1145,78 +1145,6 @@ Lira shook her head. "No...I'll be fine. Thank you." Slowly, she put one bruised
 
 ♦♦♦
 
-Under the House of Pannanus, through an archway and corridor, opposite the cellar, there was an almost empty room. Within a single, large reed mat sat upon its floor and a handful of training dummies, formed of wood and rolled-up hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. Here Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
-
-A spring shower had suddenly come upon Helyopol, and both its sound and smell penetrated into the room. Both men wore linothoraxes, and wielded round shields and oaken rudés, twice the weight of a normal gladius. Sweat drenched Aledonus, his face reddened, his breathing had become heavy, though his eyes remained focused, determined. Amnarillaeus, on the other hand, had retained his composure, and had not exhausted at all. 
-
-"You are fast, but I have seen you faster," Amnar said. "You neglected your training while at the University of Gora. You move like an athlete or a veteran, but not like a Brotherhood man. Quicken the pace of perception and thought, and your muscles will follow. Now parry." Amnar thrust forth his rudis, and, before his vision could register its motion, Aledonus felt its point smack into his linen armor, and he fell; again, he had failed to dodge, or raise his shield or sword in time.
-
-"I can see that you have maintained your body since your return from Thur," Amnar said, "but you have neglected your mind. Many a Brother has, with time, withered for that reason. If you wish to avenge your family, to rescue the innocent, to seize Helyopol, you must not falter!"
-
-He always had spoken harshly during training; he had always demanded perfection of his students. Even so, Aledonus agreed with his prognosis. "You are correct, teacher," he said, "On most days, I have avoided the meditation. I was not at peace with my thoughts, and dreaded the silence." He rose again to his feet.
-
-"And you sought to substitute our meditation with exertion of the will in technical and physical training alone, no?" Amnar asked.
-
-"Yes," Aledonus replied.
-
-Amnar's demeanor softened. "I made the same error many times in my own youth," he said. "Recall what I, and Old Holtarna for that matter, have taught you as concerns this error, of the hierarchy of human powers."
-
-"Willpower supercedes whim," Aledonus began saying before Amnar could repeat the same, "Foresight supercedes willpower, habit supercedes foresight, and inspiration supercedes habit." Each power had its purpose, but the hierarchy began with the most immediate motion of the will, and each tier extended the will in time, until the very last, wherein a man became receptive to that will which is eternal.
-
-"Our daily meditation," Amnar said, "makes a habit of keeping the mind receptive to inspiration, such that we might move with the Logos. When we are facing Mezkyos' thugs, habit, willpower, and foresight do suffice, but Nemon has far greater threats in store, and for these too we must be prepared."
-
-"I will try my best," Aledonus replied.
-
-"The pain you feel in the silence, when you sit still, and try to clear your mind...it does pass, sooner or later, and even in enduring that unquiet there is great value."
-
-Aledonus nodded. "Shall we continue?" He tapped his rudis against his shield.
-
-"Not anymore today," Amnar replied with a smile. "You've trained the body enough. Your training will continue in the hour before you sleep, when you will do today's meditation. For now, training is done, Miodomo." He bowed, formally marking his student's dismissal.
-
-During training, Aledonus deferred to Amnar as his teacher. Afterward, Amnar deferred to Aledonus as the son of (and now the new) *Protector* of his Brotherhood, a mostly-ceremonial title which the heads of the Macandri had held hereditarily since the time of Vitus.
-
-Aledonus undid the leather straps holding together his sweat-drenched linothorax and then removed it, placing it neatly against the wall of the training room. Amnar did likewise, and the two of them proceeded out of the humid, over-warm basement room, through the even worse forge where Pannanus was working, and up two flights of stairs to the cool of the courtyard, where Zandrilos had just set out a pitcher of mint-infused ice water and cups.
-
-Zandrilos excused himself, and returned to the forge. Lucius sat on a bench in the shade, though easily within earshot of the others. He continued to write something into a wax tablet, an open codex laying at his side, stopping only to greet his friends as they sat to drink. He had earlier spent hours doing a healing meditation which Amnar had long ago taught them, and the swelling and bruises on his face had already visibly reduced.
-
-"So, Alé, what is the extent of your ambition here in Helyopol, or even beyond," Amnar said, pouring the both of them a cup. "I know you seek to rescue the children in the Temple sub-basement, and you seek revenge, and to seize this city, but how do you see these all coming together?"
-
-"To be perfectly honest," he replied, "these aspirations are like separate pieces of a puzzle; they came to me, perhaps by whim, or perhaps by inspiration, at different times and for different reasons. Yet, I do indeed desire to accomplish them. To make matters even worse, I do not intend to stop at Helyopol, for the rot is hardly isolated to this city.
-
-"I intend to add weight to my words at the Square of Zophye by this month's rescue. The people here have heard plenty of rhetors with nothing to show for their words, so I don't blame them for their laughter; successful action will quiet at least some of that laughter. 
-
-"Then, I would, as Protector, call the Brotherhood to Helyopol. With a few hundred such men, I don't imagine taking the city by force will be hard. Before such a coup, as soon as I could establish a sufficient bodyguard, I would meet with and broker agreements with the various key people of the city--magistrates, high priests, guild leaders, neighborhood elders, and so on. After Helyopol is mine, and is consolidated, then we will have a civil war to fight. Therein, I will avenge my father, and wrest this republic from his enemies' hands."
-
-Amnar nodded, and drank a little from his cup. "You understand, no doubt, that that could bring death to hundreds of thousands, more likely millions, including many innocents--women, children, old men."
-
-"Yes," Alé replied. He remembered Thur; he remembered what war was, starvation and blood and pestilence. War opened the gates of the abyss upon the Earth. He had partaken of that bitter cup; he had blood and sin, unwashable, upon his hands already. He dreaded partaking again. But last time, the war had been unjust. "There is but one alternative to such a war."
-
-"And it is not peace," said Amnarillaeus.
-
-"There can be no peace when injustice reigns," Lucius chimed in. He closed his tablet, sliding the stylus into its hempen spine. "The spirit of man will not forever bear it. If he does not rebel against his abuser, he will wage war upon another, or, if that is not possible, upon himself and upon Heaven."
-
-"Helyopol is like the Urbecora, and dozens of other cities in the Republic," said Aledonus. "And most of the villa plantations, which dominate the countryside, are little better. Free men are as slaves, and slaves are as beasts. The optimates neither remember nor care; they ignore their duty to their subjects--both free and slave."
-
-"They own many millions of acres, but do not till their own soil, nor do they know those who work their land on their behalf," said Amnar. "Knowing neither the work, nor the men, it is easy to forget that man is not a mere tool, to be manipulated by sophistry and coercion to unnatural ends."
-
-"From slaves they steal the years of their life in harsh treatment and too much toil; from free men, they steal land and purpose, and what have they become that they have earned a right to do so? Gods? No, the furthest thing from it," Aledonus said.
-
-Lucius again opened his tablet. "I have been thinking on this very topic this afternoon; I have been thinking on it since we spoke," he turned to Aledonus, "in the Golden Hills, on our way out of the Temple of Agapa." He began to read aloud. "The archon is head of the body politic. Ideally, the head coordinates the members of the body to the benefit of both the particular members, and also the whole body. The flourishing of the vassal is thus the flourishing of the polity, and so it is the flourishing of the archon. The wise archon facilitates the love within the family, and the love within the village and tribe, for such manifold love is that by which the polity is bound together."
-
-Lucius was paraphrasing the political writings of both Gato Pensarius and the philosopher Ramos. He continued, "The foolish archon believes his captaincy self-sustaining, and so, with lies and threats, seeing the flourishing of those beneath him as contrary to his own, he plays the parasite. He seeks to replace the natural loving bonds, with loving bonds only to himself. However, men cannot love outside of their nature, and love cannot be forced, and deception can only mean love of that which is not. Therefore, the self-seeking archon weakens his polity at every level, and brings death upon it, and even upon himself." He closed the tablet. "So long as we act in accord with the will of the gods, we do no evil by waging war against the wicked."
-
-"The aristocrats, the sort who killed my family, are degenerate and cruel, and so," said Aledonus, "As is my bloodline's ancient right and duty, as heirs of the anaxes of old, I aim to decapitate this republic. If I do not act, or if I should fail, then another, far worse, will ascend in my place."
-
-"Indeed," Amnar said, "such chaos is already upon Helyopol and the whole republic. Offering *him* tribute is neither righteous nor efficacious." He drank deeply, and then wiped his mouth on his hairy forearm. "But such lofty political acts are some time away. For now, we have a few dozen children to rescue from Nemon's grasp."
-
-Lucius nodded in agreement.
-
-"Amnar," Aledonus said, looking at his teacher, "Do you know why Naevius betrayed us?"
-
-<!--Pivot to speaking of Naevius the Traitor, and the rot within even the Brotherhood.-->
-
-♦♦♦
-
 Lira shifted in the chair across from High Priest Stefanus. He sucked on a confection, in the shape of a white rosebud, sitting behind his black marble desk. In an alcove behind him sat the ebony statue of the naked goddess, screaming in rage, holding in both her hands severed heads, standing atop a pyramid of skulls. It made her uncomfortable--afraid. It was not Draconus; it was not Heror. Noticing her staring at it, Stefanus plopped the confection from his mouth and said, "I collected it during a trip to the Lyhevland. She is Radynshäk'a--Mother Chaos." It was the only decoration in the office, with its smooth white walls and black marble floor. The windows were high on the wall; it was duskfall.
 
 "My child, how may I help you," asked Stefanus. His smile was cold, accompanied by still eyes.
@@ -1479,9 +1407,84 @@ Some hours passed. On the dimly lit walls, the children had drawn images of coun
 
 Then the door to the sub-basement opened. Accompanied by guards of his own--not Kleoba enforcers--an old man in a black and hooded cloak entered. His features were delicate and his eyes were like black glass. A shiver ran through Rokô's spine, and the other children fell silent. Mazos, who was near, whispered, so lightly that Rokô could barely here the words. "The High Priest." This man was a demon too.
 
-He walked over, slowly, to Mimye. His stride was like that of someone floating and gliding through the air under his long cloak. His eyes studied her drawing. "The Sky Father isn't dead," he spoke loudly, so that all the children would here him. "He's very much alive. He just doesn't care about any of you." Then he turned to face Rosa, and his lips curled into a smile. With an outstretched and shaky finger he pointed at her. His guards seized her, and as she screamed, carried her out of the room. Then the door closed and was locked again.                                       
+He walked over, slowly, to Mimye. His stride was like that of someone floating and gliding through the air under his long cloak. His eyes studied her drawing. "The Sky Father isn't dead," he spoke loudly, so that all the children would here him. "He's very much alive. He just doesn't care about any of you." Then he turned to face Rosa, and his lips curled into a smile. With an outstretched and shaky finger he pointed at her. His guards seized her, and as she screamed, carried her out of the room. Then the door closed and was locked again.
 
 ♦♦♦
+
+Under the House of Pannanus, through an archway and corridor, opposite the cellar, there was an almost empty room. Within a single, large reed mat sat upon its floor and a handful of training dummies, formed of wood and rolled-up hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. Here Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
+
+A spring shower had suddenly come upon Helyopol, and both its sound and smell penetrated into the room. Both men wore linothoraxes, and wielded round shields and oaken rudés, twice the weight of a normal gladius. Sweat drenched Aledonus, his face reddened, his breathing had become heavy, though his eyes remained focused, determined. Amnarillaeus, on the other hand, had retained his composure, and had not exhausted at all. 
+
+"You are fast, but I have seen you faster," Amnar said. "You neglected your training while at the University of Gora. You move like an athlete or a veteran, but not like a Brotherhood man. Quicken the pace of perception and thought, and your muscles will follow. Now parry." Amnar thrust forth his rudis, and, before his vision could register its motion, Aledonus felt its point smack into his linen armor, and he fell; again, he had failed to dodge, or raise his shield or sword in time.
+
+"I can see that you have maintained your body since your return from Thur," Amnar said, "but you have neglected your mind. Many a Brother has, with time, withered for that reason. If you wish to avenge your family, to rescue the innocent, to seize Helyopol, you must not falter!"
+
+He always had spoken harshly during training; he had always demanded perfection of his students. Even so, Aledonus agreed with his prognosis. "You are correct, teacher," he said, "On most days, I have avoided the meditation. I was not at peace with my thoughts, and dreaded the silence." He rose again to his feet.
+
+"And you sought to substitute our meditation with exertion of the will in technical and physical training alone, no?" Amnar asked.
+
+"Yes," Aledonus replied.
+
+Amnar's demeanor softened. "I made the same error many times in my own youth," he said. "Recall what I, and Old Holtarna for that matter, have taught you as concerns this error, of the hierarchy of human powers."
+
+"Willpower supercedes whim," Aledonus began saying before Amnar could repeat the same, "Foresight supercedes willpower, habit supercedes foresight, and inspiration supercedes habit." Each power had its purpose, but the hierarchy began with the most immediate motion of the will, and each tier extended the will in time, until the very last, wherein a man became receptive to that will which is eternal.
+
+"Our daily meditation," Amnar said, "makes a habit of keeping the mind receptive to inspiration, such that we might move with the Logos. When we are facing Mezkyos' thugs, habit, willpower, and foresight do suffice, but Nemon has far greater threats in store, and for these too we must be prepared."
+
+"I will try my best," Aledonus replied.
+
+"The pain you feel in the silence, when you sit still, and try to clear your mind...it does pass, sooner or later, and even in enduring that unquiet there is great value."
+
+Aledonus nodded. "Shall we continue?" He tapped his rudis against his shield.
+
+"Not anymore today," Amnar replied with a smile. "You've trained the body enough. Your training will continue in the hour before you sleep, when you will do today's meditation. For now, training is done, Miodomo." He bowed, formally marking his student's dismissal.
+
+During training, Aledonus deferred to Amnar as his teacher. Afterward, Amnar deferred to Aledonus as the son of (and now the new) *Protector* of his Brotherhood, a mostly-ceremonial title which the heads of the Macandri had held hereditarily since the time of Vitus.
+
+Aledonus undid the leather straps holding together his sweat-drenched linothorax and then removed it, placing it neatly against the wall of the training room. Amnar did likewise, and the two of them proceeded out of the humid, over-warm basement room, through the even worse forge where Pannanus was working, and up two flights of stairs to the cool of the courtyard, where Zandrilos had just set out a pitcher of mint-infused ice water and cups.
+
+Zandrilos excused himself, and returned to the forge. Lucius sat on a bench in the shade, though easily within earshot of the others. He continued to write something into a wax tablet, an open codex laying at his side, stopping only to greet his friends as they sat to drink. He had earlier spent hours doing a healing meditation which Amnar had long ago taught them, and the swelling and bruises on his face had already visibly reduced.
+
+"So, Alé, what is the extent of your ambition here in Helyopol, or even beyond," Amnar said, pouring the both of them a cup. "I know you seek to rescue the children in the Temple sub-basement, and you seek revenge, and to seize this city, but how do you see these all coming together?"
+
+"To be perfectly honest," he replied, "these aspirations are like separate pieces of a puzzle; they came to me, perhaps by whim, or perhaps by inspiration, at different times and for different reasons. Yet, I do indeed desire to accomplish them. To make matters even worse, I do not intend to stop at Helyopol, for the rot is hardly isolated to this city.
+
+"I intend to add weight to my words at the Square of Zophye by this month's rescue. The people here have heard plenty of rhetors with nothing to show for their words, so I don't blame them for their laughter; successful action will quiet at least some of that laughter. 
+
+"Then, I would, as Protector, call the Brotherhood to Helyopol. With a few hundred such men, I don't imagine taking the city by force will be hard. Before such a coup, as soon as I could establish a sufficient bodyguard, I would meet with and broker agreements with the various key people of the city--magistrates, high priests, guild leaders, neighborhood elders, and so on. After Helyopol is mine, and is consolidated, then we will have a civil war to fight. Therein, I will avenge my father, and wrest this republic from his enemies' hands."
+
+Amnar nodded, and drank a little from his cup. "You understand, no doubt, that that could bring death to hundreds of thousands, more likely millions, including many innocents--women, children, old men."
+
+"Yes," Alé replied. He remembered Thur; he remembered what war was, starvation and blood and pestilence. War opened the gates of the abyss upon the Earth. He had partaken of that bitter cup; he had blood and sin, unwashable, upon his hands already. He dreaded partaking again. But last time, the war had been unjust. "There is but one alternative to such a war."
+
+"And it is not peace," said Amnarillaeus.
+
+"There can be no peace when injustice reigns," Lucius chimed in. He closed his tablet, sliding the stylus into its hempen spine. "The spirit of man will not forever bear it. If he does not rebel against his abuser, he will wage war upon another, or, if that is not possible, upon himself and upon Heaven."
+
+"Helyopol is like the Urbecora, and dozens of other cities in the Republic," said Aledonus. "And most of the villa plantations, which dominate the countryside, are little better. Free men are as slaves, and slaves are as beasts. The optimates neither remember nor care; they ignore their duty to their subjects--both free and slave."
+
+"They own many millions of acres, but do not till their own soil, nor do they know those who work their land on their behalf," said Amnar. "Knowing neither the work, nor the men, it is easy to forget that man is not a mere tool, to be manipulated by sophistry and coercion to unnatural ends."
+
+"From slaves they steal the years of their life in harsh treatment and too much toil; from free men, they steal land and purpose, and what have they become that they have earned a right to do so? Gods? No, the furthest thing from it," Aledonus said.
+
+Lucius again opened his tablet. "I have been thinking on this very topic this afternoon; I have been thinking on it since we spoke," he turned to Aledonus, "in the Golden Hills, on our way out of the Temple of Agapa." He began to read aloud. "The archon is head of the body politic. Ideally, the head coordinates the members of the body to the benefit of both the particular members, and also the whole body. The flourishing of the vassal is thus the flourishing of the polity, and so it is the flourishing of the archon. The wise archon facilitates the love within the family, and the love within the village and tribe, for such manifold love is that by which the polity is bound together."
+
+Lucius was paraphrasing the political writings of both Gato Pensarius and the philosopher Ramos. He continued, "The foolish archon believes his captaincy self-sustaining, and so, with lies and threats, seeing the flourishing of those beneath him as contrary to his own, he plays the parasite. He seeks to replace the natural loving bonds, with loving bonds only to himself. However, men cannot love outside of their nature, and love cannot be forced, and deception can only mean love of that which is not. Therefore, the self-seeking archon weakens his polity at every level, and brings death upon it, and even upon himself." He closed the tablet. "So long as we act in accord with the will of the gods, we do no evil by waging war against the wicked."
+
+"The aristocrats, the sort who killed my family, are degenerate and cruel, and so," said Aledonus, "As is my bloodline's ancient right and duty, as heirs of the anaxes of old, I aim to decapitate this republic. If I do not act, or if I should fail, then another, far worse, will ascend in my place."
+
+"Indeed," Amnar said, "such chaos is already upon Helyopol and the whole republic. Offering *him* tribute is neither righteous nor efficacious." He drank deeply, and then wiped his mouth on his hairy forearm. "But such lofty political acts are some time away. For now, we have a few dozen children to rescue from Nemon's grasp."
+
+Lucius nodded in agreement.
+
+"Amnar," Aledonus said, looking at his teacher, "Do you know why Naevius betrayed us?"
+
+<!--Pivot to speaking of Naevius the Traitor, and the rot within even the Brotherhood.-->
+
+\
+\
+**Chapter XVII**\
+19 Early Spring IA129 
 
 It was twilight. Lucius awaited her in the Nekropol--the City of the Dead, a city of mausoleums and tombstones beneath which urns full of ash and burnt bone were buried, all of it in the shadow of the citadel-palace. It was always quiet here, especially as the daylight sank away, and the astriad nymphs emerged into the sight of heaven, taking up their sentry posts--the stars. The other mourners--elderly aristocratic women--who had come to place gifts of flowers, or of honey and bread, or of posthumous advice, were leaving. She had chosen this place to meet.
 
@@ -1523,54 +1526,13 @@ She could not lie. She ought to lie. She could not answer, for a moment.
 
 "Wait!" 
 
-He turned around. She hardened her heart, and said, "if you don't tell me where it is, I'll tell Mezkyos a lie. You'll be dead by tomorrow night, and you will not save the children."
+He turned around. She hardened her heart, and said, "if you don't tell me where it is, I'll tell Mezkyos a lie. You'll be dead before sunrise, and you will not save the children."
 
-Lucius replied, "If I'm still alive the day after, I'll give you that chance to atone, in case you weren't just lying earlier. Goodbye, Lira."
+Lucius replied, "If I'm still tomorrow, I'll give you that chance to atone, in case you weren't just lying earlier. Goodbye, Lira."
 
 She mourned in silence as he walked away. She spat at the ground, and cursed him. She would have her vengeance. She would make him hurt, and tear the innocence from him, and make it hers. She closed her eyes, and, in a flash, saw Nemon smiling at her, touching her cheek softly with his bloody hand. "You are mine now," he had said. She let herself fall into his caress. These fools--Mezkyos, Bopor, Mudi, Ilicia, Vares--none of them stood a chance against that orphan-prince, Alé, but her sweet Nemon could grant her the serenity found only in revenge. Her soul would soon be at peace.
 
 When she concluded her dark meditation, clouds hid the evening sky. There was not a soul in sight in the City of the Dead.
-
-\
-\
-**Chapter XVII**\
-19 Early Spring IA129 
-
-He pulled-out the red silken ribbons which interlaced the black curls of the wig in his lap. Earlier, thick kohl had lined his eyes, and he had rubbed a glimmering paste of crushed garnets on his lips and eyelids. But now the skin of his face was irritated, still slightly red from when he had washed in the morning. Last night he had entertained a smaller, more intimate, circle of friends and artists. He had appreciated the opportunity to speak at greater length of his new painting before the debaucheries began--one last feast before duty called him again to the road, to Huporpol. 
-
-Vials of exotic perfumes and scented oils sat upon his bedroom vanity. The daylight waned as Bopor stared at his reflection in the dark, still water that filled the black lacquered basin before him. He wore now a bronze breastplate over a tunic of fine wool. In an hour and a half, he was expected at the citadel-palace, at the suite of a prince of Tainsget, of a small but wealthy client-state of the Macandrian Republic. This prince had a fondness for comedy, and for artwork which he considered transgressive. Formally, he was in Helyopol on behalf of his family to renegotiate the terms of some loan with the governor, but the these discussions would be conducted quietly between accountants and attorneys. Meanwhile, the prince would enjoy the pleasures that the City of the Sun had to offer.
-
-Governor Flavius assigned the task of impressing the prince to Procurator Vares, who in-turn passed it on to Mezkyos--who owed him a favor. And it was Mezkyos who ordered Bopor to ensure that the prince's revelries would not be interrupted. He and a handful of the House of Delight enforcers under him would be standing by a door for several hours. It would, apparently, not do to have the city watch or the governor's auxiliaries stand guard while the prince indulged.
-
-Bopor had heard that this prince had a taste for the poetry of Nyvash--a Lyhev famous for writing poems which celebrated the poet's supposed sensuous adventures. Bopor considered Nyvash trite, a mere introduction to the art of hedonics which never dared to stray too far into the darkness. Fountains of wine and buttocks and licentious bathhouses were only interesting as the daydream of the sheltered, and were boring topics as far as Bopor was concerned. They did not stretch the imagination in search of new excitements, nor did they utilize creativity in conjuring fantastical new delights.
-
-His bruises and head still aching, Bopor cooled himself with a splash of water from the basin. He took a vial of oil, clear with a slight bluish hue, and removing the glass top, dipped his index finger into this oil-of-amber, and then he rubbed it on his gums; it would lessen the pain not only there, but throughout his body. 
-
-As his nerves released his bodily pain, an anxiety took hold in his heart. He thought of his art, and he worried. To his delight, inside him was a great void; the whole of the Abyss was there it seemed. Over the years, he had mined it for twisted novelties, which made his blood leap with cold joy. The depth of his own self had seemed inexhaustible once, but as he perused this darkness, he found more and more that nothing new awaited him there. *Have the devils abandoned me?* The question filled his soul with unrest. It was--of late--all the same ideas, the same transgressions, the same resentments. All of it wonderfully ugly, but none of it interesting, not anymore. He feared that soon even his own, inner, abyss would become boring. He feared that his art would soon find no wellspring from which to draw.
-
-Once ready, Bopor left his house and hurriedly walked through the dusk-time streets of the Stadium District. The road-brick was white. The plaster that lined the workshops and houses was white. His tunic was white. Plain, and clean, and boring white. Bopor put a pewter cup to his lips and shook it that the sleet within, a mix of crushed ice and wine, would slide into his mouth and down his throat. Many vendors sold it from carts on hot days. Fewer had today.
-
-He walked alone. There was no war between the gangs. His underlings would meet him at the entrance to the Citadel-Palace. How he yearned for a palanquin and some strong slaves. It was humid; he felt the heat on his swollen bruises. They retained heat like patches of tar on his skin. And his feet hurt; the shoes he wore were too small. He just wanted to return home and rest. But he needed money. Bopor closed his eyes to escape into his imagination as he walked, but nothing came to him, for he suffered too much persistent aching and discomfort to think of anything but relief. He groaned. The way was long yet--another mile and a half of this. *Gods-damnit Mezkyos* he thought. *I need rest, to hell with him.* And so he sat on a broad but short decorative brick fence, under the canopy of a lemon tree whose branches and leaves hung over the edge of a walled garden.
-
-He could relax for only seconds before he felt another sit next to him. He tensed, annoyed, and opened his eyes to confront this bothersome stranger. Then, a chill spread through him, from his heart, into his fingertips. *Aledonus Macander.* He collected himself and stood; he put his hand around the hilt of his sword, readying to draw it.
-
-"We've everything ready," said Aledonus, remaining seated, "The wagons, the horses, the men. You will come with me, now. Then, you will tell the temple guards that we are under your command, and that we have come to take the children as per usual. You will tell Mezkyos' men that we are on loan from Ilicia, and after we have taken the children from the temple, your role is done."
-
-"You're a dead man, Macander." Bopor chuckled as he stood, and began to walk away, but Aledonus followed. Bopor looked over his shoulder, and spoke again, "And what threat do you have for me? Will you beat me here in the streets until I agree. Will you strangle me? Do you really think I fear you?"
-
-"Lira will tell Mezkyos about what you tried to do with her."
-
-"Let her," said Bopor. "I'll gladly die just to spite the bitch. You see, Macander, I don't care anymore. I don’t give a fuck, and so you have no power over me." As he said this, he had stopped walking, and turned to Aledonus, searching his face for some little sign of defeat. To savor some flash of frustration, some hint of anger. But again, he went without satisfaction.
-
-Then, Aledonus pulled three golden draci from his satchel.
-
-The lion-dragon-embossed coins drew and held Bopor’s gaze with a fierce strength, and troubled him with unwelcome desire. He needed money desperately. The costs of the luxury and the parties and the debts, not to mention--thanks to this same Aledonus-- physicians and medicine, had strained his finances. He asked, "How do I know you'll pay me? How do I know you won't just kill me right after you've used me?" 
-
-"Because I give you my word that I will not."
-
-His heart beat slowed as he considered the prospect. He was not sure how to respond and yet not seem as a desperate beggar, grateful even to have his enemies' crumbs. As he hesitated to answer, Aledonus handed him one of the draci, and Bopor readily received it. Then, Aledonus said, "You'll receive the rest when your role is done."
-
-Bopor simply nodded, his eyes fixed on the gold in his hand, and in his mind, he swore he would get revenge for this humiliation.
 
 ♦♦♦
 
