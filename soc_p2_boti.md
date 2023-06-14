@@ -109,7 +109,7 @@ He leaned down to her ear. "I trust you with my life," he whispered.
 
 ♦♦♦
 
-In a kettle on the stone hearth, the silphyon resin melted into the hot water--mixed with honey to temper its sharp flavor. It was just past sundown, and she was alone in the apartment-building's common kitchen, but Lira felt safe here, lantern at her side. Most of the tenants ate at the myriad taverns, eateries, and street vendors; they did not cook. Lira, however, loved to cook, when she could afford the time. 
+In a kettle on the stone hearth, the silphyon resin melted into the hot water--mixed with honey to temper its sharp flavor. It was just past sundown, and she was alone in the insula's common kitchen, but Lira felt safe here, lantern at her side. Most of the tenants ate at the myriad taverns, eateries, and street vendors; they did not cook. Lira, however, loved to cook, when she could afford the time. 
 
 She dropped lavender into the kettle. Another woman had earlier been baking bread in an oven behind her; its scent mingled with the aroma of the boiling potion. She breathed it in deeply, and for just a moment, forgot all about Mezkyos, the kidnappings, the murders, and the Kleoba. When it was ready, Lira took the kettle by the handle, wrapped in a linen rag, upstairs. 
 
@@ -618,7 +618,7 @@ Purbakos felt his heart freeze. *Valiska*. He then calmed down, reminding himsel
 
 Once again, the crew took to the streets. Twice in a day was not unusual. Dead actresses and dead whores were not really unusual either. Actually investigating these deaths, however, was. Stelye’s father, before dying an old man some months prior, had been a friend and a client of Mezkyos, and Mezkyos found it prudent to look after his friends and clients. Even though it was silver that ruled Helyopol, the exchange of favors remained an important secondary currency, at least among those who did more than just get by on the dole.
 
-After several minutes of walking, they entered the common courtyard of an apartment building, passing through an arched tunnel. A wooden stage had been set up there, along with cheap chairs scattered chaotically throughout, and the guests wore Aestian fashions--togas and finer stolae, chattering at a subdued volume. The common garden lining the edges of the courtyard was unkempt and full of weeds, with insects dancing about them in the waning afternoon sun. The fountain in its center, from which the residents drew water, however, continued to flow and was in good condition. Purbakos spotted Valiska sitting on the edge of the stage alone, and he felt his muscles relax and his heart calm.
+After several minutes of walking, they entered the common courtyard of an insula, passing through an arched tunnel. A wooden stage had been set up there, along with cheap chairs scattered chaotically throughout, and the guests wore Aestian fashions--togas and finer stolae, chattering at a subdued volume. The common garden lining the edges of the courtyard was unkempt and full of weeds, with insects dancing about them in the waning afternoon sun. The fountain in its center, from which the residents drew water, however, continued to flow and was in good condition. Purbakos spotted Valiska sitting on the edge of the stage alone, and he felt his muscles relax and his heart calm.
 
 "So, Stelye, tell me what happened," said Amos, eyeing her up and down and nodding. 
 
@@ -654,9 +654,133 @@ It did not take long before the crew found Garrus buying provisions at a small g
 
 ♦♦♦
 
-In the evening, on his way back home from the Sorrowful Satyr, as usual, the common people gestured signs of respect--bowed heads, friendly waves, cordial words--as he passed them wearing the identifying leather and padded-linen armor of a Kleoba enforcer. He acknowledged them minimally, and maintained a stern and unwelcoming expression, though it did not come to him naturally. He had found that if he smiled back, as he was so inclined to do, or returned their niceties, then they were prone to go up to him and ask him for a favor--to relay a message to Bopor or Mezkyos or even Nemon, or to help them with some perceived injustice, or to loan them some money, or to sleep with their daughters. It was all very annoying.
+"Two whole hours left before we're off the hook, and it's passing by so gods-damned slow," said Nelos. "I'd die for some amber just about now. Fucking Gaius, man."
 
-Purbakos' thoughts were on Garrus; who was far from the first man Purbakos had killed, but it was always tiring. He didn’t feel guilt over it, but murder was an intense experience; he even liked the thrill of it. The dread on Garrus' face when he spotted the crew, and the way he kept trying to negotiate for his life even as blood poured out of dozens of stab wounds, like wine from a skin, excited Purbakos. And today, the man who died actually deserved it--a rare bonus. Really, it was a good day, but he was exhausted. 
+"I don't disagree," said Amos, "but you don't have to repeat it every quarter-hour. We just gotta find something to do without leaving this tavern or being so out of it we're useless."
+
+"We don't gotta do shit, not today anyway," said Vulpus, "You really think Bopor's gonna stop by a second time...in one day? He's probably off sorting his dresses by color, or stalking someone's kids, you know, for his art. He cares less about this organization than we do. I say fuck the whole House of Delight. Let's head out and have some fun."
+
+"What if Mezkyos shows up though?" Purbakos asked. "It's his tavern, technically."
+
+"The fuck? When was the last time you even saw that perfume-wearing barbarian?"
+
+"Yeah, I'm not worried about Mez," said Amos. "Too busy sniffing Lira's farts to check in on us. He doles out our pay, we scare the common man for him. Simple as."
+
+"I'd geld myself if it meant I could inhale just one of hers," Nelos chimed in as Megalye poured him a cupful of beer.
+
+Amos stared at him until he opted not to reply.
+
+"We don't just scare people though," Purbakos said. "Sometimes we do the city a favor, like we did today, with that woman-killer."
+
+"I suppose so," said Amos, "but it's not often. For the most part, we gotta play the bad guys."
+
+"Hell of a lot better than the alternative," said Vulpus. "I'd rather be the guy shaking someone down than the guy getting shaken down. Those are the only two choices anyone's got in Helyopol."
+
+"Aye," replied Amos. "I'll drink to that. Megalye, my sweet, top me off, would you?" 
+
+She did so, and filled each of the men's cups, with the last few drops from the pitcher dribbling into Purbakos'. "I'm afraid that's just about the last of it for now. We got wine though."
+
+"What the hell's going on, girl?" Amos asked. "A tavern's run out of beer, and not long before the evening rush? Patrons are not gonna be happy."
+
+"I know, I know. It's Radomibon, he's so sickly, the poor thing. He's not feeling his best even now."
+
+"Who?" Vulpus asked.
+
+"The slave Bopor bought to help maintain this place," Amos replied. "Bopor went with affordability over quality."
+
+"Well you might as well bring out the wine, we're gonna be here a while yet, and I want to start getting that nice buzz going before evening time," Nelos said. 
+
+"I should warn you. It's going to be a bit strong. I haven't yet refilled the water, and so I can't dilute it for you. Radomibon's supposed to do that job normally."
+
+"I'll do it," said Purbakos. "The public fountain's not far, and I need a spot of fresh air."
+
+"Good man," commented Amos.
+
+"I'd really appreciate that, Purbo," Megalye said. "You're a good friend."
+
+Purbakos left the tavern out the back door, hauling a small cart behind him, four empty and unadorned--save a streak of blue paint--amphorae standing within it. He merged from the alley into the street; one more left turn just a minute's walk ahead, and on the corner, set against the wall of a six-story insula. A stone relief of a satyr's head--not the best artistry--overlooked a grated basin, and the ends of two lead pipes poked out from just below the satyr's eyes, out-pouring two generous streams of falling water.
+
+After patiently waiting for a woman to finish filling her own jug, Purbakos placed the first of his amphorae under the pipe, carefully balancing its narrow bottom in-between the grates. A ripe-smelling, shaggy man, wearing a loincloth and a roughspun cloak, rushed to the other waterfall--on Purbakos' right--and began to lap from it. But Purbakos paid him no mind; he had done likewise on many a drunken evening.
+
+When the tramp felt sated he wiped his lips dry with his cloak. "Purbo?!" he exclaimed. "Is that you?" He lightly tapped on his leather and padded-linen body armor. "Don't tell me you're still rolling with these crooks?"
+
+"I'm sorry to report that I am, Philô. I still gotta earn my bread, and I'd rather not be at the bottom of Helyopol's food chain...no offense..."
+
+"No need to apologize, old bud. If I could go back and take your path, maybe I would, but everything's got its price, and working for the House of Delight, or for Mudi, or gods forbid for that actress' outfit...well, hells, at least you're not with the provincial government. What's it been, man? Like three years?"
+
+"Eight," Purbakos answered.
+
+"Morals aside, how's life on top been treating you?" He took a seat on the edge of the fountain's basin. Not wanting to seem arrogant, or self-important in the slightest, to his childhood friend, Purbakos lowered himself to do likewise.
+
+"The days tend to blend into one another; it's mostly pretty boring, but the pay's good, and sometimes something exciting goes down, though, I'm not sure I like exciting as much as I used to."
+
+"You're getting older, bud." Philô slapped a hand on Purbakos' back, and gave him a couple hearty pats. "Boring's paradise, man. In Helyopol, boring means you've made it."
+
+"How about you, Philô? How've you been?"
+
+"I've been better."
+
+"Aye, you don't look so good. No offense. What happened to--"
+
+"I lost it. I lost all of it."
+
+Purbakos felt his hand suddenly cold and wet, and realized the first amphora now overflowed. He stored it on the cart and grabbed another. "Moureya?"
+
+"She left. I don't blame her."
+
+"Hells. I always thought you'd been the luckiest man on Tannery Hill. What happened? Tell me; maybe I can help. I have friends, silver, connections now."
+
+"It's just some sob story. You know how it is here."
+
+"I do. Still, maybe I can help."
+
+"Well...if you wanna hear it, I'll tell it. I wasn't naïve. I paid the taxes, and the tax man too, and Mudi. I paid for the licenses, the permits, the loan; I paid for everything. But I grit my teeth, I made it work, you know that. You know I wasn't some do-nothing. I had my dream, and I made it happen. It's just never enough."
+
+"Did someone rob the workshop?"
+
+"No. I hired muscle to keep the jewelry safe."
+
+"No way you went out of business on account of the quality of your goods. I remember every well-off woman and all their men filling up your shop."
+
+"It wasn't that either. Guess the governor wanted the land under my shop so they could give it to that fucking Aestian temple, and their weird virgin-priestesses. No offense to Agapa herself, of course."
+
+"So they just took it? Like that?"
+
+"Some magistrate offered me a pittance for it, for my house and my shop. I couldn't have bought a hovel with what they offered. Apparently they offered my neighbors the same raw deal, but, they just took it. But I wasn't gonna just lose everything I'd built. I wasn't gonna go back to Tannery Hill and hear 'I told you so' from everyone.
+
+"So I said refused. It started small. They would just hire some slave to shout at my window all night, every night. Then, they gave that slave a horn. Then, men would break into my workshop at night and trash it. Then, they'd do the same during the day. At some point, they just beat the shit out of me. It was all Mudi's boys. They kept demanding protection money the whole time too.
+
+"Let me ask you, Purbo, you ever do something like that to someone? You ever harassed a guy like that who never did you any wrong because your bosses said so?"
+
+Purbakos had. "No, Philô. That's horrible."
+
+"Well you will sooner or later. I won't hate you for it though, I promise. We all gotta do what it takes to survive, I get it. Still though, it really bothered Moureya. She kept begging me to take the magistrate's deal. Those thugs put a knife to my throat and I still told them to fuck off, but when she said she'd leave me...that's when I cracked." Philô had his fists clenched, and his eyes reddened; he seemed not so much a vagrant as the ever-angry boy Purbakos had known, donning the chainmail and iron helm of a legion auxiliary. 
+
+"I'm so sorry..."
+
+"The magistrate never even gave me the pittance pay," Philô laughed. "The Watch ignored me when they beat me, each time. I am a citizen of the Republic." He began to shout loudly, turning his head upwards, to the sky. "I wasn't some fucking slave! I had fought in the gods-damned Legion! I sold quality goods to quality people! Gods-damn, I hate this fucking, gods-damned sack of shit of a city."
+
+Purbakos noticed that the pedestrians around them had avoided the fountain for a while now, and given the both of them wide berth. Noticing it nearing filling, he traded out amphorae again. "What happened after?"
+
+"Without a home, my woman left anyway, even though I did what she asked. They took my home, my business, and they demolished it and planted a nice garden there, and then they extended the orphanage's walls around it. The virgin-priestesses got their garden. Respectable people lauded Procurator Vares for his kind heart. 
+
+"When I couldn't bear the hunger any longer, I went to the same virgin-priestesses, and they gave me grain. I did what work I could, street-cleaning, assisting in shops, working construction, and I spent my earnings feeling good until no one wanted to hire me anymore.
+
+"Life is short, Purbo. You don't get two chances. So I rant, I sleep, I drink, I fuck the cheapest whores, and I drink moonmilk. It's not so bad."
+
+"I could get you a place--"
+
+"No, Purbo," he replied, "I prefer the streets. I like to sleep under the stars when I can, and I like to keep moving. I'd rather die a free man. If you want to help, perhaps...you can lend me a denarius or two."
+
+He nodded, and then fished about in the coinpurse on his belt, and handed Philô three silver coins.
+
+"Filicia bless you, my good man." He stuffed the denarii into his loin cloth, and bowed his head. "Until the next time, Purbakos." Then he departed.
+
+♦♦♦
+
+In the evening, on his way back home from the Sorrowful Satyr, as usual, the common people gestured signs of respect--bowed heads, friendly waves, cordial words--as he passed them wearing the identifying armor of a Kleoba enforcer. He acknowledged them minimally, and maintained a stern and unwelcoming expression, though it did not come to him naturally. He had found that if he smiled back, as he was so inclined to do, or returned their niceties, then they were prone to go up to him and ask him for a favor--to relay a message to Bopor or Mezkyos or even Nemon, or to help them with some perceived injustice, or to loan them some money, or to sleep with their daughters. It was all very annoying.
+
+Purbakos' thoughts were on Philô, and then on Garrus, who was far from the first man Purbakos had killed, but it was always tiring. He didn’t feel guilt over it, but murder was an intense experience; he even liked the thrill of it. The dread on Garrus' face when he spotted the crew, and the way he kept trying to negotiate for his life even as blood poured out of dozens of stab wounds, like wine from a skin, excited Purbakos. And today, the man who died actually deserved it--a rare bonus. Really, it was a good day, but he was exhausted. 
 
 He saw Valiska smoking amber from an apartment building balcony; its rails were lined, intermittently, with empty plant pots. She looked so calm, gazing at the stars with a gentle, genuine smile resting on her lips. Her skin was like milk; her eyes were blue like the noontide sky, and kind. "Come up here and join me," she said, tossing a brass key down to him, which glinted in the moonlight, like a comet, as it fell. 
 
