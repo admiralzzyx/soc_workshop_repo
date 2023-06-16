@@ -290,7 +290,7 @@ Aledonus said, "Don't lie to me again. The location is protected by deception, n
 
 "More details, now."
 
-"Okay, okay. There's four of them; they're covered. We put up to twenty-five kids in each. I show up with some of my men, and the Warden leads the children into our carts. I don't know what lie he tells them, but they always cooperate. He plays some flute too, each time. Maybe the music keeps the kids calm. 
+"Okay, okay. There's four of them; they're covered. We put up to twenty-five kids in each. I show up with some of my men, and the Warden leads the children into our carts. I don't know what lie he tells them, but they always cooperate. He plays some flute too, each time. Maybe the music keeps the kids calm. It seems to relax me.
 
 "When the carts get to the city gates, we have papers showing we're just transporting slaves and other legal cargo. It doesn't matter; they don't care. Ilicia has most of the watch paid off so they don't check when they know we're Kleoba."
 
@@ -431,7 +431,7 @@ Then his mind returned to his quest. He joined Zandrilos, Lucius, and Amnar at t
 
 Then, Amnar spoke, now facing Aledonus. "I'm fairly certain that both Lira and Bopor spoke the truth as regards the Kleoba child-trafficking. I corroborated his claims with Nereus' informants in the city watch. They had seen or had colleagues who had seen the ox-drawn carts full of children passing out of the city gates monthly. Procurator Vares had issued the order not to investigate further, and so, they did not. 
 
-"Later, I questioned witnesses around the Temple--servants, acolytes, deacons. It took some denarii, but they revealed that, indeed, some large man guards the sub-basement. Some called this guard a beast, but none had, for fear, approached him. Apparently this *Warden* takes his orders only directly from the high-priest. 
+"Later, I questioned witnesses around the Temple--servants, acolytes, deacons. It took some denarii, but they revealed that, indeed, some large man guards the sub-basement. Some called this guard a beast, but none had, for fear, approached him. Apparently this *Warden* takes his orders only directly from the high-priest. I shall have to consult the bestiaries, for I doubt this reclusive guard is anything remotely human.
 
 "The witnesses also confirmed that, in the early morning of the twentieth, for the past three months, four ox-drawn wagons have visited the temple. The truth is, among both the Watch and those who work at the Temple of Draconus and Heror, these crimes are something of an open secret. To the rest of the city, they are just dark rumors among many others."
 
@@ -1676,15 +1676,15 @@ When she concluded her dark meditation, clouds hid the evening sky. There was no
 
 ♦♦♦
 
-"Mezkyos sent me. We'll need access to the sub-basement," Aledonus said to the temple guardsmen watching the complex's back gate. Four wagons, four oxen, two horses and his companions, armed and armored, stood at his back. In addition to Amnarillaeus and Lucius, Pannanus, Zandrilos, and one of Vorena's own bodyguards--a fighter named Titus--had also come. The guardsmen looked at Aledonus in disgust after hearing his words, but they opened the gate, and let him and his party by.
+"Mezkyos sent me. We'll need access to the sub-basement," Aledonus said to the temple guardsmen watching the complex's back gate. Four wagons, four oxen, two horses and his companions, armed and armored, stood at his back. In addition to Amnarillaeus and Lucius, Pannanus, Zandrilos, and one of Vorena's own bodyguards--a fighter named Titus Orso--had also come. The guardsmen looked at Aledonus in disgust after hearing his words, but they opened the gate, and let him and his party by.
 
-They passed through a narrow courtyard, its garden overgrown, the chirping of countless insects filled the cobblestone path which cut through its center. The door at this path's end led to a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement. Pillars, barrels, crates, rats, and cobwebs filled it. It was dark, and Aledonus and his companions navigated it by lantern light. Zandrilos discovered, tucked-away, a stack of sacks of flour. Each party-member, save Aledonus, filled their near-empty rucksacks with some, to the brim. Against the far wall of the storeroom, there stood a reinforced wooden door, like those which led outside. Someone had nailed a placard to it.
+They passed through a narrow courtyard, its garden overgrown, the chirping of countless insects filled the cobblestone path which cut through its center. The door at this path's end led to a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement. Pillars, barrels, crates, rats, and cobwebs filled it. It was dark, and Aledonus and his companions navigated it by lantern light. Zandrilos discovered, tucked-away, a pile of sacks of flour. Each party-member, save Aledonus, filled their near-empty rucksacks with some, to the brim. Against the far wall of the storeroom, there stood a reinforced wooden door, like those which led outside. Someone had nailed a placard to it.
 
 *Forbidden. Do not enter.*
 
 They understood what lay past this door; everyone, save Aledonus, placed the waxen plugs in their ears. Amnarillaeus picked the lock, and then, with everyone standing with their weapons at the ready, lanterns hooked to belts or armor, he opened the door. Lucius' bullseye lantern shone a beam into a vast and open room like the one before it, but almost entirely empty of storage containers. Earlier reconaissance, questioning, and study of old blueprints had informed them that, somewhere in the darkness beyond the range of their light, was a door to another stairway, leading to the sub-basement.
 
-The party did not see the giant *Warden*, nor anyone else, in the room ahead of them, but they did *feel* a presence. They felt eyes on them, from every direction, and yet not as though from a multitude of watchers, but from one alone. Their skin rose with sudden chill, as though the room ahead sat full of ice. The hint of rotting food greeted their nostrils. Shields up, step-by-step, they proceeded forward in unison.
+The party did not see the giant *Warden*, nor anyone else, in the room ahead of them, but they did feel a presence. They felt eyes on them, from every direction, and yet not as though from a multitude of watchers, but from one alone. Their skin rose with sudden chill, as though the room ahead sat full of ice. The hint of rotting food greeted their nostrils. Shields up, step-by-step, they proceeded forward in unison.
 
 With their any sound greatly deafened, the men relied all the more on their sight, yet, as the marched, distortions like ripples in water attacked their vision. Amnar had warned them of this possibility. He had said that, so long as they did not panic, and focused, they could look through the distortions and continue to see; however, should they panic, and allow anxiety over the distortions to fill their minds, so too will they fill their vision and render them as blind.
 
@@ -1710,7 +1710,7 @@ The Warden looked about, in all directions, frantic. He lept backward, away from
 
 "No, you leave, or I kill."
 
-"Make no mistake, abomination, I will send you to the Abyss, where your torment will not end. The only concession I offer is to delay that. If so spill so much as a single drop here, I will rescind my offer. Remember, there is but one way out of this room."
+"Make no mistake, abomination, I will send you to the Abyss, where your torment will not end. The only concession I offer is to delay that. If you spill so much as a single drop here, I will rescind my offer. Remember, there is but one way out of this room."
 
 Before the Warden could consider the offer, Aledonus, followed by Amnarillaeus and Lucius, began to chant a prayer. "O Holy Heart-Mother, hear our plea. Protect the innocents now before you, and crush the wicked ones beneath your foot." Children yet saw Agapa as undivided, and so, to them, she remained a mighty goddess. The monster understood this as well, and realized his folly. As the three continued their prayer, it knew she approached. Whatever writhed under its skin, now writhed faster.
 
@@ -1794,17 +1794,13 @@ After this, Mezkyos turned again to Lira, but she had fallen asleep, her lips cu
 
 ♦♦♦
 
-<!--Some changes: Bopor will have joined Galagos' hit-squad, wanting revenge. He will run during the hallway fight against Amnar. After Aledonus' escape to a new insula, he and Titus will be ambushed by the Warden and the Rat-Demoness. Lucius will use the flute, playing Lira's mother's tune, to force the Warden to kill+damn itself; the demoness will flee.-->
+The four ox-drawn wagons wheeled down Helyopol's central avenue, driven by slaves of the Temple of Agapa, through the Palatial Agora, toward the orphanage. There, Reverend-Mother Vorena, a handful of priestesses of Agapa, and a special detail of Temple of Agapa guards (handpicked by the high-priestess) awaited them. She had agreed to help Aledonus by providing for the children caretakers from among her priestesses, letting them stay at the Temple's orphanage, and personally advocating for them in the gubernatorial court. As for those few among the children whose parents still lived, and had not sold them-- the parents would be found and their children returned. Aledonus had furthermore provided Vorena coin to help these families find new lives outside the city.
 
-Four ox-drawn wagons wheeled down the road, driven by slaves of the Temple of Agapa, through the Palatial Agora, toward the orphanage. There, Reverend-Mother Vorena, a handful of priestesses of Agapa, and a special detail of Temple of Agapa guards--handpicked by the high-priestess--awaited them. She had agreed to help Aledonus by providing for the children caretakers from among her priestesses, letting them stay at the Temple's orphanage, and personally advocating for them in the gubernatorial court. As for those among the kidnapped children whose parents still lived, they would be protected as the priestesses arranged for their return to their parents; Aledonus had furthermore given the reverend-mother coin to help these parents find new lives outside the city.
+Lucius sat in the back of a wagon; Aledonus rode just behind. Lucius handed-out loaves of bread to the children, and poured them water from a large skin. He assured them they would not be punished, that they would be taken to safety, and that they would be cared for. "Do not be afraid," he said to them, "We will find you homes." The fear on many of the young faces had abated; others remained bemused. But some, tucked away in the corners of the covered wagon, had been deceived by men with sweet voices and kind words before. These bore the weight of cynicism already, and they showed it. Yet others among the children had fallen asleep in the wagons, and many clutched some object--a rag-doll, the branch of an olive tree, a linen handkerchief.
 
-Lucius sat in the back of a wagon; Aledonus rode just behind. Lucius handed-out loaves of bread to the children, and poured them water from a large skin. He assured them they would not be punished, that they would be taken to safety, and that they would return them to their parents if possible. "Do not be afraid," he said to them, "We will find your homes." The fear on many young faces abated; others were bemused. But some, tucked away in the corners of the covered wagon, had been deceived by men with sweet voices and kind words before. Their young faces bore the weight of cynicism already. Other children had let themselves fall asleep, and many clutched some toy--a rag-doll, the branch of an olive tree, a linen handkerchief. A man, whom Reverend-Mother Vorena had called her most loyal guardsman, named Titus Orso, was also in the wagon with Lucius. He scrawled on a wax tablet the names of parents as the children spoke them. 
+Aledonus trotted past a wagon, and glanced inside; he spotted a boy, among the eldest rescued. He hid in the shadow of the far right corner, and he would have remained unseen if not for the painted figurine in his hand. It was shaped as a man, orange and yellow in color, like a flame in the night. The boy looked at him sternly, his eyebrows thick, his glare determined. Alé nodded at him, ever so slightly, and the boy returned the nod. 
 
-Aledonus glanced inside the wagon, and he saw a boy, older than the others, perhaps eleven or twelve. He hid in the shadow of the far right corner, and he would have remained unseen if not for the painted figurine in his hand. It was in the shape of a man, orange and yellow in color, like a flame in the night. The boy looked at him sternly, his eyebrows thick, his glare determined. Alé nodded at him, ever so slightly, and the boy returned the nod. 
-
-Bopor walked at the wagon's side, his eyes fixed on the ground. "Bopor," Aledonus said, throwing him two gold coins. "We've walked far enough, leave, and know that your remaining days are few." Bopor smirked at the comment, catching one of the draci with both his hands against his chest. He picked the other up from the ground, and then fled at once with his payment, into the dark of Helyopol.
-
-Ahead, and some time later, Aledonus heard the galloping of a horse. Amnar had ridden out in front of the caravan to scout for danger. "There's trouble ahead. Mezkyos sent men to kill us and retake the caravan," he said. 
+They continued like this for a while until, ahead of them, Aledonus heard approaching galloping. Amnar had ridden-out to scout for possible danger. He spoke as soon as he might be heard without yelling. "There's trouble ahead. Mezkyos sent men to kill us and retake the caravan. They seem to be holding position on the road just beyond the agora's edge."
 
 Earlier, Lucius had warned him that Lira might bring the wrath of the House of Delight upon them. "I do not think it likely, though," he had said. Nonetheless, they prepared what contingencies they could--an alternative route, extra armaments, and the horses. 
 
@@ -1818,41 +1814,45 @@ Earlier, Lucius had warned him that Lira might bring the wrath of the House of D
 
 Lucius spoke. "We have to slow them down. Mezkyos' men move faster than oxen."
 
-Aledonus nodded. From the side of his horse he took an iron helmet and placed it on his head. As he secured its leather straps, he said, "Lucius, take charge of the caravan, get to the alternative route, cut through the apartment buildings." And Lucius began to do so. "Amnar, prepare lance and shield with me." Amnar donned his own helmet, and strapped shoulder plates onto his chainmail armor. Aledonus continued, "Pannanus ready your javelins and head onto that blacony," he pointed at a building on his right, "Once the enemy enters the tenement, leave at once." Aledonus grabbed a lance tied to the side of a wagon as he trotted by it, and he raised it into the air as he shouted his next command, this time at Titus Orso. "Go into the building on the other side of the street. Ready your bow. Leave when the enemy enters." And from his back, Aledonus slung a round shield onto his arm. Amnar rode up to his left. "Pannanus, Titus, when I give the command, start killing." 
+Aledonus nodded. From the side of his horse he took an iron helmet and donned it. As he secured its leather straps, he said, "Lucius, you and Zandrilos take charge of the caravan, get to the alternative route, cut through the insulae courtyards." And Lucius and Zandrilos began to do so. "Amnar, prepare lance and shield with me." Amnar donned his own helmet, and strapped shoulder plates onto his chainmail armor. 
 
-Then, they waited, and as they did, the wagons veered to the left, pushing through a tenement courtyard, and into the tight alleys that led to the side streets--the winding way to the orphanage. 
+"Pannanus," Aledonus continued, "ready your javelins and head onto that rooftop." He pointed toward a semi-circular, five-story market complex on his right, which overshadowed the road leading deeper into the city. "Once the enemy enters, leave at once." 
 
-Another minute passed in tense silence, and a wall of Mezkyos' men, turned the corner and filled the width of the street. Galagos led them and, spotting Aledonus and Amnar ahead of him, he broke the silence. "ALEDONUS MACANDER!" He laughed. "I don't suppose you want to surr--"
+As he trotted by it, Aledonus grabbed a lance tied to the side of a wagon, and he raised it into the air as he shouted his next command, this time at Titus Orso. "Go into the insula on the left of the street, at the edge of the agora. Get onto the balcony and ready your bow. Leave when the enemy enters." And from his back, Aledonus slung a round shield onto his arm. Amnar rode up to his left. "When I give the command, we all start killing." 
 
-"Now!" Aledonus commanded. And an arrow struck the man next to Galagos in the head. A javelin killed another behind him. Then another arrow and another kill. A second javelin struck the floor only inches in front of Galagos. The men panicked and began to rush for cover, seeking windows and trying to force open doors. Alé lowered his lance and charged, Amnar's horse galloping--and then running--at his side. The click of hooves echoed against paved stone in the quiet night, ready for death. Ahead, Galagos demanded his men hold formation, a handful frantically trying to prepare a spear wall, but they had not drilled for this; it was evident. And when the two lances struck their first targets, the rest scattered. Aledonus and Amnar charged right through; three had been killed. Several more had tumbled. Then more arrows and javelins, and more men fell.
+Then, the wagons veered to the left, pushing past the Temple of Naliarus, under a commemorative arch, and toward the insulae--into the alleys, courtyards, and side streets that were the winding way to the orphanage.
 
-A small group of enforcers broke open a door and rushed into the tenement on the right; Pannanus threw one more javelin and then fled. Aledonus and Amnar turned around, and seeing men ready to enter the tenement on the left, charged them, felling two more. 
+Another minute passed in tense silence as the wall of Mezkyos' men came into view, filling the width of the street. Galagos led them, Bopor at his right. Spotting Aledonus and Amnar ahead of him, he broke the silence. "Hero of Helyopol!" He laughed. 
 
-The House of Delight commander, Galagos, shouted to his men, "Cowards, form up and fight!" He grabbed a man of his, one who sought to flee by cutting across in front of him, and threw him to the ground. "It is I you should fear, not that fool!" 
+Galagos asked, "I don't suppose you want to surrender?"
+
+Aledonus brought his horse to a stop, and then he shouted. "Now!" 
+
+An arrow struck the man next to Galagos, on the left, in the head. A javelin killed another behind him. Then another arrow and another kill. A second javelin struck the floor only inches in front of Galagos. The men, all save Galagos, panicked and began to rush for cover, seeking windows and trying to force open doors. 
+
+Aledonus lowered his lance and charged, Amnar's horse galloping--and then running--at his side. The click of hooves echoed against paved stone. Ahead, Galagos demanded his men hold formation, a handful frantically trying to prepare a spear wall, but they had not drilled for this; it was evident. And when the two lances struck their first targets, the rest scattered. Aledonus and Amnar charged right through; three had been killed. Several more had tumbled, including Bopor. Then more arrows and javelins, and more men fell.
+
+A small group of enforcers broke open a door and rushed toward the market complex; Pannanus threw one more javelin, right into Bopor's shoulder as he returned to his feet, and then fled. Aledonus and Amnar turned around, and seeing men ready to enter the insula on the left, charged them, felling two more. 
+
+Galagos shouted at his men, "Cowards, form up and fight!" He grabbed a man of his, one who sought to flee by cutting across in front of him, and threw him to the ground. "It is I you should fear, not that fool!" 
 
 "The gods favor him!" the enforcer retorted.
 
 Galagos struck the man. "If you run, the gods will not save you from my wrath!"
 
-Aledonus and Amnar prepared a third charge as Titus loosed another arrow, which found its target. Galagos took up his spear and hurled it at Aledonus; it missed. As Aledonus began to gallop toward him, Galagos produced a throwing-dart, and he tried again; this time it pierced Aledonus' thigh. Surprised, he cried out in pain, and fell from his horse. The shock of his back striking the hard stone rippled through him, and his cry became a gasp. The enforcers regrouped, and with swords drawn ran toward Alé. But Amnar's steed rushed Galagos and knocked him aside; he swung his sword and galloped at the frightened enforcers, keeping them back, and when another arrow struck one, they again scattered for shelter.
+Aledonus and Amnar prepared a third charge as Titus loosed another arrow, which found its target. Galagos took up his spear and hurled it at Aledonus; it missed. As Aledonus began to gallop toward him, Galagos produced a throwing-dart, and he tried again; this time it pierced Aledonus' thigh. Shocked, he cried out in pain, and fell from his horse. The shock of his back striking the hard stone rippled through him, and his cry became a gasp. The enforcers regrouped, and with swords drawn rushed Alé. But Amnar's steed charged Galagos, and knocked him aside; he swung his sword and galloped at the frightened enforcers, keeping them back, and when another arrow struck one, they again scattered for shelter.
 
-Aledonus returned to his feet, the dart still portruding from his leg. He stumbled over the moaning body of a dying enemy, and collapsed to the ground. Unable to walk, he crawled up to, and pulled himself through, an open window--into the tenement building Titus was shooting from. Amnar dismounted his horse at once, and helped Aledonus, before climbing in himself. They were in an empty public kitchen. Amnar withdrew the dart, and as blood poured from Aledonus' thigh, he pressed his tunic against the wound. "We need to get upstairs," Amnar said, preparing a bandage.
+Aledonus returned to his feet, the dart still portruding from his leg. He stumbled over the moaning body of a dying enemy, and collapsed to the ground. Unable to walk, he crawled up to, and pulled himself through, an open window--into the insula Titus shot from. Amnar dismounted his horse at once, and climbed in himself. They were in an empty public kitchen. Amnar withdrew the dart, and as blood poured from Aledonus' thigh, he pressed his tunic against the wound. "We need to get upstairs," Amnar said, preparing a bandage.
 
-In the distance, outside, they heard Galagos shout orders. Amnar bound Aledonus' wound with herb and bandage, and then carried him over his shoulder to the first staircase they found. As he climbed, the door behind them swung open and enforcers began to pour in. Amnar left Aledonus on the stairs and readied sword and shield, but an arrow flew over his head and embedded itself in the doorpost; Titus stood atop the staircase. The Kleoba men hesitated to enter as Amnar and Aledonus continued on their way to the second floor.
+In the distance, outside, they heard Galagos shout orders. Amnar bound Aledonus' wound with herb and bandage, and then they proceeded to the first staircase they found. As they climbed, each step agony for Aledonus' leg, the door behind them swung open and enforcers began to pour in. Amnar prepared to stand his ground, but an arrow flew over his head and embedded itself in the doorpost; Titus stood atop the staircase. The Kleoba men hesitated to enter as Amnar and Aledonus continued on their way to the second floor.
 
-Downstairs, Galagos ordered seven of his remaining men to cover the exits from the building, and patrol the ground floor. He ordered six others to follow him up. "We'll have to go around," he said.
+Downstairs, Galagos ordered seven of his remaining men to cover the exits from the building, and patrol the ground floor. He ordered six others to follow him up. "We'll have to go around."
 
-The second-floor hallway was dark. Black mold stained the mud-brick walls. The floor tiles were cracked; grout pushed out from the crevices in-between them and began to creep across the surface. Two women sharing a pipe rushed inside their respective apartments when they saw three armed men rushing in their direction. Amnar, Titus, and Aledonus continued to the third floor.
+The second-floor hallway was dark. Black mold stained the mud-brick walls. The floor tiles were cracked; grout pushed out from the crevices between them and began to creep across the surface. Two women sharing a pipe rushed inside their respective apartments when they saw three heavily-armed men running in their direction. Amnar, Titus, and Aledonus continued to the third floor.
 
-"The balconies on the opposite side of this building are close enough to the balconies of the next building; we can cross over," Titus said.
+"The balconies on the opposite side of this building are close enough to the balconies of the next building; we can cross over," Titus said. "But we'll need to get into an apartment on this floor to access one of those."
 
-"We'll need to get into one of these apartments to cross over," said Amnar.
-
-"We can make it to the roof," said Aledonus.
-
-"There's not enough time, you're moving too slow, Alé."
-
-Nobody was in the corridor, no sounds came from within the rooms. Amnar, leading, turned a corner and spotted three enforcers ahead, the hall illuminated only dimly by the moonlight. Their shields and their blades were ready. With a hand gesture, Amnar stopped his two companions and turned back around the corner. The enforcers had spotted him. They marched down the hall in unison, slowly, taunting. "Come, hero, slay the villains!" one shouted.
+Nobody was in the corridor, no sounds came from within the rooms. Amnar, leading, turned a corner and spotted three enforcers ahead, the hall illuminated only dimly by the moonlight. Their shields and their blades were ready. With a hand gesture, Amnar stopped his two companions and turned back around the corner. The enforcers had spotted him. They marched down the hall in unison, slowly, taunting. "Come, hero, slay the monster!" one shouted.
 
 "The Kleoba are going to flank us," said Amnar, sweating and breathing deeply. He heard distant footsteps from downstairs, behind them. "We've no choice."
 
@@ -1862,15 +1862,15 @@ With Amnar, Aledonus and Titus prepared their shields and drew their swords. The
 
 One of the enforcers shook his head, keeping his eyes focused on Aledonus' feet and hands. Titus leaped forward and locked shields with the enforcer before him. Aledonus moved to prevent the second enforcer from joining against Titus, but his enemy, seeing the wound in his leg, slammed the rim of his shield into it. Aledonus cried-out and dropped. Titus tried to push the enemy's shield aside as he felt stabs into the mail covering his rib. He grunted as the blows struck him, bruising him.
 
-Alé forced himself up again, yelling as bolts of pain seared the nerves throughout his body, and he barely parried an enemy blow. A shield struck him across the head, and dazed, he saw his enemy prepared to thrust into him, but Amnar drove his shortsword into the enforcer's chest, through his padded vest. 
+Alé forced himself up again, grunting as bolts of pain seared the nerves throughout his body, and he barely parried an enemy blow. A shield struck him across the head, and dazed, he saw his enemy prepared to thrust into him, but Amnar drove his gladius into the enforcer's chest, through his padded armor vest. 
 
-Another enforcer attempted to rescue his comrade, but Amnar pushed him back with his shield, pinning him against a wall, and chopping into him with sword until he collapsed from the blows. Then, Amnar finished him. The first Kleoba man, his body full of bleeding wounds, seeing Amnar's back, stumbled forward to swing at him, but was already too weakened, and his blows carried no force. He too fell.
+Another enforcer attempted to rescue his comrade, but Amnar pushed him back with his shield, pinning him against a wall, and chopping into him until he collapsed from the blows. Then, Amnar finished him. The first Kleoba man, his body full of bleeding wounds, seeing Amnar's back, stumbled forward to swing at him, but was already too weakened, and his blows carried no force. He too fell.
 
-Titus overpowered the enforcer facing him, and knocked his shield aside, then thrust, but the enemy dodged, and returned with a swing of his own blade; he struck Titus' jaw, dropping him. Then, seeing his comrades defeated, the enforcer tried to escape, but as he did so, Aledonus sliced his tendon, and he fell onto his belly. He felt Aledonus pulling himself onto his back, and frantically grabbed for a knife on his belt as he begged for life. Aledonus forced his hand aside and then plunged a blade into the back of his neck. He collapsed on top of the corpse, exhausted.
+Titus overpowered the enforcer facing him, and knocked his shield aside, then thrust, but the enemy dodged, and returned with a swing of his own blade; he struck Titus' jaw, dropping him. Then, seeing his comrades defeated, the enforcer tried to escape, but as he did so, Aledonus sliced his tendon, and he fell onto his belly screaming. He felt Aledonus climbing onto his back, and frantically grabbed for a knife on his belt as he begged for life. Aledonus forced his hand aside and then he felt iron against the back of his neck. With a thrust, Aledonus killed him. He then collapsed on top of the corpse, exhausted.
 
 Titus held his wound, having dropped his shield. He blinked rapidly. He tried to speak, but he could not. 
 
-"You fought well," Aledonus said to Titus, as Amnar tended to his wound with bandages and the pain-dulling poultice which he had carried. Distant footsteps grew closer. As Aledonus forced himself back to his feet, Amnar hurriedly completed his bandaging and helped Titus up.
+"You fought well," Aledonus said to Titus, as Amnar tended to his wound with bandages and the pain-dulling poultice which he had earlier used. Distant footsteps grew closer. As Aledonus forced himself back to his feet, Amnar hurriedly completed his bandaging and helped Titus up.
 
 The three continued ahead, Aledonus limping, and Amnar half-carrying Titus over his shoulder.
 
@@ -1894,9 +1894,9 @@ Amnar heard footsteps in the hallway, no longer distant. They were outside. "Al�
 
 "Amnar, what are you going to do?" asked Aledonus.
 
-Amnar drew his shortsword, and unslung his shield. "It has been an honor, Alé." He exited the apartment, and closed the door behind him. 
+Amnar drew his gladius, and unslung his shield. "It has been an honor, Miodomo." He exited the apartment, and closed the door behind him. 
 
-Aledonus understood with heavy heart.
+Aledonus understood with a heavy heart.
 
 ♦♦♦
 
@@ -1904,27 +1904,31 @@ There were many of them. Shouting from a window, Galagos had ordered the men cov
 
 The last of the enforcers arrived, and eleven now stood before Amnar. Two men wide, five deep. Galagos stood in front, staring fiercely ahead. He spoke to Amnar. "I know he's in there," he said, "and I know you're desperate. You're trying to buy time, but we'll cut through you fast, and then I'm going to kill him."
 
-Amnar's grip tightened around the handle of his shortsword. He exhaled, and focused his mind on the task at hand; his enemy's taunts were mere breath; he put them out of his mind. Instead, he thought of providence. It had been foreseen a century ago, his student and his friend, Aledonus Macander, the promised prince. He would deliver the City of the Sun from the night, he would wear a crown upon his head, and lead the armies of men against the forces of the Abyss. For this, Amnar, was happy to die. His enemy now before him, they lived for nothing. Tonight, some among them would die for nothing. But Amnar, he would die for the name and the blood of Macander. Under his breath, he whispered a prayer, "Mirmus, Naliarus, Draconus, grant me a good death." 
+Amnar's grip tightened around the handle of his gladius. He exhaled, and focused his mind on the task at hand; his enemy's taunts were mere breath; he put them out of his mind. Instead, he considered the Logos, and of prophecy. It had been foreseen a century ago, his student and his friend, Aledonus Macander, the promised prince. He would deliver the City of the Sun from the night, he would wear a crown upon his head, and lead the armies of men against the forces of the Abyss. For this, Amnar, was happy to die. His enemy now before him, they lived for nothing. Tonight, some among them would die for nothing. But Amnar, he would die for the name and the blood of Macander. Under his breath, he whispered a prayer, "Mirmus, Naliarus, Draconus, grant me a good death." 
 
-And he charged the enemy, his eyes flaring, Amnar's throat was like the fires of a furnace, roaring his war cry, "I walk in shadow!" Some ran forward to meet him, preparing to surround him, but he struck an enemy in the head with his sword, and Galagos he knocked down with his round shield. A third, he kicked into the rest. "Death surrounds me!" He swung, chopping half-through an arm. He thrust his blade, down, into the flesh of an enemy's thigh. "I fear no evil!" His voice overpowered the cry of pain. A sword struck his chainmail with force, and another nicked his forearm. And Amnar slashed open a throat before him; blood painted his face. "I have seen the bones rise from dust!" he cried, blocking a strike. Another man, Amnar cleaved into his belly, his blade met mail, but the man clutched his body and collapsed into groans and bloody coughs. Then, a hard blow struck Amnar, against his back, and he gasped.
+And he charged the enemy, his eyes flaring, Amnar's throat was like the fires of a furnace, roaring his war cry, "I walk in shadow!" Some ran forward to meet him, preparing to surround him, but he struck an enemy in the head with his sword, and Galagos he knocked down with his shield. A third, he kicked into the rest. "Death surrounds me!" He swung, chopping half-through an arm. He thrust his blade, down, into an enemy's thigh. "I fear no evil!" His voice overpowered the cry of pain. A sword struck his chainmail with force, and another nicked his forearm. And Amnar slashed open a throat before him; blood painted his face. "I have seen the bones rise from dust!" he cried, blocking a strike. Another man, Amnar cleaved into his belly, his blade met mail, but the man clutched his body and collapsed into groans and bloody coughs. Then, a hard blow struck Amnar, against his back, and he gasped.
 
-Galagos had swung a handaxe into his back, through his armor. His shield had fallen from him, and someone kicked his sword out of his hand. His knees were weak, and he fell onto them. The enemy stood back, and they watched him, hesitant to approach.  
+Galagos had swung a handaxe into him, through his armor. His shield had fallen from him, and someone kicked his sword out of his hand. His knees were weak, and he fell onto them. The enemy stood back, and they watched him, hesitant to approach.
 
 "Someone finish this," said Galagos, wiping his brow, and pulling his handaxe from Amnar's flesh.
 
-One among them came forward; he held a curved sica, and lifted it above his head, ready to strike the killing blow. But Amnar sprung forward, and with one hand held the enemy sword back. With the other, he grabbed the enemy's throat and threw him against the two others. They stumbled back, slipping on the blood-wet tile floor. Amnar then drew his dagger, turning around, and, as Galagos ran at him, Amnar thrust the blade at his groin. A spray erupted from Galagos' fresh wound, his femoral artery severed. Then a sword hit Amnar's back. Again, he fell.
+One among them came forward; he held a curved sica, and lifted it above his head, ready to strike the killing blow. But Amnar sprung forward, and with one hand held the enemy sword back. With the other, he grabbed the enemy's throat and threw him against the two others. They stumbled back, slipping on the blood-wet tile floor. Amnar then drew his dagger, turning around, and, as Galagos ran at him, Amnar thrust the blade at his groin and cut. A spray erupted from Galagos' fresh wound, his femoral artery severed. Then a sword hit Amnar's back. Again, he fell.
 
 Three pairs of feet arranged themselves around him, shuffling, ready to end him. He saw Galagos panic as blood poured from his thigh, he clutched at the wound, but to no avail, and then he collapsed. A foot neared Amnar and he stabbed at it, then the rest scattered, backing away--nervous feet. One lept forward and kicked his face, hard. Another enforcer grabbed Amnar's chin from behind, lifting him so that he knelt, dazed, weak. Amnar tried to pry his enemy's hand away, but lacked the strength. He was so tired; it was useless. "Stop fighting," said some voice, "this'll be over in just a bit." He felt iron against his throat. 
 
-"I have seen flesh rise from ash," Amnar whispered. He heard his little Sara, his daughter, singing her silly songs as she fed the chickens. The humid heat of summer had ended. It was early autumn on the farm in Tesia's Vale in Aestia. Winter's cold had not yet come. A breeze blew across the barley stalks. Tsane, his wife, her mother, his beauty, she sang with her daughter as she hung the clothes to dry. The stream sang, gently, with them too. It was real. Amnar had awoken from a violent dream, and now he ran his fingers through the water of the stream. He called out to his beloved, and she beckoned him, and he came to her. He held her face in his calloused and bloody hands. "Is it time to come home now?" he asked.
+"I have seen flesh rise from ash," Amnar whispered. He heard his little Sara, his daughter, singing her silly songs as she fed the chickens. The humid heat of summer had ended. It was early autumn on the farm in the Daebariae in Aestia. Winter's cold had not yet come. A breeze blew across the barley stalks. Tsane, his wife, her mother, his beauty, she sang with her daughter as she hung the clothes to dry. The stream sang, gently, with them too. It was real. Amnar had awoken from a violent dream, and now he ran his fingers through the stream's water. He called out to his beloved, and she beckoned him, and he came to her. He held her face in his calloused and bloody hands. 
 
-She placed her hands atop his, and she said to him, "Not yet, my love."
+"Is it time to come home now?"
+
+She placed her hands atop his, and she answered him, "Not yet, my love."
 
 A cold and alien wind whistled through and flooded the dark apartment hallway. Life surged into Amnar, as the wind's breath entered into the open holes of his wounds, into his veins and arteries, into his blood. His hand found his own dagger on the floor. Then, he grabbed the arm that held the knife at his neck, and he shoved it away. In a single and swift motion, he rose, spun, and stabbed the enemy enforcer. He withdrew the blade and put another wound in his enemy's head, and a third in his side, and he put further wounds in him. And he did not stop until his enemy moved no more. 
 
 Amnar turned to face the rest of his foes. Only one stood. After Galagos fell, one had run away. The others were dead, or on the floor, holding their wounds and moaning, if they still had strength to moan. The remaining man looked at him with terror. The wind chilled him within and without. Five firm fingers Amnar had wrapped around the grip of his dagger, its iron chipped and dripping red. He took a step forward, toward the man. That man backed away a step, but Amnar took two, and stabbed, pushing his enemy's shield down, plunging his knife into his enemy's neck. 
 
-Amnar's legs strained to carry him against the nearest wall. He rested, sliding down it, a crimson streak. He looked upon the wounded Kleoba enforcers still with him. One had died already. Galagos too. The others were focused on escape, dragging themselves away from him. It did not matter. He had bought Alé time. Had he not completed his duty? He was ready to go home now. He closed his eyes as he fell. He was tired. In the calm dark his Tsane whispered again to him, "Not yet, my love." And so, Amnar breathed deep, and pressed his hands against the wall; he forced himself back onto his feet, careful not to slip. Then, slowly, he made his way down the hall. He knew a physician who lived not too far away. 
+Amnar's legs strained to carry him against the nearest wall. He rested, sliding down it, a crimson streak. He looked upon the wounded Kleoba enforcers still with him. One had died already. Galagos too. The others were focused on escape, dragging themselves away from him. It did not matter. He had bought Alé time. Had he not completed his duty? He was ready to go home now. He closed his eyes as he fell. He was tired. In the calm dark his Tsane whispered again to him, "Not yet, my love." And so, Amnar breathed deep, and pressed his hands against the wall; he forced himself back onto his feet, careful not to slip. Then, slowly, he made his way down the hall. 
+
+He knew a physician who lived not too far away. 
 
 ♦♦♦
 
@@ -1932,25 +1936,51 @@ From the first wagon's front seat, his hands on ox's reins, Lucius saw twelve wo
 
 "Quickly, take them in," said Reverend-Mother Vorena, who stood with her priestesses.
 
+"We are forever in your debt, Your Excellency," Lucius said as his wagon passed through and into the orphanage gardens. He hopped from his seat, and offered Vorena a bow of his head.
+
+"Where is Master Aledonus?" she asked as the other wagon rolled by.
+
+"The House of Delight tried to stop us. I have every intention of now returning to aid my friends. Again, thank you for everything, Reverend-Mother."
+
+Vorena offered him Agapa's blessing, which he accepted upon one knee. Then, he darted back into the streets of Helyopol, into an alley between two insulae, disappearing into the shadows.
+
 ♦♦♦
 
 "One by one," she said--a lithe woman, with pink and veiny skin, her eyes small and beady and glazed, like that of a blind rat. And a rat's tail played with the air behind her. Her teeth were rank and decayed. 
 
 Aledonus had knocked the cups off of the table in the apartment, and made of it a bridge, amid breathing strained by pulsing pains and grunts, from one tenement building to the next. The resident and her babe had taken up his offer of escape. She had crawled across the table first, and Aledonus handed her her child. Then he lifted himself onto the table, and dragged himself across to the other side. The woman held her child in one hand, and helped Aledonus with the other, pulling him by his hand. Then Titus crossed too.
 
-When he fell off of the table, onto the other balcony, he cried out as his leg struck the floor--sharp shards of broken tile. It was then that this second woman appeared. The first could not see her. "One by one, I will keep taking them from you," the rat-woman said, as Aledonus returned to his feet. The door into the next apartment was not locked; no one was inside. Another door, and he was in the corridor. The woman whom he had helped, and who had helped him, thanked him and departed. Only the vile one remained.
+When he fell off of the table, onto the other balcony, he cried out as his leg struck the floor--sharp shards of broken tile. It was then that this second woman appeared. The first could not see her. "One by one, I will keep taking them from you," the rat-woman said, as Aledonus returned to his feet. The door into the next apartment was not locked; no one was inside. Another door, and he was in the corridor. The woman with child, whom he had helped, and who had helped him, thanked him and departed. Only the vile woman remained.
 
-After descending to the second level, as Aledonus and Titus limped down its hall, they saw the vagrants lining it. Some were drunks, others fiends, and others had snuck-in at night seeking shelter. Some lowered their heads as he passed, and others joined the rat-woman in jeering at them with incoherent sounds. One threw knuckle-bones at Aledonus' feet, and again he staggered forward and fell. As he placed his hands on the floor to rise, he felts the weight of her talons--like those of a vulture--pressing against his back. "You will have no one," she said. Still, with Titus' help, he returned to his feet.   
+After descending to the second level, as Aledonus and Titus limped down its hall, they saw the vagrants lining it. Some were drunks, others fiends, and others had come-in at night for shelter. Some lowered their heads as he passed, and others joined the rat-woman in jeering at them with incoherent sounds. One threw knuckle-bones at Aledonus' feet, and again he staggered forward and fell. As he placed his hands on the floor to rise, he felts the weight of her talons--like those of a vulture--pressing against his back. "You will have no one," she said. Still, with Titus' help, he returned to his feet.
 
-Through an archway, and into another staircase he went. At its bottom was an empty door-frame, leading to the street. He took a careful first step, but the pain in his leg worsened, the dull pulsing became a sharp burst, and on the second step she pushed him. His arms and sides struck the steps as he fell. "You will always be alone," she whispered into his ear when, at last, he stopped, his head slamming against the bottom step. He yelled-out in pain.
+Through an archway, and into another staircase he went. At its bottom was an empty door-frame, leading to the street. He took a careful first step, but the pain in his leg worsened, the dull pulsing became a sharp burst, and on the second step she pushed him. His arms and sides struck the steps as he fell. "You will always be alone," she whispered into his ear when, at last, he stopped, his head slamming against the bottom step.
 
-Aledonus laid on his back a while, staring at the unadorned ceiling above him. Hands grabbed his ankles, and dragged him into the open street. Aledonus moaned in pain, his leg afire, its meat being pulled from the bone. The pain passed and Alé did not want to move anymore. He was too tired, and everything was pain. A wounded child, he wanted to be in his mother's arms. He called out for her comfort, but she did not come. He was alone. He saw the sword cleave into his brother's head, his father stabbed by traitors in his own bed, his mother's bleeding-out from the cut across her throat, his sister in his enemy's capture, to be defiled and tortured. And now he would die. Did he even save the children? Where were the gods? No, he was alone. Perhaps he was playing a game of pretend as the Helyopolitans had said. Then he saw her face above his. The demoness straddled him. "Allow me to soothe and heal you, my prince." She caressed his hair, and then hovered her lips over his. He gagged at her stench, but her lips were full, her shape was pleasing. The moon and the stars went dark outside, and black water poured into the hall.
+Aledonus laid on his back a while, staring at the unadorned ceiling above him. Large, pale, claws grabbed his ankles, and dragged him into the open street. Aledonus moaned in pain, his leg afire, its meat being pulled from the bone. The pain passed and Alé did not want to move anymore. Hovering above him he now saw the Warden's featureless face staring down at him, frantic writhing within it. A claw rested upon his jugular.
 
-Why had he come to this city? Vengeance. The red diamond. He came to rescue it, to protect it. A gem, a drop of blood. He bled fresh from his leg-wound, and he began to fade. 
+It said no words, but he could feel a thousand laughing voices in his mind. Its mouth-sphincter pulsed, and, in his ears, he heard it speak to him. "You shouldn't have let me go." Rancid, black ichor dribbled onto his forehead, nose, and lips. It tasted sweet despite its awful smell; all the same, Aledonus spit it out. 
 
-♦♦♦
+The Warden shivered with excitement. He moved his claw from Aledonus' neck to his arm, and slowly sliced down the bicep. Aledonus groaned and then screamed. It chortled, and then, they both heard the sweet music of the flute.
 
-A twisted face flashed through the darkness of her drunken sleep, and Lira was thrust awake. Her head pounded; it was still night, a flickering and dwindling candle on Mezkyos' desk lit the office. She rolled from the couch and stumbled to the desk. Her mouth was dry and thirst burned her throat. She poured a cupful of wine and downed it. Its fire-warmth coursed through her; she was hot. She opened the window shutters and the night air cooled her face. A dull and slow-burning pain rested in her heart. She remembered her mother and, closing her eyes, sang to the stars her mother’s song.
+It lifted itself from Alé, and looked about the empty street frantically. For a moment, he turned invisible, but the melody continued, and he rematerialzed despite his efforts. From a shrouded alley, a cloaked and hooded man, gladius hanging from his side, played the bone flute, his fingers dancing along its shaft.
+
+Lucius played the tune of the song Lira had taught him on the day Theadoron had kidnapped them. But, with his mind, he sang a different set of lyrics. Aledonus heard it, a wave of wretched guilt, a command to repay Heaven with one's life. All the gods' wrath focused on him and him alone. He desired to draw his blade and fall upon it there and then, but he chose not to.
+
+Such was not an option for the Warden. Audibly, it begged Lucius stop. Its claws crawled up to its own throat, arms shaking. It tried to force them down, but it could not resist the desire.
+
+"Order him to stop," it said to Aledonus, "and I will leave the city. I will never hurt another soul. I swear it! Please!"
+
+Lucius continued to play.
+
+"I will not," Aledonus replied, still upon the ground. Titus emerged from the insula, sword in hand, beeswax in ears, but stopped upon seeing the monster enraptured by the flautist.
+
+Damnation awaited the Warden. He spoke aloud, now desperately trying to persuade himself not to, but his words could not convince him. Then, his gnarled, pale muscle mass relaxed, and he tore open his face. Ichor spilled everywhere. Titus helped Aledonus back up, and they backed away from the expanding black pool. Nematodes wriggled within the ichor. The Warden collapsed into the ichor. 
+
+For a while, his remains twitched and jerked, but he then began to dissolve, as though he had been held together not by nature, but by some now absent force-of-will alone.
+
+Lucius took a torch from a nearby sconce and put the whole perverse mess to flame. Aledonus saw the rat-woman fleeing in the periphery of his vision. Titus bandaged his arm.
+
+As he, Titus, and Lucius walked away, Aledonus glanced back. The fire reminded him of the burning tree he witnessed, deep in dream, afte the night of Selena's death. He felt a little of that peace again, for a little while, as the three of them made their way to the clinic of Theyomnon the Physician, as per Alé's request.
 
 \
 \
