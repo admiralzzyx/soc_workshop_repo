@@ -1666,13 +1666,99 @@ She could not lie. She ought to lie. She could not answer, for a moment.
 
 "Wait!" 
 
-He turned around. She hardened her heart, and said, "if you don't tell me where it is, I'll tell Mezkyos a lie. You'll be dead before sunrise, and you will not save the children."
+He turned around. She hardened her heart, and said, "if you don't tell me where it is, I'll tell Mezkyos a lie. You'll be dead before sunrise, and you will not save them."
 
-Lucius replied, "If I'm still tomorrow, I'll give you that chance to atone, in case you weren't just lying earlier. Goodbye, Lira."
+Lucius replied, "If I'm still alive tomorrow, I'll give you that chance to atone. Goodbye, Lira."
 
 She mourned in silence as he walked away. She spat at the ground, and cursed him. She would have her vengeance. She would make him hurt, and tear the innocence from him, and make it hers. She closed her eyes, and, in a flash, saw Nemon smiling at her, touching her cheek softly with his bloody hand. "You are mine now," he had said. She let herself fall into his caress. These fools--Mezkyos, Bopor, Mudi, Ilicia, Vares--none of them stood a chance against that orphan-prince, Alé, but her sweet Nemon could grant her the serenity found only in revenge. Her soul would soon be at peace.
 
 When she concluded her dark meditation, clouds hid the evening sky. There was not a soul in sight in the City of the Dead.
+
+♦♦♦
+
+"Mezkyos sent me. We'll need access to the sub-basement," Aledonus said to the temple guardsmen watching the complex's back gate. Four wagons, four oxen, two horses and his companions, armed and armored, stood at his back. In addition to Amnarillaeus and Lucius, Pannanus, Zandrilos, and one of Vorena's own bodyguards--a fighter named Titus--had also come. The guardsmen looked at Aledonus in disgust after hearing his words, but they opened the gate, and let him and his party by.
+
+They passed through a narrow courtyard, its garden overgrown, the chirping of countless insects filled the cobblestone path which cut through its center. The door at this path's end led to a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement. Pillars, barrels, crates, rats, and cobwebs filled it. It was dark, and Aledonus and his companions navigated it by lantern light. Zandrilos discovered, tucked-away, a stack of sacks of flour. Each party-member, save Aledonus, filled their near-empty rucksacks with some, to the brim. Against the far wall of the storeroom, there stood a reinforced wooden door, like those which led outside. Someone had nailed a placard to it.
+
+*Forbidden. Do not enter.*
+
+They understood what lay past this door; everyone, save Aledonus, placed the waxen plugs in their ears. Amnarillaeus picked the lock, and then, with everyone standing with their weapons at the ready, lanterns hooked to belts or armor, he opened the door. Lucius' bullseye lantern shone a beam into a vast and open room like the one before it, but almost entirely empty of storage containers. Earlier reconaissance, questioning, and study of old blueprints had informed them that, somewhere in the darkness beyond the range of their light, was a door to another stairway, leading to the sub-basement.
+
+The party did not see the giant *Warden*, nor anyone else, in the room ahead of them, but they did *feel* a presence. They felt eyes on them, from every direction, and yet not as though from a multitude of watchers, but from one alone. Their skin rose with sudden chill, as though the room ahead sat full of ice. The hint of rotting food greeted their nostrils. Shields up, step-by-step, they proceeded forward in unison.
+
+With their any sound greatly deafened, the men relied all the more on their sight, yet, as the marched, distortions like ripples in water attacked their vision. Amnar had warned them of this possibility. He had said that, so long as they did not panic, and focused, they could look through the distortions and continue to see; however, should they panic, and allow anxiety over the distortions to fill their minds, so too will they fill their vision and render them as blind.
+
+Aledonus alone heard the melody. Something in the shadow played its flute. Then words like hisses spoke within his mind, an androgynous voice. "Go now, turn around, go far away." He felt a desire to obey, though he remained able to ignore it. The voice repeated its message twice more, and twice more, Aledonus remained unfazed. He then spotted the door which led to the sub-basement stairs at the edge of their light.
+
+Then, he heard a voice, not in his head, but in his ears. "Then you must be of ancient blood." A large cloaked and hooded figure walked half-way into their light. A pale, clawed hand emerged from under its clothing. The party halted at once, and a fresh pulse of adrenaline coursed through their bodies. "You heard my song," the Warden said, "and yet you did not obey. Do not think your blood, nor beeswax, will save you. Leave this place at once." Its voice remained in-between that of a man's and a woman's, despite its masculine frame.
+
+"No," Aledonus replied. He raised his gladius high. An arrow from Zandrilos' bow whistled past him, and the Warden, at the last moment, knocked it aside with his claw. It shrugged off its cloak, and revealed a naked mass of gnarled, pale flesh, hunched over, two clawed hands at the ready. It had no face, though at the front of its head, a writhing could be seen under the translucent skin. In place of a mouth, it had what appeared like a sphincter, which seemed to appear and disappear as it opened and closed.
+
+The Warden lunged at them, meeting against two shields. When two swords penetrated its flesh, it at once screamed and chortled, and then backed away. The wounds in its side, faded within seconds, and no blood had spilled from them. The distortions filled the party's vision, and it disappeared into the air, as though it were a pool of black water. The party quickly formed into a defensive circle, back-to-back, shields touching. 
+
+Detecting a subtle shift in the temperature, and a sudden tension in the air near him, Aledonus blocked the claw, which screeched against the boss of his shield as though it were made of steel itself. The Warden materialized when he did that, recieved another stab, and then again disappeared. Violent vibrations rocked the room. Aledonus rushed forward, yelling, and pierced the monster's thigh, rendering it visible, but he did not withdraw his gladius. The Warden swiped at Aledonus, but he blocked it.
+
+"Enough!" it screamed, and, with both of its clawed hands, grabbed Aledonus' shield and wrested it from him, tossing him to the ground. As it prepared to finish him, an arrow pierced its mass, and as it pulled the arrow free and again turned invisible, clouds of flour struck it. Aledonus rose to his feet, his gladius in-hand. He, and his companions, could see the Warden's shape. It sought to press the attack immediately, but met surprise in the form of caltrops, spilled liberally about the floor. The party returned to formation.
+
+The Warden looked about, in all directions, frantic. He lept backward, away from the shields and blades, and tore open the door leading down. The party hurried in pursuit. The screams of children arose from below. Children huddled to each side of the sub-basement chamber, against stacks of crates, or the stone walls, covered in chalk drawings. The Warden held in his hands a girl, terrified in her eyes but silent, with a scar cut across her face. "I will kill her. I will kill them all before you can kill me."
+
+"They are Nemon's, not yours," Aledonus replied.
+
+"If I am to die anyway, what does that matter," it hissed.
+
+"Put her down, and I will allow you safe passage far from here. You can slink away from the city, and live in the woods, until either Nemon or the Brotherhood hunts you down."
+
+"No, you leave, or I kill."
+
+"Make no mistake, abomination, I will send you to the Abyss, where your torment will not end. The only concession I offer is to delay that. If so spill so much as a single drop here, I will rescind my offer. Remember, there is but one way out of this room."
+
+Before the Warden could consider the offer, Aledonus, followed by Amnarillaeus and Lucius, began to chant a prayer. "O Holy Heart-Mother, hear our plea. Protect the innocents now before you, and crush the wicked ones beneath your foot." Children yet saw Agapa as undivided, and so, to them, she remained a mighty goddess. The monster understood this as well, and realized his folly. As the three continued their prayer, it knew she approached. Whatever writhed under its skin, now writhed faster.
+
+"Stop," he commanded, both verbally and psychically. He released the scarred girl. "I accept your offer, Macander. Stop your vile appeal, and allow me to leave.
+
+"I will not stop until you relinquish the flute," Aledonus demanded, and the chanting continued.
+
+It tried to resist, fidgeting and begging, until, at last, he dropped the bone flute, and kicked it toward Aledonus. "Please, let me leave now. I have done as you have asked. Please."
+
+Aledonus picked up the flute. "Leave Helyopol at once." Showing his possession of the flute to his companions, they removed an earplug, and he ordered them to let the Warden pass, vowing to hunt it down another day.
+
+When no longer felt the Warden's presence anywhere near, Aledonus and his companions revealed themselves to the captured children. Many believed him the prophesied sun-haired prince, but others still feared him a Kleoba deciever, wondering why he had not slain the monster. Nonetheless, even the skeptics saw little choice but to follow the others out of the temple complex and onto the ox-drawn wagons outside. Aledonus promised them they would go to the orphanage of Agapa. When asked, he told them that he had indeed slain the witch Selena, and promised it was now safe there.
+
+♦♦♦
+
+"What do you mean, Mezkyos already sent someone?!" shouted Bopor. *Fuck Mezkyos' orders.* He was going to kill that self-righteous fool tonight.
+
+The temple guards just shrugged in reply. "Wagons and all," one said. "They already came and left, like you do around this time every month."
+
+Bopor demanded they stand aside and let him and his enforcers through, and the guards offered no resistence. After entering the temple complex's back, and descending to the basement, he knocked upon the forbidden door. When no answer came, he knocked again, and then a third time. When he felt his men starting to sense his trepidation, he checked the knob, surprised to discover it unlocked. Flour and caltrops littering the otherwise empty room's floor, and saw the sub-basement door open, not a sound coming from below, Bopor confirmed to himself that he would not be ambushing Aledonus tonight. "Gods-damnit."
+
+When he and his men returned to the overgrown courtyard, Bopor decided he'd return to the House of Delight. After he gave the order to do so, Purbakos said, "Sir, perhaps the Hero of Helyopol will return."
+
+Bopor looked at him incredulously. "And why the fuck would he do that?"
+
+"Erm..."
+
+Then Bopor realized that, indeed, there was a slim chance that Aledonus would return, to kill or capture Stefanus now that he knew the high-priest's complicity. "Fine, you and your best buddy Amos can stick around here and keep an eye out. If you see the son of a whore, rush to the House of Delight *immediately* and tell me."
+
+"Aye, Bopor, as you order," both Purbakos and Amos replied in unison.
+
+♦♦♦
+
+Purbakos heard the click as he picked the lock to the high-priest's office. With care, he turned the knob and opened the heavy door, adorned with a carving of Draconus on one side and of Heror on the opposite. Easing it forward, ready to stop at the slightest hint of a sound. No audible creaks. He had taken off his sandals some ways back in the hall so as to further reduce his noise, and Amos had done the same.
+
+Both heard a voice from within the office. An elderly man in white silken robes stood over a circular chalk-drawn seal, its edge lined with sigils written in blood. His desk had been pushed to the side of the room, and his back was to the doorway as he muttered incantations in some strange tongue. An old candle, no more than a small pool of beeswax, sat at the foot of their target--the ebony statue of whatever demon-goddess it was. Purbakos suppressed a chuckle; such idols, albeit of cheaper material, were common among unmarried women in the slums. They would recite curses before it to get vengeance on romantic rivals, or overbearing mothers, or anyone else who had slighted them in some way. 
+
+Holding the door, Amos motioned Purbakos to proceed forward. He crouched, and took his steps with caution, keeping his eyes fixed on the elderly man. The cold black tiles of the floor would not betray him. No sound was made, but Stefanus turned around anyway, exclaiming some word in Aestaic, which Purbakos did not understand, as he spotted the two intruders. Then, in Pounosian, he said, "Just what the hell are you two doing in here?! Do you know which office this is? Who I am?!"
+
+Amos rushed forward and shoved his hand against Stefanus' mouth, pressing it firmly against his lips. "Be quiet old man, or there'll be trouble. We're just here to borrow your statue, so relax, okay?"
+
+Feebly, Stefanus tried to resist, but his strength was no match for Amos'. Then, he bit the enforcer's hand and Amos bit his own lip as he withdrew it, trying not to yell, and shaking his hand about the air in pain. "Fucking hell..." he gasped, and then he knocked the high-priest out with a straight punch to the face.
+
+Looking at Stefanus' unconscious body, Purbakos asked, "Amos, what are we going to do about him?"
+
+"Let me think," he replied. And then he suggested, "Let's tie him up?" They took Stefanus' robe and cut it with Amos' blade. They bound his hands and feet, and gagged and blindfolded him too. Purbakos carried the statue in his hands, running on the balls of his feet across the corridor of the temple office hall behind Amos, who closed the door to the office for good measure. 
+
+The two snuck out of the temple complex with their booty, hiding it in a sack, and made their way through the night to Megalye's apartment, where they would lay low until they could meet with the fence.
 
 ♦♦♦
 
@@ -1708,47 +1794,7 @@ After this, Mezkyos turned again to Lira, but she had fallen asleep, her lips cu
 
 ♦♦♦
 
-"I've arrived to take the orphans to their new homes, a day earlier than usual this time," said Bopor to the commander of the temple guard. The evening hour had come when few walked the streets, save carts and wagons carrying cargoes into and out of the city. Now, four wagons, four oxen, and two horses awaited here, beneath the Temple of Draconus Solarius and Heror. By them, Aledonus and his companions, including Pannanus, stood in their mail armor and hooded cloaks.
-
-The guard-commander ordered his men to permit the wagons past the temple complex's back gate. The House of Delight enforcers in temple guard uniform--and the women caretakers too--posted at the basement's entrance began to help usher the children into the wagons. The children complied, afraid of pain, and some for their parents' lives. 
-
-"Bopor, I don't recognize these men," said one of the enforcers.
-
-Amnarillaeus put a hand on the hilt of his shortsword.
-
-"Don't worry," Bopor replied. "They're on loan from Ilicia. A favor she owed me." He offered a cocky smirk. "I thought I'd give my boys some time off this month; that includes you lot once the kids are in the wagons," he replied.
-
-"Hell yes," the enforcer whispered. "I'll make sure to tell the others." 
-
-♦♦♦
-
-Purbakos heard the click as he picked the lock to the high-priest's office. With care, he turned the knob and opened the heavy door, adorned with a carving of Draconus on one side and of Heror on the opposite. Easing it forward, ready to stop at the slightest hint of a sound. No audible creaks. He had taken off his sandals some ways back in the hall so as to further reduce his noise, and Amos had done the same.
-
-Both heard a voice from within the office. An elderly man in white silken robes stood over a circular chalk-drawn seal, its edge lined with sigils written in blood. His desk had been pushed to the side of the room, and his back was to the doorway as he muttered incantations in some strange tongue. An old candle, no more than a small pool of beeswax, sat at the foot of their target--the ebony statue of whatever demon-goddess it was. Purbakos suppressed a chuckle; such idols, albeit of cheaper material, were common among unmarried women in the slums. They would recite curses before it to get vengeance on romantic rivals, or overbearing mothers, or anyone else who had slighted them in some way. 
-
-Holding the door, Amos motioned Purbakos to proceed forward. He crouched, and took his steps with caution, keeping his eyes fixed on the elderly man. The cold black tiles of the floor would not betray him. No sound was made, but Stefanus turned around anyway, exclaiming some word in Aestaic, which Purbakos did not understand, as he spotted the two intruders. Then, in Pounosian, he said, "Just what the hell are you two doing in here?! Do you know which office this is? Who I am?!"
-
-Amos rushed forward and shoved his hand against Stefanus' mouth, pressing it firmly against his lips. "Be quiet old man, or there'll be trouble. We're just here to borrow your statue, so relax, okay?"
-
-Feebly, Stefanus tried to resist, but his strength was no match for Amos'. Then, he bit the enforcer's hand and Amos bit his own lip as he withdrew it, trying not to yell, and shaking his hand about the air in pain. "Fucking hell..." he gasped, and then he knocked the high-priest out with a straight punch to the face.
-
-Looking at Stefanus' unconscious body, Purbakos asked, "Amos, what are we going to do about him?"
-
-"Let me think," he replied. And then he suggested, "Let's tie him up?" They took Stefanus' robe and cut it with Amos' blade. They bound his hands and feet, and gagged and blindfolded him too. Purbakos carried the statue in his hands, running on the balls of his feet across the corridor of the temple office hall behind Amos, who closed the door to the office for good measure. 
-
-Purbakos hid the dark goddess in a custodian's closet, in-between a broom and a crate full of rags before returning to his post.
-
-"What did we miss?" Amos asked the two other Kleoba enforcers as he re-entered the sub-basement. He noticed all the children were gone.
-
-"Caravan came a day early," said Vulpus. 
-
-"Oh, sorry we missed it, didn't get to help. Are we joining the caravan now, or..."
-
-"Nah. Bopor said we get the next few days off, actually. Apparently, he got Ilicia to loan him some men this month. Don't know what's got him suddenly so generous, but don't care either. Don’t question good fortune, aye?" He laughed. "I'm headed to the House of Delight for some drinks, you two are welcome to join, of course...but you're paying for your own stuff tonight."
-
-"Clam down, Vulpus," said Amos, "I'll pay you back soon."
-
-♦♦♦
+<!--Some changes: Bopor will have joined Galagos' hit-squad, wanting revenge. He will run during the hallway fight against Amnar. After Aledonus' escape to a new insula, he and Titus will be ambushed by the Warden and the Rat-Demoness. Lucius will use the flute, playing Lira's mother's tune, to force the Warden to kill+damn itself; the demoness will flee.-->
 
 Four ox-drawn wagons wheeled down the road, driven by slaves of the Temple of Agapa, through the Palatial Agora, toward the orphanage. There, Reverend-Mother Vorena, a handful of priestesses of Agapa, and a special detail of Temple of Agapa guards--handpicked by the high-priestess--awaited them. She had agreed to help Aledonus by providing for the children caretakers from among her priestesses, letting them stay at the Temple's orphanage, and personally advocating for them in the gubernatorial court. As for those among the kidnapped children whose parents still lived, they would be protected as the priestesses arranged for their return to their parents; Aledonus had furthermore given the reverend-mother coin to help these parents find new lives outside the city.
 
