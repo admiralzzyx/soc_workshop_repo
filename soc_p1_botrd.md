@@ -10,9 +10,9 @@
 **Prologue**\
 01 Early Spring IA116
 
-After the day's lessons, Lucius played in the villa's gardens with his friends. Winter had ended, and the sun warmed his face, and it smelled of spring. A white sparrow flew onto the branch of the tree in the middle of the garden. There, it sang to its far-off beloved.
+After the day's lessons, Lucius played in the villa's gardens with his friends. Winter had ended, the sun warmed his face, and it smelled of spring. A white sparrow flew onto the branch of the tree in the middle of the garden. There, it sang to its far-off beloved.
 
-Old Holtarna, his tutor, walked, wooden cane in-hand, into the gardens and into the shade of the tree. He looked upward, and plucked a ripe fruit, a golden apricot. And the children followed him into the shade. Holtarna asked an attendant servant to bring them water. The children sat with him, and Lucius asked, "Teacher, will you tell us a story today?"
+Old Holtarna, his tutor, walked, wooden cane in-hand, into the gardens and into the shade of the tree. He looked upward and plucked a ripe fruit, a golden apricot. And the children followed him into the shade. Holtarna asked an attendant servant to bring them water. The children sat with him, and Lucius asked, "Teacher, will you tell us a story today?"
 
 Holtarna scratched his white beard as he considered the request. "No," he said, "I think not. I'm quite tired, you see." Then he bit into the apricot.
 
@@ -26,7 +26,7 @@ A third boy, the oldest there, whose name was Aledonus Macander, said, "You want
 
 "You want to rest in the shade," said Lucius, "We could pester you, and then you would not be able to rest."
 
-"And since when is a threat a trade?" scoughed Holtarna. "Besides, I could simply have Lady Helena," he looked at Aledonus; he spoke of his mother, "take you inside as punishment for...disrespecting your elders."
+"And since when is a threat a trade?" scoughed Holtarna. "Besides, I could simply have Lady Helena," he looked at Aledonus for he spoke of his mother, "take you inside as punishment for...disrespecting your elders."
 
 "I offer you, in trade," said Aledonus, "the chance to defeat us in a game of riddles. Is this enough for a story?"
 
@@ -49,7 +49,7 @@ The servant brought the children water, and they sat in silent thought for some 
 "Now the creatures of heaven and sky, and of sea and land, kept the company of Man. Though some were above him, and others below, they were his friends. But the One saw that Man had no companion of his own kind, and so he took from Man's heart-flesh and made for him, in the likeness of Agapa undivided, beautiful to behold, a friend and a wife for Man whose name was Woman. She was of one kind and flesh with Man so that two might become one, and so become three, in love."
 
 ***The Patricide***\
-"One day, Icnionus, the first sun, admired his own brilliance, but looked not upon its source nor upon what beauty it illumined. So, as the time for night came, and he descended to his place of rest, he whispered the first lie, 'I alone am.' And he became like a worm, and his name became Liar. When daytime came, he could not again ascend into the heaven, but saw that it was still alight, for the One Who Is still was. The worm saw Man and Woman, and saw that they were joyful and still beloved, he loathed them. So, he waited until the night, so that his father would not see him, and he awoke Woman, crawling into her ear. He whispered again, a second lie, 'You alone are.'
+"One day, Icnionus, the first sun, admired his own brilliance, but looked not upon its source nor upon what beauty it illumined. So, as the time for night came, and he descended to his place of rest, he whispered the first lie, 'I alone am.' And he became like a worm, and his name became Liar. When daytime came, he could not again ascend into the heaven, but saw that it was still alight, for the One Who Is still was. The worm saw Man and Woman, and saw that they were joyful and still beloved; he loathed them. So, he waited until the night, so that his father would not see him, and he awoke Woman, crawling into her ear. He whispered again, a second lie, 'You alone are.'
 
 "She awoke and asked, 'Who are you?'
 
@@ -67,7 +67,7 @@ The servant brought the children water, and they sat in silent thought for some 
 
 "The other gods-of-the-heaven were stirred awake. The eldest still among them, whose name was Rex, the king-lion, saw the great dragon and did battle with him, singing as best he could his dead father's song. He won, defeating the dragon, but not before its body had consumed his, and so Rex became the lion-headed dragon, and his name became like that of his enemy--*Draconus*.
 
-"Woman and Man ran to hide, for they were filled with guilt and shame and fear, but Draconus found them. Enraged, he desired to swallow them for their treachery, but Agapa pleaded  with him, and he relented. Instead, the king of the gods cast them to the edges of the world where they would await until death took them. The two were placed upon a lone and frozen isle amid an endless black sea. There, they learned hardship and hunger, disease and rot, and suffering.
+"Woman and Man ran to hide, for they were filled with guilt and shame and fear, but Draconus found them. Enraged, he desired to swallow them for their treachery, but Agapa pleaded with him, and he relented. Instead, the king of the gods cast them to the edges of the world where they would await until death took them. The two were placed upon a lone and frozen isle amid an endless black sea. There, they learned hardship and hunger, disease and rot, and suffering.
 
 "Woman cried and begged her mother for clemency, and filled with great compassion, Agapa imbued herself in the frozen isle. From it, grew plants which bore fruit and animals for meat and milk, and in the waters near appeared fish, but all these things, like Man and Woman, knew death too, and they would not last. Still, Man and Woman had nourishment, but the endeavor had so exhausted Agapa that she became divided. Her youth and beauty faded from her, and it coalesced again onto another, the goddess called Nimfe, who is all the things of nature which are dangerous and yet appealing to the senses.
 
@@ -80,7 +80,7 @@ The servant brought the children water, and they sat in silent thought for some 
 **Chapter I**\
 01-02 Early Spring IA129
 
-With fierce eyes, the candle-lit icon of the Lion-Dragon stared back at Aledonus Macander, but he saw the divine sorrow therein too. Five nights ago, they killed his family. His father bled out in his own bed; mother they permitted to flee a little while as brother fought the bodyguards who had betrayed them, his own bride stabbed through her pregnant belly. Then mother too they hunted down and slew once her eldest son had fallen. His sister they captured for her claim; she would be forced to marry into the house of her enemies. Aledonus had run, like a coward; his own fear and his father's dying wish propelled his escape, out the window, down the tree, and through dark and winding streets.
+With fierce eyes, the candle-lit icon of the Lion-Dragon stared back at Aledonus Macander, but he saw the divine sorrow therein too. Five nights ago, they killed his family. His father bled out in his own bed; mother they permitted to flee a little while as his brother fought the bodyguards who had betrayed them, his own bride stabbed through her pregnant belly. Then mother too they hunted down and slew once her eldest son had fallen. His sister they captured for her claim; she would be forced to marry into the house of her enemies. Aledonus had run, like a coward; his own fear and his father's dying wish had propelled his escape, out the window, down the tree, and through dark and winding streets.
 
 He would avenge those he loved, and he regretted that he had not loved them more while they yet lived. Those treacherous bodyguards, and the scheming senators behind them, now ruling the Republic as usurpers, would suffer greatly, in time.
 
@@ -88,19 +88,19 @@ For the past three days, Aledonus had sought solitude in this dark room, eating 
 
 He had come to this city, to Helyopol, where, as per his father's final whisper, he sought a certain artifact, an heirloom red diamond, the *Forgotten Heart*. He had only ever caught glimpses of the gem, but he knew his forebears cherished and protected it, and he knew his divine ancestor, Draconus himself, did likewise. So he prayed to the Lion-Dragon. 
 
-"Let us do a trade," he whispered. "I find your red diamond, and, in exchange, you grant me vengeance." He would need the gods' favor to ascend from this hiding place and seize-back the Republic, which his own blood had founded one hundred and twenty-nine years ago, Macandria. His revenge called for patience, it called for prudence, and bravery; it called for virtue which he had, to this point in his life, never attained. But no more. And so he prayed, and he prayed, and he waited for the moment in which Heaven would show him the path to justice.
+"Let us do a trade," he whispered. "I find your red diamond, and, in exchange, you grant me vengeance." He would need the gods' favor to ascend from this hiding place and seize-back the Republic, Macandria, which his own blood had founded one hundred and twenty-nine years ago. His revenge called for patience, it called for prudence, and bravery; it called for virtue which he had, to this point in his life, never attained. But no more. And so he prayed, and he prayed, and he waited for the moment in which Heaven would show him the path to justice.
 
-Through his room’s door, he heard an unfamiliar woman's voice offer a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--were having their breakfast. Nereus spoke to the unfamiliar voice. "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. You interrupt nothing, and I am honored to have you in my house. May I offer you anything--food, drink?" 
+Through his room’s door, he heard an unfamiliar woman's voice offer a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--ate their breakfast. Nereus spoke to the unfamiliar voice. "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. I am honored to have you in my house. Might I offer you anything--food, drink?" 
 
-"And I am honored to be your guest, if only just briefly. The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long," replied the high-priestess of Agapa. "I come to you, as one in need, for I rely on your services. I need an investigator of skill and discretion. It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, alas, some from my own temple's orphanage here in the city."
+"And I am honored to be your guest, if only just briefly," replied the high-priestess of Agapa. "The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long. I come to you, as one in need, for I must rely on your services. I need an investigator of skill and discretion. It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, alas, some from my own temple's orphanage."
 
-Aledonus rose, opened the door, and walked into the bright and sunny atrium, shielding his eyes with an arm. Then, as soon as he saw her, with a bow of his head, he said, "Your Excellency." Then he sat down, noticing the two temple guardsmen standing behind her at attention, and Lucius passed him a cup of sweet breakfast wine, diluted with fountain water.
+Aledonus rose, opened the door, and walked into the bright, sunny atrium, shielding his eyes with an arm. Then, as soon as he saw her, with a bow of his head, he said, "Your Excellency." Then he sat down and said nothing more. Two temple guardsmen stood behind the high-priestess, at attention. Lucius passed him a cup of sweet breakfast wine, diluted with water.
 
-Nereus said, "This is a dear friend of my nephew and assistant. He has come to live with us for a while, as he has recently suffered a tragic loss, and is recovering."
+Nereus said, "This youg man is a dear friend of my nephew and assistant. He has come to live with us for a while, as he has recently suffered a tragic loss, and is recovering."
 
 The old priestess looked at him; she studied him, and recognized the sorrow in him. "I lament your loss, Miodomo, and I will pray that Agapa console you." She briefly smiled at Aledonus, and then turned to Nereus. "I would like to hire you to uncover why these children have disappeared. My priestess, Reverend-Sister Selena, who is the orphanage’s overseer, will know more details, and so you should speak with her. Also, if gods-willing these children are still alive, please return them to the priestess' care and safety. In the meantime, all I can think to do is hire guards to watch the orphanage."
 
-"I would hold off on that for the moment, your excellency," said Nereus, "Unless Reverend-Sister Selena has reported obvious signs of violent breaking-and-entering, posting guards could obstruct the investigation. It would prove more fruitful to allow me and my assistants to covertly watch over, rather than visibly guard, the orphanage in order to see who enters and exits when none should. Of course, this is only my professional advice."
+"I would hold off on that for the moment, Your Excellency," said Nereus, "Unless Reverend-Sister Selena has reported obvious signs of violent breaking-and-entering, posting guards could obstruct the investigation. It would prove more fruitful to allow me and my assistants to covertly watch over, rather than visibly guard, the orphanage in order to see who enters and exits when none should. Of course, this is only my professional advice."
 
 "My instinct is to hire the guards, which would also serve to assure the children, but for the sake of those already missing, I will trust in your reputation and defer to your advice. For now. But please, remember, that it is children--orphans yes, but children--whose lives are at stake."
 
@@ -112,11 +112,11 @@ Aledonus said, "It is ultimately my duty to find the diamond. I could investigat
 
 "Heavens, no," replied Nereus, "Your father's ghost would haunt me unto death if I put you in such danger. A witness who came to us this morning--shortly before the high priestess did--gave us an invaluable, but difficult, lead. We believe that the traitor, Naevius, took the diamond to the tavern called the *House of Delight*, in this city. It is the headquarters of the local leader of the Kleoba syndicate. You are not only unfamiliar with Helyopol, but unfamiliar with its criminal underworld. These are, even by thieves' standards, not men of honor. No, Aledonus; Amnarillaeus and I must be the ones to go there."
 
-Aledonus said, "Fine. Then allow Lucius and me to investigate the orphanage. Is it not here in the Artisans' District, safe?"
+"Fine. Then allow Lucius and me to investigate the orphanage. Is it not here in the Artisans' District, safe?"
 
 "As safe as safe can be in Helyopol," Nereus replied. "In theory, yes, that is a possible solution." Nereus turned to Lucius. "Would you be willing to do this for me, Lucius? It would be your first investigation conducted without my guidance."
 
-"I would," said Lucius. "I am ready, uncle."
+"I would," replied Lucius. "I am ready, uncle."
 
 "And you, Aledonus, are you sure you can handle this responsibility right now?"
 
@@ -126,11 +126,11 @@ Aledonus said, "Fine. Then allow Lucius and me to investigate the orphanage. Is 
 
 "I understand," replied Aledonus. He put down the cup, and, reluctantly, put an olive in his mouth.
 
-"Good...good." Nereus ran his hands through his oiled hair, and turned to his nephew. "After he's had his breakfast, Lucius, go with him to the orphanage. Talk to Reverend-Sister Selena. Find out who's taking these children. Now, Amnarillaeus and I must go to the House of Delight and speak with an informant...I should say goodbye to Debye, and my children."
+"Good...good." As Aledonus ate, Nereus ran his hands through his oiled hair, and turned to his nephew. "After he's had his breakfast, Lucius, go with him to the orphanage. Talk to Reverend-Sister Selena. Find out who's taking these children. Now, Amnarillaeus and I must go to the House of Delight and speak with an informant...I should say goodbye to Debye, and my children."
 
 He disappeared into his bedroom, to his sleeping wife.
 
-"Don't worry, Lucius, I'll keep your uncle alive," said Amnarillaeus with a smirk. "I trained the both of you myself, so I should hope you can take care of yourselves out there. Still, be ready for anything. This is Helyopol." He then stood up to get his cloak from the guest room he shared with Aledonus. After he returned to the atrium, joining Nereus. As they exited the house, Amnar said, nearly shouting, "Gods be with you."
+"Don't worry, Lucius, I'll keep your uncle alive." Amnarillaeus smirked. "I trained the both of you myself, so I should hope you can take care of yourselves out there. Still, be ready for anything. This is Helyopol." He then stood and gathered his cloak, armor, and weapons from the guest room he shared with Aledonus before he and Nereus exited the house.
 
 ♦♦♦
 
