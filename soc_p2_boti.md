@@ -698,81 +698,45 @@ She did so, and filled each of the men's cups, with the last few drops from the 
 
 "I'd really appreciate that, Purbo," Megalye said. "You're a good friend."
 
-Purbakos left the tavern out the back door, hauling a small cart behind him, four empty and unadorned--save a streak of blue paint--amphorae standing within it. He merged from the alley into the street; one more left turn just a minute's walk ahead, and on the corner, set against the wall of a six-story insula. A stone relief of a satyr's head--not the best artistry--overlooked a grated basin, and the ends of two lead pipes poked out from just below the satyr's eyes, out-pouring two generous streams of falling water.
+Purbakos left the tavern out the back door, hauling a small cart behind him, four empty amphorae, unadorned save a streak of blue paint, standing within it. He merged from the alley into the street; one more left turn just a minute's walk ahead, and on the corner, set against the wall of a six-story insula, was his target. A stone relief of a satyr's head--not the best artistry--overlooked a grated basin, and the ends of two lead pipes poked out from just below the satyr's eyes, out-pouring two generous streams of falling water.
 
-After patiently waiting for a woman to finish filling her own jug, Purbakos placed the first of his amphorae under the pipe, carefully balancing its narrow bottom in-between the grates. A ripe-smelling, shaggy man, wearing a loincloth and a roughspun cloak, rushed to the other waterfall--on Purbakos' right--and began to lap from it. But Purbakos paid him no mind; he had done likewise on many a drunken evening.
+After patiently waiting for a woman to finish filling her own jug, Purbakos placed the first of his amphorae under the pipe, carefully balancing its narrow bottom in-between the grates. Then, a ripe-smelling and shaggy man, wearing a loincloth and roughspun cloak, rushed to the other waterfall on Purbakos' right. Hunched over, he began to lap from it. But Purbakos paid him no mind; he had done likewise on many a drunken evening.
 
 When the tramp felt sated he wiped his lips dry with his cloak. "Purbo?!" he exclaimed. "Is that you?" He lightly tapped on his leather and padded-linen body armor. "Don't tell me you're still rolling with these crooks?"
 
 "I'm sorry to report that I am, Philô. I still gotta earn my bread, and I'd rather not be at the bottom of Helyopol's food chain...no offense..."
 
-"No need to apologize, old bud. If I could go back and take your path, maybe I would, but everything's got its price, and working for the House of Delight, or for Mudi, or gods forbid for that actress' outfit...well, hells, at least you're not with the provincial government. What's it been, man? Like three years?"
+"No need to apologize, old bud. If I could go back and take your path, maybe I would, but everything's got its price, and working for the House of Delight, or for Mudi, or gods forbid for that whore's outfit...well, hell, at least you're not with the provincial government. What's it been? Like a year?"
 
-"Eight," Purbakos answered.
+"Three," Purbakos answered.
 
-"Morals aside, how's life on top been treating you?" He took a seat on the edge of the fountain's basin. Not wanting to seem arrogant, or self-important in the slightest, to his childhood friend, Purbakos lowered himself to do likewise.
+"Wow. Time flies. So, morals aside, how's life on top been treating you?" He took a seat on the edge of the fountain's basin. 
 
-"The days tend to blend into one another; it's mostly pretty boring, but the pay's good, and sometimes something exciting goes down, though, I'm not sure I like exciting as much as I used to."
+Not wanting to seem arrogant or self-important in the slightest to his childhood friend, Purbakos lowered himself to do likewise. "The days tend to blend into one another; it's mostly pretty boring, but the pay's good, and sometimes something exciting goes down, though, I'm not sure I like exciting as much as I used to."
 
-"You're getting older, bud." Philô slapped a hand on Purbakos' back, and gave him a couple hearty pats. "Boring's paradise, man. In Helyopol, boring means you've made it."
+"You're getting older, bud." Philô slapped a hand on Purbakos' back, a couple of hearty pats. "Boring's paradise, man. In Helyopol, boring means you've made it."
 
-"How about you, Philô? How've you been?"
+"How about you, Philô? How've you been? Still living in Gul Laras or..."
 
-"I've been better."
+"No, no, like most of the old neighborhood, they drove me out of my old place. It's a garden now, for the orphanage, you know?"
 
-"Aye, you don't look so good. No offense. What happened to--"
+"Yeah, I heard...so, do you live in..."
 
-"I lost it. I lost all of it."
+"I live wherever I want these days."
 
-Purbakos felt his hand suddenly cold and wet, and realized the first amphora now overflowed. He stored it on the cart and grabbed another. "Moureya?"
+"And Hereya?"
 
-"She left. I don't blame her."
+"Yeah...it didn't work out between us after they cleaned-up Gul Laras. She took losing her childhood home rather hard, and, well...Last I heard, she married some potter or confectioner or tatooist or something; lives in the Artisans' District now. She's better off now. So, it's all good."
 
-"Hells. I always thought you'd been the luckiest man on Tannery Hill. What happened? Tell me; maybe I can help. I have friends, silver, connections now."
+"Are you okay, Philô? I mean--"
 
-"It's just some sob story. You know how it is here."
+"It was aeons ago. Life is short, Purbo. And you don't get two chances. I got it how I like it. I sleep, I drink, I game, and I just take it easy in general. It's not so bad. No need to pity me."
 
-"I do. Still, maybe I can help."
+"No, of course not. I...well, I could get you a place..."
 
-"Well...if you wanna hear it, I'll tell it. I wasn't naïve. I paid the taxes, and the tax man too, and Mudi. I paid for the licenses, the permits, the loan; I paid for everything. But I grit my teeth, I made it work, you know that. You know I wasn't some do-nothing. I had my dream, and I made it happen. It's just never enough."
+"Fuck no," he replied, "I can't stand landlords. I'd rather sleep under the stars when I can, and I like to keep moving. Better to die a free man. Though, hey, if you want to help, perhaps...you can lend me a denarius or two. Or give me a little moonmilk, just a taste, of course. I'm good for it."
 
-"Did someone rob the workshop?"
-
-"No. I hired muscle to keep the jewelry safe."
-
-"No way you went out of business on account of the quality of your goods. I remember every well-off woman and all their men filling up your shop."
-
-"It wasn't that either. Guess the governor wanted the land under my shop so they could give it to that fucking Aestian temple, and their weird virgin-priestesses. No offense to Agapa herself, of course."
-
-"So they just took it? Like that?"
-
-"Some magistrate offered me a pittance for it, for my house and my shop. I couldn't have bought a hovel with what they offered. Apparently they offered my neighbors the same raw deal, but, they just took it. But I wasn't gonna just lose everything I'd built. I wasn't gonna go back to Tannery Hill and hear 'I told you so' from everyone.
-
-"So I said refused. It started small. They would just hire some slave to shout at my window all night, every night. Then, they gave that slave a horn. Then, men would break into my workshop at night and trash it. Then, they'd do the same during the day. At some point, they just beat the shit out of me. It was all Mudi's boys. They kept demanding protection money the whole time too.
-
-"Let me ask you, Purbo, you ever do something like that to someone? You ever harassed a guy like that who never did you any wrong because your bosses said so?"
-
-Purbakos had. "No, Philô. That's horrible."
-
-"Well you will sooner or later. I won't hate you for it though, I promise. We all gotta do what it takes to survive, I get it. Still though, it really bothered Moureya. She kept begging me to take the magistrate's deal. Those thugs put a knife to my throat and I still told them to fuck off, but when she said she'd leave me...that's when I cracked." Philô had his fists clenched, and his eyes reddened; he seemed not so much a vagrant as the ever-angry boy Purbakos had known, donning the chainmail and iron helm of a legion auxiliary. 
-
-"I'm so sorry..."
-
-"The magistrate never even gave me the pittance pay," Philô laughed. "The Watch ignored me when they beat me, each time. I am a citizen of the Republic." He began to shout loudly, turning his head upwards, to the sky. "I wasn't some fucking slave! I had fought in the gods-damned Legion! I sold quality goods to quality people! Gods-damn, I hate this fucking, gods-damned sack of shit of a city."
-
-Purbakos noticed that the pedestrians around them had avoided the fountain for a while now, and given the both of them wide berth. Noticing it nearing filling, he traded out amphorae again. "What happened after?"
-
-"Without a home, my woman left anyway, even though I did what she asked. They took my home, my business, and they demolished it and planted a nice garden there, and then they extended the orphanage's walls around it. The virgin-priestesses got their garden. Respectable people lauded Procurator Vares for his kind heart. 
-
-"When I couldn't bear the hunger any longer, I went to the same virgin-priestesses, and they gave me grain. I did what work I could, street-cleaning, assisting in shops, working construction, and I spent my earnings feeling good until no one wanted to hire me anymore.
-
-"Life is short, Purbo. You don't get two chances. So I rant, I sleep, I drink, I fuck the cheapest whores, and I drink moonmilk. It's not so bad."
-
-"I could get you a place--"
-
-"No, Purbo," he replied, "I prefer the streets. I like to sleep under the stars when I can, and I like to keep moving. I'd rather die a free man. If you want to help, perhaps...you can lend me a denarius or two."
-
-He nodded, and then fished about in the coinpurse on his belt, and handed Philô three silver coins.
+"Well, I don't have any moonmilk, but..." Purbakos fished about in the coinpurse on his belt, and then handed Philô three silver coins.
 
 "Filicia bless you, my good man." He stuffed the denarii into his loin cloth, and bowed his head. "Until the next time, Purbakos." Then he departed.
 
