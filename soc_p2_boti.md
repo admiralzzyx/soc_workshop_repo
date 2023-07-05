@@ -113,7 +113,7 @@ In a kettle on the stone hearth, the silphyon resin melted into the hot water--m
 
 She dropped lavender into the kettle. Another woman had earlier been baking bread in an oven behind her; its scent mingled with the aroma of the boiling potion. She breathed it in deeply, and for just a moment, forgot all about Mezkyos, the kidnappings, the murders, and the Kleoba. When it was ready, Lira took the kettle by the handle, wrapped in a linen rag, upstairs. 
 
-She slid past two men half-asleep, smiling and drooling, at the base of the stairway. One tried to ask for money, but his words slurred beyond any comprehension. Lira ignored such requests, frequent as they were, anyway. She ascended to the third floor. Garbage lined the hallway--molding crusts of bread, dried vomit, fish paste stains, shards of the cheap clay pots which could be purchased at eateries to take the food elsewhere. Graffiti adorned the walls, and it was dark, even in the day. When she entered the Khayle's apartment, careful to ensure that the old woman's grandchildren weren't too near the hot kettle, it was like entering another world. 
+She slid past two men half-asleep, smiling and drooling, at the base of the stairway. One tried to ask for money, but his words slurred beyond any comprehension. Lira ignored such requests, frequent as they were, anyway. She ascended to the third floor. Garbage lined the hallway--molding crusts of bread, dried vomit, fish paste stains, shards of the cheap clay pots which could be purchased at eateries to take food elsewhere. Graffiti adorned the walls, and it was dark, even in the day. When she entered the Khayle's apartment, careful to ensure that the old woman's grandchildren weren't too near the hot kettle, it was like entering another world. 
 
 Scented candles and open windows masked much of the smell from the hallway. Despite her age, and the presence of children, Khayle kept her abode clean and orderly. Two girls played with a doll-house that her Dareon had built for them before he had died. One of Khayle's grandsons had come down with a cold, and went to bed after supping on soup. The other boy sat by Khayle, who was rocking back and forth in her cushioned chair, her lap covered in a woolen blanket, woven in black and burnt orange, like a painted vase. He listened to her as she told a story, her old hands--worn from years of spinning, cooking, brewing, and weaving--resting on the blanket. She told her grandson the legend of *Quassus and Mele*. Lira put the kettle down onto a ceramic platter on a table, and she too listened.
 
@@ -200,25 +200,27 @@ Theyomnon chuckled, amused. "I'm..." he thought for a moment. "I'm doing well en
 
 "Don't worry, Theyo, many women in this city are begging to have a husband as kind and good-hearted as you, trust me," said Lira.
 
-Theyomnon laughed at her comment. "She thinks me a fool, Aledonus," he said, "but I know that women prefer a rogue. Someone with an air of mystery, an aloof persona, a muscled body. No, I'll settle for some...baker's daughter with a pudgy belly,  a plain face, and a decent-enough dowry. The fiery romance of poets isn't for me." He picked up the cup of wine he had nestled in-between his thighs, and took a gulp from it. "So, what sort of woman does the *Hero of Helyopol *prefer?" He smirked.
+Theyomnon laughed at her comment. "She thinks me a fool, Aledonus," he said, "but I know that women prefer a rogue. Someone with an air of mystery, an aloof persona, a muscled body. No, I'll settle for some...baker's daughter with a pudgy belly,  a plain face, and a decent-enough dowry. The fiery romance of poets isn't for me." He picked up the cup of wine he had nestled in-between his thighs, and took a gulp from it. "So, what sort of woman does the *Hero of Helyopol* prefer?" He smirked.
 
 "I can't say. I've never had a woman," Aledonus replied.
 
-"You've never had a woman?" Theyomnon laughed. "Well, gods-damnit, need to fix that tonight--" He stopped himself. "Oh of course, what a fool I am; you're joking. Amplifying the whole purple-trimmed toga, omens and doom, Aestian traditionalist gimmick for comic effect. Very clever." Aledonus gave no response to that, and, thinking of how he might break the ensuing awkward silence, Theyomnon asked, "What do you think of the art? It's all Bopor's work you know?"
+"You've never had a woman?" Theyomnon laughed. "Well, gods-damnit, need to fix that tonight--" He stopped himself. "Oh of course, what a fool I am; you're joking. Amplifying the whole purple-trimmed toga, omens and doom, Aestian traditionalist gimmick for comic effect. Very clever." 
+
+Aledonus gave no response to that, but smiled. 
+
+Thinking of how he might continue making conversation, Theyomnon asked, almost smirking, "What do you think of the art? It's all Bopor's work, you know."
 
 Aledonus glanced at the frescoes and replied, "I'd rather not think of it at all."
 
 "Not a big fan then, I take it?" Theyomnon smiled sheepishly. 
 
-"It's clear the man has talent, an eye for beauty even, but, it's buried beneath several layers of histrionics. It's shouting at me, and, in my opinion, beauty does not need to shout." Aledonus then gazed at the floor as he lost himself in a pleasant memory. "When I was a boy, living on the Villa Viti," he spoke, "I awoke from a nightmare one evening, a dream of a horrid place not unlike this one. I left my house, and in the moonlight the grass was blue. It smelled like the dew, and I heard only the breeze, which was cool on my face. And when I took breath, the air was fresh; it stilled my frightened heart. I walked through my family's olive grove, and I plucked a white sprig of flowers from a blossoming tree. It looked just like those." Aledonus pointed at the flowers in the fresco of the enthroned devil.
+"The man has talent, an eye for beauty even, but, it's buried beneath layers of histrionics. It's trying too hard to be noticed...like most of the guests." Aledonus then gazed at the floor as an unexpected and pleasant memory overcame him. "I grew up in a hidden valley, in the mountains of Aestia. A stroll outside and waves of grass rippled, blue under the moonlight, the smell of dew, the cool of the breeze. Olive groves grew right by the quiet lakeside, its water so clear that on a cloudless night, one might believe that above and below were one, rivers upon rivers of starry light, overlapping forever. It didn't need to beg for my notice. It simply was, effortlessly. Worthwhile art is no different."
 
-Theyomnon remained silent, bemusedly listening.
+"Are you sure you've not smoked any amber tonight? The goold old blue resin really helps one appreciate the senses."
 
-Aledonus continued. "I then walked to the lake-shore, and I saw the fisherman, Old Cato. He had a warm lantern on his boat, and his cat was curled-up, gently sleeping at his side. I asked him to take me to the middle of the lake, and when I showed him the olive flowers, he told me to enter. Across the clear water he paddled, and over the edge of the boat, below, I saw the stars. They were like overlapping rivers of light, layer upon layer, no less bright, no less colorful than above. As above, so below. The lake was called *Lagu Asteriana*--the starry lake.
+Aledonus shrugged. "And yet even the intoxicated seem more enamored by the sublimity of a fur rug than by what our host has painted. How about you? What do you think of the art?"
 
-"I remember stepping onto an islet in the lake, with grass and little flowers surrounding the white statue of Agapa standing before me. I saw her then not as I would now, elderly and wrinkled, but as the innocent see her--young and beautiful. I left the olive flower at her marble feet, and in a whispered prayer, asked that she protect me from nightmares." He turned his eyes then to Theyomnon's. "What do you think of the art?"
-
-"It's pretentious and disgusting." Theyomnon put his cup to his lips, but it was empty. At that, a flash of anger appeared on his face; he threw the cup at the ground. Then, he hid his frustrated spark of rage, poorly, with a laugh. A moment later, when a slave-girl passed by the couch, he stopped her, grabbing her arm. "More spiced wine for me, girl." He watched her backside as she walked away. "Gods-damn it!" he yelled, and then, looking at Aledonus, said, "that one doesn't even speak Pounosian; she has no idea what I just asked for. And I need to get drunk because, nothing is more awkward than being sober at an orgy. Excuse me." And he made his way to the kitchen.
+"Honest?" Theyomnon put his cup to his lips, but only dregs remained. "It bores me. No one is here for the art. Most of us want to get high and drunk with someone else's silver, and then, when we're too far gone to care, do something naughty. The other artists just think that by praising Bopor's work, he will praise theirs later. And he will to, just as sincerely, assuming, of course, that they likewise provide sufficient refreshment and entertainment at their own little gatherings." When a slave-girl passed by the couches, he stopped her, grabbing her arm and waving his empty cup in her face. "More spiced wine, girl." He watched her backside as she walked away, hips swaying. "Gods-damn it!" he suddenly yelled, and then, looking again at Aledonus, said, "She doesn't speak Pounosian; I don't think she knows what I asked for. Apologies, but I have no intention of being sober at an orgy. It was a pleasure to meet you, Aledonus. I hope I can show you around the city sometime. Excuse me." And he made his way to the kitchen.
 
 Lira inhaled deeply from her amber pipe; she felt a cool calm, like fresh water, overcome her. All the intrigues and doubts which occupied her mind went silent; she felt a pleasant release of tension in every small movement of her body. As Aledonus had told his story to Theyomnon, she let herself sink into his memory, and for a moment she could even see the young Agapa as the boy Aledonus had. She rested her head on a pillow, rubbing her cheek against its fine linen and smiling. She simply stared at Aledonus, and warmth filled her heart. She saw her Dareon, heroic and handsome. In his dark eyes, she saw her own completion, an end to her emptiness.
 
@@ -1173,7 +1175,7 @@ Yonos left governance in the hands of ministers and advisers appointed him by hi
 
 The anax summoned the mansion-owners of the Golden Hills, and with them he collaborated. Aqueducts were extended, and irrigation systems built. Flowers and trees, and vibrant deep-green hedges, were built among the blue-and-white hillside houses. Songbirds and butterflies, squirrels and vagrant musicians all soon followed. To history, Yonos would be known as but an extension of his brother's political will, but to himself, his legacy would be the beauty of the Golden Hills.
 
-Under an archway of white blossoms--flocks of them dancing about in the breeze, from the trees planted by Anax Yonos and maintained now by the Temple of Agapa--walked Aledonus, his hair now cut short, and Reverend-Mother Vorena. "I assure you, the orphanage is in safe hands now," said the high priestess, "The new overseer is Revereind-Sister Ianna, a lifelong friend of mine and one of only a few I can truly trust."
+Under a pergola, dressed with white blossoms--flocks of them dancing about in the breeze--walked Aledonus, his hair now cut short, and Reverend-Mother Vorena. "I assure you, the orphanage is in safe hands now," said the high priestess, "The new overseer is Revereind-Sister Ianna, a lifelong friend of mine and one of only a few I can truly trust."
 
 "I am glad to hear it," replied Aledonus. "And, have priests of Naliarus yet visited to cleanse it of dark spirits?"
 
@@ -1199,7 +1201,7 @@ Aledonus nodded in approval, gently smiling as they walked.
 
 She nodded. "I can ensure that there are enough priestesses, servants, and supplies at the orphanage that night, and I can ensure that the caretakers-to-be are informed with too little time to forewarn the Kleoba, just in case."
 
-"Thank you, your excellency. I should warn you," Aledonus said, "that the orphanage will become, in effect, besieged by the Kleoba. I don't imagine it will be very hard for them to find some legal excuse from the governor's office to shut the orphanage down and then recapture the children. I am asking, reverend-mother, not only that you be ready on the night of the nineteenth, but that you be willing to protect the orphanage as long as you can."
+"Thank you, Your Excellency. I should warn you," Aledonus said, "that the orphanage will become, in effect, besieged by the Kleoba. I don't imagine it will be very hard for them to find some legal excuse from the governor's office to shut the orphanage down and then recapture the children. I am asking, reverend-mother, not only that you be ready on the night of the nineteenth, but that you be willing to protect the orphanage as long as you can."
 
 For a while, there came no response from the high priestess. They continued to saunter through the gardens for a while, but in an unpleasant silence. And then, Vorena asked, "Where are the children being held?"
 
@@ -1211,13 +1213,17 @@ Three sparrows fluttered their wings vigorously in the water of a birdbath. Vore
 
 "And you, Reverend-Mother? Are you bought by the darkness?" Aledonus asked.
 
-She cast her eyes to the ground, and as though the word had been pried forth from within her, she whispered, "Yes." Then she spoke. "I sold myself because...it was the only way to ensure I could provide for the sick, the poor, the innocent." She turned to Aledonus. "*They* know my sins. I do not think I can help you against Stefanus. I would lose my life, my reputation, and not one child would be saved for it. I am sorry."
+She cast her eyes to the ground, and as though the word had been pried forth from within her, she whispered, "Yes." Then she spoke. "I sold myself because...it was the only way to ensure I could provide for the sick, the poor, the innocent." She turned to Aledonus. "*They* know my sins. I will provide a place for the rescued, but...I cannot stand by you in this crusdae of yours. It would cost me my life, my reputation, and not one child would be saved for it. I am sorry."
 
 He had listened to her. He stood over her sitting form on the bench. The sun shone through the blossoms and embraced him. As though flame, he stood before her, his face all but hidden by the light. His tunic was crimson, like blood, and it reached to his knees. He wore a breastplate of hardened leather, and upon it a brazen lion with a solar mane. He drew a dagger from his belt, and, as she flinched, he tossed it to the ground, at her feet. "If you have sold yourself, then go forth, and steal back what you have sold. I have not come to this city to trade in its markets--offering moral concessions for permission to do good deeds. I have come here to raze it. And I do not care about your sins. If you seek redemption, then fight with me, Reverend-Mother Vorena. If not, then perish with the city."
 
-She looked at him, bemused. Unsure of how she ought to respond, after some pause, she said only, and softly, "I will consider your proposal, Aledonus Macander."
+She looked at him, bemused. Unsure of how she ought to respond, after some pause, she said only, and softly, "I will consider it, Aledonus Macander. I cannot promise you anything."
 
-He said, "If you change your mind, please send word to the house of Pannanus the Smith. Thank you for your aid thus far, and for your time today...Excellency." He bowed his head, and then he left.
+"They will come for the children after the rescue. A place for them is not enough. They need a champion, a protector. If you will not crusade, then what will you do when they demand them back?"
+
+"I...I need to think."
+
+"If you would still help me in this, Reverend-Mother, please send word to the house of Pannanus the Smith. Thank you for your aid thus far, and for your time today...Excellency." He bowed his head, and then he left.
 
 ♦♦♦
 
@@ -1762,9 +1768,15 @@ The four ox-drawn wagons wheeled down Helyopol's central avenue, driven by slave
 
 Lucius sat in the back of a wagon; Aledonus rode just behind. Lucius handed-out loaves of bread to the children, and poured them water from a large skin. He assured them they would not be punished, that they would be taken to safety, and that they would be cared for. "Do not be afraid," he said to them, "We will find you homes." The fear on many of the young faces had abated; others remained bemused. But some, tucked away in the corners of the covered wagon, had been deceived by men with sweet voices and kind words before. These bore the weight of cynicism already, and they showed it. Yet others among the children had fallen asleep in the wagons, and many clutched some object--a rag-doll, the branch of an olive tree, a linen handkerchief.
 
-Aledonus trotted past a wagon, and glanced inside; he spotted a boy, among the eldest rescued. He hid in the shadow of the far right corner, and he would have remained unseen if not for the painted figurine in his hand. It was shaped as a man, orange and yellow in color, like a flame in the night. The boy looked at him sternly, his eyebrows thick, his glare determined. Alé nodded at him, ever so slightly, and the boy returned the nod. 
+Aledonus trotted past a wagon, and glanced inside; he spotted a boy, among the eldest rescued. He hid in the shadow of the far right corner, and he would have remained unseen if not for the painted figurine in his hand. It was shaped as a man, orange and yellow in color, like a flame in the night. The boy looked at him sternly, his eyebrows thick, his glare determined. "Are you the prince, the hero?" he asked.
 
-They continued like this for a while until, ahead of them, Aledonus heard approaching galloping. Amnar had ridden-out to scout for possible danger. He spoke as soon as he might be heard without yelling. "There's trouble ahead. Mezkyos sent men to kill us and retake the caravan. They seem to be holding position on the road just beyond the agora's edge."
+"What is a hero?" Aledonus replied.
+
+"Someone who fights for what's right, who never gives up."
+
+Alé nodded. "I am." And the boy returned the nod, and let himself relax.
+
+For a while, they continued onward in peace until, ahead of them, Aledonus heard approaching galloping. Amnar had ridden-out to scout for possible danger. He spoke as soon as he might be heard without yelling. "There's trouble ahead. Mezkyos sent men to kill us and retake the caravan. They seem to be holding position on the road just beyond the agora's edge."
 
 Earlier, Lucius had warned him that Lira might bring the wrath of the House of Delight upon them. "I do not think it likely, though," he had said. Nonetheless, they prepared what contingencies they could--an alternative route, extra armaments, and the horses. 
 
@@ -1926,7 +1938,7 @@ It said no words, but he could feel a thousand laughing voices in his mind. Its 
 
 The Warden shivered with excitement. He moved his claw from Aledonus' neck to his arm, and slowly sliced down the bicep. Aledonus groaned and then screamed. It chortled, and then, they both heard the sweet music of the flute.
 
-It lifted itself from Alé, and looked about the empty street frantically. For a moment, he turned invisible, but the melody continued, and he rematerialzed despite his efforts. From a shrouded alley, a cloaked and hooded man, gladius hanging from his side, played the bone flute, his fingers dancing along its shaft.
+It lifted itself from Alé, and looked about the empty street frantically. For a moment, he turned invisible, but the melody continued, and he rematerialzed despite his efforts. From a shrouded alley, a cloaked and hooded man, gladius hanging from his side, played the bone flute, his fingers dancing along its holes.
 
 Lucius played the tune of the song Lira had taught him on the day Theadoron had kidnapped them. But, with his mind, he sang a different set of lyrics. Aledonus heard it, a wave of wretched guilt, a command to repay Heaven with one's life. All the gods' wrath focused on him and him alone. He desired to draw his blade and fall upon it there and then, but he chose not to.
 
@@ -1938,9 +1950,9 @@ Lucius continued to play.
 
 "I will not," Aledonus replied, still upon the ground. Titus emerged from the insula, sword in hand, beeswax in ears, but stopped upon seeing the monster enraptured by the flautist.
 
-Damnation awaited the Warden. He spoke aloud, now desperately trying to persuade himself not to, but his words could not convince him. Then, his gnarled, pale muscle mass relaxed, and he tore open his face. Ichor spilled everywhere. Titus helped Aledonus back up, and they backed away from the expanding black pool. Nematodes wriggled within the ichor. The Warden collapsed into the ichor. 
+Damnation awaited the Warden. It spoke aloud, now desperately trying to persuade itself not to, but its words could not convince it. Then, its gnarled, pale muscle mass relaxed, and it tore open its face. Ichor spilled everywhere. Titus helped Aledonus back up, and they backed away from the expanding black pool. Nematodes wriggled within the ichor. The Warden collapsed into the ichor. 
 
-For a while, his remains twitched and jerked, but he then began to dissolve, as though he had been held together not by nature, but by some now absent force-of-will alone.
+For a while, its remains twitched and jerked, but it then began to dissolve, as though it had been held together not by nature, but by some now absent force-of-will alone.
 
 Lucius took a torch from a nearby sconce and put the whole perverse mess to flame. Aledonus saw the rat-woman fleeing in the periphery of his vision. Titus bandaged his arm.
 

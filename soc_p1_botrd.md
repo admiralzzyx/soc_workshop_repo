@@ -7,14 +7,14 @@
 
 <br>
 
-**Prologue**\
+**Prologue: Cosmogony and Patricide**\
 01 Early Spring IA116
 
 After the day's lessons, Lucius played in the villa's gardens with his friends. Winter had ended, the sun warmed his face, and it smelled of spring. A white sparrow flew onto the branch of the tree in the middle of the garden. There, it sang to its far-off beloved.
 
-Old Holtarna, his tutor, walked, wooden cane in-hand, into the gardens and into the shade of the tree. He looked upward and plucked a ripe fruit, a golden apricot. And the children followed him into the shade. Holtarna asked an attendant servant to bring them water. The children sat with him, and Lucius asked, "Teacher, will you tell us a story today?"
+Old Holtarna, his tutor, walked, cane in-hand, into the gardens, into the shade of the tree. He looked upward and plucked a ripe fruit, a golden apricot, and the children followed him into the shade. Holtarna asked an attendant servant to bring them water. The children sat with him, and Lucius asked, "Teacher, will you tell us a story today?"
 
-Holtarna scratched his white beard as he considered the request. "No," he said, "I think not. I'm quite tired, you see." Then he bit into the apricot.
+Holtarna scratched his white beard as he considered the request. "No," he answered, "I think not. I'm quite tired, you see." Then he bit into the fruit.
 
 "But we want a story," said another boy.
 
@@ -26,30 +26,27 @@ A third boy, the oldest there, whose name was Aledonus Macander, said, "You want
 
 "You want to rest in the shade," said Lucius, "We could pester you, and then you would not be able to rest."
 
-"And since when is a threat a trade?" scoughed Holtarna. "Besides, I could simply have Lady Helena," he looked at Aledonus for he spoke of his mother, "take you inside as punishment for...disrespecting your elders."
+"And since when is a threat a trade?" scoughed Holtarna. "Besides, I could simply have Lady Helena take you inside as punishment for...disrespecting your elders."
 
 "I offer you, in trade," said Aledonus, "the chance to defeat us in a game of riddles. Is this enough for a story?"
 
-The old man's eyes came alight. "Yes. Yes, I do think this is a fair trade. If you answer my riddle correctly, and because I am kind I will ask only one today, I will tell you the story. If you fail to, however, I shall have my rest and also the satisfaction of victory, and you, children, shall have nothing." He took another bite, delighted, and then continued, "The darker it is, the more I can see. There are no shadows if I am absent, but shadow is all there is without me. Even at my greatest, I am not known by the blind, yet at my greatest, blindness is all men find. What am I?"
+The old man's eyes came alight. "Yes. Yes, I do think this is a fair trade. If you answer my riddle correctly, and because I am kind I will ask only one, I will tell you the story. If you fail to, however, I shall have my rest and also the satisfaction of victory, and you, children, shall have nothing." He took another bite, delighted, and then spoke his riddle. "The darker it is, the more I can see. There are no shadows if I am absent, but shadow is all there is without me. Even at my greatest, I am not known by the blind, yet at my greatest, blindness is all men find. What am I?"
 
 The servant brought the children water, and they sat in silent thought for some time; a few shouted out answers which Holtarna gleefully rejected, and then Aledonus spoke. "It is the light."
 
-"Yes, young master," said Holtarna nodding, "It is the light." He paused to collect his thoughts, "The story I will tell to you today, children, is about the light. For in the beginning, there was only darkness, but before that, there was the light."
+"Yes, young master," said Holtarna nodding, "It is the light." He paused to collect his thoughts, "The story I will tell to you today, children, is about the light. For in the beginning, there was only darkness, but before that, there was the light.
 
-***The Cosmogony***\
-"Before the beginning, the One Who Is sang the *Carmena Carmenarum*--the eternal song, and he beheld his song, and it was good. It had need of nothing. But, infinite love, overflowing, he sang a new song regardless, that we might come to be. He created the heaven and the gods, and greatest among them he made the most brilliant sun, the brightest fire, who illumined the day and rested in the night. This first sun was named Icnionus, the flame-bearer, and his father loved him dearly.
+"Before the beginning, the One Who Is sang the *Carmena Carmenarum*--the eternal song--and he beheld his song, and it was good. It had need of nothing. But, infinite love, overflowing, he sang a new song nonetheless, and all that is came to be. He created the Aethereum and the gods, and greatest among them he made the most brilliant sun, the brightest fire, who illumined the day and rested in the night. This first sun was named Icnionus, flame-bearer, and his father loved him dearly.
 
-"The One Who Is then made the air, and in the air and for the air he made the birds, as he had made the gods for heaven. Then he made the water, and in the water and for the water, he made the fish. And then he made the earth, whom he shaped after Agapa, his beloved daughter, wise and fair above all, to be as a mother and to nurture. From her, he made all the creatures of the earth. Last among them, he made the small child of clay.
+"The One Who Is then made the air, and in the air and for the air he made the birds, as he had made the gods for the higher heaven. Then he made the water, and in the water and for the water, he made the fish. And then he made the earth, whom he shaped after Agapa, his beloved daughter, wise and fair above all, to be as a mother and to nurture. From her, he made all the creatures of the earth. Last among them, he made the small child of clay.
 
-"Now this small child was special, for he was made in his father's likeness, finite clay shaped in the image of the infinite. And it was by this small child that the new song and the eternal song would harmonize. And this harmony is love.
+"Now this small child was special, for he was made in his father's likeness, finite clay shaped after the infinite. And it was by this small child that the new song and the eternal song would harmonize. And this harmony is love.
 
 "The One then breathed the child alive, and named him Man."
 
-***Woman***\
-"Now the creatures of heaven and sky, and of sea and land, kept the company of Man. Though some were above him, and others below, they were his friends. But the One saw that Man had no companion of his own kind, and so he took from Man's heart-flesh and made for him, in the likeness of Agapa undivided, beautiful to behold, a friend and a wife for Man whose name was Woman. She was of one kind and flesh with Man so that two might become one, and so become three, in love."
+"Now the creatures of heaven and sky, and of sea and land, kept the company of Man. Though some were above him, and others below, they were his friends. But the One saw that Man had no companion of his own kind, and so he took from Man's heart-flesh and made for him, in the likeness of Agapa undivided, beautiful to behold, a friend and a wife for Man whose name was Woman. She was of one kind and flesh with Man so that two might become one, and so become three.
 
-***The Patricide***\
-"One day, Icnionus, the first sun, admired his own brilliance, but looked not upon its source nor upon what beauty it illumined. So, as the time for night came, and he descended to his place of rest, he whispered the first lie, 'I alone am.' And he became like a worm, and his name became Liar. When daytime came, he could not again ascend into the heaven, but saw that it was still alight, for the One Who Is still was. The worm saw Man and Woman, and saw that they were joyful and still beloved; he loathed them. So, he waited until the night, so that his father would not see him, and he awoke Woman, crawling into her ear. He whispered again, a second lie, 'You alone are.'
+"One day, Icnionus, the first sun, admired his own brilliance, but looked neither upon its source nor upon what beauty it illumined. So, as the time for night came, and he descended to his place of rest, he whispered the first lie, 'I alone am.' And he became like a worm, and his name became Liar. When daytime came, he could not again ascend into heaven, but saw that it was still alight, for the One Who Is still was. The worm saw Man and Woman, and saw that they were joyful and still beloved, and so he loathed them. He waited until night, so that his father would not see him, and he awoke Woman, crawling into her ear. He whispered again, a second lie, 'You alone are.'
 
 "She awoke and asked, 'Who are you?'
 
@@ -59,15 +56,15 @@ The servant brought the children water, and they sat in silent thought for some 
 
 "He said, 'I am life. If you will but listen to me, Father knows, that you will become as he. You will be held by no limit, and become free, the mistress of all that is or ever will be.'
 
-"Woman heard the worm's voice, and, to her ear, his was sweet and gentle and *wise*. 'What would you have me do?'
+"Woman heard the worm's voice, and, to her ear, it was sweet and gentle and *wise*. 'What would you have me do?'
 
-"'In the night, go to Man, and speak to him what I have spoken to you. Then, together with him, take a blade of adamantine, and when Father's back is turned, kill him and behold that none shall stop you from becoming as he.'
+"'In the night, go to Man, and speak to him what I have spoken to you. Then, together with him, fashion a blade of adamantine, and when Father's back is turned, kill him and behold that none shall stop you from becoming as he.'
 
-"So Woman went to Man and told him what the worm had told her, and man rebuked her, but she in-turn threatened to stop loving him, and he so loved her that he could not bear even the thought. So, together they took a blade of adamantine, and as the One rested in the shade of a tree, they stabbed him, and they killed him. His blood covered all the world, and then daytime came. A sun blacker than black did rise, and from it did pour forth a great dragon to swallow all things.
+"So Woman went to Man and told him what the worm had told her, and man rebuked her, but she threatened to stop loving him, and he so loved her that he could not bear even the thought. So, together they fashioned a blade of adamantine, and as the One rested in the shade of a tree, they pierced his heart, and they killed him. His blood covered all the world, and then daytime came. A sun blacker than black did rise, and from it poured forth a great dragon to swallow all things.
 
-"The other gods-of-the-heaven were stirred awake. The eldest still among them, whose name was Rex, the king-lion, saw the great dragon and did battle with him, singing as best he could his dead father's song. He won, defeating the dragon, but not before its body had consumed his, and so Rex became the lion-headed dragon, and his name became like that of his enemy--*Draconus*.
+"The other gods of the Aethereum awoke. The eldest still among them, whose name was Rex, the king-lion, saw the great dragon and did battle with him, singing as best he could his dead father's song. And he won, defeating the dragon, but not before its body had consumed his, and so Rex became the lion-headed dragon, and his name became like that of his enemy--*Draconus*.
 
-"Woman and Man ran to hide, for they were filled with guilt and shame and fear, but Draconus found them. Enraged, he desired to swallow them for their treachery, but Agapa pleaded with him, and he relented. Instead, the king of the gods cast them to the edges of the world where they would await until death took them. The two were placed upon a lone and frozen isle amid an endless black sea. There, they learned hardship and hunger, disease and rot, and suffering.
+"Woman and Man ran to hide, for they were filled with guilt and shame and fear, but Draconus found them. Enraged, he desired to swallow them for their treachery, but Agapa pleaded with him, and he relented. Instead, the king of the gods cast them to the edges of the world where they would await until death took them. The two were placed upon a lone, frozen isle amid endless black sea. There, they learned hardship and hunger, disease and rot, and suffering.
 
 "Woman cried and begged her mother for clemency, and filled with great compassion, Agapa imbued herself in the frozen isle. From it, grew plants which bore fruit and animals for meat and milk, and in the waters near appeared fish, but all these things, like Man and Woman, knew death too, and they would not last. Still, Man and Woman had nourishment, but the endeavor had so exhausted Agapa that she became divided. Her youth and beauty faded from her, and it coalesced again onto another, the goddess called Nimfe, who is all the things of nature which are dangerous and yet appealing to the senses.
 
@@ -80,41 +77,49 @@ The servant brought the children water, and they sat in silent thought for some 
 **Chapter I**\
 01-02 Early Spring IA129
 
-With fierce eyes, the candle-lit icon of the Lion-Dragon stared back at Aledonus Macander, but he saw the divine sorrow therein too. Five nights ago, they killed his family. His father bled out in his own bed; mother they permitted to flee a little while as his brother fought the bodyguards who had betrayed them, his own bride stabbed through her pregnant belly. Then mother too they hunted down and slew once her eldest son had fallen. His sister they captured for her claim; she would be forced to marry into the house of her enemies. Aledonus had run, like a coward; his own fear and his father's dying wish had propelled his escape, out the window, down the tree, and through dark and winding streets.
+Since he had left that villa, many years ago, the light had grown dim, dimmer with each passing season, and five nights ago, it was extinguished. By the sword and by treason, Aledonus' family had died. The Macandri, always one step ahead, had lost.
 
-He would avenge those he loved, and he regretted that he had not loved them more while they yet lived. Those treacherous bodyguards, and the scheming senators behind them, now ruling the Republic as usurpers, would suffer greatly, in time.
+Swirling silence, upon the highway, aboard the ship, in this dark chamber, beneath the gaze of his ancestors, had filled his every moment since. No living soul would witness if, here, he shed the tears he owed his mother and father, his older brother, his captive little sister. Yet, his cheeks remained dry, his countenance unflushed.
 
-For the past three days, Aledonus had sought solitude in this dark room, eating little, drinking much, ruminating. Before that, wroth tears had cooled into determined rage upon the road to the port, and on the ship, rage cooled into a simmer which he held onto with all his will, in every waking hour, until at last it had become as natural as breath.
+In the snow and beneath the gray skies of Thur, he had learned how to hide from the light; he had made camp with no fire to warm him, and the enemy did not discover him. Thus had he survived. He had loved his family, and once, long ago, he had felt their warmth. Now, a new fire kindled within, in the depths of his meditation.
 
-He had come to this city, to Helyopol, where, as per his father's final whisper, he sought a certain artifact, an heirloom red diamond, the *Forgotten Heart*. He had only ever caught glimpses of the gem, but he knew his forebears cherished and protected it, and he knew his divine ancestor, Draconus himself, did likewise. So he prayed to the Lion-Dragon. 
+His father had dreamt that the light would someday return and show itself, and once again, like the navigator's star, show men the way. But the light would not emerge from its tomb gentle and meek, but, iron rod in hand, as a million burning suns upon the wicked, to scorch the land, to boil the sea.
 
-"Let us do a trade," he whispered. "I find your red diamond, and, in exchange, you grant me vengeance." He would need the gods' favor to ascend from this hiding place and seize-back the Republic, Macandria, which his own blood had founded one hundred and twenty-nine years ago. His revenge called for patience, it called for prudence, and bravery; it called for virtue which he had, to this point in his life, never attained. But no more. And so he prayed, and he prayed, and he waited for the moment in which Heaven would show him the path to justice.
+It would begin in here, in Helyopol, where, as per his father's dying wish, Aledonus sought a certain artifact: an heirloom red diamond, the *Forgotten Heart*. His father had cherished it, as had his father before him, and so on, to the ancient and divine origin of his bloodline. Now, it fell to him. The same wretch who had betrayed his family had stolen it too. With the help of his friends, he had hunted both man and gem to this city.
 
-Through his room’s door, he heard an unfamiliar woman's voice offer a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--ate their breakfast. Nereus spoke to the unfamiliar voice. "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. I am honored to have you in my house. Might I offer you anything--food, drink?" 
+He prayed to Draconus. "Let us do a trade." With rubine eyes, the icon of the Lion-Dragon returned his stare. "I find your Forgotten Heart, and, in exchange, grant me vengeance."
 
-"And I am honored to be your guest, if only just briefly," replied the high-priestess of Agapa. "The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long. I come to you, as one in need, for I must rely on your services. I need an investigator of skill and discretion. It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, alas, some from my own temple's orphanage."
+Through the room’s door, an unfamiliar woman's voice offered a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--ate their breakfast. Nereus spoke to the unfamiliar woman. "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. I am honored to have you in my house. Might I offer you anything--food, drink?" 
 
-Aledonus rose, opened the door, and walked into the bright, sunny atrium, shielding his eyes with an arm. Then, as soon as he saw her, with a bow of his head, he said, "Your Excellency." Then he sat down and said nothing more. Two temple guardsmen stood behind the high-priestess, at attention. Lucius passed him a cup of sweet breakfast wine, diluted with water.
+"And I am honored to be your guest, if only just briefly," replied the high-priestess of Agapa. "The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long. I come to you, as one in need, for I must rely on your services. You are an investigator of skill and discretion, no? It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, some from my own temple's orphanage."
 
-Nereus said, "This youg man is a dear friend of my nephew and assistant. He has come to live with us for a while, as he has recently suffered a tragic loss, and is recovering."
+Aledonus rose, opened the door, and walked into the atrium, arm raised as shield against the sunlight pouring through the compluvium. As soon as he saw her, blurred though she was, he bowed his head. "Your Excellency." Then he sat and said nothing more as his eyes adjusted. Two temple guardsmen stood behind the high-priestess, at attention. Lucius passed him a cup of sweet breakfast wine.
 
-The old priestess looked at him; she studied him, and recognized the sorrow in him. "I lament your loss, Miodomo, and I will pray that Agapa console you." She briefly smiled at Aledonus, and then turned to Nereus. "I would like to hire you to uncover why these children have disappeared. My priestess, Reverend-Sister Selena, who is the orphanage’s overseer, will know more details, and so you should speak with her. Also, if gods-willing these children are still alive, please return them to the priestess' care and safety. In the meantime, all I can think to do is hire guards to watch the orphanage."
+Nereus said, "This youg man is a dear friend of my nephew and assistant. He has come to live with us for a time."
 
-"I would hold off on that for the moment, Your Excellency," said Nereus, "Unless Reverend-Sister Selena has reported obvious signs of violent breaking-and-entering, posting guards could obstruct the investigation. It would prove more fruitful to allow me and my assistants to covertly watch over, rather than visibly guard, the orphanage in order to see who enters and exits when none should. Of course, this is only my professional advice."
+The old priestess looked at him; she studied him, and recognized the sorrow in him. "Well met, Miodomo." He wore a black tunic, and so she added, "I will pray that Agapa console you." She smiled at him, and then turned again to Nereus. "I would hire you to uncover why these children have disappeared. My priestess, Reverend-Sister Selena, is the orphanage’s overseeress. She will know details, so please speak with her. 
+
+"If gods-willing these children are still alive, please return them to the Selena's care. In the meantime, all I can think to do is hire guards to watch the orphanage."
+
+"I would hold off on that for the moment, Your Excellency," said Nereus, "Unless the good overseeress has reported obvious signs of violent breaking-and-entering, posting guards might obstruct the investigation. It would prove more fruitful to allow me and my assistants to covertly watch over, rather than visibly guard, the orphanage. This in order to see who enters and who exits when none should. Of course, this is only my professional advice."
 
 "My instinct is to hire the guards, which would also serve to assure the children, but for the sake of those already missing, I will trust in your reputation and defer to your advice. For now. But please, remember, that it is children--orphans yes, but children--whose lives are at stake."
 
 "I will not forget it for even a moment, Reverend-Mother," said Nereus.
 
-He and the high priestess negotiated prices and spoke their closing formalities, and then Reverend-Mother Vorena took her leave along with her bodyguards. Nereus dropped his pleasant demeanor and addressed his nephew, "This does not come at a good time. Amnarillaeus and I need to find out where the red diamond is and soon. The longer we wait, the more likely it becomes that we never find it." He took his cup from the table and finished its wine in a gulp. "I take her excellency's words to heart, I do. I understand that children's lives are at stake. Would that not take priority over an heirloom, a simple gem? But there is more to that diamond than most understand. It is important we recover it--yes, even more important than the lives of children."
+He and the high priestess negotiated prices and spoke their closing formalities, and then Reverend-Mother Vorena took her leave along with her bodyguards. Nereus dropped his pleasant demeanor and addressed his nephew plainly. "This does not come at a good time. Amnarillaeus and I must find out where the red diamond is and soon. The longer we wait, the more likely it becomes that we never find it." He took his half-full cup from the table and finished its wine in a single gulp. "I take her excellency's words to heart, I do. I understand that children's lives are at stake. Would not lives take priority over an heirloom, a simple gem? But it would not, for it is no simple gem. Yet, who would believe that? It does not glow, nor levitate, nor grant prophetic visions. To all apperance, it seems a simple gem."
 
-Aledonus said, "It is ultimately my duty to find the diamond. I could investigate it, and you could focus on the orphans."
+Aledonus said, "It is ultimately my duty to find the diamond. I could investigate it, and you the orphanage."
 
-"Heavens, no," replied Nereus, "Your father's ghost would haunt me unto death if I put you in such danger. A witness who came to us this morning--shortly before the high priestess did--gave us an invaluable, but difficult, lead. We believe that the traitor, Naevius, took the diamond to the tavern called the *House of Delight*, in this city. It is the headquarters of the local leader of the Kleoba syndicate. You are not only unfamiliar with Helyopol, but unfamiliar with its criminal underworld. These are, even by thieves' standards, not men of honor. No, Aledonus; Amnarillaeus and I must be the ones to go there."
+"Gods, no," replied Nereus, "Your father's ghost would haunt me unto death if I put you in such danger. A witness spoke with us this morning, shortly before the high priestess arrived. He gave us an invaluable, but difficult, lead. We believe that the traitor, Naevius, took the diamond to the tavern called the *House of Delight*, in this city. It is the headquarters of the local leader of the Kleoba. You are not only unfamiliar with Helyopol, but unfamiliar with its criminal underworld. These men are peddlers of the basest vice, petty and cruel like few others. No, Aledonus, you cannot go there alone."
 
-"Fine. Then allow Lucius and me to investigate the orphanage. Is it not here in the Artisans' District, safe?"
+"Fine. Then allow Lucius and me to investigate the orphanage. Is it not here in the Artisans' District? Respectable and *safe*?"
 
-"As safe as safe can be in Helyopol," Nereus replied. "In theory, yes, that is a possible solution." Nereus turned to Lucius. "Would you be willing to do this for me, Lucius? It would be your first investigation conducted without my guidance."
+"As safe as safe can be in Helyopol," Nereus replied. "Gul Laras is home to litte more than family homes and the shops of skilled craftsmen. Yes, in theory, yours is a viable solution." 
+
+"I doubt anyone yet knows Aledonus is Aledonus *Macander*," said Amnarillaeus.
+
+Nereus turned to Lucius. "Would you be willing to do this for me, Lucius? It would be your first investigation conducted without my guidance."
 
 "I would," replied Lucius. "I am ready, uncle."
 
@@ -122,25 +127,25 @@ Aledonus said, "It is ultimately my duty to find the diamond. I could investigat
 
 "I would welcome the distraction."
 
-"Very well, but I need you to eat something, and put down the wine. Have some bread, goat's cheese, fish. I need to see that you can put aside your sorrows for now, and do that which is your duty, if indeed you will have it be your duty. I don't mean to be harsh, but if you're going to do this..."
+"Very well, but...I need you to eat something, and put down the wine. Have some bread, goat's cheese, fish. I need to see that you can put aside your sorrows for now, and do that which is your duty, if indeed you will have it be your duty. I don't mean to be harsh, but if you're going to do this..."
 
-"I understand," replied Aledonus. He put down the cup, and, reluctantly, put an olive in his mouth.
+"I understand," replied Aledonus. He put down the cup, slid it away, and, reluctantly, put an olive in his mouth.
 
-"Good...good." As Aledonus ate, Nereus ran his hands through his oiled hair, and turned to his nephew. "After he's had his breakfast, Lucius, go with him to the orphanage. Talk to Reverend-Sister Selena. Find out who's taking these children. Now, Amnarillaeus and I must go to the House of Delight and speak with an informant...I should say goodbye to Debye, and my children."
+"Good...good." As Aledonus ate, Nereus ran his hands through his oiled hair, and turned to his nephew. "After he's had his breakfast, Lucius, go with him to the orphanage, get started. Talk to Reverend-Sister Selena. Find out who's taking these children. Now, Amnar and I must go to the House of Delight and speak with an informant...I should say goodbye to Debye, and my children."
 
 He disappeared into his bedroom, to his sleeping wife.
 
-"Don't worry, Lucius, I'll keep your uncle alive." Amnarillaeus smirked. "I trained the both of you myself, so I should hope you can take care of yourselves out there. Still, be ready for anything. This is Helyopol." He then stood and gathered his cloak, armor, and weapons from the guest room he shared with Aledonus before he and Nereus exited the house.
+"Don't worry, Lucius, I'll keep your uncle alive." Amnarillaeus smirked. "I trained the both of you myself, so I should hope you can take care of yourselves out there. Still, be ready for anything. This is Helyopol." He left to gather his cloak, armor, and weapons from his guest room. Then he and Nereus exited the house.
 
 ♦♦♦
 
-When the slave opened the gate to the orphanage courtyard, the well-kept garden contrasted sharply with the crowded, urban, world outside. It even smelled different--earthy. The city's barrage of scents--from discount perfume to the smell of wet stray dogs to the miasma of the sewers and bodily odors to bread baking in a thousand ovens--somehow did not penetrate the garden walls. Aledonus and Lucius stepped inside, and the gate was closed behind them.
+When the slave opened the gate to the orphanage courtyard, the well-kept garden contrasted with the crowded, urban world outside. It even smelled different, earthy. The city barraged a newcomer with countless scents--discount perfume, wet stray dogs, the miasma of the sewers, bodily odors, bread baking in a thousand ovens. Yet, somehow, none of it penetrated the garden walls. Aledonus and Lucius stepped inside, and the gate closed behind them.
 
-"Reminds me of the gardens back home, back at the Villa Viti," said Lucius. Aledonus agreed with a nod. The temple-owned slave which had greeted them told them to wait while he fetched Reverend-Sister Selena. Aledonus went over to an olive tree, the grassy ground around it spotted with small blue flowers, and he sat in the shade. Lucius joined him, and the two waited in relaxed silence.
+"Reminds me of the gardens back home, back at the Villa Viti," said Lucius. Aledonus agreed with a nod. The temple-owned slave who had greeted them asked them to please wait as he fetched Reverend-Sister Selena. Aledonus walked over to an olive tree, the grass around it spotted with small blue flowers, and he sat in the shade. Lucius joined him, and there they waited until, accompanied by the same slave, a beautiful, exhausted young woman greeted them. She wore the modest dress and veil of a virgin-priestess of Agapa. 
 
-Some moments later, accompanied by the same servant, a beautiful but exhausted young woman greeted them. She wore the modest dress and veil of a virgin-priestess of Agapa. "You must be Lucius, nephew of Nereus, a pleasure to meet you," she said bowing her head, and then she turned to Aledonus, "and I fear we haven't been introduced at all. I am Reverend-Sister Selena Claudius, overseer of this orphanage."
+"You must be Lucius, nephew of Nereus, a pleasure to meet you," she said, bowing her head, and then she turned to Aledonus, "and I fear we haven't been introduced at all. I am Reverend-Sister Selena Claudius, overseeress of this orphanage."
 
-"And I am Aledonus, an assistant to Nereus," Aledonus replied.
+"And I am Aledonus, an assistant to Nereus."
 
 "You two must be here because of..." She choked on her words. "I am sorry. It is my responsibility to look after these children, to nurture them. To care. They have no one else, and I failed..."
 
@@ -148,7 +153,7 @@ Some moments later, accompanied by the same servant, a beautiful but exhausted y
 
 She smiled delicately, "Your words are kind. Please, how can I help you?"
 
-Aledonus said, "First, Reverend-Sister Selena, I need you to have a servant show Lucius each of the entrances and exits--including any windows--to the orphanage and its grounds so that he can inspect them for any signs of forced entry or lockpicking."
+Aledonus answered. "First, I need you to have a servant show Lucius each of the entrances and exits--including any windows--to the orphanage and its grounds so that he can inspect them for any signs of forced entry or lockpicking."
 
 "It is done. Mouros," she said to the slave, "please accompany Lucius." Mouros and Lucius left.
 
@@ -160,7 +165,7 @@ Aledonus said, "First, Reverend-Sister Selena, I need you to have a servant show
 
 "When exactly did the children start disappearing and how many are missing?"
 
-"Three nights ago, and each night since, one more child would disappear. After the first, I double-checked the locks on the doors, but it didn't seem to do anything. After the second, I stayed up all night to watch over them...but by sunrise, little Rosa was gone anyway. I didn't know what else to do, so I sent word to the high priestess."
+"Three nights ago, and each night since, one more child has disappeared. After the first, I double-checked the locks on the doors. After the second, I stayed up all night to watch over them...but by sunrise, little Rosa was gone anyway. I didn't know what else to do, so I sent word to the high-priestess."
 
 "In these past few days did you hear or see anything suggestive of an intruder?"
 
@@ -180,7 +185,7 @@ Selena thought about the question for a moment. "Well, this is probably irreleva
 
 "That could be a lead, possibly. I'd like to speak with one of the children about these monsters, Reverend-Sister."
 
-She seemed somewhat confused, but led Aledonus to the orphanage's east wing, where the boys were attending their morning lessons. Entering the classroom, she spoke, "I'm sorry for the interruption. I need Ulizyes to speak with the investigator and me for just a moment. Don't worry, nobody is in trouble."
+She seemed somewhat confused, but led Aledonus to the orphanage's east wing, where the boys attended their morning lessons. Entering the classroom, she spoke, "I'm sorry for the interruption. I need Ulizyes to speak with the investigator and me for just a moment. Don't worry, nobody is in trouble."
 
 A boy, six or seven years old, joined them in the hall.
 
@@ -198,7 +203,7 @@ Aledonus asked, "What do these monsters look like?"
 
 "Well, sir, there's different kinds of monsters. Most are like people but made of shadows and the air around them is cold, and when they look at you, most of the time, you can't move not even a little except the eyes. We can move our eyes. Others look like little kids, but their faces are gone. And the biggest and scariest one is a man with black eyes--the eyes are blacker even then the shadows--and he has big horns too."
 
-"You said, the monsters hurt you. Can you tell me how?"
+"You said the monsters hurt you. Can you tell me how?"
 
 Uli said nothing, but he was afraid. His eyes began to redden; he stared at the floor. "I don't want to say nothing more."
 
@@ -208,7 +213,7 @@ Selena said, "Be brave, Uli. This is for the other children too. They need you."
 
 "Shhh, it's okay Uli. They can't hurt you right now. I'm here."
 
-Aledonus sensed that the boy wasn't delusional. Something truly dark did haunt this orphanage. He could feel it; he could feel it in his veins--subtle vibrations. It reminded him of that night only five nights ago.
+Aledonus sensed that the boy wasn't delusional. Something dark did haunted this orphanage. He could feel it; he could feel it in his veins, subtle vibrations. It reminded him of that night five nights ago.
 
 "All we have at night...is the blue lady," said Uli.
 
@@ -222,13 +227,13 @@ A relieved ease washed over the boy, "She's the one who protects us from the mon
 
 "Thank you, Uli, may the gods watch over you tonight," said Aledonus.
 
-Selena kissed his forehead. "Okay, back to your lessons," she said. Once Uli had left, she spoke to Aledonus, "Why did you want to know about their nightmares, if I may ask?"
+Selena kissed his forehead. "Okay, back to your lessons." Once Uli had left, she spoke to Aledonus, "Why did you want to know about their nightmares, if I may ask?"
 
 "I'm not so sure that those are nightmares, Reverend-Sister. Sometimes, the young and innocent bear witness to evil things and they can only interpret it as monsters, but that does not mean the evil they see is unreal. Is it wrong for me to assume that a good portion of these children were orphaned by the Kleoba?"
 
-"It would not be wrong. Most of the recent arrivals lost their parents to Kleoba thugs. Uli's father was a baker, and when he found himself unable to keep paying Mezkyos, he and his wife were stabbed to death."
+"It would not be wrong. Many of the recent arrivals lost their parents to Kleoba thugs, and many more to Kleoba vice. Uli's father was a baker, and he liked to gamble, and when he found himself unable to keep paying Mezkyos, he and his wife were stabbed to death."
 
-"For now, I'll have to settle for keeping it in my mind as I continue the investigation, but I sense that the horned man Uli spoke of may be the one who is kidnapping the children…or at least directly connected to whoever is. Sometimes, demons take an all too human form, Sister."
+"I see. For now, I'll have to settle for keeping it in my mind as I continue the investigation, but I sense that the horned man Uli spoke of may be the one who is kidnapping the children...or at least directly connected to whoever is. Sometimes, demons take an all too human form, Sister."
 
 "What a horrible thought," Selena said. "Who could treat children like that?"
 
@@ -236,11 +241,11 @@ He and Selena returned to the garden and awaited Lucius.
 
 ♦♦♦
 
-"The window shutters show no signs of damage, and Mouros tells me that they have been closed every night. Except for the windows on the second floor--Reverend-Sister's quarters--the windows are all barred. The doors show no sign of forced entry, including the locks, which would not be easy to pick," said Lucius, "so I would have to conclude that whoever is taking the children is either among the world's best lockpicks or has access to the orphanage's key."
+"The window shutters show no signs of damage, and Mouros tells me that they have been closed every night. Except for the windows on the second floor--Reverend-Sister's quarters--the windows are all barred anyway. The doors show no sign of forced entry, including the locks, which would not be easy to pick," said Lucius, "so I would have to conclude that whoever is taking the children is either among the world's best lockpicks or has access to the orphanage's key."
 
 Selena spoke, "Only three people have a key. Myself, the high-priestess, and Mouros. Surely, you don't think one of us is responsible for this?"
 
-"Is there no one else who might have had access to it? Or perhaps stolen it?" replied Lucius.
+"Is there no one else who might have had access to it? Or perhaps might have stolen it?" replied Lucius.
 
 "I keep my keys either on my person or in a strongbox in my quarters at all times."
 
@@ -252,7 +257,7 @@ Selena spoke, "Only three people have a key. Myself, the high-priestess, and Mou
 
 "Perhaps," said Aledonus, "but reverend-sister, I must ask one more time--are you absolutely certain that no one else could have access to a key, even in theory?"
 
-"Well," she said after taking a moment to consider the question, "about two months ago, we did upgrade the locks both on the front-gate and on the back-door. I suppose, theoretically, the locksmith--Nadoros, he's the nearest one--could've made a copy for himself, but it seems so unlikely to me. I don't know...it was a while ago and I can't imagine a motive."
+"Well," she said, taking a moment to consider the question, "about two months ago, we did upgrade the locks both on the front-gate and on the back-door. I suppose, theoretically, the locksmith--Nadoros, he's the nearest one--could've made a copy for himself, but it seems so unlikely to me. I don't know...it was a while ago and I can't imagine a motive."
 
 "It's something; I think we should start there. Maybe he has a secret copy, or someone paid him for one," said Aledonus.
 
@@ -260,9 +265,9 @@ Selena spoke, "Only three people have a key. Myself, the high-priestess, and Mou
 
 ♦♦♦
 
-Stalls and open workshops and eateries lined the side of the street, vendors shouting advertisements at the countless passers-by. The clinking of coin, shuffling of feet, and hawing of mules formed a constant layer over the cacophony of talk.
+Stalls and open workshops, and public fountains and eateries, lined the side of the street, vendors shouting advertisements at passers-by. The clinking of coin, the shuffling of feet, the hawing of mules all mingled with the ever-present cacophony of talk.
 
-Painted plaster and brick buildings, two or three stories high, roofed with red terra-cotta tiles, overlooked the shops. They overlooked relatively clean streets, save the gutters, and the graffiti kept itself to the alleys in this district. The apartments above the shops were more spacious and structurally-sound than those found in the slums of *Old Helyopol* to the south. One thing, however, that this *Artisans' District* had in common with the slums, at least on the streets, was the endless mass of people walking them in the daytime. In fact, it was often the more crowded district, as both visitors to the city and the wealthier residents of the slums preferred to conduct their business here. And on this day in particular, to Aledonus' ear, too many people made too much noise.
+Painted plaster and brick buildings, two or three stories high, roofed with red terra-cotta tiles, overlooked the relatively clean streets--clean save the gutters, and the graffiti kept itself to the alleys here, in Gul Laras. The apartments above the shops offered more space and structural-soundness than those of the insulae of *Old Helyopol*, to the south. One thing, however, that the Artisans' District had in common with the slums, at least on the streets, was the great mass of people walking them in the daytime. In fact, it was often the more crowded district, especially Gul Laras (a neighborhood adjacent to the city's central road), as both visitors to the city and the wealthier residents of the slums preferred to conduct their business here. And on this day in particular, to Aledonus' ear, too many people made too much noise.
 
 "Do you think Mouros might be responsible or involved somehow?" asked Lucius.
 
@@ -270,7 +275,7 @@ Painted plaster and brick buildings, two or three stories high, roofed with red 
 
 "I wouldn't be so quick to dismiss the possibility of coincidence. There's plenty of reasons for orphans to have night terrors. At the same time, there's plenty of monsters--the human kind--ready to make those terrors all too real."
 
-"I will follow wherever the evidence takes us, but I could feel it back in the orphanage--something evil and unnatural is in the air there." Aledonus crossed his arms.
+"I will follow wherever the evidence takes us, but I could feel it back in the orphanage--something evil and unnatural is in the air there." Aledonus dug his hands deep into the pockets of his cloak.
 
 "And I don't doubt that at all, Alé. But you know as well as I that great tragedy and great transgression attract such somethings with or without a sorcerer."
 
@@ -280,7 +285,7 @@ One of the open shops had a sign post hanging over it--*Nadoros Eknadorou: Locks
 
 Lucius nodded, gave him the key, and they approached Nadoros.
 
-The old locksmith had bags around his eyes, and his beard and balding hair were unkempt. "Young gentlemen, how can I be of service?" he said.
+The old locksmith had bags around his eyes, and his beard and receding hair were unkempt. "Young gentlemen, how can I be of service?"
 
 "We're employees of Investigator Nereus Balbus, and we're investigating a case for the Temple of Agapa. Do you mind answering a few questions?" asked Lucius.
 
@@ -294,13 +299,13 @@ As the two talked, Aledonus slipped into the shop and began comparing the keys w
 
 After pocketing the new key, Aledonus looked back to Lucius and Nadoros. The two were still busy. The locksmith was still distracted. He quietly checked the knob; the door was open--a windowless stairwell. He went upstairs, carefully, and found an apartment at the top. It was dark. There was a double bed, a single chair, and only one window covered by closed shutters. The only other piece of furniture in the room was a cheap wooden pantry-cabinet. Upon careful inspection, he noticed a door hidden behind it.
 
-Aledonus paused to listen carefully to the conversation outside. "I assure you, sir, I promise, that I only made the three copies of the same key as requested by the young priestess," spoke the muffled voice of Nadoros.
+Aledonus paused to listen to the conversation outside. "I assure you, sir, I promise, that I only made the three copies of the same key as requested by the young priestess," spoke the muffled voice of Nadoros.
 
 He still had some time. Aledonus lifted the cabinet and pivoted it away from the door, gently putting it back down. The room had a small single bed in it; a quilt adorned by images of horses--a few unicorns too--covered it. Across the floor were scattered little toys--model chariots and horses, a figurine of a little friendly-looking faun, marbles, a couple of ragdolls.
 
 Nadoros had a key. He had a hidden room for a child. It was possible he was responsible, but Aledonus wasn't certain. He had to confront him. He left the apartment and rushed downstairs, making no attempt to close the doors behind him nor to hide the sound of his footsteps. He sped through the shop and interrupted Nadoros, "Do you live here?"
 
-The locksmith's tired but cheerful demeanor disappeared in an instant. He stared silently, angry, at Aledonus and then replied. "Yes. In the apartment above. What you were doing in my home?"
+The locksmith's tired but cheerful demeanor disappeared in an instant. He stared silently at Aledonus a long while. "Yes. In the apartment above. What you were doing in my home?"
 
 "Do you have any children?" asked Aledonus.
 
@@ -310,15 +315,15 @@ Aledonus drew the two keys from his pocket. "You said you only made the three co
 
 "I didn't lie," said Nadoros, "I only made the three. I don't know how you would've found a copy here. For all I know, you put it there."
 
-Lucius remained silent and bemused. Aledonus continued, "Hidden behind your pantry, I found a room full of toys...a child's bed. Stop lying to me. Tell me what you really know, and tell me now."
+Lucius remained silent and bemused. Aledonus continued, "Hidden behind your pantry, I found a room full of toys...a child's bed. Stop lying to me. Tell me what you really know."
 
-The old locksmith was furious--his face red, his worn eyes inflamed. He clenched his fists. "How dare you...you...have no right..."
+The old locksmith--his face red, his worn eyes now inflamed--clenched his fists. "How dare you...you have no right..."
 
 Nadoros suddenly relaxed; he sighed and walked into his shop. He put his arms on a table and looked at the rows of keys hanging on the wall across from him. "Your friend wasn't lying when he said that missing children are common here. It's just a part of life these days." He looked briefly at Lucius, and then turned his attention back to Aledonus. "My granddaughter was all I had left, and I was all she had left. Maybe, someday, you'll know what it's like to be completely alone, investigator, but let me tell you that right now you clearly have *no* idea what it's like...I hid the door behind the pantry because it hurts less to pretend there's no second room." He paused, and then said, "I have nothing more to say to you--either of you. Please, leave."
 
 Aledonus stared at the locksmith for a moment. It wasn't him. Then, he walked away, and Lucius followed. In an alley across from locksmith's shop, he saw a boy watching them from the shadows, but the boy ran off as soon as he had been spotted.
 
-Further down the street, Lucius spoke, "Do you think Nadoros is the one?"
+Further down the street, Lucius spoke. "Do you think Nadoros is the one?"
 
 "No," replied Aledonus. The two kept walking; a few moments later, he continued, "if he was hiding a key he used to kidnap children, he would've hidden it among his inventory or in his apartment. The key was just lying on the ground, eager to be found. It doesn't follow."
 
@@ -342,7 +347,7 @@ Further down the street, Lucius spoke, "Do you think Nadoros is the one?"
 
 "And, uh, was supper okay?"
 
-"Your wife is a good cook." He wasn't used to the Pounosian working-class tradition of eating a small meal near sundown instead of a large meal at mid-afternoon. He had shown up at the young couple's second-floor apartment introducing his aristocratic name, and with a gladius at his side and a pouch of silver in hand--twenty denarii: enough for an amphora full of quality olive oil, enough to have them tolerate him sitting by their window all night, and enough to have them insist he join them for supper. It was probably for the best too; he hadn't eaten since breakfast.
+"Your wife is a good cook." He wasn't used to the Pounosian working-class tradition of eating a small meal near sundown instead of a large meal at mid-afternoon. He had shown up at the young couple's second-floor apartment with a gladius at his side and a pouch of silver in hand. It held twenty denarii: enough for an amphora full of quality olive oil, enough to have them tolerate him sitting by their window all night, and enough to have them insist he join them for supper. It was probably for the best too; he hadn't eaten since breakfast.
 
 The potter stood ready to blow out the last candle in their main room and enter his bedroom. "Should..." he said pausing, "should I blow this out or not?"
 
@@ -354,7 +359,9 @@ The potter stood ready to blow out the last candle in their main room and enter 
 
 The sky grew darker. Aledonus watched over the orphanage's front-gate across from him, across the road. Lucius was in an alley on the other side of the orphanage, watching the back-door. In the relative quiet of night, he was within yelling distance. Aledonus saw a few hired servants leave in the waning light of dusk, and then Mouros locked the gate behind them. Hours passed. No one else left, and no one entered.
 
-The city noise had died down. Occasional carts or red-cloaked watchman patrols, carrying their torches and wearing their bronze helmets, were the only exception to his solitude tonight, but this solitude was not pleasant. Earlier, he had kept his mind busy with the investigation, then with sharpening his sword and doing his exercises in Nereus' courtyard, and when there was nothing left to do but there were still hours in the day, he lost himself in Nereus' library. There he read scrolls on history, of the old heroes. He had found a pristine copy of The *Redemption of Heror* by Omon, a favorite of his. Now though, he was at this stranger's window, watching in silence.
+The city noise had died down. Occasional carts or red-cloaked watchman patrols, carrying their torches and wearing their bronze helmets, were the only exception to his solitude tonight, but this solitude was not pleasant. Earlier, he had kept his mind busy with the investigation, then with sharpening his sword and doing his exercises in Nereus' courtyard, and when there was nothing left to do but there remained yet hours in the day, he lost himself in Nereus' library. There he read scrolls on history, of the old heroes. He had found a pristine copy of The *Redemption of Heror* by Omon, a favorite of his. 
+
+Now though, he sat at this stranger's window, watching in silence.
 
 *You are alone, Aledonus*. Intrusive thoughts, almost like voices. *Truly and truly alone*.
 
@@ -362,11 +369,11 @@ The city noise had died down. Occasional carts or red-cloaked watchman patrols, 
 
 *You are nobody!*
 
-He tried to ignore it.
+He tried to ignore them.
 
-*I'm going to eat these little ones yum yum yum...and you can't do anything about it,* another giggled. *Whatever was going on in the orphanage was no mere nightmare*.
+*I'm going to eat these little ones yum yum yum...* another giggled. Whatever was going on in the orphanage was no mere nightmare.
 
-*Your mother and father and big brother are all dead, lost forever in the darkness of the abyss, from which there is no escape! Hahaha! There is no escape*.
+*They're all dead, lost forever in the darkness of the abyss, from which there is no escape! There is no escape!*
 
 They were taunting him.
 
@@ -374,9 +381,9 @@ They were taunting him.
 
 *And so are you!*
 
-In his periphery, on the road, he saw the shadows dancing, and then the front gate opened, and the shadows dissipated in an instant. The subtle remaining sounds of the night went completely silent. The moonlight dimmed. Out of the gate, carrying a single flower, walked Uli. A man, carrying a large and empty sack, stepped onto the road and into Aledonus' sight.
+In his periphery, on the road, he saw the shadows dancing, and then the front gate opened, and the shadows dissipated in an instant. The few remaining sounds of the night went completely silent. The moonlight dimmed. Out of the gate, carrying a single flower, walked Uli. A man, carrying a large and empty sack, stepped onto the road and into Aledonus' sight.
 
-The window was too small to jump through. Aledonus sped across the room, pushing through the apartment door. He skipped down the stairs and ran onto the street. He saw Uli and the man talking, and drew his gladius. "Back away from the child!"
+The window was too small to jump through. Aledonus sped across the room, pushing through the apartment door. He lept down the stairs and ran onto the street. Uli and the man talked, and Aledonus drew his gladius. "Back away from the boy!"
 
 The man dropped the bag and darted into the narrow streets, and he disappeared before Aledonus could give chase. Uli stayed where he was, confused, and Aledonus approached him, sheathing his blade. "What are you doing out here, Uli?" he asked, kneeling and grabbing the boy's shoulders. The boy was afraid now.
 
@@ -388,19 +395,19 @@ The man dropped the bag and darted into the narrow streets, and he disappeared b
 
 Aledonus looked at the flower in his hand--poisonous nightshade.
 
-"Now they're going to hurt me, sir," the boy began to cry.
+"Now they're going to hurt me, sir." The boy began to cry.
 
-Lucius had shown up, his sword in hand.
+Lucius had shown up, his own gladius in hand.
 
 "Listen to me, Uli," said Aledonus, "I need you to tell me what you were doing in the alley, across from the locksmith. I saw you earlier today."
 
 "No...I can't. Sister Selena told me...told me not to tell no one," he managed to say between sniffles.
 
-Aledonus pulled the key from Nadoros' shop out of his pocket. "Did you put this key in the locksmith's shop, Uli?"
+Aledonus pulled the key from Nadoros' shop out of his pocket. "Did you put this in the locksmith's shop, Uli?"
 
 The boy nodded. "Sister Selena told me to."
 
-Turning his head to the orphanage's second floor, he saw candle-light glow through the unbarred translucent windows of Selena's quarters. He saw a woman's silhouette, and when he returned his eyes to the road, the shadows had returned. They were hissing and cackling as they slowly approached. Lucius didn't see them, but Uli clung to Aledonus' tunic and cloak. From their midst emerged the horned man.
+Turning his head to the orphanage's second floor, he saw candle-light glow through the unbarred translucent windows of Selena's quarters. He saw a woman's silhouette, and when he returned his eyes to the road, the shadows had returned. They hissed and cackled as they slowly approached. Lucius didn't see them, but Uli clung to Aledonus' tunic and cloak, for he did, and so did Alé. From their midst emerged the horned man.
 
 "Uli," whispered Aledonus, "I won't let them touch you."
 
@@ -414,50 +421,50 @@ The boy calmed a little, and loosed his grip; Aledonus rose to his feet and once
 
 Lucius went over to Uli and spoke to Aledonus. "What are you going to do?"
 
-"It's Selena. She's the one doing this, and there's something dark, and something powerful, happening in that room up there. I need you to take Uli to safety. I need to confront her."
+"It's Selena. She's the one doing this, and there's something dark, and powerful, happening in that room up there. I need you to take Uli to safety. I need to confront her."
 
 Lucius wanted to say something. Perhaps *let me help you* or *you're in no state to do this alone*, but what he said instead was, "Draconus keep you, Alé."
 
 ♦♦♦
 
-One last door was before him at the top of one last staircase. He could hear his heart beating in the door's wood. Something vibrated violently behind it; buzzing racked his ears. He put his hand on the brass knob. It was hot. He turned it, and as it opened, red light flooded out, and the air was thick with some sour incense--the fragrance of frankincense mixed with the smell of sulfur and rotting meat. Scarlet candles, wax melting, filled the tables and shelves and even the floors. The walls were covered in strange glyphs written in dark red, crusty pigment; the language was alien.
+One last door stood before him at the top of the last staircase. He could hear his heart beating in the door's wood. Something vibrated violently behind it; buzzing racked his ears. He put his hand on the brass knob. It was hot. He turned it, and as it opened, red light flooded out, and the air was thick with sour fragrence--frankincense mixed with the sulfur and rotting meat. Black candles, wax melting, filled the tables and shelves and even the floors. The walls were covered in strange glyphs written in dark red, crusty pigment; the language was alien.
 
 On the ground, a large seal was drawn in chalk. He saw the back of a woman, wearing only a silken veil on her head, sitting cross-legged in the center of the seal, whispering things Aledonus could not understand--a scroll open in front of her.
 
-She stood and turned around, presenting herself to him. Her skin was smooth and white like the full moon. Its beauty stung at his eyes, like an acid. "Hello, prince," she spoke. It was the sweet voice of Reverend-Sister Selena. She walked to him, and placed her hand on his chest. His heart was filled with a burning coldness, and it raced with unwelcome desire. She whispered, "*Baud-Zharatmoi*". Then she gently kissed his lips, and he became still and afraid. His sword fell from his hand. As Selena backed away from him, he found himself standing as if a statue. He could not move his arms or his legs. He could not move his fingers or even his mouth--only his eyes.
+She stood and turned around, presenting herself to him. Her skin was smooth and white like the full moon. Its beauty stung at his eyes, like an acid. "Hello, prince," she spoke. It was the sweet voice of Reverend-Sister Selena. She walked to him, and placed her hand on his chest. His heart filled with burning cold, and it raced with unwelcome desire. She whispered, "*Baud-Zharatmoi*". Then she gently kissed his lips, and he became still and afraid. His sword fell from his hand. As Selena backed away from him, he found himself standing as if a statue. He could not move his arms or his legs. He could not move his fingers or even his mouth--only his eyes.
 
-"Why?" she said. "That is what you want to know, Aledonus Macander." She returned to the center of the seal. "I should have suspected you would see through the planted key trick. But, *my* prince is always hungry, always yearning, and I dare not stop the flow tonight...not even for one night."
+"Why?" she said. "That is what you want to know, Aledonus Macander." She returned to the center of the seal. "I should have suspected you would see through the planted key. But, *my* prince is always hungry, always yearning, and I dare not stop the flow tonight...not even for one night."
 
-She smiled at Aledonus. "But why?" she continued. "The question gnaws at the naive, at the great multitude of children that is the people of this world. You stare into the great void above in the dead of the night, and you see the stars that dot the blackness, and you do not understand. You hope that out in the great unknown the mystery which awaits you is some hidden good, some forgotten and salvific answer, to deliver you from the...pain? Is that what bothers you people about this world? For me it wasn't so much pain as its tedium. It's boring; it's so...endlessly...dissatisfying.
+She smiled at Aledonus. "But why?" she continued. "You stare into the great void above in the dead of the night, and you see the stars that dot the blackness, and you do not understand. You hope that out in the great unknown the mystery which awaits you is some hidden good, some forgotten and salvific answer, to deliver you from the...pain? Is that what bothers you people about this world? For me it wasn't so much pain as its tedium. It's boring; it's so...endlessly...dissatisfying.
 
 "But let me to tell you something, prince. I have looked into the void longer than you could know, and I have seen the great mysteries of the cosmos. The light is what men know, it is the games of right and wrong you frantically play. It is good manners and quaint prayers and chastity and *morality*. The darkness is what truly is. It is the ineffable and supreme impenetrable reality. It takes all of our dreams and our hopes and it smothers them and spits on them and laughs and then it moves on. And it...it is so... seductive. I have seen its face, my handsome prince. Its body, divine. Its virility--inexhaustible. I was once a girl, long ago, and the darkness...it made me a woman."
 
-Selena closed her eyes and sighed, and she let out a strange laugh--ecstasy. "The darkness is my love and my liberator. Not my will, but its be done! And then tremble, you, and behold my majesty, the overwhelming incomprehensibility of it in me, its most adoring handmaiden." She came out of her trance, and whispered another alien word. Her face became like that of Aledonus' mother, and he felt a spear pierce his heart. Even in his paralysis, tears flowed from his eyes.
+Selena closed her eyes and sighed, and she let out a strange laugh--ecstasy. "The darkness is my love and my liberator. Not my will, but its be done! And then tremble, you, and behold my majesty, the overwhelming incomprehensibility of it in me, its most adoring handmaiden." She came out of her trance, and whispered another alien word. Her face became like that of Aledonus' mother, and he felt a spear pierce his heart.
 
-Selena spoke. "Shhhh...little Alé, do not cry." She laughed. "Helena is now with my dark prince, free." Aledonus struggled with all his might to move, perhaps just a twitch, even a single finger--he was going to kill her--but no matter what he did, nothing. "I did what I did, Alé...I had the demons torment the children, and then played with their little hearts in guise of the kind blue lady, and then betrayed them and delivered to the Kleoba to be tortured, sold, and killed because...I fucking hate them."
+Selena spoke. "Shhhh...little Alé, do not cry." She laughed. "Helena is now with my dark prince, free." Aledonus struggled with all his might to move, perhaps just a twitch, even a single finger, but no matter what he did, nothing. "I did what I did, Alé...I had the demons torment the children, and played with their little hearts in guise of the kind blue lady; I betrayed then betrayed them and delivered to the Kleoba to be tortured, sold, raped, and killed because...I fucking hate them."
 
-She covered her mouth as she chuckled. "It's actually funny how desperate they are for a mother--any mother. I guess that's how orphans are." She looked into his eyes. "Alé."
+She covered her mouth as she chuckled. "How desperate they are for a mother--any mother. I guess that's how orphans are." She looked into his eyes. "Alé."
 
 From a shelf, she grabbed a small knife. All smiling and laughing stopped. "Aledonus," she said holding the knife up so that he would see it, "I am going to torture you until you die now." Tenderly, she kissed his cheek, and then, where she had kissed, she cut his skin, and his blood began to flow.
 
-The drop of his blood trickled from his fresh wound, and followed the subtle contours of his face, then touched the corner of his lips. Like water to the parched, the blood freed them from their bondage. Aledonus could speak, "See this blood, hag." He coughed; red spittle spattered the floor. Selena backed away, confounded; a wind came through the open door and her veil came off. Her hair turned from brown to gray. Her breasts sagged and her skin became covered in warts and wrinkles. And her face was no longer Helena's.
+The drop of his blood trickled from his fresh wound, and followed the subtle contours of his face, then touched the corner of his lips. Like water to the parched, the blood freed them from their bondage. Aledonus could speak, "See this blood, hag." He coughed; red spittle spattered the floor. Selena backed away, confounded; a wind came through the open door and her veil came off. Her hair turned from brown to gray. Her breasts sagged and her skin became warted and wrinkled. And her face was no longer Helena's.
 
-The priestess looked at his wound. She recoiled from it. Selena closed her eyes. "I said look, whore of the darkness, and be afraid. By my blood, I *command you*, release me!"
+The priestess looked at his wound. She recoiled from it. Selena closed her eyes. "By my blood, I *command you*, release me!"
 
-He could feel the stillness disturbed, its grip shaky. He moved his fingers, and repeated, "By my blood, I command you, release me!" His arms were coming loose. "By my blood, I command you, release me!" His bonds shattered. He dropped to the floor, and picked up his sword. Firmly grasping its handle, he lunged at Selena, and pushed the blade through the sorceress' rancid heart. Fire in his eyes, he looked upon her, and she was afraid, for she did not understand. Then, her pupils grew and she died.
+He could feel the stillness disturbed, its grip shaky. He moved his fingers, and repeated, "By my blood, I command you, release me!" His arms were coming loose. "By my blood, I command you, release me!" His bonds shattered. He dropped to the floor, and took his sword. Firmly grasping its handle, he lunged at Selena, and pushed the blade through the sorceress' heart. Fire in his eyes, he looked upon her, and she was afraid, for she did not understand. Then, her pupils grew, and she died.
 
-Aledonus withdrew his sword. An old crone laid still, her face frozen in horror. He was tired, and dizzy; he slowly left the room, and then the building, and in the courtyard the moonlight washed over him. The shadows and horned man were all gone. He made his way to the olive tree, surrounded by the little blue flowers, for it reminded him of home. He sat against its trunk, and laid his sword by his side. He felt a warmth, and began to cry.
+Aledonus withdrew the gladius. An old crone lay dead. He was tired, and dizzy; he slowly left the room, and then the building, and in the courtyard the moonlight washed over him. The shadows and horned man were all gone. He made his way to the olive tree, surrounded by the little blue flowers, for it reminded him of home. He sat against its trunk, and laid his sword by his side. He felt a warmth, and began to cry.
 
 When he was a child, he had once climbed into the old apple tree to get some fruit for his friends from the top of the tree, for he had heard it tasted best there. He grabbed an apple from the highest branch, but then he slipped and he fell, and his mother came to him and held him, and she comforted him. His father, Almius, was there too, and he came over to check to see if Alé was okay. Alé opened his hand before his father, and offered him the little red apple from the top of the tree. Almius took it, and smiled, for he was proud of his boy, and he joined his wife and his son in the shade.
 
-Aledonus fell asleep, at peace for the first time in five days.
+Aledonus fell asleep, at peace for the first time since he left the Villa Viti.
 
 <br>
 
 **Chapter II**\
 01-02 Early Spring IA129
 
-The House of Delight: where the sensuous pleasures of the world--music, alcohol, food, flesh, and spectacle, normally enjoyed only by the wealthy--were shared generously by Mezkyos Ekganta with the common man. A fresco painted on the wall above its main entrance displayed a nude woman holding an overflowing goblet of red wine, and inside everything excited the senses. The air was a complex and relaxing haze, lavender and spice and baking bread and a hint of perspiration. In it, the sounds of exotic instrumental music, lyres and skin drums, carried itself to the ears of the tavern's patrons. The eyes were drawn to women dancing about in thin but colorful fabrics, and the light of candles and lanterns within bounced off of their brass jewelry. Beer and wine flowed without hesitation, and no belly wanted for food.
+The House of Delight: where the sensuous pleasures of the world--music, alcohol, food, flesh, and spectacle, normally enjoyed only by the wealthy--were shared generously by Mezkyos Ekganta with the common man. A fresco painted on the wall above its main entrance displayed a nude woman holding an overflowing goblet of red wine, and inside everything excited the senses. The air was a complex and relaxing haze, lavender and spice and baking bread, and a hint of perspiration. In it, the sounds of exotic instrumental music, lyres and skin drums, carried itself to the ears of the tavern's patrons. The eyes were drawn to women dancing about in thin but colorful fabrics, and the light of candles and lanterns within bounced off of their brass jewelry. Beer and wine flowed without hesitation, and no belly wanted for food.
 
 But right now, the morning sun watched over Helyopol, and its rays penetrated even into the tavern. The pleasures of the world would have to wait for dark, and the House of Delight was mostly empty, save for its workers and a few vagrants and their drinks.
 
@@ -467,7 +474,7 @@ Amnarillaeus jingled a pouch of coins in front of Mikhô. "Let's have a chat, th
 
 The tavernkeeper stared at the pouch, then said, "Of course, my friends. Please, follow me." He took three clay cups and a jug of wine from the counter and walked over to a lone table in a corner, away from anyone else. He began pouring Nereus' cup, but Nereus stopped him and Amnarillaeus did too. "Oh, this *is* serious," said Mikhô, smirking.
 
-"I am afraid it is," said Nereus. Mikhô poured himself a cup and began to drink. "One of our informants at the docks told us this morning that he had seen a certain Naevius Micu enter this tavern. The man may be using an alias. Regardless, we have reason to believe he was carrying a certain red diamond, which is of...irreplaceable...sentimental value to my client. Now, Mikhô, I know that your eyes and ears miss nothing within these walls, and so it would be a great kindness to me if you could tell me anything about the whereabouts of that red diamond."
+"I am afraid it is," said Nereus. Mikhô poured himself a cup and began to drink. "One of our informants at the docks told us this morning that he had seen a certain Naevius Micu enter this tavern. Naevius may be using an alias. Regardless, we have reason to believe he was carrying a certain red diamond, which is of...irreplaceable...sentimental value to my client. Now, Mikhô, I know that your eyes and ears miss nothing within these walls, and so it would be a great kindness to me if you could tell me anything about the whereabouts of that red diamond."
 
 "You are in luck," replied Mikhô, "I did see a man hand off a red diamond last night. He tried to be guileful about it, but he had drunk liberally while nervously awaiting the man to whom he later gave said diamond. This must have been your Naevius."
 
@@ -573,25 +580,25 @@ His eyes had been torn from him. He swam blind in an endless black ocean under s
 
 *Awaken, Aledonus*.
 
-He opened his eyes. He saw the purple of the dawn through the leaves of the olive tree. Lucius, Amnarillaeus, and Nereus were with him. Mouros was too, but at a distance. "Are you alright?" asked Lucius.
+He opened his eyes. He saw the purple of the dawn through the leaves of the olive tree. Lucius, Amnarillaeus, and Nereus were with him. Mouros was too, but at a distance, as were several watchmen. "Are you alright?" asked Lucius.
 
 He nodded.
 
 "What happened last night?" asked Nereus. He held a clean tunic, and offered it to Aledonus, who accepted it.
 
-He then took a moment to collect his thoughts, amid a foggy mind, before answering. "It was Reverend-Sister Selena. She used sorcery to trick the orphans into leaving at night, right into the hands of the kidnappers--Kleoba thugs."
+He then took a moment to collect his thoughts, amid a foggy mind, before answering. "It was Reverend-Sister Selena. She used sorcery to trick the orphans into leaving at night, right into the hands of the kidnappers--Kleoba thugs. They're disappearing the children in this city."
 
 "I took a cursory look at her quarters," said Amnarillaeus. "Obvious signs of black magic, but the corpse I found was that of an old woman. Selena was young."
 
 "No," Aledonus said, "She was using sorcery to hide her true appearance."
 
-Amnarillaeus turned to Nereus, and said, "We need to do a careful examination of those quarters. Selena may be a *reliquarian*. It's a serious possibility, considering the circumstances."
+Amnarillaeus turned to Nereus, and said, "We need to do a careful examination of those quarters. Selena may be a *reliquarian*, Youlye. It's a serious possibility, considering the circumstances."
 
 A flash of fear appeared, for a fraction of a moment, and then disappeared on Nereus' face at the mention of that word. "Maybe," he said. "You go ahead and get started, I'll be up there in a moment."
 
 "Who is Youlye?" asked Lucius, who had been examining Aledonus for any wounds.
 
-"She is a sorceress we've been hunting for almost thirty years now," said Nereus softly. "She's a body-hopper. Won't die until we find and destroy her 'reliquary'." He then addressed Aledonus. "Are you sure that the dead woman is Reverend-Sister Selena? This won't be easy to explain..."
+"A sorceress we've been hunting for almost thirty years now," said Nereus softly. "She's a body-hopper." He then addressed Aledonus. "Are you sure that the dead woman is Reverend-Sister Selena? This won't be easy to explain..."
 
 "I am certain. If you and Mouros examine her carefully, he'll recognize her face."
 
@@ -609,7 +616,7 @@ He was hurt, betrayed on a level which shattered reality as he knew it. To even 
 
 "Yes, I am sure. I feel fine; I'm not even tired."
 
-"Okay, good. Good...Lucius, take Aledonus to the baths--relax a bit, clean yourself up--and then return to the house. I'll be by later." He handed Aledonus the clean tunic, then put his hands on Aledonus' shoulders. "You did well." And then he left to enter the orphanage.
+"Okay, good. Good...Lucius, take Aledonus to the baths--relax a bit, clean yourself up--and then return to the house. I'll be by later." He handed Aledonus the clean tunic, then put his hands on Aledonus' shoulders. "You did well." Then he left to enter the orphanage.
 
 Mouros had been silently standing, unsure of what to do. He broke off his glare and avoided Aledonus' eyes. "What would the kind woman you once knew have you do?" said Aledonus.
 
@@ -647,7 +654,7 @@ Vorena shook her head in silence, and Lucius was confused. "Excellent!" said Var
 
 On the road back to the house of Nereus, Lucius asked Aledonus, "Why did you accept the procurator's offer? You know that the high priestess was right--this can only set them up for disappointment."
 
-At the edge of the Golden Hills district, atop a hill outside the city proper, the two of them stopped and rested on a limestone bench, overlooking the many streets and buildings below--from clusters of thatch-roofed mudbrick shacks, to towering insulae apartment complexes, to temples of marble, and countless plaster-walled houses like Nereus'. Aledonus answered, watching the sun set over Helyopol. "Selena played a cruel game with the orphans. She was even worse than the monsters in Old Holtarna's stories, the ones he used to tell us as children. Those monsters would frighten and kill, but Selena dangled hope in front of those orphans. She would have hope become her plaything, and in doing so mock Heaven.
+At the edge of the Golden Hills district, atop a hill outside the city proper, the two of them stopped and rested on a bench, overlooking the many streets and buildings below--from clusters of thatch-roofed mudbrick shacks, to towering insulae apartment complexes, to temples of marble, and countless plaster-walled houses like Nereus'. Aledonus answered, watching the sun set over Helyopol. "Selena played a cruel game with the orphans. She was even worse than the monsters in Old Holtarna's stories, the ones he used to tell us as children. Those monsters would frighten and kill, but Selena dangled hope in front of those orphans. She would have hope become her plaything, and in doing so mock Heaven.
 
 "Helyopol does likewise. Her rulers invoke the names of gods, of virtues, and of all good things to justify keeping her people from the realities those names represent. They name hope in deception to keep men from hoping in truth. They keep the spirit of the people fixated on phantasms as the Kleoba preys upon them. They have become as livestock, and false hope is one means--an irreplaceable means--by which both Selena and Helyopol have controlled their herd. 
 
@@ -658,8 +665,6 @@ Lucius grinned; a new spirit had strengthened his friend. "So you have a plan."
 The corner of his lips curled upward, ever so slightly. Aledonus replied, "Yes, I have a plan." He then turned from the sunset to Lucius. "And I would ask your help. You, Amnar, and Aleanna are all I really have left. Are you in?"
 
 "To the very end, Alé."
-
-"Thank you, my friend."
 
 They watched the sunset together a while longer, in silence, and when the moment passed, the two rose from the bench and continued their journey home.
 
@@ -780,7 +785,7 @@ Lira summoned a false smile from within, and she leaned down to him, and gave hi
 
 "It's just a diamond," Mezkyos said. "But all the same, we need to make sure this reaches Nemon. Whatever it is, it's important to him, and I don't ever want to see that madman angry. You remember what he did to the Galdienese."
 
-And she did. She remembered when the Galdienese refused to submit to Nemon when he entered the city with his bandit-army. She remembered when her first love, Dareon, was killed fighting them when Nemon ordered Mezkyos to war with them. She remembered accompanying Mezkyos' men, after they won, as they demanded each Galdienese family relinquish a child of their choice or be slaughtered. 
+And she did. She remembered when the Galdienese refused to submit to Nemon when he entered the city with his bandit-army. She remembered when her first love, Dareon, died fighting when Nemon ordered Mezkyos to war with them. She remembered accompanying Mezkyos' men, after they won, as they demanded each Galdienese family relinquish a child of their choice or be slaughtered. 
 
 She remembered delivering the Galdienese children across the Pounosian countryside to the gates of Huporpol, where they would be sacrificed to devils--the first such delivery. She remembered meeting Nemon, who came out to greet her, his pitch-black right eye and blood-spattered skin, and his brilliant smile. It was not a madman's smile, but a warm and tender smile. The same smile that Mezkyos and Dareon had shown her many times. 
 
@@ -843,13 +848,63 @@ Lalus rolled his eyes again. "Given your surname, I thought you'd be more fond o
 <br>
 
 **Chapter IV**\
-26 Late Winter IA129 
+17-26 Late Winter IA129 
 
-Dread. A cold, invisible hand pressed Aledonus into his bed. Its electric tendril fingers caressed and choked every fiber of his body, and Dread was in the corner staring at him, sitting hunched on a table. Its body a writhing of worms, from its mouth tentacles hung, moving gently about in the air as if in some thick fluid, and from the three black eyes on either side of its head, Dread beheld Aledonus and whispered its wordless song.
+Duty had called him home. Aledonus stood, accompanied by a handful of slaves and purple-cloaked Mirmidon guardsmen. He hesitated to knock on the iron gate which led into the courtyard of the great manor of the Macandri, in the inner city of Macandria Urbecora. He had not seen his family since the end of the war, and then only briefly, and it had not ended well. He had kept, minimally, in-touch with his sister, brother, and mother through correspondence. He had not exchanged a single word with his father in over three years.
 
-His door opened slowly and deliberately; he could see it open but could not hear it. A man in the segmented plate armor and purple cloak of the Mirmidon Guard entered--this man had sworn to protect the Macander family, but he was not here as a protector. The guardsman had his gladius in-hand. He approached Aledonus awkwardly, seeing in the moonlight that his mark's eyes were open, following him, and yet the body did not move.
+Aledonus tried to forget and move on--in the libraries and lecture halls, in the beaches, and in the parlors--at the University of Gora. He had told his family that he would write a history, that he would teach at the university, under the tutelage of Old Holtarna. Several of his ancestors had done similarly, reaching positions of academic esteem, and so he met with little vocal protest, but also little approval. It had kept him busy. He had tried to make new friends, and even to fall in-love. But in truth, pleasant though it had all been, life had lost its salt.
 
-He stood over Aledonus and raised his blade high, but before he could thrust down, someone darted in through the door and slammed the guardsman into the wall, and stabbed him several times in the head and throat. Arcturus dropped his dagger and grabbed onto Aledonus' bed to lift himself to his feet. He bled profusely from a wound in his side; his skin was pale. Dread fled through the window and Aledonus jumped from his bed, grabbed the sheets, and pressed them against his older brother's wound.
+When the summons from his father's freedman had arrived, he did not resist them. He put aside his work, and booked passage on a ship to Aestia the next day. Now, he stood unmoving before his father's door. His bodyslave cleared his throat loudly, and Aledonus took in-hand the brazen lion-head knockers, and knocked. A moment later, they opened to the same marbled courtyard of his adolescence, the pool in its center flanked by two statues, one of Draconus and one of Heror, and by colonnaded wings. It had hardly changed at all. Guards and servants occupied it, some moving about the manor grounds, and other there for his sake, and they ushered him in. Opposite the gate, in the portico, the ebony doors of the manor proper swung open.  
+
+Upon catching sight of him, Helena ran around the pool, lifting her stola so as she did, so as not to trip, to embrace her son, her daughter Aleanna following just behind. They let him know how much they had missed him, and they meant it.
+
+"I missed you to," Aledonus said. Almius stood at some distance, and almost smiled at his son. They shared no words. When the immediate joy of his return had passed, Almius returned to the manor house. When the women and Aledonus entered as well, he had already returned to his study. As the Doxe of the United Republics, he had much work to do, many papyri to read and write, many people to meet.
+
+The entrance hall was largely empty. There were rows of standing lanterns, holding dishes of dancing fire. The black-and-white checkered marble floor stretched into a labyrinth of corridors and rooms which only experience could efficiently navigate. Frescoes of the ancient history of the Macandri lined the walls--from the legends of Heror himself, to the heroes of the first Aestian republics, to Hupatos the Conqueror and his son Vitus Macander, founder of the Republic. In their shadow, busts of each patriarch lined the left wall, between columns, between lanterns. On the right, their wives (or mothers, if they never married) mirrored them.
+
+"Where is Arcturus, mother?" Aledonus asked.
+
+"At the Senatorial Temple, helping gather people for a meeting of your father's consilium. He will back afterward, in a few hours, for dinner; he is so looking forward to seeing you again, Alé."
+
+Household servants moved his things to his room, upstairs somewhere. He spent some time listening to his mother and sister speak of recent affairs in the capital and in their lives. Then, he wandered about the manor's library, alone, until dinner. Aledonus had feared the meal would prove difficult, tense and awkward, but it did not. Neither he nor his father made any effort to speak. The others asked plenty of questions, wanting to know all about his mundane little adventures in Gora. He told them about the scholars, and about Holtarna. He told them of the archaeological expedition into the jungles of southern Taurom. He spoke of Ariela, and of Lucius' visit, the drama it entailed, and their reconciliation on the Goran docks.
+
+Throughout, Almius nodded, smiling whenever he saw his family laughing. He asked no questions of his own, though he sometimes wanted to. He had loved history himself as a younger man, and the university. When he did speak, he did so only to clarify to Aledonus what he expected of him in the coming days. Aledonus nodded, and he promised to obey.
+
+In the evening, Helena showed Aledonus to his old room. Like his parents' room, or that of Aleanna or of Arcturus and his pregnant wife, it sat atop the entrance hall, an interior balcony connecting them. Moonlight and starlight, from the compluvium above, lit their way. At his door, Aledonus thanked his mother again, but before he entered, she stopped him with a touch, and she said, "Please try to find it in yourself to forgive your father while you're here. He is not an evil man." She smiled in that way which made it difficult to refuse her.
+
+"I've forgiven him, mother, it has been a long time," he replied.
+
+She, in-turn, gave him a skeptical expression, cocking her head.
+
+"You know I am not wise in these matters of the heart. What would you have me do?"
+
+She took her son's hands in hers and wished him a good night, and then she departed for her and Almius' room.
+
+In the following days, Aledonus did several things to aid his father in his re-election as head of the Republic. Almius sought to win the House of Macander a fifth term as doxe: three for Faustus, his late brother, and, hopefully, two for himself. Aledonus stood behind him, alongside his family, when Almius made his speeches in the fora of the Urbecora, his rhetoric ever pragmatic and calm. He presented the same stoic face to his people that Aledonus had always known, ever since they had left the Villa Viti. Aledonus accompanied his father to meetings of the Senate and of his father's consilium. He aided his father in sacred sacrifices, which, as doxe, were his duty to perform. Aledonus held censors and candles; he sang incantations, and presented his father with clean clothing when the blood of lambs and bulls stained it. Aledonus listened as augurs and oinomancers spoke their oracles to Almius. He and his brother stood guard, alongside the Mirmidons, when their father traveled about the city.
+
+On his ninth night in the capital, Aledonus sat at the desk in his bedroom, reading some codex when he heard a knock upon his door. He rose and opened it. It was, to his surprise, Almius. "Son," he said, as a greeting.
+
+"Father," Aledonus replied.
+
+"I won't be long, I promise." He wandered to the desk, and examined the codex. "Valerian Remus. *A History of the Heremyoic Wars*. A fine account, written by a veteran and officer. He is prone neither to exaggeration in his figures, nor to too overt a bias in his rhetoric, though he remains a solid Aestian historian."
+
+"Indeed. I chose it from our library for that very reason. Without endorsing the Anax-Khubor, he does not shy from describing his virtues."
+
+"How could have our mighty Republic been brought nearly to its knees by a man without virtue? We should not be so quick to deny our enemies their strengths, lest we begin to deny our own." Almius put the book back down. "I just wanted to thank you for standing by me these past few days. I don't have the gregarious quality that your uncle Faustus had. Truthfully, I rather hate campaigning, and elections; I feel more a functionary than an elected official. Having my family with me, it reminds me of why I bother with it at all. So...thank you, my son." He offered Aledonus a warm smile, and left. But at the room's threshold, he turned around once more. "I know that decisions I've made have...hurt you...a lot. I am sorry. I wish I had never caused you such pain."
+
+Aledonus tried to reply, but he did not know what to say. So he nodded instead. When the lump in his throat passed, as his father turned away, he said, "I'll see you tomorrow, old man."
+
+Almius nodded, and closed the door.
+
+♦♦♦
+
+Dread. A cold, invisible hand pressed Aledonus into his bed. Its electric tendril fingers choked his every fiber, and Dread sat in the corner, staring. Its body a writhing of worms, from its mouth, tentacles hung, moving gently about in the air as if in water. From the three black eyes on either side of its head, Dread beheld Aledonus and whispered its wordless song.
+
+In the middle of the night, his door opened slowly, deliberately; he could see it open but could not hear it. And he could not move. A man in the segmented plate armor and purple cloak of the Mirmidon Guard entered; this man had sworn to protect the Macander family, but he was not here as a protector. He wondered if he dreamed or if he was awake. The guardsman had his gladius in hand. He approached Aledonus awkwardly, nervous, seeing in the moonlight that his mark's eyes were open, following him, and yet the body remained still.
+
+"Miodmo," he said, "there's been an attack on the manor. Come with me."
+
+With tremendous effort, Aledonus shook his head. The guardsman proceeded to the edge of the bed. He stood over Aledonus and raised his blade high, but before he could thrust down, someone darted in and slammed him into the wall, and stabbed him in the head and throat. Arcturus dropped his dagger and grabbed onto Aledonus' bed to lift himself to his feet. He bled from a wound in his side, his skin sickly pale. Dread fled through the window and Aledonus jumped from his bed, grabbed the sheets, and pressed them against his older brother's wound.
 
 "Alé," said Arcturus, struggling to speak. "Listen to me..."
 
@@ -867,7 +922,7 @@ Aledonus finished cutting his sheets, and began to wrap them around his brother.
 
 "I have to try. She's our sister."
 
-"Father called me to his side as he died. He spoke but three words--your name, the name of Amnarillaeus, and *the diamond*. You must meet Amnarillaeus immediately. Flee, and meet him, and tell him these three words; it is our father's dying will. You must do it."
+"I saw our father as he died. He spoke but three words--your name, the name of Amnarillaeus, and *the diamond*. You must meet Amnarillaeus immediately. Flee, and meet him, and tell him these three words; it is our father's dying will. You must do it."
 
 Naevius arrived, in his armor, sword drawn.
 
@@ -883,9 +938,9 @@ Naevius arrived, in his armor, sword drawn.
 
 He did not answer, but approached. "May your spirit find its way to the gentle meadows of Arcadia, Master Aledonus."
 
-Naevius swung; Aledonus dodged, and Arcturus grabbed Naevius' leg and, pulling it, brought him to the ground. "Alé, flee!" He pulled Naevius' body toward his, and Naevius drove his sword into Arcturus.
+Naevius swung. Aledonus dodged. Arcturus grabbed Naevius' leg and, pulling it, brought him to the ground. "Alé, flee!" He pulled Naevius' body toward his own, and Naevius drove his sword into Arcturus.
 
-*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and, with great effort, wrested himself free of Arcturus' dead grip. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the garden and jumping over the walls and onto the streets of Macandria.
+*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and, with great effort, wrested himself free. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the back garden, and jumping over the walls and onto the streets of Macandria.
 
 ♦♦♦
 
@@ -907,7 +962,7 @@ Aledonus drank deeply. "I saw Arcturus die after he told me what happened. He di
 
 "How do we know the whole Brotherhood hasn't turned against my family?"
 
-"No!" Amnar replied. "We have not and never will betray our most sacred loyalties. Without the Macandri, there can be no Brotherhood. Naevius must have groomed traitors, or given Mirmidon uniforms to mercenary assassins. We never should have trusted Naevius, and for that much, at least, I am sorry."
+"No!" Amnar replied. "We have not and never will betray our most sacred loyalties. Without the Macandri, there can be no Brotherhood. Naevius must have groomed traitors, or given Mirmidon uniforms to mercenary assassins. We never should have trusted Naevius, and for that much, I am sorry."
 
 "Why would he betray us? He was sworn to protect us."
 
@@ -961,15 +1016,15 @@ Amnar looked into the young man's eyes and, for a moment, became afraid. Some pa
 
 ♦♦♦
 
-On the night of the massacre at the Macander Manor, Naevius and his five conspirators dwindled to Naevius alone. Three had fallen to Arcturus' blade, and the fourth and fifth had left with a drugged and bound Aleanna. By a mix of deception, assassination, and the use of his office, he had ensured that only the conspirators would be anywhere near the manor now. Five had agreed to participate directly. Many more had agreed to let it happen.
+On the night of the massacre at the Macander Manor, Naevius and his five conspirators dwindled to Naevius alone. Three had fallen to Arcturus' blade, the fourth and fifth had left with a drugged and bound Aleanna. By a mix of diversion, deception, and the use of his office, he had ensured that only the conspirators would be left guarding the Macandri. Five had agreed to participate directly. Many more had agreed to let it happen. The rest were kept busy by an assault on the manor's front gate, the work of mercenaries in Naevius' employ.
 
 Excepting the casualties--and Aledonus, but it would be easy enough to find him before the night's end in the city--his plan had worked. His tyrannicide had succeeded. The Oracle of Pozrô had been mistaken; the boar entrails had yielded only a strange promise from the lips of the blind seeresses. *You chose death, you chose silver. And death will find you before you can defile that which you seek*.
 
-He had only to find that red diamond, and he would escape fate. He entered the manor's basement. There he opened the hidden door and descended the secret staircase. A candle in his hand revealed an empty room as far as he could see. In the center of the room on a marble stand, sat a strongbox of iron and teak, opened. The black silk padding within held nothing. It was empty.
+He had only to find that red diamond, and he would escape fate. He opened the hidden door and entered the manor's oratory. A candle in his hand was the only light. In the center of the oratory, on a marble altar, sat a strongbox of iron and teak, opened. The black silk padding within held nothing. It had been taken already.
 
-Hearing breathing in the corner, he found Helena, sitting beneath a shelf upholding a figurine of Agapa, and Helena held *it* in her hands.
+Hearing breathing in the corner, he found Helena, sitting in the shadow of the statue of Agapa, and Helena held it in her hands.
 
-"My sons?" Helena asked, her eyes, red with tears--so very tired--fixed on the diamond in her palm.
+"My sons?" she asked, her eyes, red with tears, so very tired, fixed on the diamond in her palm.
 
 "Arcturus is dead. He fought bravely; killed three of my men."
 
@@ -991,14 +1046,14 @@ He approached her and knelt before her, placing the candle on the floor. A great
 
 But she did not.
 
-So he closed his and pushed. He heard her gasp, felt the spray of blood upon him. Then he withdrew his blade, and dropped it. He turned around before opening his eyes. He did not look back as he hurried away, across the dark room.
+So he closed his, and pushed. He heard her gasp, felt the spray of blood upon him. Then he withdrew his blade, and dropped it. He turned around before opening his eyes. He did not look back as he hurried away, across the oratory.
 
 <br>
 
 **Chapter V**\
 04 Early Spring IA129 
 
-Colorful canopy tents dotted the Palatial Agora for the festival of the goddess Gema. With the permission of the agora magistrate, and the blessing of various priests, the wealthiest families of Helyopol had erected them to host banquets--sun or rain--in the open air, the home of the lesser goddess of sun and grain. One such family was the Family Izkyandobenyi--a long line of stonemasons whose ancestor had ruled Helyopol as a beloved autocrat two centuries prior. 
+Colorful canopy tents dotted the Palatial Agora for the festival of the goddess Gema. With the permission of the agora magistrate, and the blessing of various priests, the wealthiest families of Helyopol had erected them to host banquets--sun or rain--in the open air, the home of the lesser goddess of sun and grain. One such family was the Izkyandobenyi, a long line of stonemasons whose ancestor had ruled Helyopol as a beloved tyrant two centuries prior. 
 
 The Izkyandobenyi prepared to feast under their tent. They had invited a multitude of friends, business associates, cousins, aunts, uncles, and in-laws--a lengthy list which included Nereus, whose wife was Debye, the second-to-youngest daughter of Ramos, the Izkyandobenyi patriarch. Nereus had been asked to bring along all the guests of his house too, for Ramos was a wealthy man with cargo ships sailing throughout the southern Nereorum Sea, and more guests meant more prestige. Surrounding the edges of the tent, many poor residents of the city--mostly those whose patrons were proper guests of Ramos--gathered to receive leftovers, and to overhear the songs and stories which were a staple of any feast.
 
@@ -1311,9 +1366,9 @@ Over a simple but elegant woolen tunic, Aledonus donned the toga. Then Lalus kno
 
 Vares was ending his speech. Aledonus walked by Lalus, ignoring him, and the palace guard let him onto the balcony when the procurator spoke his name aloud.
 
-Governor Flavius and his wife gave him bemused looks. Vares turned around and became suddenly pale. The governor guided Aledonus to the center of the balcony, and handed him an ivory-gripped gladius. Its blade was etched with his name on one side in Aestian letters, and on the other side with Pounosian letters which spelled: *Protector of Helyopol*. Aledonus bowed his head. The governor spoke a brief word of congratulations; he touched Aledonus' shoulder, and then returned to his wife's side.
+Governor Flavius and his wife offered him bemused looks. Vares turned around and became suddenly pale. The governor guided Aledonus to the center of the balcony, and handed him an ivory-gripped gladius. Its blade was etched with his name on one side in Aestian letters, and on the other side with Pounosian letters which spelled: *Protector of Helyopol*. Aledonus bowed his head. The governor spoke a brief word of congratulations; he touched Aledonus' shoulder, and then returned to his wife's side.
 
-The crowd anticipated his words in silence. He could hear the birds singing. "I am Aledonus Macander," he began. "I am the son of the late Almius Macander, your doxe." He was unsure of what he should say. He swallowed, and then cleared his throat. "A lot of innocent blood has been shed. Do not be merry; be ashamed." He paused, the audience looked at each other, and he could see their lips moving as they whispered. He saw a songbird perch, before him, on the balcony rails, and he spoke loudly. "To the fathers who did not teach and protect, but who fled into the brothels, who gambled and fornicated and drank instead...to the mothers who lost themselves in song and dance, and who sold their children to purchase intoxication...to the criminals who rule through vice and fear...to the statesmen who lie, and think themselves clever because they are two-faced...this innocent blood is on your hands.
+The crowd anticipated his words in silence; he could hear the birds singing. "I am Aledonus Macander," he began. "I am the son of the late Almius Macander, your doxe." He cleared his throat. "A lot of innocent blood has been shed. Do not be merry; be ashamed." He paused, the audience looked at each other, and he could see their lips moving as they whispered. He saw a songbird perch, before him, on the balcony rails, and he spoke loudly. "To the fathers who did not teach and protect, but who fled into the brothels, who gambled and fornicated and drank instead...to the mothers who lost themselves in song and dance, and who sold their children to purchase intoxication...to the criminals who rule through vice and fear...to the statesmen who lie, and think themselves clever because they are two-faced...this innocent blood is on your hands.
 
 "Divine chastisement approaches. I come to you, the sacred blood of Macander, bearing a message from Heaven. Not one more child is to be taken to Nemon to be tormented and butchered and sacrificed to the darkness. The little ones will not be forgotten, and I will bring to light the crimes of those who have snatched them away in the night. I am speaking of the Kleoba members behind the kidnapping, transporting, and support of these crimes against your children. This will stop, and they will answer for what they've done. I swear it."
 
