@@ -73,6 +73,11 @@ The servant brought the children water, and they sat in silent thought for some 
 <br>
 
 ## Part I: The Book of the Red Diamond ##
+"In all the history of the cosmos, across all of its countless days, there are but three suns. The first, the Sun Past, was Icnionus now named Mentax, also called the Black Sun. This sun was made for immortality, but instead, authored death. The second, the Present Sun, is the Sublime-Emperor Heregon, the One Who Withholds. From the moment of his conception, as all men are, this sun was doomed to die. Last, there is the Sun to Come. It is the destroying sun."
+
+-- Gato Pensarius, *The Shadows of Order*
+
+<br>
 
 **Chapter I**\
 01-02 Early Spring IA129
@@ -165,7 +170,7 @@ Aledonus answered. "First, I need you to have a servant show Lucius each of the 
 
 "When exactly did the children start disappearing and how many are missing?"
 
-"Three nights ago, and each night since, one more child has disappeared. After the first, I double-checked the locks on the doors. After the second, I stayed up all night to watch over them...but by sunrise, little Rosa was gone anyway. I didn't know what else to do, so I sent word to the high-priestess."
+"Three nights ago, and each night since, one more child has disappeared. After the first, I double-checked the locks on the doors. After the second, I stayed up all night to watch over them...but by sunrise, little Mara was gone anyway. I didn't know what else to do, so I sent word to the high-priestess."
 
 "In these past few days did you hear or see anything suggestive of an intruder?"
 
@@ -1299,7 +1304,7 @@ Bopor nodded at that. "Nosy rat; good riddance."
 
 Mezkyos said, "Well do you have any idea where Nereus and this Amnarillaeus are, Lira?"
 
-Lira replied, "We need the diamond more than we need them dead...for now that is. By the time Galagos has gathered the men needed to have a chance at taking them down, maybe they're on a ship for who knows where. I wouldn't bet on that. Maybe they've already handed the thing off. Give me a horse and allow me, alone, to find them. I have a possible in with them."
+Lira replied, "We need the diamond more than we need them dead...for now that is. By the time Galagos has gathered the men needed to have a chance at taking them down, maybe they're on a ship to who knows where. I wouldn't bet on that. Maybe they've already handed the thing off. Give me a horse and allow me, alone, to find them. I have a possible in with them."
 
 "Which is?" asked Mezkyos.
 
@@ -1309,7 +1314,7 @@ Lira replied, "We need the diamond more than we need them dead...for now that is
 
 "Do you think Nemon is going to care if we spill blood but don't have the diamond to show for it? He'll have you killed, Mezkyos. But if you tell him you have me searching for his diamond, that'll buy you time," Lira said.
 
-Mezkyos had sat behind his desk. He ran his hands through oiled hair, pulling it back. His eyes were fixated on rainwater dripping onto the floor behind his lieutenants, from a leak in his ceiling. It was a black vein creeping from an unadorned corner, an upside-down river delivering the storm without into his office, drop by drop. "Galagos, Naxos, my orders remain," he said. "Lira, you will have your horse. Whoever reaches this Nereus and Amnarillaeus first will do it their way. No more talk. Go."
+Mezkyos had sat behind his desk. He ran his hands through oiled hair, pulling it back. His eyes fixated on rainwater dripping onto the floor behind his lieutenants, from a leak in his ceiling. It was a black vein creeping from an unadorned corner, an upside-down river delivering the storm without into his office, drop by drop. "Galagos, Naxos, my orders remain," he said. "Lira, you will have your horse. Whoever reaches this Nereus and Amnarillaeus first will do it their way. No more talk. Go."
 
 ♦♦♦
 
