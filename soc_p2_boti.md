@@ -286,11 +286,11 @@ Aledonus inserted the tip of the thin dagger into Bopor's ear, eliciting an imme
 
 Aledonus said, "Don't lie to me again. The location is protected by deception, not force. How many Kleoba guards outside?"
 
-"Just one!" he replied. He stuttered a little as he continued. "It's a man the high-priest himself chose. He is huge, and always covered in a hood and cloak. We've nicknamed him the *Goatherd*; he plays a flute. Whoever he is, he creeps my men out, and I've never heard him speak. That's all I know; I swear."
+"Just one!" he replied. He stuttered a little as he continued. "It's a man the high-priest himself chose. He is huge, and always covered in a hood and cloak. We've nicknamed him the *Curator*; he plays a flute. Whoever he is, he creeps my men out, and I've never heard him speak. That's all I know; I swear."
 
 "Who's inside the sub-basement, other than the children?"
 
-"No one. Stefanus says the Goatherd goes in from time to time to keep an eye on them, and to give them sustenance. Most of the time though, they're in there alone. The older kids take care of the babies."
+"No one. Stefanus says the Curator goes in from time to time to keep an eye on them, and to give them sustenance. Most of the time though, they're in there alone. The older kids take care of the babies."
 
 "How do you transport the children to Huporpol?"
 
@@ -298,7 +298,7 @@ Aledonus said, "Don't lie to me again. The location is protected by deception, n
 
 "More details, now."
 
-"Okay, okay. There's four of them; they're covered. We put up to twenty-five kids in each. I show up with some of my men, and the Goatherd leads the children into our carts. I don't know what lie he tells them, but they always cooperate. He plays some flute too, each time. Maybe the music keeps the kids calm. It seems to relax me.
+"Okay, okay. There's four of them; they're covered. We put up to twenty-five kids in each. I show up with some of my men, and the Curator leads the children into our carts. I don't know what lie he tells them, but they always cooperate. He plays some flute too, each time. Maybe the music keeps the kids calm. It seems to relax me.
 
 "When the carts get to the city gates, we have papers showing we're just transporting slaves and other legal cargo. It doesn't matter; they don't care. Ilicia has most of the watch paid off so they don't check when they know we're Kleoba."
 
@@ -439,7 +439,7 @@ Then his mind returned to his quest. He joined Zandrilos, Lucius, and Amnar at t
 
 Then, Amnar spoke, now facing Aledonus. "I'm fairly certain that both Lira and Bopor spoke the truth as regards the Kleoba child-trafficking. I corroborated his claims with Nereus' informants in the city watch. They had seen or had colleagues who had seen the ox-drawn carts full of children passing out of the city gates monthly. Procurator Vares had issued the order not to investigate further, and so, they did not. 
 
-"Later, I questioned witnesses around the Temple--servants, acolytes, deacons. It took some denarii, but they revealed that, indeed, some large man guards the sub-basement. Some called this guard a beast, but none had, for fear, approached him. Apparently this *Goatherd* takes his orders only directly from the high-priest. I shall have to consult the bestiaries, for I doubt this reclusive guard is anything remotely human.
+"Later, I questioned witnesses around the Temple--servants, acolytes, deacons. It took some denarii, but they revealed that, indeed, some large man guards the sub-basement. Some called this guard a beast, but none had, for fear, approached him. Apparently this *Curator* takes his orders only directly from the high-priest. I shall have to consult the bestiaries, for I doubt this reclusive guard is anything remotely human.
 
 "The witnesses also confirmed that, in the early morning of the twentieth, for the past three months, four ox-drawn wagons have visited the temple. The truth is, among both the Watch and those who work at the Temple of Draconus and Heror, these crimes are something of an open secret. To the rest of the city, they are just dark rumors among many others."
 
@@ -1694,7 +1694,7 @@ As Aledonus, followed closely by his companions, approached it, a thought sudden
 
 Past this door was the stairwell which led downward, as well as its antechamber. Everyone placed waxen plugs in their ears, unsure if it would matter one way or the other. Amnarillaeus found a lock, hidden beneath dust, and then picked it. With everyone standing with their weapons at the ready, lanterns hooked to belts or armor, he pushed open the door. Lucius' bullseye lantern shone a beam into a vast and open room before them, entirely empty save for smooth stone blocks. At its far end, stairs like a ramp, descended into darkness.
 
-None within the party saw the *Goatherd*, but all felt its presence, eyes on them from every direction, and yet not as though from a multitude of watchers, but from one alone. Their skin rose with sudden chill, as though the room ahead were full of ice. The hint of rotting food greeted their nostrils. Shields and spears up, step-by-step, they proceeded forward in unison.
+None within the party saw the *Curator*, but all felt its presence, eyes on them from every direction, and yet not as though from a multitude of watchers, but from one alone. Their skin rose with sudden chill, as though the room ahead were full of ice. The hint of rotting food greeted their nostrils. Shields and spears up, step-by-step, they proceeded forward in unison.
 
 With their earplugs, any sound greatly deafened, the men relied all the more on their sight, yet, as they marched, distortions like ripples in water assaulted their vision. Amnar had warned them of this possibility, standard effects of malignant spiritual presence. He had said that, so long as they did not panic, and focused, they could look through the distortions and continue to see; however, should they panic, and allow fear to fill their minds, so too will it fill their vision, and render them blind.
 
@@ -1702,21 +1702,21 @@ They heard the melody, soft and muffled, almost not at all. Something in the sha
 
 Then, they heard the voice yet again, but no longer in their minds, but in their ears. "You are not Kleoba; why have you come?" A giant cloaked and hooded figure, nearly filling the breadth of the antechamber, walked half-way into their light. A pale, clawed hand emerged from under its clothing. The party halted at once.
 
-Aledonus raised his spear high, and an arrow from Zandrilos' bow whistled past him. The Goatherd, at the last moment, knocked it aside with his claw. It shrugged off its cloak, and revealed a naked mass of gnarled, pale flesh, hunched over, two clawed hands at the ready. It had no face, but wild writhing under translucent skin. In place of a mouth, it had something like a sphincter, which continually opened and closed, and from which a black ichor spilled.
+Aledonus raised his spear high, and an arrow from Zandrilos' bow whistled past him. The Curator, at the last moment, knocked it aside with his claw. It shrugged off its cloak, and revealed a naked mass of gnarled, pale flesh, hunched over, two clawed hands at the ready. It had no face, but wild writhing under translucent skin. In place of a mouth, it had something like a sphincter, which continually opened and closed, and from which a black ichor spilled.
 
-The Goatherd lunged at them, so fast that the men did not see its movement. It struck against two shields. When two spearheads penetrated its flesh, it at once screamed and chortled, and then backed away. The wounds in its side, faded within seconds, and no blood had spilled from them. The earlier distortions returned, and all but overwhelmed the party's vision, and then it disappeared into the air, as though it were some dark lake. The party quickly formed into a defensive half-circle, shields touching, and fell back to the open door. 
+The Curator lunged at them, so fast that the men did not see its movement. It struck against two shields. When two spearheads penetrated its flesh, it at once screamed and chortled, and then backed away. The wounds in its side, faded within seconds, and no blood had spilled from them. The earlier distortions returned, and all but overwhelmed the party's vision, and then it disappeared into the air, as though it were some dark lake. The party quickly formed into a defensive half-circle, shields touching, and fell back to the open door. 
 
-Detecting a subtle shift in the temperature, and a sudden tension in the air near him, Aledonus blocked the claw, which screeched against the boss of his shield as though also made of steel itself. The Goatherd materialized as he did that, recieved another stab, and then again backed away and disappeared. Violent vibrations rocked the room. Aledonus rushed forward, yelling, and pierced the monster's thigh, rendering it visible, but he did not withdraw his spear. The Goatherd swiped at Aledonus, who, barely, was able to block.
+Detecting a subtle shift in the temperature, and a sudden tension in the air near him, Aledonus blocked the claw, which screeched against the boss of his shield as though also made of steel itself. The Curator materialized as he did that, recieved another stab, and then again backed away and disappeared. Violent vibrations rocked the room. Aledonus rushed forward, yelling, and pierced the monster's thigh, rendering it visible, but he did not withdraw his spear. The Curator swiped at Aledonus, who, barely, was able to block.
 
 "Enough!" it screamed, and, with both of its clawed hands, grabbed Aledonus' shield and wrested it from him, tossing him to the ground. As it prepared to finish him, an arrow struck its mass, and as it pulled both the arrow and the spear free, and again turned invisible, Aledonus rolled onto his front and sprung to his feet. He did not try and retrieve his spear, but drew his gladius. Hundred year-old wine flooded the antechamber. Aledonus, along with Pannanus and Titus returned to formation; the two returned their handaxes to their belts and took back in-hand their spears.
 
-The men could see the Goatherd's steps, splashing. It sought to press the attack immediately, but frozed momentarily as it realized it no longer was invisible
+The men could see the Curator's steps, splashing. It sought to press the attack immediately, but frozed momentarily as it realized it no longer was invisible
 
-The Goatherd looked about, in all directions, frantic. Then he rematerialized, stilling himself. Its body shivered in glee, and the writhing under its face quickened, before it sank down into the darkness of the stairway. 
+The Curator looked about, in all directions, frantic. Then he rematerialized, stilling himself. Its body shivered in glee, and the writhing under its face quickened, before it sank down into the darkness of the stairway. 
 
-The party hurried in pursuit. The screams of children arose from below. At the bottom of the stairs sat a hallway with a single door. The Goatherd had torn it open, and within, the children huddled to each side of the sub-basement chamber, against stacks of crates, or against stone walls, covered in chalk drawings. The Goatherd stood in their midst. A wet, bony pipe emerged, regurgitated, from its sphincter-mouth. Holes dotted its shaft. With its free hand, it began to play a melody. The children all arose from their hiding places, pain and fear upon their faces, but their bodies were obedient to the music.
+The party hurried in pursuit. The screams of children arose from below. At the bottom of the stairs sat a hallway with a single door. The Curator had torn it open, and within, the children huddled to each side of the sub-basement chamber, against stacks of crates, or against stone walls, covered in chalk drawings. The Curator stood in their midst. A wet, bony pipe emerged, regurgitated, from its sphincter-mouth. Holes dotted its shaft. With its free hand, it began to play a melody. The children all arose from their hiding places, pain and fear upon their faces, but their bodies were obedient to the music.
 
-"I will have them rush you," the Goatherd said, speaking to Aledonus in thought. "I will have them tear you apart with their little hands. Leave!"
+"I will have them rush you," the Curator said, speaking to Aledonus in thought. "I will have them tear you apart with their little hands. Leave!"
 
 "That will not save you," Aledonus replied verbally. He pulled the beeswax plugs from his ears, letting them fall to the ground.
 
@@ -1724,9 +1724,9 @@ The party hurried in pursuit. The screams of children arose from below. At the b
 
 "Only the abyss awaits you. Do you think children can stop me before I cut open your face?" He stepped forward, and then again.
 
-As soon as Aledonus exited the range of his companions' spears, the Goatherd lunged at him with its preternatural speed. Aledonus blocked, but its claw swiped the sword from his hand. With the other claw, it swung down onto him, and sliced the side of his face, his left shoulder, and his armor, sending him to the floor.
+As soon as Aledonus exited the range of his companions' spears, the Curator lunged at him with its preternatural speed. Aledonus blocked, but its claw swiped the sword from his hand. With the other claw, it swung down onto him, and sliced the side of his face, his left shoulder, and his armor, sending him to the floor.
 
-The rest of the party charged the Goatherd, their spears pointed forward, but the abomination held Aledonus high, a razor-sharp finger at his throat. It had ceased playing its melody though the flute remained hanging in its mouth. It spoke aloud, its voice booming so that it could be heard through their earplugs. "I will kill the prince. Leave now and I shall let him loose."
+The rest of the party charged the Curator, their spears pointed forward, but the abomination held Aledonus high, a razor-sharp finger at his throat. It had ceased playing its melody though the flute remained hanging in its mouth. It spoke aloud, its voice booming so that it could be heard through their earplugs. "I will kill the prince. Leave now and I shall let him loose."
 
 Claws poked into the the flesh of his arms, and into the chain links of his body armor. To be held this way was agony, like being upheld by hooks. Aledonus groaned. "Okay! Fine!" he yelled. "Let me down, and I will leave you. I do not wish to die!"
 
@@ -1734,11 +1734,11 @@ Again, the abomination shivered with joy. Aledonus could feel the writhing quick
 
 "If I do, you will simply kill me."
 
-"Very well, but know that I can hurt these little ones if you try anything." He began to lower Aledonus, and as he passed by the Goatherd's face, he shot out his arm, took firm hold of the bone flute, and pulled hard. Instead of cutting Aledonus' throat, its claw rushed to the flute, but spears slid between its fingers and kept them away from Alé.
+"Very well, but know that I can hurt these little ones if you try anything." He began to lower Aledonus, and as he passed by the Curator's face, he shot out his arm, took firm hold of the bone flute, and pulled hard. Instead of cutting Aledonus' throat, its claw rushed to the flute, but spears slid between its fingers and kept them away from Alé.
 
-He drew a dagger from the back of his belt as he kept hold of the flute, and then he began to hack away at the stringy flesh by which it attached to its vocal chords, just inside the sphincter-mouth. With each strike, the Goatherd screamed and tried to free itself of Aledonus, but spears and then shield kept his claws away. At last, the flute broke free, ichor spilled liberally from its new wound.
+He drew a dagger from the back of his belt as he kept hold of the flute, and then he began to hack away at the stringy flesh by which it attached to its vocal chords, just inside the sphincter-mouth. With each strike, the Curator screamed and tried to free itself of Aledonus, but spears and then shield kept his claws away. At last, the flute broke free, ichor spilled liberally from its new wound.
 
-The Goatherd backed away, and then it lunged the party. It flew past their shields and endured what stabs they delivered as it passed. In a flurry, imperceptible to the eye, it ran up the stairs, and out of the temple complex.
+The Curator backed away, and then it lunged the party. It flew past their shields and endured what stabs they delivered as it passed. In a flurry, imperceptible to the eye, it ran up the stairs, and out of the temple complex.
 
 ♦♦♦
 
@@ -1748,11 +1748,11 @@ The temple guards shrugged in reply. "Wagons and all," one said. "They already c
 
 Bopor demanded they stand aside and let him and his enforcers through, and the guards offered no resistence. He awaited in the overgrown back courtyard as always, and when his patience drained, he knocked hard on the door. Eventually, after many rounds of knocking, a servant opened, and looked upon Bopor nervously. When asked if earlier she had seen armed men enter and walk the halls, she confirmed that she had.
 
-"And did they leave?" he asked, certain that if they had encountered the Goatherd, they would not have survived.
+"And did they leave?" he asked, certain that if they had encountered the Curator, they would not have survived.
 
 "Yes, and wounded; I do not know why, sir," she replied.
 
-He cursed her, and the gods, and the Goatherd too. He would not be ambushing Aledonus tonight. He dismissed the servant-girl by slamming the door in her face.
+He cursed her, and the gods, and the Curator too. He would not be ambushing Aledonus tonight. He dismissed the servant-girl by slamming the door in her face.
 
 Bopor then decided he'd return to the House of Delight. After he gave the order to do so, Purbakos said, "Sir, perhaps the Hero of Helyopol will return."
 
@@ -1976,23 +1976,23 @@ After descending to the second level, as Aledonus and Titus limped down its hall
 
 Through an archway, and into another staircase he went. At its bottom was an empty door-frame, leading to the street. He took a careful first step, but the pain in his leg worsened, the dull pulsing became a sharp burst, and on the second step she pushed him. His arms and sides struck the steps as he fell. "You will always be alone," she whispered into his ear when, at last, he stopped, his head slamming against the bottom step.
 
-Aledonus laid on his back a while, staring at the unadorned ceiling above him. Large, pale, claws grabbed his ankles, and dragged him into the open street. Aledonus moaned in pain, his leg afire, its meat being pulled from the bone. The pain passed and Alé did not want to move anymore. Hovering above him he now saw the Goatherd's featureless face staring down at him, frantic writhing within it. A claw rested upon his jugular again.
+Aledonus laid on his back a while, staring at the unadorned ceiling above him. Large, pale, claws grabbed his ankles, and dragged him into the open street. Aledonus moaned in pain, his leg afire, its meat being pulled from the bone. The pain passed and Alé did not want to move anymore. Hovering above him he now saw the Curator's featureless face staring down at him, frantic writhing within it. A claw rested upon his jugular again.
 
 It said no words, but he could feel a thousand laughing voices in his mind. Its mouth-sphincter pulsed. Rancid, black ichor dribbled onto his forehead, nose, and lips. It tasted sweet despite its awful smell; Aledonus spit it out. 
 
-The Goatherd shivered with excitement. He moved its claw from Aledonus' neck to his arm, and slowly sliced down the bicep. Aledonus groaned and then screamed. It chortled. Then it heard footsteps approaching from the stairs.
+The Curator shivered with excitement. He moved its claw from Aledonus' neck to his arm, and slowly sliced down the bicep. Aledonus groaned and then screamed. It chortled. Then it heard footsteps approaching from the stairs.
 
 It lifted itself from Alé, and looked. When it spotted Titus, wounded yet blade ready, it turned invisible. It would make quick work of him, and then return to its favored prey. As it approached, unseen, it saw the fear in Titus' eyes, facing the wrong way, and savored it. How confident they had been in its chamber beneath the Temple; how helpless they were here, unprepared. Then, it heard the music.
 
 Aledonus lay bleeding upon the street, but he played the bone flute, slimy and rancid though it was. His fingers danced along its holes. He played an ancient tune, which Old Holtarna had taught him long ago: a song of vengeance, a song of judgement, a song of the end of all things.
 
-The Goatherd rematerialized, against its will. Audibly, it begged Aledonus stop. Its claws crawled up to its own throat, arms shaking. It tried to force them down, but it could not resist the desire. The things writhing within him danced violently, threatening to burst through its flesh.
+The Curator rematerialized, against its will. Audibly, it begged Aledonus stop. Its claws crawled up to its own throat, arms shaking. It tried to force them down, but it could not resist the desire. The things writhing within him danced violently, threatening to burst through its flesh.
 
 "I will leave the city. I will never hurt another soul. I swear it! Please!"
 
 Aledonus did not listen. He continued to play.
 
-Damnation awaited the Goatherd. It spoke aloud, now desperately trying to persuade itself not to, but its words could not convince it. Then, its gnarled, pale muscle mass relaxed, and it tore open its face. Ichor began spilling everywhere. The Goatherd kept cutting open new gashes in its flesh, alight with the joy of a sinner no longer resisting. Chunks of pale flesh fell to the floor along with the ichor, and nematodes wriggled within the growing black pool. Titus helped Aledonus back up, and they backed away from the abomination. After a while, the Goatherd collapsed into the ichor. 
+Damnation awaited the Curator. It spoke aloud, now desperately trying to persuade itself not to, but its words could not convince it. Then, its gnarled, pale muscle mass relaxed, and it tore open its face. Ichor began spilling everywhere. The Curator kept cutting open new gashes in its flesh, alight with the joy of a sinner no longer resisting. Chunks of pale flesh fell to the floor along with the ichor, and nematodes wriggled within the growing black pool. Titus helped Aledonus back up, and they backed away from the abomination. After a while, the Curator collapsed into the ichor. 
 
 Its remains twitched and jerked, but it then began to dissolve, as though it had been held together not by nature, but by some, now absent, force-of-will alone.
 
