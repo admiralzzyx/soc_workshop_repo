@@ -142,7 +142,7 @@ He disappeared into his bedroom, to his sleeping wife.
 
 "Don't worry, Lucius, I'll keep your uncle alive." Amnarillaeus smirked. "I trained the both of you myself, so I should hope you can take care of yourselves out there. Still, be ready for anything. This is Helyopol." He left to gather his cloak, armor, and weapons from his guest room. Then he and Nereus exited the house.
 
-♦♦♦
+⁂
 
 When the slave opened the gate to the orphanage courtyard, the well-kept garden contrasted with the crowded, urban world outside. It even smelled different, earthy. The city barraged a newcomer with countless scents--discount perfume, wet stray dogs, the miasma of the sewers, bodily odors, bread baking in a thousand ovens. Yet, somehow, none of it penetrated the garden walls. Aledonus and Lucius stepped inside, and the gate closed behind them.
 
@@ -244,7 +244,7 @@ Selena kissed his forehead. "Okay, back to your lessons." Once Uli had left, she
 
 He and Selena returned to the garden and awaited Lucius.
 
-♦♦♦
+⁂
 
 "The window shutters show no signs of damage, and Mouros tells me that they have been closed every night. Except for the windows on the second floor--Reverend-Sister's quarters--the windows are all barred anyway. The doors show no sign of forced entry, including the locks, which would not be easy to pick," said Lucius, "so I would have to conclude that whoever is taking the children is either among the world's best lockpicks or has access to the orphanage's key."
 
@@ -268,7 +268,7 @@ Selena spoke, "Only three people have a key. Myself, the high-priestess, and Mou
 
 "Could we borrow a copy of the key to compare with any he has in his inventory?" said Lucius, "finding a match would go a long way, even if this is a stretch." Selena nodded, and Mouros handed Lucius his key.
 
-♦♦♦
+⁂
 
 Stalls and open workshops, and public fountains and eateries, lined the side of the street, vendors shouting advertisements at passers-by. The clinking of coin, the shuffling of feet, cawing birds, and the hawing of mules all mingled with the ever-present cacophony of talk.
 
@@ -344,7 +344,7 @@ Further down the street, Lucius spoke. "Do you think Nadoros is the one?"
 
 "And Lucius," said Aledonus as he turned away, "ready your sword for tonight."
 
-♦♦♦
+⁂
 
 "So, Miodomo, are you going to sit by the window *all* night? N-not that I mind, mind you..." said the potter as he removed his work apron, preparing for bed.
 
@@ -430,7 +430,7 @@ Lucius went over to Uli and spoke to Aledonus. "What are you going to do?"
 
 Lucius wanted to say something. Perhaps *let me help you* or *you're in no state to do this alone*, but what he said instead was, "Draconus keep you, Alé."
 
-♦♦♦
+⁂
 
 One last door stood before him at the top of the last staircase. He could hear his heart beating in the door's wood. Something vibrated violently behind it; buzzing racked his ears. He put his hand on the brass knob. It was hot. He turned it, and as it opened, red light flooded out, and the air was thick with sour fragrence--frankincense mixed with the sulfur and rotting meat. Black candles, wax melting, filled the tables and shelves and even the floors. The walls were covered in strange glyphs written in dark red, crusty pigment; the language was alien.
 
@@ -525,7 +525,7 @@ Mikhô's mouth briefly went agape at the number. "Well, if anyone knows where Me
 
 Mikhô pocketed the coin and smirked again. "Sure thing. I'll even do it free of charge."
 
-♦♦♦
+⁂
 
 From the shade of the colonnades, Amnarillaeus and Nereus watched the agora. The weekly market day was still two days ahead, but there was no shortage of people present today--trading and browsing wares, conversing with friends, criers announcing events and parties, and a scholar was giving a lecture to a small assembly of students and bystanders. A small troupe of actors in white tunics with costume wings on their backs passed before them, and when they passed, as if she had emerged from their midst, a black-haired woman in a long white stola appeared. She wore a single leather vambrace on her right forearm.
 
@@ -579,7 +579,7 @@ She chuckled to herself, but with a note of melancholy. "My neighbor. My elderly
 
 "An hour before midnight, meet me at the docks of the Stelyos Harbor. I will be waiting in the alley between the Kholenye Gabor Warehouse and the Fifth Timber Warehouse." With that, she walked away and melted into the agora crowd.
 
-♦♦♦
+⁂
 
 His eyes had been torn from him. He swam blind in an endless black ocean under starless night sky. In the distance, a flicker appeared, not more than an ember. With all his might, he swam toward it; the water became thick like pitch. Slowly, he approached and it grew brighter, and as the waters drained him of his strength, he could faintly see what the ember truly was: a tree alight with fire.
 
@@ -627,7 +627,7 @@ Mouros had been silently standing, unsure of what to do. He broke off his glare 
 
 In response, Mouros spat on him. Then he quickly walked away, also entering the orphanage. A little later, a lean slave with a cloak rushed outside through the courtyard and out the front-gate.
 
-♦♦♦
+⁂
 
 The Temple of Agapa stood atop a small hill in Helyopol's *Golden Hills* district, surrounded by gardens and mansions; it was still within the city walls, but it was not the city. The House of the Virgins, where the celibate priestesses of Agapa lived, was at the bottom of the temple's hill. A smaller building near it housed the temple offices. In the eyes of the Hearth-Mother and of the faithful alike, the circular hilltop marble sanctuary was the temple, but to the bureaucrats and merchants, that unremarkable third building of brick and plaster, hiding in the shadow of the sacred hill, was the true temple. It was within there that Aledonus and Lucius had been summoned, escorted by the city watch.
 
@@ -673,7 +673,7 @@ The corner of his lips curled upward, ever so slightly. Aledonus replied, "Yes, 
 
 They watched the sunset together a while longer, in silence, and when the moment passed, the two rose from the bench and continued their journey home.
 
-♦♦♦
+⁂
 
 The night was alive in the House of Delight. Lira sipped from a cup of spiced beer. An old, worn man with a lyre took the stage in the center of the tavern as the dancers left it, and the clamor died down to accommodate him. Lira caught Mikhô's attention by touching his arm. She whispered, "I need to talk to you about something in private. Business."
 
@@ -736,7 +736,7 @@ He nodded his head at a patrol of city watchmen passing by the road in-front of 
 
 *Oh gods*, he thought, and then he couldn't think or fight anymore; he was going to fall asleep. He hoped that Mudi would not catch him.
 
-♦♦♦
+⁂
 
 Amnarillaeus waited until the guard's body went limp, and then laid him against the wall. Lira slipped into the lantern light from the left; she carried rope on her shoulder and wore a black mask on her face, as did he. She knocked hard on the door. Another one of Mudi's guards opened. The sleep in his eyes left in a flash when Lira put a dagger to his throat as Amnar opened the door all the way.
 
@@ -768,7 +768,7 @@ Nereus waited until she was at some distance, and then he pulled from his satche
 
 Amnar took the device and nodded. He stuck to the shadows and followed her to Mezkyos' mansion in the Golden Hills district.
 
-♦♦♦
+⁂
 
 Her face was flushed; she hated him. Lira sat on the window ledge, and she gazed at the stars in the open sky above. There was not one cloud tonight. Like a thousand floating lanterns, held by a thousand angelic sentinels, the stars kept the void from consuming the earth. She saw the gold of the *Nube Diorum*, the great unmoving, unchanging cloud--the home of the gods, but not to Filicia, the Lady of Death who reigned from the moon. She heard Mezkyos behind her, sighing with contentment as he finished downing a cup of wine. Lira looked at the filling moon, and she prayed, *Alabaster Virgin, please take him from me*.
 
@@ -798,7 +798,7 @@ Lira remembered Nemon touching his blood-covered hand to her cheek, and telling 
 
 The diamond now filled her with sorrow. "Put it away." She laid down to sleep, facing away from Mezkyos, and toward the window and the night sky.     
 
-♦♦♦
+⁂
 
 Aledonus sat at the desk in Nereus' library and study. Shelves of papyrus scrolls on either side of him, he examined several labeled as his host's open cases. He had had enough of rest during the day, and silence brought to mind only painful memory. He had arisen in the morning and made prayer and offering to Agapa and Draconus, to his ancestors, and today to Taurus too--that the ox-headed god might illuminate their search for the red diamond. He had eaten breakfast with his companions, his host, his host’s family, and Uli, whom Nereus had aiding his house-servant Ramye with her duties. A scroll unrolled before him, Aledonus stared ahead and recalled the conversation he had had at breakfast.
 
@@ -887,7 +887,7 @@ Aledonus thanked him, and as Amnar nodded and took a long draught of his wine, s
 
 "I'm going to spend the rest of today doing reconnaissance, placing some key bribes, and so on," he replied. "I'll meet with you two and Nereus tonight at the house with a plan." He stood. "Today is a sacred day, Alé, Lucius. Do not forgo its celebration. We need every god on our side."
 
-♦♦♦
+⁂
 
 The Temple of the Secrets of Gema-Gyodalye, a small mystery cult of which Ramos was a member, had gained the governor's permission to use the odeon in the Palatial Agora to hold, for the public, a performance of a dramatic adaptation of Omon's epic poem, *The Redemption of Heror*. After the eight courses of a Pounosian feast, then dessert wines and board games, and lastly (at the host's request) a closing prayer and libation to Gema by Aledonus Macander, the guests of Ramos joined the Helyopolitan crowd in the odeon.
 
@@ -962,7 +962,7 @@ The steward was taken aback and nervous. "I...shall dispatch a servant at once t
 
 Aledonus picked up the cup of wine and examined it. "I've no need for pampering. Send for Mezkyos at once." He put it down. The steward rushed into another room and shouted at someone. Aledonus could hear hurried footsteps and the opening and closing of the outer courtyard gate. That was their cue.
 
-♦♦♦
+⁂
 
 A boy in a slave's tunic ran past them. Immediately, Amnar and Lucius took their cart and moved to the gate uphill. When they were close enough, they flung off their brown cloaks and hats, revealing helmets and chainmail armor--neither ideally fitting, but they would do. Lucius removed the tarp covering the inside of their cart. The two of them slung the oval shields within onto their shoulders, and each grabbed a handle of a small, iron-capped battering ram. It wasn't until the first strike against the gate that the guards within even noticed their presence. With Mezkyos out of the house, Amnar expected six household guards, including their commander, within. Only a few more strikes and the gate broke open for them. As they had rehearsed, Lucius and Amnar dropped the ram and readied their shields; they drew the gladii at their sides. Five guardsmen, holding blades of their own, awaited them in the outer courtyard.
 
@@ -980,7 +980,7 @@ At that, Amnar laughed. "A counter-offer--you run off or we kill you one by one.
 
 "Worry not," whispered Amnar, and then he yelled. "Companion, charge!" And he rushed the commander.
 
-♦♦♦
+⁂
 
 As he heard the crash of the courtyard gates being forced open, Aledonus shot forth from the couch. He drew his own shortsword, and made for the stairs as per his memory of the map Amnar had shown him. He passed through the inner courtyard, where a panicked servant hid behind the stone well. As he hurried up the stairs, he heard a shout from behind him--a man in a boiled leather vest. "Come down here at once thief!"
 
@@ -1002,7 +1002,7 @@ His hand reached out and took it. He knew it was within, but he had to see it fo
 
 His eye caught the blood on his hand, and he felt ashamed. He placed the red diamond back in its pouch. And sorrow filled him.
 
-♦♦♦
+⁂
 
 The commander rushed back into the mansion as Amnar and Lucius charged him. The other guards in the outer courtyard lost heart and fled too. Only one remained, wounded, on the ground. Seeing that the fight had been won, Amnar and Lucius left the courtyard and awaited Aledonus beneath a window in Mezkyos' bedroom. The city watch would soon arrive. Amnar whistled. "Hurry!" he said.
 
@@ -1079,7 +1079,7 @@ Nereus and Amnar returned to the table, and Nereus took the leather pouch from A
 
 Few further words were shared as all finished their meals. Then, all stood and prepared their bags and cloaks. Nereus left to give the innkeeper some coin for the meal. Aledonus addressed Debye, who was at the doorway, leaving the inn. "I promise you, you will see home again." She met his eyes, and walked away.
 
-♦♦♦
+⁂
 
 In his office, above the House of Delight, Mezkyos slammed a dagger into his desk. "I want those sons of whores dead!" he yelled at his lieutenants, all present--Mateus and Bopor, Naxos and Galagos, and Lira. For a moment, only the rain and howling wind outside, could be heard. "Gods-damnit! I want to hear ideas," Mezkyos continued. He struggled in pulling the dagger out of the teak, and then pointed it at Galagos.  
 
@@ -1113,7 +1113,7 @@ Lira replied, "We need the diamond more than we need them dead...for now that is
 
 Mezkyos had sat behind his desk. He ran his hands through oiled hair, pulling it back. His eyes fixated on rainwater dripping onto the floor behind his lieutenants, from a leak in his ceiling. It was a black vein creeping from an unadorned corner, an upside-down river delivering the storm without into his office, drop by drop. "Galagos, Naxos, my orders remain," he said. "Lira, you will have your horse. Whoever reaches this Nereus and Amnarillaeus first will do it their way. No more talk. Go."
 
-♦♦♦
+⁂
 
 The lower heaven poured itself upon the land and the road. On their horses, which Nereus had prepared for them the night before, Amnar, Lucius, and Aledonus followed the road south, returning to Helyopol. In the rain, few traveled the roads--only those, like them, with a sense of urgency. One such rider, a woman in a leather cloak, passed them by, her horse moving at a rapid gallop. Then, she turned around. Through the rain and wind, she shouted, "Amnar!"
 
@@ -1152,7 +1152,7 @@ The handsome Vares stood there too, and he addressed the masses. "I tell you, go
 
 "In his celebration of your endurance, people of Helyopol, the governor has decreed that at his expense the grain dole will be doubled and market taxes on wine will be lifted for the next three days." The crowds cheered at that, and he smiled gently, glowing, as their adulation washed over him. After a moment, he lifted his hands, asking them in a gesture to let him speak again. "And now, I introduce to you, the very hero who emerged from amongst you, who exposed and stopped Selena--Aledonus."
 
-♦♦♦
+⁂
 
 Aledonus was alone in a dressing room within the palace. Racks of various outfits, each meant to display different images to the people who crowded into Zophye's square from time to time--the togas of the dutiful statesman, the armor of a loyal officer, the conservative stolae of virtuous Macandrian matrons. It was a far cry from the silk tunics and immodest dress he had seen the various dignitaries in the palace wearing on his way in. Lalus had handed Aledonus a brown and rough-spun tunic--common among the city's working poor. He had also given Aledonus, days before, a short speech, scrawled onto a piece of papyrus.
 

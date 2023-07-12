@@ -129,7 +129,7 @@ Amnar was about to object, but Aledonus looked at him, and he stopped. Then, Ale
 
 "Yes," she replied, "for now."
 
-♦♦♦
+⁂
 
 Mezkyos heard a knock on the door as he reviewed ledgers and expense reports; the House of Delight was doing well. "We will finish this later, Gaius." As the accountant left, Lira entered and sat on a couch facing his desk. The leak in the office ceiling had been patched-over with fresh plaster. "So," Mezkyos asked, "what did you learn?"
 
@@ -163,7 +163,7 @@ He approached her, and looked her up and down, admiring her, caressing her cheek
 
 He leaned down to her ear. "I trust you with my life," he whispered. Then, he took her into his arms, and they kissed deeply. He closed his office door, and for a little while, he was whole.
 
-♦♦♦
+⁂
 
 In a kettle on the stone hearth, the silphyon resin melted into the hot water, mixed with honey to temper its sharp flavor. It was just past sundown, and she was alone in the insula's common kitchen, but Lira felt safe here, lantern at her side. Most of the tenants ate at the countless taverns, eateries, and street vendors; they did not cook. Lira, however, preferred to, when she could afford the time.
 
@@ -388,7 +388,7 @@ Lira reached for a small pouch in her skirt, and she pulled from it a single coi
 
 She gave him a look of feigned, sarcastic pity. "If you ruin the plan because your pride is hurt, I'll tell Mezkyos what you tried to do with me tonight. You'll beg for a quick death." She followed Aledonus out; he had unfastened the bruised prostitute's collar on his way in, but she had not left.
 
-♦♦♦
+⁂
 
 Mezkyos was tense. Lira sat in the walled garden behind his mansion; she had been sunbathing, and now she picked at a salad prepared from its freshly-harvested produce. He watched her from a balcony, hesitating to confront her. He downed the cup of wine in his hand. He had just learned that she had stolen from Mudi.
 
@@ -441,7 +441,7 @@ Nereus and Lucius had interrogated the servants, acolytes, and priests of the Te
 
 There, abruptly, the report ended, and Aledonus released his painfully-tight grip of the scroll’s handle. Then he rolled it closed, and laid it down.
 
-♦♦♦
+⁂
 
 After dinner, Amnar and Lucius sat in the courtyard as the daylight waned. Pannanus left to do inventory for his shop downstairs, and Aledonus sat alone by the hearthfire in a room adjacent to the yard. Zandrilos poured everyone mug-fulls of Galdienese beer, spiced with carrot seed. As Amnar and Lucius drank, they shared jokes and old stories. Aledonus overheard one such old story through the open doorway between himself and them.
 
@@ -513,7 +513,7 @@ Then, Amnar spoke, now facing Aledonus. "I'm fairly certain that both Lira and B
 
 "Moreover, we'll need to know exactly where to go, and what we'll encounter when we go there," said Aledonus. "The underground of the Temple is no simple thing; rooms and tunnels have been carved out of the Rock of Megalye for a thousand years. Some have been forgotten, many more neglected. We will need a map."
 
-♦♦♦
+⁂
 
 Around midnight, they heard her knock.
 
@@ -636,7 +636,7 @@ Amos jerked two fingers upward, sharply, at the accountant’s back. He turned b
 
 The crew laughed with him.
 
-♦♦♦
+⁂
 
 In the latter half of the afternoon, the rest of his crew napped in the Sorrowful Satyr. Purbakos nested a half-drained cup of warm beer in his two hands. He sat at the bar rather than the usual corner table, speaking with Megalye; mostly making wry observations as she casually shared stories about her life of late. She laughed at almost every comment he made, and joked in return with him--mostly just gossip but sarcastically shared. As they conversed, a boy of ten rushed into the tavern.
 
@@ -684,7 +684,7 @@ Stelye said, "That makes sense. This Garrus' older brother was trying to impress
 
 It did not take long before the crew found Garrus buying provisions at a small general store at the edge of the docks district. On a beggar’s tip, they followed him into the shop, and there, stabbed him to death in front of the owner and the other customers.
 
-♦♦♦
+⁂
 
 "Two whole hours left before we're off the hook, and it's passing by so gods-damned slow," said Nelos. "I'd die for some amber just about now. Fucking Gaius, man."
 
@@ -772,7 +772,7 @@ Not wanting to seem arrogant or self-important in the slightest to his childhood
 
 "Filicia bless you, my good man." He stuffed the denarii into his loin cloth, and bowed his head. "Until the next time, Purbakos." Then he departed.
 
-♦♦♦
+⁂
 
 In the evening, on his way back home from the Sorrowful Satyr, as usual, the common people gestured signs of respect--bowed heads, friendly waves, cordial words--as he passed them wearing the identifying armor of a Kleoba enforcer. He acknowledged them minimally, and maintained a stern and unwelcoming expression, though it did not come to him naturally. He had found that if he smiled back, as he was so inclined to do, or returned their niceties, then they were prone to go up to him and ask him for a favor--to relay a message to Bopor or Mezkyos or even Nemon, or to help them with some perceived injustice, or to loan them some money, or to sleep with their daughters. It was all very annoying.
 
@@ -846,7 +846,7 @@ They shared the pipe, and just enjoyed the evening breeze without further words.
 
 "I love…" she said, and passed into a gentle sleep. Purbakos held her to his body, and fell asleep too, on the table on the balcony, surrounded by broken pots and dirt, happy for the first time in a long while.
 
-♦♦♦
+⁂
 
 When he awoke, late the next morning, Valiska was in his arms, cold and motionless. She had vomited into his chest as they slept, and then suffocated. She had struggled in her sleep. Though her eyes were closed and serene, her neck and face were dotted in little bruises. Her nose pressed into the pool of vomit, and she had knocked the wine bottle off the table, flailing in the night.
 
@@ -911,7 +911,7 @@ Aledonus ignored his insults. "My help is also worth the profits of the estates 
 
 Mudi did not laugh.
 
-♦♦♦
+⁂
 
 Lucius had his eyes fixed on Lira, sleeping on a couch, bathed in the sunlight shining through her window. Aledonus, Amnar, and Lucius had visited her apartment to receive from her ledgers from Mezkyos' accountant and fixer, Gaius, listing children sold to him by their debtor parents in the past three months. After Aledonus and Amnar had left for the Anax Krastor Inn, Lucius had remained behind to listen and to speak with her, for he saw the sorrow in her eyes, a sorrow she had been keen to show him. 
 
@@ -1118,7 +1118,7 @@ Lira shrugged. When she tried to stand, pushing herself up against the wall, she
 
 So Lucius stood instead. He, felt around until, with a rusty axe-head, he cut his bonds, and then he cut Lira's. They chatted, and almost forgot their situation, as they shared with one another two wildly-different worlds: the son of a noble freedman, and the street girl sold into slavery. Lucius tapped on every bit of wall, and felt around for hidden hatches; he knew he would find nothing, but nonetheless, he searched, and he conversed.
 
-♦♦♦
+⁂
 
 Terracotta pipes breathed hot steam into the chamber. Mudi poured himself another cup of hippocras. "Allow me to make a counter-proposal," he said to Aledonus. "Hand me Lira, and I will back you fully in ending the Kleoba's child-collection operation."
 
@@ -1202,11 +1202,11 @@ Two watchmen entered the baths, armed with clubs and donning their red cloaks an
 
 Amnar and Aledonus rushed through a long corridor into the baths' latrine room. There, they entered the sewers, prying the lids from the latrines, and dropping into the putrid darkness. 
 
-♦♦♦
+⁂
 
 <!--Add Scene: Lucius is freed, but Lira is not-->
 
-♦♦♦
+⁂
 
 The tunnel beneath the inn was too short to stand in, and there was no light there whatsoever. Blind, through the muck they crawled, barely able to breathe, until they found a broader, taller tunnel. 
 
@@ -1313,7 +1313,7 @@ She watched him as he walked away. Ever since she met him on that day before Sel
 
 Her eyes turned to his dagger at her feet, its steel glinting. She would not take it, but neither would she leave it. Vorena hid the blade beneath a boulder, in the shadow of a cherry tree, in the gardens.
 
-♦♦♦
+⁂
 
 Sunlight burst into the dark cellar, and the moth fluttered desperately from its slumber, its wings frantic as it flew into the light. Lira had panicked for hours, doubly so when Lucius was taken away, not a word spoken to her as it happened. Eventually, though, exhaustion overtook her. Now, this new light awoke her. Coscades' voice approached as he descended the cellar stairs. "Lira, you're free to go." No one had accompanied him down. 
 
@@ -1329,7 +1329,7 @@ Lira shook her head. "No...I'll be fine. Thank you." Slowly, she put one bruised
 
 "One more thing," he said. She froze at those words, a spike of fear piercing her. This was a trick, a cruel trick. She should've known better. Her eyes wide, she turned to face him. "You'll want to put these on," he said. In his hands, a pair of leather sandals. She took them, glancing at her cut-up feet. "Alright," Coscades continued, "I'm going to go now. Again, please, put in a good word with Mezkyos. And get home safely." She nodded, and as he left, she sat on the street-side and put on the sandals.
 
-♦♦♦
+⁂
 
 Lira shifted in the chair across from High Priest Stefanus. He sucked on a confection, in the shape of a white rosebud, sitting behind his black marble desk. In an alcove behind him sat the ebony statue of the naked goddess, screaming in rage, holding in both her hands severed heads, standing atop a pyramid of skulls. It made her uncomfortable--afraid. It radiated humming, low, vibrations whenever she focused upon it. Whatever dark deity is commemorated, it was not Draconus; it was not Heror. Noticing her staring at it, Stefanus plopped the confection from his mouth and said, "I collected it during a trip to the Lyhevland. She is Radynshäk'a--Mother Chaos." It was the only decoration in the office, with its smooth white walls and black marble floor. The windows were high on the wall; it was duskfall.
 
@@ -1453,7 +1453,7 @@ Purbakos realized at the moment it would be unwise to reveal a pressing desire f
 
 "Mhmm," Gaius replied. He had sliced Mudi's heart out, and now he carefully poured two drops of liquid from the vial onto it. He stared for a moment, and then, with his stylus, scratched something onto a wax tablet. 
 
-♦♦♦
+⁂
 
 It was the worst part of a sweltering, sunny afternoon in Helyopol. Amos and Purbakos sat in the Sorrowful Satyr with the window shutters and the doors opened wide, but no breeze blew through--only the sounds of the urban crowd. There were a few other patrons in the tavern, but it was far from full. Sipping on lukewarm citrus beer, and picking at the remains of a shared dish of fried sardines, they had reached a lull in their conversation, and a sort of silence filled the tavern for a little while.
 
@@ -1606,7 +1606,7 @@ Then the high-priest turned to face Mara, and he grinned wide. With an outstretc
 
 Rokô and Parakeet refused to eat from the bowl. A few of the children had not hesitated at all, but most waited a few minutes, out of shame more than fear. "For the most part, it's all we get. It doesn't really taste bad at all, even if it smells bad; it's sweet," Mazos said. "Sooner or later, hunger wins out."
 
-♦♦♦
+⁂
 
 Under the House of Pannanus, through an archway and corridor, opposite the cellar, there stood an almost empty room. Within, a single large woven reed mat sat upon its floor, and a handful of training dummies, formed of wood and rolled hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. Here Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
 
@@ -1747,7 +1747,7 @@ She mourned in silence as he walked away. She spat at the ground, and cursed him
 
 When she concluded her dark meditation, clouds hid the evening sky. There was not a soul in sight in the City of the Dead.
 
-♦♦♦
+⁂
 
 "Mezkyos sent me. We'll need access to the sub-basement." Aledonus spoke to the temple guardsmen at the complex's back gate. Four wagons, four oxen, two horses and his companions, armed and armored, stood at his back. In addition to Amnarillaeus and Lucius, Pannanus, Zandrilos, and one of Vorena's own bodyguards--named Titus Orso--had also come. The gate guards looked at Aledonus in disgust as they heard his words, but they opened the gate, and let him and his party through.
 
@@ -1805,7 +1805,7 @@ He drew a dagger from the back of his belt as he kept hold of the flute, and the
 
 The Curator backed away, and then it lunged the party. It flew past their shields and endured what stabs they delivered as it passed. In a flurry, imperceptible to the eye, it ran up the stairs, and out of the temple complex.
 
-♦♦♦
+⁂
 
 "What do you mean, Mezkyos already sent someone?!" shouted Bopor. *Fuck Mezkyos' orders.* He was going to kill that self-righteous fool, Aledonus, tonight.
 
@@ -1829,7 +1829,7 @@ Then Bopor realized that, indeed, there was a slim chance that Aledonus would re
 
 "Aye, Bopor," both Purbakos and Amos replied in unison.
 
-♦♦♦
+⁂
 
 Purbakos heard the click as he picked the lock to the high-priest's office. With care, he turned the knob and opened the heavy door, adorned with a carving of Draconus on one side and of Heror on the opposite. Easing it forward, ready to stop at the slightest hint of a sound. No audible creaks. He had taken off his sandals some ways back in the hall so as to further reduce his noise, and Amos had done the same.
 
@@ -1847,7 +1847,7 @@ Looking at Stefanus' unconscious body, Purbakos asked, "Amos, what are we going 
 
 The two snuck out of the temple complex with their booty, hiding it in a sack, and made their way through the night to Megalye's apartment, where they would lay low until they could meet with the fence.
 
-♦♦♦
+⁂
 
 The smoky haze of the House of Delight swirled about Lira. The sound of the dancers’ little medallions, sewn into the hems of their exotic costumes, shaking as they leaped and twisted about--it sounded like dissonant bells’ ringing in her ears. The hint of alcohol was about the thick air. In her hands rested an empty cup of wine. Why was she hesitating so much? One little lie, mere sound from her lips, into the ear of Mezkyos, and she would drink deeply of the cup of revenge. Perhaps she was bound to fate; even fate bowed before Nemon, and perhaps Nemon willed that Macander was first to rise and only thereafter to fall. Another lie, another false hope, for the people of the City of the Sun. She rose from her seat. 
 
@@ -1879,7 +1879,7 @@ Mezkyos sighed, and called for Sticks. After a short wait, the boy rushed into t
 
 After this, Mezkyos turned again to Lira, but she had fallen asleep, her lips curled into a grin. He took a blanket from a closet down the hall, placed it over her, and kissed her forehead. 
 
-♦♦♦
+⁂
 
 The four ox-drawn wagons wheeled down Helyopol's central avenue, driven by slaves of the Temple of Agapa, through the Palatial Agora, toward the orphanage. There, Reverend-Mother Vorena, a handful of priestesses of Agapa, and a special detail of Temple of Agapa guards (handpicked by the high-priestess) awaited them. She had agreed to help Aledonus by providing for the children caretakers from among her priestesses, letting them stay at the Temple's orphanage, and personally advocating for them in the gubernatorial court. As for those few among the children whose parents still lived, and had not sold them-- the parents would be found and their children returned. Aledonus had furthermore provided Vorena coin to help these families find new lives outside the city.
 
@@ -1991,7 +1991,7 @@ Amnar drew his gladius, and unslung his shield. "It has been an honor, Miodomo."
 
 Aledonus understood with a heavy heart.
 
-♦♦♦
+⁂
 
 There were many of them. Shouting from a window, Galagos had ordered the men covering the exits to join him when he found the three dead bodies. As they poured into the third floor hallway, Amnar hoped some other way of escape might present itself. He looked for something...anything he could knock over to slow the enemy down. He saw nothing--smooth walls, dark walls, covered in graffiti, and numbered doors. He could run, but Alé, wounded, they would surely kill. The gods would have him fight, and so, he would fight, and he would win for Aledonus the time to escape. 
 
@@ -2023,13 +2023,13 @@ Amnar's legs strained to carry him against the nearest wall. He rested, sliding 
 
 He knew a physician who lived not too far away. 
 
-♦♦♦
+⁂
 
 From the first wagon's front seat, his hands on ox's reins, Lucius saw twelve women in long gray cloaks and hoods, and the hems of white robes worn beneath--twelve handmaidens of the Hearth-Mother. And behind them, the orphanage under the stars. Guardsmen behind its familiar courtyard gates, and on one of their shields, Lucius noted, the image of an astriad nymph in silver armor with silver shield and silver sword. As they saw the wagons approaching, a guard ordered the gates open.
 
 "Quickly, take them in," said Reverend-Mother Vorena, who stood with her priestesses.
 
-♦♦♦
+⁂
 
 "One by one," she said--a lithe woman, with pink and veiny skin, her eyes small and beady and glazed, like those of a blind rat. And a rat's tail played with the air behind her. Her teeth were rank and decayed. 
 

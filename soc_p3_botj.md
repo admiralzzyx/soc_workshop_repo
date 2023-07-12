@@ -45,7 +45,7 @@ Naevius swung. Aledonus dodged. Arcturus grabbed Naevius' leg and, pulling it, b
 
 *It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and, with great effort, wrested himself free. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the back garden, and jumping over the walls and onto the streets of Macandria.
 
-♦♦♦
+⁂
 
 The knocking had interrupted his sleep. Amnarillaeus opened the door and found Aledonus before him. The young man shook. "Naevius killed them," he said, and Amnarillaeus led him inside, and sat him down. "I didn't do anything to stop it. Arcturus said father would have me come here, but I shouldn't have listened. I let my family die, Amnar."
 
@@ -117,7 +117,7 @@ Amnar looked into the young man's eyes and, for a moment, became afraid. Some pa
 
 "I will go with you to recover the diamond," said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria Urbecora and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by lembus to the city of Helyopol in Poenica. Amnarillaeus then arranged for a lembus of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, where he learned that Carolus had killed another of the Mirmidon traitors who had arrived there in the morning. He thanked the innkeeper, and then traveled with Aledonus to the City of the Sun.
 
-♦♦♦
+⁂
 
 On the night of the massacre at the Macander Manor, Naevius and his five conspirators dwindled to Naevius alone. Three had fallen to Arcturus' blade, the fourth and fifth had left with a drugged and bound Aleanna. By a mix of diversion, deception, and the use of his office, he had ensured that only the conspirators would be left guarding the Macandri. Five had agreed to participate directly. Many more had agreed to let it happen. The rest were kept busy by an assault on the manor's front gate, the work of mercenaries in Naevius' employ.
 
@@ -201,7 +201,7 @@ Phyebe stood and gathered her clothes in her arms. “I’ll see you tomorrow.�
 
 His memory ended there, and his awareness returned to the present. There remained not a soul in sight as far as the horizon.
 
-♦♦♦
+⁂
 
 As Naevius rode toward Dogor, gathering black clouds that loomed in the distance. They towered high, like obsidian pillars, overshadowing the endless grassy expanse. *No matter,* he thought, *I will be in her temple-palace tonight*. Again, he turned to pleasant memories to ease his worry. 
 
@@ -280,7 +280,7 @@ One of them stammered, “Drop your weapon…” He spotted the sword on Aledonu
 
 Aledonus allowed his cane to fall to the ground. He unbuckled the sheathed blade from his belt, and threw it down, and he surrendered himself into their custody.
 
-♦♦♦
+⁂
 
 The fragrance of the medicinal poultice all but lulled him back into carefree slumber and, as Ariela mechanically applied it, his myriad bruises were soothed. She did not like to converse when she was working, trying to pay attention, absorbed even in the most routine of tasks. As she had agreed to heal Amnarillaeus without pay, and as he surrendered to relaxation, he would respect her preference for silence. Long ago, Ariela had a couch moved into this mortuary. There Amnar had spent the night. And it was no plain bench, but rather its frame had been carved ornately and lacquered, and its cushion was stuffed, not with straw, but with down. She had told him that it was for when work demanded she not return to her house, and she had once told him that this happened more than often enough to justify the expense.
 
@@ -340,7 +340,7 @@ She nodded. “I will see to it.”
 
 At that, Amnar motioned for his rucksack, and Zandrilos handed it to him. After rummaging through it, he pulled a wooden case forth. In it was ink, pen, and papyrus. With these, he began to write-out his message for the high-priestess.
 
-♦♦♦
+⁂
 
 The House of the Justiciar--the Dungeon of Naliarus. In both the Pounosian and Aestaic traditions, the duty of guarding those who awaited trial was a sacred one; the dungeon was the antechamber to the Hall of Judges, from which the gods could be heard. For in the dungeon’s silence, truth resounded, and so no common soldier was welcome here. Only three kinds of men were--the accused, their advocates, and the torturers. 
 
@@ -540,7 +540,7 @@ At another alcove, in the same forum, the two found a vendor--an herbalist--and 
 
 When Amnar climbed into the carriage, he found it warm and clean and spacious. Maroon upholstery lined its interior, and pillows stuffed with gosling down flanked him as took his seat. The window was small, and its hardwood walls were thick. Carolus sat across from him, and handed Amnar the tincture they had earlier bought. He drank it, and, in a short time, it eased the constant pulsing pain, and amid the muffled turning of wheels against stone, he allowed himself to sleep.
 
-♦♦♦
+⁂
 
 Over six hours later, the carriage had covered twenty-four of the sixty-five miles between Macandria Urbecora and the Daebariae. He had slept enough that a softly-spoken *“Amnar” *from Carolus sufficed to pull him from his sleep. The carriage had ceased moving. “We’ve just arrived at Oestriina,” Carolus said. It was a sizeable town of some two or three thousand souls--the first settlement larger than a hamlet on the northwest road out of the capital. When the driver opened the door to the night-shrouded outside, the cold air which flooded gently in finished waking Amnar. The two stepped out.
 
@@ -624,7 +624,7 @@ Amnar spoke. “Our enemies within the Republic have shattered the rules by whic
 
 “Our enemies have sought blood. We will make sacrifice to the gods today, and consult the oracles. If Heaven favors us, they will have blood until it is coming out of their nostrils. And if the portents do not favor us, and the gods are quiet, and our sacrifices displeasing to them, then at least we will die honorably...and then have peace.”
 
-♦♦♦
+⁂
 
 Carolus had Amnar fetch the other masters in the academy, and they concurred with Vitu after some discussion. Then, by the vicemaster’s order, classes and drills abruptly ended. Half-an-hour after the three left the parlor, the sentinels and novices all gathered in the pantheon shrine. In haste, Vitu consulted with those brothers who held the appropriate priesthoods, and then they held a funeral for Sericles and Nereus, though their bodies were not present and no eulogies were recited. Incense burned for Filicia’s favor, and four coins sat offered on the altar for Severius the Wanderer’s payment, that he may guide the two masters to Arcadia. Then the brothers sang psalms, and became bemused when the priests brought in a ram and several encaged turtledoves, and slaughtered them. They burned the sacrifices in holocaust, offerring their aroma to Ludonia and Quassus, asking for safe travels.
 
@@ -727,7 +727,7 @@ Bopor’s smirk now returned. “Clever, this lie you have improvised. I almost 
 
 Some of Bopor’s men rushed out to follow him, but lost him in the crowds and alleys, running out of breath long before he ever did.
 
-♦♦♦
+⁂
 
 Later that day, it rained in Helyopol. Purbakos had, through speed and endurance, and then later by disguising himself as a vagrant, using a stolen rag as a head-cover and hunching over, made his way to the Tannery Hill district. Now, he almost enjoyed the nostalgaic smell of urine and rainy mud. He found a small yard behind a shack, built against the stone wall which separated districts. Next to a pile of discarded chicken bones and apple cores and wet moldy bread, he sat, beneath an overhanging woven-grass roof. The downpour surrounded him like a waterfall, blurring him from any Kleoba who might bother to be looking for him here.
 
@@ -782,7 +782,7 @@ He replied, “Damulos spoke often to me of a great obsidian monolith far to the
 
 She now held the ox in her hands, beaming at her tutor, she placed it back upon the table, and released the knob which she had quietly cranked as Rahuq had spoken. As it danced anew, she said, “I will visit before I die, Teacher Rahuq. I swear it.”
 
-♦♦♦
+⁂
 
 He had arrived in her study. It was spacious and nearly empty save a few shelves and the desk, itself carved from the same sandstone as the rest of the grand temple. Across from where she might sit to study ancient texts, or meet dignitaries, or sign decrees, a line of columned arches stood in place of a wall. Beyond it lived hanging gardens, and beyond it, the open sky above Dogor. Among those gardens, a path led visitors into the study, where they might meet the high-priestess. 
 
@@ -840,7 +840,7 @@ His eyes widened.
 
 Before he could say anything more, she gave him a hungered look, against which he could not but be silent in anticipation. As again they passionately embraced, she had confessed that she had manipulated the very threads of fate themselves to have him betray everything he had given his life to, and far from  horrified, he was overjoyed, near to burst with ecstatic delight. “How could any doubt that you are a goddess?” he whispered, his gaze piercing through her auburn hair, through the hanging gardens’ leaves, to the endless expanse of heaven above the sacred city.
 
-♦♦♦
+⁂
 
 Before noon, Phyebe and a small party of companions departed the grand temple, and then the city, of Dogor. They had dressed in boiled leather armor and common cloaks, and Phyebe had died her hair black; those who noticed them at all thought them no more than pilgrims returning home. Toward the mountains of the Lyhevic border they traveled afoot. 
 
@@ -1009,7 +1009,7 @@ The priestess-teacher finished, "Then Heregon touched Caber's lamp's flame. It e
 
 As the children did likewise, Purbakos returned to his feet. He thought to approach the teacher, and explain his presence, but in the distance, the Reverend-Mother Vorena beckoned him return inside.
 
-♦♦♦
+⁂
 
 He met his father, Almius, on the balcony of the Macander Manor. He had just arrived, on horseback and then by carriage, in the capital city, his tour of duty completed. Aledonus had rehearsed what he intended to tell his father. When the balcony doors opened, Almius turned around, a warm smile upon his wrinkled face. "Alé? Is that you?" he asked, but when he saw his son's eyes, the wrath in them, he became stern.
 
@@ -1214,7 +1214,7 @@ Ikra displayed her razor-teeth as she grinned in response. "I know you are, my s
 
 Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
 
-♦♦♦
+⁂
 
 Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his Papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again.
 
@@ -1256,7 +1256,7 @@ Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast dese
 
 A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
 
-♦♦♦
+⁂
 
 In Mezkyos' office, she had stashed a fresh dress. She removed her bloody garments, washed in Mezkyos' water basin, and put on the clean clothing. In a linen sack, she stored her stained black dress, along with what gold and silver coin and trinkets she could find in the office. Then, she departed the House of Delight.
 
@@ -1363,7 +1363,7 @@ He then tortured Aledonus, for hours. He ensured that he did not prematurely los
 
 As time in that foul chamber slowly passed, Pecunio became as silent as Aledonus had been; something alien replaced him, and hatred gave way to mechanistic ritual. Twice more amid the torture, Pecunio drank moonmilk, and as his humanity faded he did worse and worse, until at last, Aledonus swore to the gods that he would do as Ilicia had asked.
 
-♦♦♦
+⁂
 
 Filicia was near. He could feel it. He had lost so much blood. Aledonus felt cold, and very tired. As ever, no light shined anywhere in his cell. There was only impenetrable darkness here, day and night. 
 
@@ -1385,7 +1385,7 @@ Justice was no longer his concern. He would not live in the world much longer, a
 
 His mind wandered to what had transpired hours earlier, and only just briefly touched the edges of that fresh memory. His body recoiled, and, for a flash, recollection became reliving; he almost cried-out in agony, but he withdrew his mind's eye immediately. He could not think about what he would do at trial, before the people of Helyopol. He knew what he ought to do, but to think of that became to remember, and that became reliving. If he thought about it too much, he feared that he would not do as he ought, and so he decided to think on it no more. Whatever might happen come the next day, he would soon be home.
 
-♦♦♦
+⁂
 
 As midnight approached, the small tavern glowed like a candle amid the relative dark and quiet of Helyopol's Artisans' District. It was little more than an alcove built into the side of a large house, lacking even a door. Two elderly, drunken men played a board game on a table all but set-up on the street. A handful of patrons chatted; one slept at the bar counter, drained cup in hand. The tavernkeep was absent, somewhere on the other side of the door behind the counter, and had to be actively summoned at this hour.
 
@@ -1639,7 +1639,7 @@ Naevius, who had traveled these mountains in the course of his work for the Brot
 
 "Of course, I know it was just a question," Phyebe said, "And I was just clarifying. Sorry to scare you, love. It should be trivial to avoid them; Naevius knows the mountain paths."
 
-♦♦♦
+⁂
 
 Deep into the night, Naevius awoke suddenly. A terrible cold seized his heart, and burned its flesh. He had slept almost dreamlessly after the evening of excess, but just before awakening, he saw a glimpse of the late Helena Macander, her skin as ivory, her countenance still and passionless, and yet he could feel...no, he knew, the otherworldly depth of her hatred for him. Even now, as he sat up in his bed, that bath attendant sleeping at his side, he believed in earnest that she had not yet departed. And in both his mind and heart he understood, in the same way that one understands that he is himself, that he was damned.
 
@@ -1669,7 +1669,7 @@ She could see the pain, poorly hidden, upon his face. "What's wrong?" she asked.
 
 She interlocked her arm with his as they left the inn. The streets of Sela were empty, save only for the occasional cart, and the splendor of the heavens shone above them. The Nube Diorum, the Cloud of the Gods, flowed across the night sky, like a river of light. And the thousand thousand sparkling homes of the Paradise-Dream seemed as though they looked upon Mundus, upon Naevius and Phyebe, serene. And for the rest of that night, Naevius was happy enough.
 
-♦♦♦
+⁂
 
 The party spent much of their second day in Sela--until mid-afternoon--purchasing supplies and otherwise preparing for their trek. They purchased a mule and loaded it with enough smoked meat, cheese, flour, dried fruits and vegetables, nuts, and lard to comfortably feed them for the next two weeks. They also purchased tents, blankets, weapons, rope, plenty of warm clothing, and a myriad of other small items. And none of it was cheap, nonetheless, Phyebe had spent not even a fifth of the money she carried.
 
@@ -1693,7 +1693,7 @@ Once again, the money changer offered only that hint of a smile before disappear
 
 Phyebe took the gold, put it in her rucksack, and then politely bid the money changer farewell. She returned to the inn, where her companions--including Naevius--ate breakfast.
 
-♦♦♦
+⁂
 
 They departed Sela by its eastern gate. A road of brick soon gave way to a winding dirt path, still wide enough and smooth enough for an oxcart to pass over it. In a logging hamlet this dirt road terminated, and the party, following Naevius, walked into the forest, trodding upon an endless bed of wet leaves, behind a lumberman's hut and his wife's chicken pen.
 
@@ -1940,7 +1940,7 @@ Before Aledonus, in the faded and chipped remains of an ancient and long-forgott
 
 "Naliare," Aledonus whispered. This torture chamber had once not been so; it had served as a shrine to Naliarus, the Justiciar-God, the patron of this jail. Here the tin-masks once prayed and chanted and made their offerings to their lord. Alé laughed caustically at the sacrilege, years of sacrilege. 
 
-♦♦♦
+⁂
 
 Another windowless carriage parked in-front of the House of the Justiciar as the first departed, off to the stables as twilight drew to a close. This new carriage was not the unadorned box of iron and oak the first one was. Gilded florid patterns and maroon paint covered it, and carved and lacquered panels replaced its windows. Out stepped two hooded men in masks of porcelain--one smiling the other frowning--and silk tunics beneath boiled leather breastplates, gladii hanging at their sides.
 
@@ -1976,7 +1976,7 @@ This new jailer led them through the winding dungeon halls and cell blocks. When
 
 "He's in the interrogation room at the moment," he replied, and the three, reaching a stairway, continued their descent.
 
-♦♦♦
+⁂
 
 Aledonus forced himself to his feet; this took some time, but once he stood, he removed the candle from one of the bronze lanterns illuminating the chamber, burning his fingers as he opened it, and placed it before the old fresco.
 
@@ -2072,7 +2072,7 @@ Sniffling, Purbakos released him, and as wiped his tears on his hairy forearm, h
 
 Aledonus nodded. "I will." He turned back around, and began to walk toward the two Ratul. Ikra's guard threw him a rag, with which Alé wrapped his wounded hand. He accompanied them into the shadow, back to the House of the Justiciar, where he would wait until morning and then die, no longer wishing for death. 
 
-♦♦♦
+⁂
 
 "How did you find me, abomination?" Aledonus asked Ikra as they proceeded toward the jail.
 
