@@ -82,7 +82,7 @@ The servant brought the children water, and they sat in silent thought for some 
 **Chapter I**\
 01-02 Early Spring IA129
 
-Since he had left that villa, many years ago, the light had grown dim, dimmer with each passing season, and five nights ago, it was extinguished. By the sword and by treason, Aledonus' family had died. The Macandri, always one step ahead, had lost.
+Since he had left that villa, many years ago, the light had grown dim, dimmer with each passing season, and five nights ago, it was extinguished. By the sword and by treason, Aledonus' family had died. The Macandri, always one step ahead, had lost. In one night, their rule of the Republic had ended.
 
 Swirling silence, upon the highway, aboard the ship, in this dark chamber, beneath the gaze of his ancestors, had filled his every moment since. No living soul would witness if, here, he shed the tears he owed his mother and father, his older brother, his captive little sister. Yet, his cheeks remained dry, his countenance unflushed.
 
@@ -98,7 +98,7 @@ Through the room’s door, an unfamiliar woman's voice offered a greeting. It ca
 
 "And I am honored to be your guest, if only just briefly," replied the high-priestess of Agapa. "The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long. I come to you, as one in need, for I must rely on your services. You are an investigator of skill and discretion, no? It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, some from my own temple's orphanage."
 
-Aledonus rose, opened the door, and walked into the atrium, arm raised as shield against the sunlight pouring through the compluvium. As soon as he saw her, blurred though she was, he bowed his head. "Your Excellency." Then he sat and said nothing more as his eyes adjusted. Two temple guardsmen stood behind the high-priestess, at attention. Lucius passed him a cup of sweet breakfast wine.
+Aledonus rose, opened the door, and walked into the atrium, arm raised as shield against the sunlight pouring through the impluvium. As soon as he saw her, blurred though she was, he bowed his head. "Your Excellency." Then he sat and said nothing more as his eyes adjusted. Two temple guardsmen stood behind the high-priestess, at attention. Lucius passed him a cup of sweet breakfast wine.
 
 Nereus said, "This youg man is a dear friend of my nephew and assistant. He has come to live with us for a time."
 
@@ -270,7 +270,7 @@ Selena spoke, "Only three people have a key. Myself, the high-priestess, and Mou
 
 ♦♦♦
 
-Stalls and open workshops, and public fountains and eateries, lined the side of the street, vendors shouting advertisements at passers-by. The clinking of coin, the shuffling of feet, the hawing of mules all mingled with the ever-present cacophony of talk.
+Stalls and open workshops, and public fountains and eateries, lined the side of the street, vendors shouting advertisements at passers-by. The clinking of coin, the shuffling of feet, cawing birds, and the hawing of mules all mingled with the ever-present cacophony of talk.
 
 Painted plaster and brick buildings, two or three stories high, roofed with red terra-cotta tiles, overlooked the relatively clean streets--clean save the gutters, and the graffiti kept itself to the alleys here, in Gul Laras. The apartments above the shops offered more space and structural-soundness than those of the insulae of *Old Helyopol*, to the south. One thing, however, that the Artisans' District had in common with the slums, at least on the streets, was the great mass of people walking them in the daytime. In fact, it was often the more crowded district, especially Gul Laras (a neighborhood adjacent to the city's central road), as both visitors to the city and the wealthier residents of the slums preferred to conduct their business here. And on this day in particular, to Aledonus' ear, too many people made too much noise.
 
@@ -469,7 +469,7 @@ Aledonus fell asleep, at peace for the first time since he left the Villa Viti.
 **Chapter II**\
 01-02 Early Spring IA129
 
-The House of Delight: where the sensuous pleasures of the world--music, alcohol, food, flesh, and spectacle, normally enjoyed only by the wealthy--were shared generously by Mezkyos Ekganta with the common man. A fresco painted on the wall above its main entrance displayed a nude woman holding an overflowing goblet of red wine, and inside everything excited the senses. The air was a complex and relaxing haze, lavender and spice and baking bread, and a hint of perspiration. In it, the sounds of exotic instrumental music, lyres and skin drums, carried itself to the ears of the tavern's patrons. The eyes were drawn to women dancing about in thin but colorful fabrics, and the light of candles and lanterns within bounced off of their brass jewelry. Beer and wine flowed without hesitation, and no belly wanted for food.
+The House of Delight: where the sensuous pleasures of the world--music, alcohol, food, flesh, and spectacle, normally enjoyed only by the wealthy--were shared generously by Mezkyos Ekganta with the common man. A fresco painted on the wall above its main entrance displayed a nude woman holding an overflowing goblet of red wine, and inside everything excited the senses. The air was a complex and relaxing haze, lavender and spice, and a hint of perspiration. In it, the sounds of exotic instrumental music, lyres and skin drums, carried itself to the ears of the tavern's patrons. The eyes were drawn to women dancing about in thin but colorful fabrics, and the light of candles and lanterns within bounced off of their brass jewelry. Beer and wine flowed without hesitation, and no belly wanted for food.
 
 But right now, the morning sun watched over Helyopol, and its rays penetrated even into the tavern. The pleasures of the world would have to wait for dark, and the House of Delight was mostly empty, save for its workers and a few vagrants and their drinks.
 
@@ -853,209 +853,6 @@ Lalus rolled his eyes again. "Given your surname, I thought you'd be more fond o
 <br>
 
 **Chapter IV**\
-17-26 Late Winter IA129 
-
-Duty had called him home. Aledonus stood, accompanied by a handful of slaves and purple-cloaked Mirmidon guardsmen. He hesitated to knock on the iron gate which led into the courtyard of the great manor of the Macandri, in the inner city of Macandria Urbecora. He had not seen his family since the end of the war, and then only briefly, and it had not ended well. He had kept, minimally, in-touch with his sister, brother, and mother through correspondence. He had not exchanged a single word with his father in over three years.
-
-Aledonus tried to forget and move on--in the libraries and lecture halls, in the beaches, and in the parlors--at the University of Gora. He had told his family that he would write a history, that he would teach at the university, under the tutelage of Old Holtarna. Several of his ancestors had done similarly, reaching positions of academic esteem, and so he met with little vocal protest, but also little approval. It had kept him busy. He had tried to make new friends, and even to fall in-love. But in truth, pleasant though it had all been, life had lost its salt.
-
-When the summons from his father's freedman had arrived, he did not resist them. He put aside his work, and booked passage on a ship to Aestia the next day. Now, he stood unmoving before his father's door. His bodyslave cleared his throat loudly, and Aledonus took in-hand the brazen lion-head knockers, and knocked. A moment later, they opened to the same marbled courtyard of his adolescence, the pool in its center flanked by two statues, one of Draconus and one of Heror, and by colonnaded wings. It had hardly changed at all. Guards and servants occupied it, some moving about the manor grounds, and other there for his sake, and they ushered him in. Opposite the gate, in the portico, the ebony doors of the manor proper swung open.  
-
-Upon catching sight of him, Helena ran around the pool, lifting her stola so as she did, so as not to trip, to embrace her son, her daughter Aleanna following just behind. They let him know how much they had missed him, and they meant it.
-
-"I missed you to," Aledonus said. Almius stood at some distance, and almost smiled at his son. They shared no words. When the immediate joy of his return had passed, Almius returned to the manor house. When the women and Aledonus entered as well, he had already returned to his study. As the Doxe of the United Republics, he had much work to do, many papyri to read and write, many people to meet.
-
-The entrance hall was largely empty. There were rows of standing lanterns, holding dishes of dancing fire. The black-and-white checkered marble floor stretched into a labyrinth of corridors and rooms which only experience could efficiently navigate. Frescoes of the ancient history of the Macandri lined the walls--from the legends of Heror himself, to the heroes of the first Aestian republics, to Hupatos the Conqueror and his son Vitus Macander, founder of the Republic. In their shadow, busts of each patriarch lined the left wall, between columns, between lanterns. On the right, their wives (or mothers, if they never married) mirrored them.
-
-"Where is Arcturus, mother?" Aledonus asked.
-
-"At the Senatorial Temple, helping gather people for a meeting of your father's consilium. He will back afterward, in a few hours, for dinner; he is so looking forward to seeing you again, Alé."
-
-Household servants moved his things to his room, upstairs somewhere. He spent some time listening to his mother and sister speak of recent affairs in the capital and in their lives. Then, he wandered about the manor's library, alone, until dinner. Aledonus had feared the meal would prove difficult, tense and awkward, but it did not. Neither he nor his father made any effort to speak. The others asked plenty of questions, wanting to know all about his mundane little adventures in Gora. He told them about the scholars, and about Holtarna. He told them of the archaeological expedition into the jungles of southern Taurom. He spoke of Ariela, and of Lucius' visit, the drama it entailed, and their reconciliation on the Goran docks.
-
-Throughout, Almius nodded, smiling whenever he saw his family laughing. He asked no questions of his own, though he sometimes wanted to. He had loved history himself as a younger man, and the university. When he did speak, he did so only to clarify to Aledonus what he expected of him in the coming days. Aledonus nodded, and he promised to obey.
-
-In the evening, Helena showed Aledonus to his old room. Like his parents' room, or that of Aleanna or of Arcturus and his pregnant wife, it sat atop the entrance hall, an interior balcony connecting them. Moonlight and starlight, from the compluvium above, lit their way. At his door, Aledonus thanked his mother again, but before he entered, she stopped him with a touch, and she said, "Please try to find it in yourself to forgive your father while you're here. He is not an evil man." She smiled in that way which made it difficult to refuse her.
-
-"I've forgiven him, mother, it has been a long time," he replied.
-
-She, in-turn, gave him a skeptical expression, cocking her head.
-
-"You know I am not wise in these matters of the heart. What would you have me do?"
-
-She took her son's hands in hers and wished him a good night, and then she departed for her and Almius' room.
-
-In the following days, Aledonus did several things to aid his father in his re-election as head of the Republic. Almius sought to win the House of Macander a fifth term as doxe: three for Faustus, his late brother, and, hopefully, two for himself. Aledonus stood behind him, alongside his family, when Almius made his speeches in the fora of the Urbecora, his rhetoric ever pragmatic and calm. He presented the same stoic face to his people that Aledonus had always known, ever since they had left the Villa Viti. Aledonus accompanied his father to meetings of the Senate and of his father's consilium. He aided his father in sacred sacrifices, which, as doxe, were his duty to perform. Aledonus held censors and candles; he sang incantations, and presented his father with clean clothing when the blood of lambs and bulls stained it. Aledonus listened as augurs and oinomancers spoke their oracles to Almius. He and his brother stood guard, alongside the Mirmidons, when their father traveled about the city.
-
-On his ninth night in the capital, Aledonus sat at the desk in his bedroom, reading some codex when he heard a knock upon his door. He rose and opened it. It was, to his surprise, Almius. "Son," he said, as a greeting.
-
-"Father," Aledonus replied.
-
-"I won't be long, I promise." He wandered to the desk, and examined the codex. "Valerian Remus. *A History of the Heremyoic Wars*. A fine account, written by a veteran and officer. He is prone neither to exaggeration in his figures, nor to too overt a bias in his rhetoric, though he remains a solid Aestian historian."
-
-"Indeed. I chose it from our library for that very reason. Without endorsing the Anax-Khubor, he does not shy from describing his virtues."
-
-"How could have our mighty Republic been brought nearly to its knees by a man without virtue? We should not be so quick to deny our enemies their strengths, lest we begin to deny our own." Almius put the book back down. "I just wanted to thank you for standing by me these past few days. I don't have the gregarious quality that your uncle Faustus had. Truthfully, I rather hate campaigning, and elections; I feel more a functionary than an elected official. Having my family with me, it reminds me of why I bother with it at all. So...thank you, my son." He offered Aledonus a warm smile, and left. But at the room's threshold, he turned around once more. "I know that decisions I've made have...hurt you...a lot. I am sorry. I wish I had never caused you such pain."
-
-Aledonus tried to reply, but he did not know what to say. So he nodded instead. When the lump in his throat passed, as his father turned away, he said, "I'll see you tomorrow, old man."
-
-Almius nodded, and closed the door.
-
-♦♦♦
-
-Dread. A cold, invisible hand pressed Aledonus into his bed. Its electric tendril fingers choked his every fiber, and Dread sat in the corner, staring. Its body a writhing of worms, from its mouth, tentacles hung, moving gently about in the air as if in water. From the three black eyes on either side of its head, Dread beheld Aledonus and whispered its wordless song.
-
-In the middle of the night, his door opened slowly, deliberately; he could see it open but could not hear it. And he could not move. A man in the segmented plate armor and purple cloak of the Mirmidon Guard entered; this man had sworn to protect the Macander family, but he was not here as a protector. He wondered if he dreamed or if he was awake. The guardsman had his gladius in hand. He approached Aledonus awkwardly, nervous, seeing in the moonlight that his mark's eyes were open, following him, and yet the body remained still.
-
-"Miodmo," he said, "there's been an attack on the manor. Come with me."
-
-With tremendous effort, Aledonus shook his head. The guardsman proceeded to the edge of the bed. He stood over Aledonus and raised his blade high, but before he could thrust down, someone darted in and slammed him into the wall, and stabbed him in the head and throat. Arcturus dropped his dagger and grabbed onto Aledonus' bed to lift himself to his feet. He bled from a wound in his side, his skin sickly pale. Dread fled through the window and Aledonus jumped from his bed, grabbed the sheets, and pressed them against his older brother's wound.
-
-"Alé," said Arcturus, struggling to speak. "Listen to me..."
-
-"Don't die, brother," said Aledonus.
-
-"Naevius and other Mirmidons betrayed us." Naevius was the prefect, leader of the Mirmidon Guard. Arcturus continued, "Not all of them. I don't think so. Father is dead. My wife...is dead. My boy in her womb...I cannot find mother. Aleanna..." He groaned in pain.
-
-Aledonus finished cutting his sheets, and began to wrap them around his brother.
-
-"I saw them take her...alive," Arcturus said.
-
-"I'll go get her."
-
-"No! Alé...you cannot do anything. They will simply kill you."
-
-"I have to try. She's our sister."
-
-"I saw our father as he died. He spoke but three words--your name, the name of Amnarillaeus, and *the diamond*. You must meet Amnarillaeus immediately. Flee, and meet him, and tell him these three words; it is our father's dying will. You must do it."
-
-Naevius arrived, in his armor, sword drawn.
-
-"Where's my sister, Naevius?" asked Aledonus, standing with Arcturus' dagger ready.
-
-"She's gone. We won't harm her. She'll be treated well, I promise," he replied.
-
-"And my mother?"
-
-"She is dead."
-
-"Why, Naevius?" asked Aledonus.
-
-He did not answer, but approached. "May your spirit find its way to the gentle meadows of Arcadia, Master Aledonus."
-
-Naevius swung. Aledonus dodged. Arcturus grabbed Naevius' leg and, pulling it, brought him to the ground. "Alé, flee!" He pulled Naevius' body toward his own, and Naevius drove his sword into Arcturus.
-
-*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and, with great effort, wrested himself free. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the back garden, and jumping over the walls and onto the streets of Macandria.
-
-♦♦♦
-
-The knocking had interrupted his sleep. Amnarillaeus opened the door and found Aledonus before him. The young man shook. "Naevius killed them," he said, and Amnarillaeus led him inside, and sat him down. "I didn't do anything to stop it. Arcturus said father would have me come here, but I shouldn't have listened. I let my family die, Amnar."
-
-Amnarillaeus unquarked a small clear bottle of some pale yellow liquid, poured a little into a cup, and placed it before Aledonus. "Tincture of blue scutellaria. Drink, still yourself a moment, and tell me exactly what happened."
-
-Aledonus did drink, and he breathed deeply. Perhaps a minute passed, and as soon as his nerves permitted him to speak with clarity, he did so. "My family is dead. My mother, my father, my brother. Naevius and some other Mirmidons killed them."
-
-Amnar hid his face in his hands, his heart aflame with sudden wrath and fear. He had not expected this. Was it even true, was young Master Aledonus somehow confused? Had he but suffered a bad dream? He looked at Aledonus, who stared at the empty cup before him. His still face had softened. His shaking had stopped. Suddenly, he rose and rushed to the empty chamber-pot in Amnar's apartment, and he vomited. Amnar took the cup and filled it with water from a pitcher on his counter. He went over to Aledonus and helped him to the bedroom. Bringing the water, he said, "What did you see with your own eyes, hear with your own ears?"
-
-Aledonus drank deeply. "I saw Arcturus die after he told me what happened. He died at Naevius' hands, I saw that. Naevius himself told me that my mother was dead."
-
-"And Aleanna?"
-
-"His hostage. We have to rescue her."
-
-"We will, Alé. But we need to leave this place tonight, now. Naevius may know that you've come to house of your old tutor. There is a Brotherhood master, a trusted friend of mine; he owns a small inn not far from here. He can hide you better than anyone I know, and give us shelter tonight."
-
-"How do we know the whole Brotherhood hasn't turned against my family?"
-
-"No!" Amnar replied. "We have not and never will betray our most sacred loyalties. Without the Macandri, there can be no Brotherhood. Naevius must have groomed traitors, or given Mirmidon uniforms to mercenary assassins. We never should have trusted Naevius, and for that much, I am sorry."
-
-"Why would he betray us? He was sworn to protect us."
-
-"He said he no longer loved her. He had repented, and we believed him. For years, he played the penitent, and he played us Brotherhood men for fools. I should've killed him the moment I learned he had slept with that whore! I swear to you, Alé, we will rescue Aleanna. We will avenge Arcturus and Almius and Helena. But now we must depart. Can you walk?"
-
-Aledonus nodded. Amnar took only a bag of coins and a few irreplaceable things. He grabbed two cloaks, threw one to Aledonus, and put the other on himself. He lit a torch, and then the two left at once, and Amnar led Aledonus through back alleys and narrow streets of Macandria Urbecora. The beggars did not dare perturb him, and the waylayers slunk back into the shadows when they saw it was Amnarillaeus Antonnus beneath the hood. The two rushed along their winding path until they arrived at the inn, and knocked upon its door.
-
-A man with a thick black beard, and salt-and-pepper hair, answered, "Amnar?"
-
-"Carolus," he replied, "we need shelter--some place Naevius does not know of."
-
-The innkeeper looked upon Aledonus, shining candlelight upon him, and recognized his face under the hood of his cloak. "Of course, come in you two. Come in." He led them to a room in the basement floor, into an annex hidden behind some barrels and a false wall. Amnar and he exchanged brief and polite words, and then he left them alone, promising that if they had need of anything, he would provide it.
-
-Amnar asked Aledonus, "You mentioned earlier your father's last wishes? That you meet with me?"
-
-"My father said three words as his last--my name, your name, and the diamond. It must be a reference to our family heirloom, the Forgotten Heart. Please, Amnar, tell me how we will rescue Aleanna?"
-
-But Amnar said only, "I must think a moment." He repeated the third word in his mind, hoping to evoke some answer from it. He knew what Almius was referring to--the sacred red diamond which his own Brotherhood, as a martial order, and the family Macander, as an ancient bloodline, was to defend at all costs--but he had little idea as to the context Almius had intended. Then Amnar thought of why Naevius would betray the Brotherhood and the family. It was for *Phyebe*, he knew. Naevius had never ended his adultery, only paused it to betray everything for her sake. His repentence had been only a lie. They had been fools to believe it.
-
-But why would Phyebe want the diamond? And then it occurred to him, that Phyebe had another lover, though the two had met only once. The diamond was *his* price for all the secrets of the cosmos. For only one living man, if he could be called that, treasured the Forgotten Heart as much the Brotherhood did, and so Amnar knew to where the diamond now went. He and Aledonus would travel to the province of Poenica, wherein the accursed city of the prince of the Kleoba, Huporpol, awaited.
-
-"Alé," Amnar said, "I will speak with Carolus of the rescue of Aleanna. You know well that he is no mere innkeeper. However, the heirloom diamond is important, recall what your father and Holtarna taught you about it. He wants us to recover it, you and me, from the hands of Naevius, who killed your family to take it. I know where Naevius now goes, but it is far from here."
-
-"Please, Amnar," Aledonus pleaded, "do not make me leave behind my sister as I left behind my family, not for the sake of a gem."
-
-"I cannot ask of you such a thing, young master" said Amnar, "but it is not my wish, but your father's."
-
-"They were the words of a dying man, spoken amid confusion and pain. But my sister is not dead. We can save her."
-
-"We will not leave her to her captors, I swear it. Carolus is skilled and trustworthy. He can help her more than, at this time, you and I can. And your father's words, whether spoken soberly or not, say something clear and true. Oh, how I wish we had even just a little more time! If you knew what importance that diamond held, you would understand."
-
-"I do not understand!" interrupted Aledonus, frustrated. Tired.
-
-"It is a cruel thing what has been asked of you by fate," said Amnar. He knelt on one knee, and lowered his head below Aledonus'. "It asks you to give up everything--even your good family, whom I loved too, Miodomo--to fulfill a duty you barely know a thing about."
-
-"What duty?" he asked.
-
-"Do you not remember the story your father once told you about the heirloom red diamond?" Aledonus said nothing in response, though he did remember, and so Amnar continued, "the Lion-Dragon himself handed it to your ancestor, Vitus, one hundred and thirty-six years ago. He commanded your ancestor to keep it safe until the day of the *Second Rapture*. 
-
-"That diamond, as your father said, keeps the nation of Macandria--the republic which bears your family's name--safe. And not in a mere symbolic way, but in a very real way. That is has fallen, for the first time, from the hands of your family is the darkest of omens. Indeed, a great darkness looms not far off, and when it arrives death will consume the world. I can help you, Alé, but it is you who must recover the diamond. Everything is at stake. Everything. This is the will of your father, and this is the will of the gods." He paused a moment, but Aledonus remained silent. "I am so sorry."
-
-For a long while, Aledonus looked silently ahead, wrestling within himself. His jaw clenched and loosened, and his countenance flashed with rage and then sorrow and then became blank again, until, at last, he said, all weariness suddenly gone from him, "I will do my father's will, but you must promise me something, Amnar."
-
-"Anything, Alé."
-
-"Avenge the Macandri. Help me get justice. I want to see Naevius choke on his own blood, I want to see the light fade from his eyes, and I want his final moments to be nothing but terror. Then, after he is dead, I want his body thrown in the sewers, that in the Gray Wastes, he should wander until the abyss swallows him."
-
-Amnar looked into the young man's eyes and, for a moment, became afraid. Some part of him questioned the wisdom of the gods on this night. Nonetheless, the path forward was now clear. "Come with me, and I will see that that happens," he said, and Aledonus nodded his head.
-
-"I will go with you to recover the diamond," said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria Urbecora and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by lembus to the city of Helyopol in Poenica. Amnarillaeus then arranged for a lembus of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, where he learned that Carolus had killed another of the Mirmidon traitors who had arrived there in the morning. He thanked the innkeeper, and then traveled with Aledonus to the City of the Sun.
-
-♦♦♦
-
-On the night of the massacre at the Macander Manor, Naevius and his five conspirators dwindled to Naevius alone. Three had fallen to Arcturus' blade, the fourth and fifth had left with a drugged and bound Aleanna. By a mix of diversion, deception, and the use of his office, he had ensured that only the conspirators would be left guarding the Macandri. Five had agreed to participate directly. Many more had agreed to let it happen. The rest were kept busy by an assault on the manor's front gate, the work of mercenaries in Naevius' employ.
-
-Excepting the casualties--and Aledonus, but it would be easy enough to find him before the night's end in the city--his plan had worked. His tyrannicide had succeeded. The Oracle of Pozrô had been mistaken; the boar entrails had yielded only a strange promise from the lips of the blind seeresses. *You chose death, you chose silver. And death will find you before you can defile that which you seek*.
-
-He had only to find that red diamond, and he would escape fate. He opened the hidden door and entered the manor's oratory. A candle in his hand was the only light. In the center of the oratory, on a marble altar, sat a strongbox of iron and teak, opened. The black silk padding within held nothing. It had been taken already.
-
-Hearing breathing in the corner, he found Helena, sitting in the shadow of the statue of Agapa, and Helena held it in her hands.
-
-"My sons?" she asked, her eyes, red with tears, so very tired, fixed on the diamond in her palm.
-
-"Arcturus is dead. He fought bravely; killed three of my men."
-
-She smiled at that. "Aledonus evaded you."
-
-"I will find him before morning."
-
-Helena said nothing; she would not look at him.
-
-"Give me the diamond, Miadoma."
-
-"You see that my hands are not closed."
-
-He approached her and knelt before her, placing the candle on the floor. A great fear overcame him. He dared not touch it; he feared the oracle's words. Instead, he took the pouch of denarii from his side, and told her to place the red diamond within. She did not move, and so he drew his dagger, and pushed the diamond into the pouch with it. When he pulled the string to close it, he felt relief, but then he looked upon her face. Her eyes met his. Red lips no longer frowning, but still.
-
-"Naevius," spoke Helena, "how will you ever find peace?" He saw her face in the flickering golden light, and her eyes gazed upon him with love. He had killed her husband, and her son, and would soon kill her other son. He had done all this for coin and for lust. Yet, he saw no spite in her. Her beauty made him afraid again. Naevius pressed the point of his dagger into to her neck, and in the metal he could feel the calm beating of her heart. His hand became warm, not hot, but warm, and it spread through his arteries to his heart. She began to mouth a prayer. Her warmth touched his heart and he could not bear it gently tearing away at his core, and yet, he struggled to push the blade in. His hand would not move.
-
-"Please, close your eyes, Miadoma," he whispered, his voice quaking.
-
-But she did not.
-
-So he closed his, and pushed. He heard her gasp, felt the spray of blood upon him. Then he withdrew his blade, and dropped it. He turned around before opening his eyes. He did not look back as he hurried away, across the oratory.
-
-<br>
-
-**Chapter V**\
 04 Early Spring IA129 
 
 Colorful canopy tents dotted the Palatial Agora for the festival of the goddess Gema. With the permission of the agora magistrate, and the blessing of various priests, the wealthiest families of Helyopol had erected them to host banquets--sun or rain--in the open air, the home of the lesser goddess of sun and grain. One such family was the Izkyandobenyi, a long line of stonemasons whose ancestor had ruled Helyopol as a beloved tyrant two centuries prior. 
@@ -1082,7 +879,7 @@ It was sometime during Ramos' offering that Nereus and Amnarillaeus had arrived.
 
 "That won't be necessary, I can--"
 
-"It will be, Amnar. I appreciate your concern, but you said it yourself back in the Urbecora--it is my duty to reclaim the diamond. At some point, that means it falls on me to actually do so."
+"It will be, Amnar. I appreciate your concern, but you said it yourself before we came to this city--it is my duty to reclaim the diamond. At some point, that means it falls on me to actually do so."
 
 Amnar prepared to object, but he stopped; he thought carefully about his words, and then spoke. "Nereus won't like it, but you're right. I hoped to simply hand you the diamond, but it is not my place to handle it." 
 
@@ -1136,7 +933,7 @@ The woman took her brother's hand, and they ascended the stairs of the odeon, to
 
 <br>
 
-**Chapter VI**\
+**Chapter V**\
 05 Early Spring IA129 
 
 Before sunrise, Nereus had left the city for the coastal village of Luretyes some fourteen miles away by road, to the west. He had taken his wife and two children, and Uli and Ramye, with him. They would stay at the inn there, and wait for Aledonus, Lucius, and Amnarillaeus. Then, all would depart for the island-city of Gora, where Old Holtarna would welcome them, his house a rare safe haven--an old seaside spire-keep. First, though, Aledonus had to retrieve it--what he had come to Helyopol for; he had to take the red diamond from the house of Mezkyos.
@@ -1213,7 +1010,7 @@ With the diamond in his satchel, Aledonus climbed out of the window. He hung ont
 
 <br>
 
-**Chapter VII**\
+**Chapter VI**\
 05 Early Spring 
 
 "On the highway north of Helyopol, where the road touched the coast, there was an inn built many centuries ago by a fisherman and his wife. In those early days, it was just a house, but many passed by it, and they were hungry and tired. This fisherman had himself once been a traveler, and he knew what it was to be weary. And he and his wife feared the gods. So, this fisherman and his wife refused no one. He shared his catch until it was no more. She shared the bread she baked until she had no flour left. They shared their beds, and then the spaces on their floor, until none remained.
@@ -1344,7 +1141,7 @@ Amnar laughed. "Thank you for the warning, but I think we shall go by another wa
 
 <br>
 
-**Chapter VIII**\
+**Chapter VII**\
 06 Early Spring IA129
 
 The storm had cleared. Brightly-colored butterflies fluttered about the palatial gardens, and the song-birds sang from its trees. The seagulls circled around the great Citadel-Palace of Heror, built one thousand years ago. The sun shined against its Great Dome of Theraos, which had been added many centuries later, atop the flat and rectangular roof, to mark the dawn of a new era--a new era which did not long last. The crowds were gathered in the Square of Zophye, its stony ground dotted with puddles. Before them, on a grand balcony, the governor and his wife, and a handful of ceremonial guards stood silent.

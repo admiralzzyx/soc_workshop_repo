@@ -1,5 +1,164 @@
-## Part III: Book of the Justiciar ##
+**Mesologue: Massacre**\
+25-26 Late Winter IA129
 
+Dread. A cold, invisible hand pressed Aledonus into his bed. Its electric tendril fingers choked his every fiber, and Dread sat in the corner, staring. Its body a writhing of worms, from its mouth, tentacles hung, moving gently about in the air as if in water. From the three black eyes on either side of its head, Dread beheld Aledonus and whispered its wordless song.
+
+In the middle of the night, his door opened slowly, deliberately; he could see it open but could not hear it. And he could not move. A man in the segmented plate armor and purple cloak of the Mirmidon Guard entered; this man had sworn to protect the Macander family, but he was not here as a protector. He wondered if he dreamed or if he was awake. The guardsman had his gladius in hand. He approached Aledonus awkwardly, nervous, seeing in the moonlight that his mark's eyes were open, following him, and yet the body remained still.
+
+"Miodmo," he said, "there's been an attack on the manor. Come with me."
+
+With tremendous effort, Aledonus shook his head. The guardsman proceeded to the edge of the bed. He stood over Aledonus and raised his blade high, but before he could thrust down, someone darted in and slammed him into the wall, and stabbed him in the head and throat. Arcturus dropped his dagger and grabbed onto Aledonus' bed to lift himself to his feet. He bled from a wound in his side, his skin sickly pale. Dread fled through the window and Aledonus jumped from his bed, grabbed the sheets, and pressed them against his older brother's wound.
+
+"Alé," said Arcturus, struggling to speak. "Listen to me..."
+
+"Don't die, brother," said Aledonus.
+
+"Naevius and other Mirmidons betrayed us." Naevius was the prefect, leader of the Mirmidon Guard. Arcturus continued, "Not all of them. I don't think so. Father is dead. My wife...is dead. My boy in her womb...I cannot find mother. Aleanna..." He groaned in pain.
+
+Aledonus finished cutting his sheets, and began to wrap them around his brother.
+
+"I saw them take her...alive," Arcturus said.
+
+"I'll go get her."
+
+"No! Alé...you cannot do anything. They will simply kill you."
+
+"I have to try. She's our sister."
+
+"I saw our father as he died. He spoke but three words--your name, the name of Amnarillaeus, and *the diamond*. You must meet Amnarillaeus immediately. Flee, and meet him, and tell him these three words; it is our father's dying will. You must do it."
+
+Naevius arrived, in his armor, sword drawn.
+
+"Where's my sister, Naevius?" asked Aledonus, standing with Arcturus' dagger ready.
+
+"She's gone. We won't harm her. She'll be treated well, I promise," he replied.
+
+"And my mother?"
+
+"She is dead."
+
+"Why, Naevius?" asked Aledonus.
+
+He did not answer, but approached. "May your spirit find its way to the gentle meadows of Arcadia, Master Aledonus."
+
+Naevius swung. Aledonus dodged. Arcturus grabbed Naevius' leg and, pulling it, brought him to the ground. "Alé, flee!" He pulled Naevius' body toward his own, and Naevius drove his sword into Arcturus.
+
+*It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and, with great effort, wrested himself free. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the back garden, and jumping over the walls and onto the streets of Macandria.
+
+♦♦♦
+
+The knocking had interrupted his sleep. Amnarillaeus opened the door and found Aledonus before him. The young man shook. "Naevius killed them," he said, and Amnarillaeus led him inside, and sat him down. "I didn't do anything to stop it. Arcturus said father would have me come here, but I shouldn't have listened. I let my family die, Amnar."
+
+Amnarillaeus unquarked a small clear bottle of some pale yellow liquid, poured a little into a cup, and placed it before Aledonus. "Tincture of blue scutellaria. Drink, still yourself a moment, and tell me exactly what happened."
+
+Aledonus did drink, and he breathed deeply. Perhaps a minute passed, and as soon as his nerves permitted him to speak with clarity, he did so. "My family is dead. My mother, my father, my brother. Naevius and some other Mirmidons killed them."
+
+Amnar hid his face in his hands, his heart aflame with sudden wrath and fear. He had not expected this. Was it even true, was young Master Aledonus somehow confused? Had he but suffered a bad dream? He looked at Aledonus, who stared at the empty cup before him. His still face had softened. His shaking had stopped. Suddenly, he rose and rushed to the empty chamber-pot in Amnar's apartment, and he vomited. Amnar took the cup and filled it with water from a pitcher on his counter. He went over to Aledonus and helped him to the bedroom. Bringing the water, he said, "What did you see with your own eyes, hear with your own ears?"
+
+Aledonus drank deeply. "I saw Arcturus die after he told me what happened. He died at Naevius' hands, I saw that. Naevius himself told me that my mother was dead."
+
+"And Aleanna?"
+
+"His hostage. We have to rescue her."
+
+"We will, Alé. But we need to leave this place tonight, now. Naevius may know that you've come to house of your old tutor. There is a Brotherhood master, a trusted friend of mine; he owns a small inn not far from here. He can hide you better than anyone I know, and give us shelter tonight."
+
+"How do we know the whole Brotherhood hasn't turned against my family?"
+
+"No!" Amnar replied. "We have not and never will betray our most sacred loyalties. Without the Macandri, there can be no Brotherhood. Naevius must have groomed traitors, or given Mirmidon uniforms to mercenary assassins. We never should have trusted Naevius, and for that much, I am sorry."
+
+"Why would he betray us? He was sworn to protect us."
+
+"He said he no longer loved her. He had repented, and we believed him. For years, he played the penitent, and he played us Brotherhood men for fools. I should've killed him the moment I learned he had slept with that whore! I swear to you, Alé, we will rescue Aleanna. We will avenge Arcturus and Almius and Helena. But now we must depart. Can you walk?"
+
+Aledonus nodded. Amnar took only a bag of coins and a few irreplaceable things. He grabbed two cloaks, threw one to Aledonus, and put the other on himself. He lit a torch, and then the two left at once, and Amnar led Aledonus through back alleys and narrow streets of Macandria Urbecora. The beggars did not dare perturb him, and the waylayers slunk back into the shadows when they saw it was Amnarillaeus Antonnus beneath the hood. The two rushed along their winding path until they arrived at the inn, and knocked upon its door.
+
+A man with a thick black beard, and salt-and-pepper hair, answered, "Amnar?"
+
+"Carolus," he replied, "we need shelter--some place Naevius does not know of."
+
+The innkeeper looked upon Aledonus, shining candlelight upon him, and recognized his face under the hood of his cloak. "Of course, come in you two. Come in." He led them to a room in the basement floor, into an annex hidden behind some barrels and a false wall. Amnar and he exchanged brief and polite words, and then he left them alone, promising that if they had need of anything, he would provide it.
+
+Amnar asked Aledonus, "You mentioned earlier your father's last wishes? That you meet with me?"
+
+"My father said three words as his last--my name, your name, and the diamond. It must be a reference to our family heirloom, the Forgotten Heart. Please, Amnar, tell me how we will rescue Aleanna?"
+
+But Amnar said only, "I must think a moment." He repeated the third word in his mind, hoping to evoke some answer from it. He knew what Almius was referring to--the sacred red diamond which his own Brotherhood, as a martial order, and the family Macander, as an ancient bloodline, was to defend at all costs--but he had little idea as to the context Almius had intended. Then Amnar thought of why Naevius would betray the Brotherhood and the family. It was for *Phyebe*, he knew. Naevius had never ended his adultery, only paused it to betray everything for her sake. His repentence had been only a lie. They had been fools to believe it.
+
+But why would Phyebe want the diamond? And then it occurred to him, that Phyebe had another lover, though the two had met only once. The diamond was *his* price for all the secrets of the cosmos. For only one living man, if he could be called that, treasured the Forgotten Heart as much the Brotherhood did, and so Amnar knew to where the diamond now went. He and Aledonus would travel to the province of Poenica, wherein the accursed city of the prince of the Kleoba, Huporpol, awaited.
+
+"Alé," Amnar said, "I will speak with Carolus of the rescue of Aleanna. You know well that he is no mere innkeeper. However, the heirloom diamond is important, recall what your father and Holtarna taught you about it. He wants us to recover it, you and me, from the hands of Naevius, who killed your family to take it. I know where Naevius now goes, but it is far from here."
+
+"Please, Amnar," Aledonus pleaded, "do not make me leave behind my sister as I left behind my family, not for the sake of a gem."
+
+"I cannot ask of you such a thing, young master" said Amnar, "but it is not my wish, but your father's."
+
+"They were the words of a dying man, spoken amid confusion and pain. But my sister is not dead. We can save her."
+
+"We will not leave her to her captors, I swear it. Carolus is skilled and trustworthy. He can help her more than, at this time, you and I can. And your father's words, whether spoken soberly or not, say something clear and true. Oh, how I wish we had even just a little more time! If you knew what importance that diamond held, you would understand."
+
+"I do not understand!" interrupted Aledonus, frustrated. Tired.
+
+"It is a cruel thing what has been asked of you by fate," said Amnar. He knelt on one knee, and lowered his head below Aledonus'. "It asks you to give up everything--even your good family, whom I loved too, Miodomo--to fulfill a duty you barely know a thing about."
+
+"What duty?" he asked.
+
+"Do you not remember the story your father once told you about the heirloom red diamond?" Aledonus said nothing in response, though he did remember, and so Amnar continued, "the Lion-Dragon himself handed it to your ancestor, Vitus, one hundred and thirty-six years ago. He commanded your ancestor to keep it safe until the day of the *Second Rapture*. 
+
+"That diamond, as your father said, keeps the nation of Macandria--the republic which bears your family's name--safe. And not in a mere symbolic way, but in a very real way. That is has fallen, for the first time, from the hands of your family is the darkest of omens. Indeed, a great darkness looms not far off, and when it arrives death will consume the world. I can help you, Alé, but it is you who must recover the diamond. Everything is at stake. Everything. This is the will of your father, and this is the will of the gods." He paused a moment, but Aledonus remained silent. "I am so sorry."
+
+For a long while, Aledonus looked silently ahead, wrestling within himself. His jaw clenched and loosened, and his countenance flashed with rage and then sorrow and then became blank again, until, at last, he said, all weariness suddenly gone from him, "I will do my father's will, but you must promise me something, Amnar."
+
+"Anything, Alé."
+
+"Avenge the Macandri. Help me get justice. I want to see Naevius choke on his own blood, I want to see the light fade from his eyes, and I want his final moments to be nothing but terror. Then, after he is dead, I want his body thrown in the sewers, that in the Gray Wastes, he should wander until the abyss swallows him."
+
+Amnar looked into the young man's eyes and, for a moment, became afraid. Some part of him questioned the wisdom of the gods on this night. Nonetheless, the path forward was now clear. "Come with me, and I will see that that happens," he said, and Aledonus nodded his head.
+
+"I will go with you to recover the diamond," said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria Urbecora and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by lembus to the city of Helyopol in Poenica. Amnarillaeus then arranged for a lembus of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, where he learned that Carolus had killed another of the Mirmidon traitors who had arrived there in the morning. He thanked the innkeeper, and then traveled with Aledonus to the City of the Sun.
+
+♦♦♦
+
+On the night of the massacre at the Macander Manor, Naevius and his five conspirators dwindled to Naevius alone. Three had fallen to Arcturus' blade, the fourth and fifth had left with a drugged and bound Aleanna. By a mix of diversion, deception, and the use of his office, he had ensured that only the conspirators would be left guarding the Macandri. Five had agreed to participate directly. Many more had agreed to let it happen. The rest were kept busy by an assault on the manor's front gate, the work of mercenaries in Naevius' employ.
+
+Excepting the casualties--and Aledonus, but it would be easy enough to find him before the night's end in the city--his plan had worked. His tyrannicide had succeeded. The Oracle of Pozrô had been mistaken; the boar entrails had yielded only a strange promise from the lips of the blind seeresses. *You chose death, you chose silver. And death will find you before you can defile that which you seek*.
+
+He had only to find that red diamond, and he would escape fate. He opened the hidden door and entered the manor's oratory. A candle in his hand was the only light. In the center of the oratory, on a marble altar, sat a strongbox of iron and teak, opened. The black silk padding within held nothing. It had been taken already.
+
+Hearing breathing in the corner, he found Helena, sitting in the shadow of the statue of Agapa, and Helena held it in her hands.
+
+"My sons?" she asked, her eyes, red with tears, so very tired, fixed on the diamond in her palm.
+
+"Arcturus is dead. He fought bravely; killed three of my men."
+
+She smiled at that. "Aledonus evaded you."
+
+"I will find him before morning."
+
+Helena said nothing; she would not look at him.
+
+"Give me the diamond, Miadoma."
+
+"You see that my hands are not closed."
+
+He approached her and knelt before her, placing the candle on the floor. A great fear overcame him. He dared not touch it; he feared the oracle's words. Instead, he took the pouch of denarii from his side, and told her to place the red diamond within. She did not move, and so he drew his dagger, and pushed the diamond into the pouch with it. When he pulled the string to close it, he felt relief, but then he looked upon her face. Her eyes met his. Red lips no longer frowning, but still.
+
+"Naevius," spoke Helena, "how will you ever find peace?" He saw her face in the flickering golden light, and her eyes gazed upon him with love. He had killed her husband, and her son, and would soon kill her other son. He had done all this for coin and for lust. Yet, he saw no spite in her. Her beauty made him afraid again. Naevius pressed the point of his dagger into to her neck, and in the metal he could feel the calm beating of her heart. His hand became warm, not hot, but warm, and it spread through his arteries to his heart. She began to mouth a prayer. Her warmth touched his heart and he could not bear it gently tearing away at his core, and yet, he struggled to push the blade in. His hand would not move.
+
+"Please, close your eyes, Miadoma," he whispered, his voice quaking.
+
+But she did not.
+
+So he closed his, and pushed. He heard her gasp, felt the spray of blood upon him. Then he withdrew his blade, and dropped it. He turned around before opening his eyes. He did not look back as he hurried away, across the oratory.
+
+<br>
+
+## Part III: Book of the Justiciar ##
+<!--Add Fictional Quote-->
+
+-- Author, *Work*
+
+<br>
 
 **Chapter XIX**\
 26 Early Spring IA129
