@@ -61,7 +61,7 @@ Almius nodded, and closed the door.
 
 Four stories in height, hundreds of luxury suites catering to the comfort of wealthy merchants, of every color and from across the known world--from the fair-haired Vintyrmen of the north, to black-skinned Orumites of Southern Taurom, and from the oiled mustaches of the Lyhevland in the east, to the eye-folds of the Jade Landers on the other side of the Great Sea--the *Anax Krastor Inn* served as an island of splendor amid the warehouses, tenements, shacks, and foundries of Helyopol's Port District. Rotations of city watchmen were responsible for its security, but, like the inn itself, they too were under Kleoba ownership.
 
-The *Anax Krastor* was the property of Ilicia Argentus. She was an actress turned Kleoba underboss, the chairwoman of the Aestian Collegia in Helyopol. Every Aestian merchant and craftsman held her as leader, for to refuse to do so meant exclusion from the guilds, and no place of business survived that. 
+The *Anax Krastor* was the property of Ilicia Argentus. She was an actress turned Kleoba underboss, the directrix of the Aestian Collegia in Helyopol. Every Aestian merchant and craftsman held her as leader, for to refuse to do so meant exclusion from the guilds, and no place of business survived that. 
 
 Ilicia had also once been Aledonus' aunt, by her marriage to his uncle, the late Doxe Faustus. The couple had wed in scandal, and when they divorced in scandal, his family's distrust of her turned into hostility; they exiled her from Macandria Urbecora, and she hated them for it. Between Ilicia and Aledonus there existed no friendliness, but she was not Mezkyos either, and would not take kindly to his enforcers setting foot in her building uninvited.
 
@@ -1606,7 +1606,10 @@ Then the high-priest turned to face Mara, and he grinned wide. With an outstretc
 
 Rokô and Parakeet refused to eat from the bowl. A few of the children had not hesitated at all, but most waited a few minutes, out of shame more than fear. "For the most part, it's all we get. It doesn't really taste bad at all, even if it smells bad; it's sweet," Mazos said. "Sooner or later, hunger wins out."
 
-⁂
+\
+\
+**Chapter XVII**\
+17 Early Spring IA129 
 
 Under the House of Pannanus, through an archway and corridor, opposite the cellar, there stood an almost empty room. Within, a single large woven reed mat sat upon its floor, and a handful of training dummies, formed of wood and rolled hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. Here Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
 
@@ -1696,7 +1699,7 @@ Lucius nodded in agreement.
 
 \
 \
-**Chapter XVII**\
+**Chapter XVIII**\
 19 Early Spring IA129 
 
 It was twilight. Lucius awaited her in the Nekropol--the City of the Dead, a city of mausoleums and tombstones beneath which urns full of ash and burnt bone were buried, all of it in the shadow of the citadel-palace. It was always quiet here, especially as the daylight sank away, and the astriad nymphs emerged into the sight of heaven, taking up their sentry posts--the stars. The other mourners--elderly aristocratic women--who had come to place gifts of flowers, or of honey and bread, or of posthumous advice, were leaving. She had chosen this place to meet.
@@ -2067,7 +2070,7 @@ As the two men walked and limped away, Aledonus glanced back. The fire reminded 
 
 \
 \
-**Chapter XVIII**\
+**Chapter XIX**\
 23-26 Early Spring IA129 
 
 Wagon wheels rolled through the muddy road just before the gates of Huporpol. The road was forgotten, left to its own fate, with missing stones and patches of grass sprouting among its remains. The air was still, the sky overcast. Mara sat, hands bound, in the back of the uncovered wagon. A masked man, his ceramic face still and cold, watched her in-case she should seek escape. But as the high-priest had said, lifting her into the wagon, "Where would you even go?" She had been afraid then, and for some time after, but now she struggled to keep her eyelids open, and her thoughts wandered off to distant memories. The masked man had periodically forced her to drink from a bottle throughout their journey; its liquid numbed her tongue as she swallowed, and it made her weak and tired.
