@@ -66,7 +66,7 @@ The servant brought the children water, and they sat in silent thought for some 
 
 "Woman and Man ran to hide, for they were filled with guilt and shame and fear, but Draconus found them. Enraged, he desired to swallow them for their treachery, but Agapa pleaded with him, and he relented. Instead, the king of the gods cast them to the edges of the world where they would await until death took them. The two were placed upon a lone, frozen isle amid endless black sea. There, they learned hardship and hunger, disease and rot, and suffering.
 
-"Woman cried and begged her mother for clemency, and filled with great compassion, Agapa imbued herself in the frozen isle. From it, grew plants which bore fruit and animals for meat and milk, and in the waters near appeared fish, but all these things, like Man and Woman, knew death too, and they would not last. Still, Man and Woman had nourishment, but the endeavor had so exhausted Agapa that she became divided. Her youth and beauty faded from her, and it coalesced again onto another, the goddess called Nimfe, who is all the things of nature which are dangerous and yet appealing to the senses.
+"Woman cried and begged her mother for clemency, and filled with great compassion, Agapa imbued herself in the frozen isle. From it grew plants which bore fruit and animals for meat and milk, and in the waters near appeared fish, but all these things, like Man and Woman, knew death too, and they would not last. Still, Man and Woman had nourishment, but the endeavor had so exhausted Agapa that she became divided. Her youth and beauty faded from her, and it coalesced again onto another, the goddess called Nimfe, who is all the things of nature which are dangerous and yet appealing to the senses.
 
 "Later, as the time of his death approached, Man stood atop a high mountain. He looked over all that was his domain. No light but his own to illumine it. The cold was biting. It was dim. He said, 'I have killed my father. To whom shall I turn for comfort? For guidance? What fire will warm me? What water will wash the blood from my hands? To whom will I offer up my pleas for mercy? To whom will I atone? I have become as a god and more, I who killed God, and yet none are left to despair before my terrible greatness. I have subdued Heaven and I am alone.'"
 
@@ -100,7 +100,7 @@ Through the room’s door, an unfamiliar woman's voice offered a greeting. It ca
 
 Aledonus rose, opened the door, and walked into the atrium, arm raised as shield against the sunlight pouring through the impluvium. As soon as he saw her, blurred though she was, he bowed his head. "Your Excellency." Then he sat and said nothing more as his eyes adjusted. Two temple guardsmen stood behind the high-priestess, at attention. Lucius passed him a cup of sweet breakfast wine.
 
-Nereus said, "This youg man is a dear friend of my nephew and assistant. He has come to live with us for a time."
+Nereus said, "This youg man is Aledonus, a dear friend of my nephew and assistant. He has come to live with us for a time."
 
 The old priestess looked at him; she studied him, and recognized the sorrow in him. "Well met, Miodomo." He wore a black tunic, and so she added, "I will pray that Agapa console you." She smiled at him, and then turned again to Nereus. "I would hire you to uncover why these children have disappeared. My priestess, Reverend-Sister Selena, is the orphanage’s overseeress. She will know details, so please speak with her. 
 
@@ -280,7 +280,7 @@ Painted plaster and brick buildings, two or three stories high, roofed with red 
 
 "I wouldn't be so quick to dismiss the possibility of coincidence. There's plenty of reasons for orphans to have night terrors. At the same time, there's plenty of monsters--the human kind--ready to make those terrors all too real."
 
-"I will follow wherever the evidence takes us, but I could feel it back in the orphanage--something evil and unnatural is in the air there." Aledonus dug his hands deep into the pockets of his cloak.
+"I will follow wherever wisdom guides us, but I could feel it back in the orphanage--something evil and unnatural is in the air there." Aledonus dug his hands deep into the pockets of his cloak.
 
 "And I don't doubt that at all, Alé. But you know as well as I that great tragedy and great transgression attract such somethings with or without a sorcerer."
 
@@ -362,7 +362,7 @@ The potter stood ready to blow out the last candle in their main room and enter 
 
 "And you."
 
-The sky grew darker. Aledonus watched over the orphanage's front-gate across from him, across the road. Lucius was in an alley on the other side of the orphanage, watching the back-door. In the relative quiet of night, he was within yelling distance. Aledonus saw a few hired servants leave in the waning light of dusk, and then Mouros locked the gate behind them. Hours passed. No one else left, and no one entered.
+The sky grew darker. Aledonus watched over the orphanage's front-gate across from him, across the road. Lucius was in an alley on the other side of the orphanage, watching the back-door. In the relative quiet of night, he was within yelling distance, but both he and Lucius also had horns. Aledonus saw a few hired servants leave in the waning light of dusk, and then Mouros locked the gate behind them. Hours passed. No one else left, and no one entered.
 
 The city noise had died down. Occasional carts or red-cloaked watchman patrols, carrying their torches and wearing their bronze helmets, were the only exception to his solitude tonight, but this solitude was not pleasant. Earlier, he had kept his mind busy with the investigation, then with sharpening his sword and doing his exercises in Nereus' courtyard, and when there was nothing left to do but there remained yet hours in the day, he lost himself in Nereus' library. There he read scrolls on history, of the old heroes. He had found a pristine copy of The *Redemption of Heror* by Omon, a favorite of his. 
 
@@ -388,7 +388,7 @@ They were taunting him.
 
 In his periphery, on the road, he saw the shadows dancing, and then the front gate opened, and the shadows dissipated in an instant. The few remaining sounds of the night went completely silent. The moonlight dimmed. Out of the gate, carrying a single flower, walked Uli. A man, carrying a large and empty sack, stepped onto the road and into Aledonus' sight.
 
-The window was too small to jump through. Aledonus sped across the room, pushing through the apartment door. He lept down the stairs and ran onto the street. Uli and the man talked, and Aledonus drew his gladius. "Back away from the boy!"
+The window was too small to jump through. Aledonus blew his horn, then sped across the room, pushing through the apartment door. He lept down the stairs and ran onto the street. Uli and the man talked, and Aledonus drew his gladius. "Back away from the boy!"
 
 The man dropped the bag and darted into the narrow streets, and he disappeared before Aledonus could give chase. Uli stayed where he was, confused, and Aledonus approached him, sheathing his blade. "What are you doing out here, Uli?" he asked, kneeling and grabbing the boy's shoulders. The boy was afraid now.
 
@@ -519,7 +519,7 @@ The tavernkeeper stared at the pouch, then said, "Of course, my friends. Please,
 
 "I'd say you've earned your eight denarii, but if you can tell me something more about how to find the diamond, I'll make it twelve," said Nereus.
 
-Mikhô's mouth briefly went agape at the number. "Well, if anyone knows where Mezkyos is keeping it, Lira would. She is fucking him after all. Why she'd share said information with you, however, is another question...unless..." Nereus began placing the silver coins, one by one, on the table. "She's been asking other House of Delight enforcers for help on a sort of personal project of hers. She's trying to rob silphyon herb from another Kleoba underboss in the city--Mudi, who has the monopoly on it--but she needs help, and everyone is too afraid of going against Nemon's insistence on peace between the Kleoba gangs in the city. Even Mezkyos won't give her this one, and he's completely in love with her. Whatever this is about, it's important to her, so...I don't know, but maybe she'll tell you whatever you want to know if you do find her some help."
+Mikhô's mouth briefly went agape at the number. "Well, if anyone knows where Mezkyos is keeping it, Lira would. She is fucking him after all. Why she'd share said information with you, however, is another question...unless..." Nereus began placing the silver coins, one by one, on the table. "She's been asking other House of Delight enforcers for help on a sort of personal project of hers. She's trying to rob silphyon herb from another Kleoba underboss in the city--Mudi, who has the monopoly on it--but she needs help, and everyone is too afraid of going against Nemon's insistence on peace between the Helyopolitan gangs in the city; the Kleoba's meant to be one big league of outfits, no infighting allowed. Even Mezkyos won't give her this one, and he's completely in love with her. Whatever this is about, it's important to her, so...I don't know, but maybe she'll tell you whatever you want to know if you do find her some help."
 
 "Thank you, Mikhô," said Nereus, "and one more thing..." He pushed the twelve coins toward the barkeep. "Could you deliver to Lira a message on our behalf? Don't mention our names, merely that there are two of us and we might be willing to help her with the silphyon. Tell her to meet us, today, at noon under the colonnades just outside the odeon in the Palatial Agora, a nice public place."
 
@@ -601,7 +601,7 @@ Amnarillaeus turned to Nereus, and said, "We need to do a careful examination of
 
 A flash of fear appeared, for a fraction of a moment, and then disappeared on Nereus' face at the mention of that word. "Maybe," he said. "You go ahead and get started, I'll be up there in a moment."
 
-"Who is Youlye?" asked Lucius, who had been examining Aledonus for any wounds.
+"Who is Youlye?" asked Lucius, who had been examining the cut on Aledonus' face.
 
 "A sorceress we've been hunting for almost thirty years now," said Nereus softly. "She's a body-hopper." He then addressed Aledonus. "Are you sure that the dead woman is Reverend-Sister Selena? This won't be easy to explain..."
 
@@ -792,7 +792,7 @@ Lira summoned a false smile from within, and she leaned down to him, and gave hi
 
 And she did. She remembered when the Galdienese refused to submit to Nemon when he entered the city with his bandit-army. She remembered when her first love, Dareon, died fighting when Nemon ordered Mezkyos to war with them. She remembered accompanying Mezkyos' men, after they won, as they demanded each Galdienese family relinquish a child of their choice or be slaughtered. 
 
-She remembered delivering the Galdienese children across the Pounosian countryside to the gates of Huporpol, where they would be sacrificed to devils--the first such delivery. She remembered meeting Nemon, who came out to greet her, his pitch-black right eye and blood-spattered skin, and his brilliant smile. It was not a madman's smile, but a warm and tender smile. The same smile that Mezkyos and Dareon had shown her many times. 
+She remembered delivering the Galdienese children across the Pounosian countryside to the gates of Huporpol, where they would be sacrificed to devils--the first such delivery. She remembered meeting Nemon, who came out to greet her, his pitch-black right eye and blood-spattered skin, and his brilliant smile. It was not a madman's smile, but a warm and tender smile. The same smile that Dareon had shown her many times. 
 
 Lira remembered Nemon touching his blood-covered hand to her cheek, and telling her, "You are mine now. I own you." She had killed the last man who said those words, but when Nemon did, she could not but fall to her knees and behold him. "Mezkyos will fall in love with you, and you must give your body to him, but remember that *you* are mine. What he says, I shall hear from your lips. What he does, I shall see through your eyes," he had said.
 
@@ -921,7 +921,7 @@ He traveled first to neighboring lands to gain their alliance, as Helua and thos
 
 This coalition fought the armies of Taurom, which invaded Pounos. They repelled their enemy, and then took the fight to their lands, where, one-by-one, they captured and killed the remaining warlock-princes--men in the manner of Baxilos. And then, at last, the allied army besieged Helua's palace itself, the  grand pyramid of Pôzkhor.
 
-He found Helua upon her throne, surrounded by demon midwives, preparing to give birth to her son, who was purest abomination. When he put his hand to the hilt of his sword, Alithea, the queen took the form of his wife Megalye. In his beloved's voice, she pleaded with him, "Please do not hurt me, please do not hurt our child." His heart swelled with pain, and he hesitated. In that moment, the devil Doleiamorius jumped him from the shadows. The costume itself was terrible to behold. The very sight of it rung like a sharp sound in Aledonus' ears. Heror and the devil did battle in her throne room, and Helua laughed and mocked Heror. Aledonus thought back to only a few nights before, and to Selena. The diamond-sword Alithea beheaded Doleiamorius.
+He found Helua upon her throne, surrounded by demon midwives, preparing to give birth to her son, who was purest abomination. When he put his hand to the hilt of his sword Alithea, the queen took the form of his wife Megalye. In his beloved's voice, she pleaded with him, "Please do not hurt me, please do not hurt our child." His heart swelled with pain, and he hesitated. In that moment, the devil Doleiamorius jumped him from the shadows. The costume itself was terrible to behold. The very sight of it rung like a sharp sound in Aledonus' ears. Heror and the devil did battle in her throne room, and Helua laughed and mocked Heror. Aledonus thought back to only a few nights before, and to Selena. The diamond-sword Alithea beheaded Doleiamorius.
 
 Serpents poured from from between Helua's legs, and Heror rushed toward her, cutting at them as they sprang toward him. He pushed Alithea through the evil queen's heart. She died in sharp laughter, and her offspring overwhelmed Heror. The torches on stage extinguished, as did the lanterns, one by one. The odeon was left in the darkness of the night for several silent minutes.
 
@@ -1144,7 +1144,7 @@ Amnar laughed. "Thank you for the warning, but I think we shall go by another wa
 **Chapter VII**\
 06 Early Spring IA129
 
-The storm had cleared. Brightly-colored butterflies fluttered about the palatial gardens, and the song-birds sang from its trees. The seagulls circled around the great Citadel-Palace of Heror, built one thousand years ago. The sun shined against its Great Dome of Theraos, which had been added many centuries later, atop the flat and rectangular roof, to mark the dawn of a new era--a new era which did not long last. The crowds were gathered in the Square of Zophye, its stony ground dotted with puddles. Before them, on a grand balcony, the governor and his wife, and a handful of ceremonial guards stood silent.
+The storm had cleared. Brightly-colored butterflies fluttered about the palatial gardens, and the song-birds sang from its trees. The seagulls circled around the great Citadel-Palace of Heror, built one thousand years ago. The sun shined against its Great Dome of Theraos, which had been added many centuries later, atop the flat and rectangular roof, to mark the dawn of a new era--a new era which did not long last. The crowds were gathered in the Square of Zophye, its stony ground dotted with puddles. Before them, on a grand balcony, Governor Flavius Valerius and his wife, and a handful of ceremonial guards stood silent.
 
 The handsome Vares stood there too, and he addressed the masses. "I tell you, good people of Pounos, of the City of the Sun, my dear friends, that those who speak words of dread have been made fools of today. Feel the warmth of the sun on your faces. The gray clouds and downpour belongs to yesterday, see how Foscionus moves the winds that we might know, there is no need to worry. The gods are saying to men, 'Be merry!' It is you, the common man, whom I am proud to humbly serve, who has defeated his enemy today. It is you, the common man, before whom evil trembles. And so, in the name of the Macandrian Republic, please, allow me to offer you my sincere congratulations.
 
@@ -1170,7 +1170,7 @@ Vares was ending his speech. Aledonus walked by Lalus, ignoring him, and the pal
 
 Governor Flavius and his wife offered him bemused looks. Vares turned around and became suddenly pale. The governor guided Aledonus to the center of the balcony, and handed him an ivory-gripped gladius. Its blade was etched with his name on one side in Aestian letters, and on the other side with Pounosian letters which spelled: *Protector of Helyopol*. Aledonus bowed his head. The governor spoke a brief word of congratulations; he touched Aledonus' shoulder, and then returned to his wife's side.
 
-The crowd anticipated his words in silence; he could hear the birds singing. "I am Aledonus Macander," he began. "I am the son of the late Almius Macander, your doxe." He cleared his throat. "A lot of innocent blood has been shed. Do not be merry; be ashamed." He paused, the audience looked at each other, and he could see their lips moving as they whispered. He saw a songbird perch, before him, on the balcony rails, and he spoke loudly. "To the fathers who did not teach and protect, but who fled into the brothels, who gambled and fornicated and drank instead...to the mothers who lost themselves in song and dance, and who sold their children to purchase intoxication...to the criminals who rule through vice and fear...to the statesmen who lie, and think themselves clever because they are two-faced...this innocent blood is on your hands.
+The crowd anticipated his words in silence; he could hear the birds singing. "I am Aledonus Macander," he began. "I am the son of the late Almius Macander, your doxe." He cleared his throat. "Innocent blood has been shed. Do not be merry; be ashamed." He paused, the audience looked at each other, and he could see their lips moving as they whispered. He saw a songbird perch, before him, on the balcony rails, and he spoke loudly. "To the fathers who did not teach and protect, but who fled into the brothels, who gambled and fornicated and drank instead...to the mothers who lost themselves in song and dance, and who sold their children to purchase intoxication...to the criminals who rule through vice and fear...to the statesmen who lie, and think themselves clever because they are two-faced...this innocent blood is on your hands.
 
 "Divine chastisement approaches. I come to you, the sacred blood of Macander, bearing a message from Heaven. Not one more child is to be taken to Nemon to be tormented and butchered and sacrificed to the darkness. The little ones will not be forgotten, and I will bring to light the crimes of those who have snatched them away in the night. I am speaking of the Kleoba members behind the kidnapping, transporting, and support of these crimes against your children. This will stop, and they will answer for what they've done. I swear it."
 

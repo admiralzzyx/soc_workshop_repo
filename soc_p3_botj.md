@@ -160,7 +160,7 @@ So he closed his, and pushed. He heard her gasp, felt the spray of blood upon hi
 
 <br>
 
-**Chapter XIX**\
+**Chapter XXI**\
 26 Early Spring IA129
 
 The prairie-lands of Dora were particularly verdant at this time of year. The wind blew before him gently, shaping waves of green and sunlit gold; its breath, giving and then receding as though a person’s breath, was the only sound. From the back of his old horse, the only friend left from his life as a Brother of the Forgotten Heart, Naevius saw that he was alone on the highway between Dorepol and the sacred city of Dogor. No other travelers walked beside him, or anywhere in sight. No homesteads or inns, no shepherds and their flocks, no pilgrims or camps. He could see only the grass sea, and an old worn stele, bearing an engraving of the First Khara and a word--a word which he could not understand--carved carefully long ago in the curvy, ancient script of the Kharaxite people native to these lands. To him, the characters looked as if the wind were itself entombed within the stone.
@@ -233,7 +233,7 @@ Phyebe and Naevius spent the evening feasting and talking and making love. It wa
 
 \
 \
-**Chapter XX**\
+**Chapter XXII**\
 20 Early Spring IA129 
 
 Rainbow lights swirled about him in the depth of his slumber, and as he sank downward into the sea of colors, they began to slowly meld into one--as rhizomes give way to roots give way to a single trunk--until all was white. 
@@ -404,7 +404,7 @@ Pannanus continued, “He is resting and recovering at a secret location within 
 
 \
 \
-**Chapter XXI**\
+**Chapter XXIII**\
 20 Early Spring IA129 
 
 He rested upon a crimson bed in the *House of White Roses*, surrounded by brazen pillars, each the likeness of a different nymph--some demurely smiling, averting their gazes, and others looking boldly upon those who might come together in their midst. Pressed against the wall, a fountain flowed at the foot of the marble platform upon which the bed was raised, as though this brothel chamber were a hidden grotto, the secret place of two forbidden lovers.
@@ -473,7 +473,7 @@ Coscades shook his head.
 
 \
 \
-**Chapter XXII**\
+**Chapter XXIV**\
 20-27 Early Spring IA129 
 
 Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol’s two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus’ most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica* crossed the water of the Nereorum Sea, only narrowly avoiding tempest. For much of the short trip, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
@@ -668,7 +668,7 @@ As Amnar prepared to lower himself from the cart, Carolus put a hand up to stop 
 
 \
 \
-**Chapter XXIII**\
+**Chapter XXV**\
 23 Early Spring IA129 
 
 Already, Purbakos and his friends had found a fence for the high priest’s demonic idol. He held the gold--yes gold--from that in the coin-pouch at his belt, and he held the pouch tight with his sword hand as he made his way through the Helyopolitan streets toward the Sorrowful Satyr. 
@@ -741,7 +741,7 @@ And so, Purbakos decided he would seek-out the Hero of Helyopol.
 
 \
 \
-**Chapter XXIV**\
+**Chapter XXVI**\
 27 Early Spring IA129 
 
 At the place where the aqueduct’s water fell into a complex network of canals and pipes which carried it down the terraces of the great Zigguart-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn’s rising light, rose petals floated about the High-Priestess Khara XCI--Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
@@ -864,7 +864,7 @@ She, the ninety-first Khara, would become what her ninety predecessors only pret
 
 \
 \
-**Chapter XXV**\
+**Chapter XXVII**\
 24 Early Spring IA129 
 
 For the price of a copper asarius, not one, but three beggars, living in their tents and loitering at their spots right on the road to the tannery, had assured Purbakos that the Hero of Helyopol had been arrested by the Watch. The elderly one-eyed, one-armed, vagrant had told Purbakos that he had seen Anax Heremyos enter the city as a boy over six decades before, and that that was the last time Helyopol had ever hosted a heroic sort.
@@ -1191,7 +1191,7 @@ Aledonus sat in his cell, wondering at how food and drink, and the company of th
 
 \
 \
-**Chapter XXVI**\
+**Chapter XXVIII**\
 25 Early Spring IA129
 
 Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her eyes shined bluish-white in the night, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
@@ -1300,7 +1300,7 @@ Saying nothing more, Lira stood from her stool, and left her plate to grow cold.
 
 \
 \
-**Chapter XXVII**\
+**Chapter XXIX**\
 26 Early Spring IA129
 
 Blood, old and dry, like rust, stained every surface of the foul room. He could feel it against his bare feet. The air held a sour, rancid taste. His hands bound by iron, four men--including Pecunio--led Aledonus into the chamber's center. They hung the chain between his cuffs on a heavy chain, descending from the cieling, and when their hands released him, he fell to his knees. By means of a mechanism behind him, which he could not see for he had been blindfolded, they raised the chain until he could only just barely touch the floor if he extended his toes downward.
@@ -1433,7 +1433,7 @@ Lucius told him, and for the next half-hour, the jailer detailed what had happen
 
 \
 \
-**Chapter XXVIII**\
+**Chapter XXX**\
 30 Early Spring IA129
 
 "All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, matriarch of all Macandria, followed him into the Consilium Chamber.
@@ -1574,7 +1574,7 @@ Then, Lancus napped.
 
 \
 \
-**Chapter XXIX**\
+**Chapter XXXI**\
 01-02 Mid-Spring IA129
 
 Where the grasses ended, and pine trees began to sprout, in the hills beneath the Doro-Lyhevic Mountains, six prospectors came across hot springs in their search for gold over one hundred years ago. There, they established a hamlet, for the water was not too hot, and the climate not too cold, and it was a beautiful place. Other prospectors, miners, trappers, and lumbermen would stop by to bathe in the springs. When word spread of this spot, merchants and women began to arrive, and then after them, artisans and clerks. In time, the hamlet became a town of over two thousand, and it is to this day called Sela.
@@ -1729,7 +1729,7 @@ As Yokasteya ate, she saw Phyebe, sitting across from her, on the other side of 
 
 \
 \
-**Chapter XXX**\
+**Chapter XXXII**\
 27 Early Spring IA129
 
 Atop the limestone steps which led up to the Citadel-Palace's grand entrance, at the edge of the now-crowded Square of Zophye, in the shadow of gargantuan columns of black marble, arcane guardian-warriors carved at its capital, the judgement seat of the governor sat empty. The Lyhevic spearmen--provincial auxiliaries and palatial guards--stood at its side, and so did Procurator Vares. In two rows of chairs to the governor's right, sat the twelve aristocratic jurors, each hand-picked by Ilicia, though the magistrate entrusted with selecting juries claimed that they had been drawn by lot.
@@ -1852,7 +1852,7 @@ And then she left him. He tried to reach out, and hold on, but she had gone alre
 
 \
 \
-**Chapter XXXI**\
+**Chapter XXXIII**\
 27 Early Spring IA129
 
 Before dawn broke on the day of Aledonus' trial, Lucius, dressed in tunic, trousers, and boots of dark blue wool, secured a mask to his face, and pulled a hood over his head. With the help of a ladder, he surmounted the wall, and the shards of glass spread atop it, which surrounded Pecunio's house in Helyopol's Stadium District. He had come to learn that Pecunio worked late, and slept by day; so he had chosen this hour to break in. Lucius dropped gently into the courtyard, upon a bed of daisies, and though the sound made was slight, a drover's mastiff curiously followed it, and spotted the dark outline of Lucius. He growled lowly.
@@ -1921,7 +1921,7 @@ By noontide tomorrow, whether by the headsman's axe or under Pecunio's scalpel, 
 
 \
 \
-**Chapter XXXII**\
+**Chapter XXXIV**\
 27-28 Early Spring IA129
 
 Alé had no tears left to cry. He had no anger left to struggle. He had no will left to angst, as his armored and windowless carriage approached the House of the Justiciar. All that remained, as he faced a nightmare beyond imagining, in the pit-chamber at the bottom of this house, was the quiet and final appeal to the invisible powers of Heaven. It was no theatrical affair--no grovelling gestures and no poetic words--only a simple prayer, repeated until it became as breath, in and out. 

@@ -1782,9 +1782,10 @@ When she concluded her dark meditation, clouds hid the evening sky. There was no
 
 "Mezkyos sent me. We'll need access to the sub-basement." Aledonus spoke to the temple guardsmen at the complex's back gate. Four wagons, four oxen, two horses and his companions, armed and armored, stood at his back. In addition to Amnarillaeus and Lucius, Pannanus, Zandrilos, and one of Vorena's own bodyguards--named Titus Orso--had also come. The gate guards looked at Aledonus in disgust as they heard his words, but they opened the gate, and let him and his party through.
 
-They passed through a narrow courtyard, its garden overgrown, dead olive trees and the chirping of countless insects lined the cobblestone path which cut through its center. The door at this path's end opened into a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement, wherein a new maze of corridors and doors awaited. Following the plans of Anax Izikyos, they opened one of the countless doors. Inside were cobwebbed pillars, forgotten crates, and rat skeletons scattered about. Against a wall, large barrels of ritual wine, untouched for decades, laid on their sides, their iron spigots rusted. It was dark; the room was not large, but it held a second door within, its texture like the wall's, its outline nearly invisible even in light. 
+They passed through a narrow courtyard, its garden overgrown, dead olive trees and the chirping of countless insects lined the cobblestone path which cut through its center. The door at this path's end opened into a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement, wherein a new maze of corridors and doors awaited. Following the plans of Anax Izikyos, they opened one of the countless doors. Inside were cobwebbed pillars, forgotten crates, and rat skeletons scattered about. Against a wall, large barrels of ritual wine, untouched for decades, laid on their sides, their iron spigots rusted. With handaxes, Zandrilos and Titus struck off those spigots, and let the wine spill freely. 
+    <!--Author's note: We learn of the Curator's invisibility powers in the Izmosenka chapter.-->
 
-As Aledonus, followed closely by his companions, approached it, a thought suddenly occured to all of them.
+It was dark; the room was not large, but it held a second door within, its texture like the wall's, its outline nearly invisible even in light. As Aledonus, followed closely by his companions, approached it, a thought suddenly occured to all of them.
 
 *Do not enter.*
 
@@ -1792,23 +1793,23 @@ Past this door was the stairwell which led downward, as well as its antechamber.
 
 None within the party saw the *Curator*, but all felt its presence, eyes on them from every direction, and yet not as though from a multitude of watchers, but from one alone. Their skin rose with sudden chill, as though the room ahead were full of ice. The hint of rotting food greeted their nostrils. Shields and spears up, step-by-step, they proceeded forward in unison.
 
-With their earplugs, any sound greatly deafened, the men relied all the more on their sight, yet, as they marched, distortions like ripples in water assaulted their vision. Amnar had warned them of this possibility, standard effects of malignant spiritual presence. He had said that, so long as they did not panic, and focused, they could look through the distortions and continue to see; however, should they panic, and allow fear to fill their minds, so too will it fill their vision, and render them blind.
+With their earplugs, any sound greatly deafened, the men relied all the more on their sight, yet, as they marched, distortions like ripples in water assaulted their vision. Amnar had warned them of this possibility, standard effects of malignant presences. He had said that, so long as they did not panic, and focused, they could look through the distortions and continue to see; however, should they panic, and allow fear to fill their minds, so too will it fill their vision, and render them blind.
 
 They heard the melody, soft and muffled, almost not at all. Something in the shadow played its flute. Then words like hisses spoke within his mind, an androgynous voice. "Go now, turn around, go far away." Each man felt a desire to obey, as though doing so would be pleasant, but the voice carried no compulsion. Black pools of thick liquid, from between the cracks in the floor, danced to the melody. The voice repeated its message twice more, and twice more, the men remained unfazed.
 
 Then, they heard the voice yet again, but no longer in their minds, but in their ears. "You are not Kleoba; why have you come?" A giant cloaked and hooded figure, nearly filling the breadth of the antechamber, walked half-way into their light. A pale, clawed hand emerged from under its clothing. The party halted at once.
 
-Aledonus raised his spear high, and an arrow from Zandrilos' bow whistled past him. The Curator, at the last moment, knocked it aside with his claw. It shrugged off its cloak, and revealed a naked mass of gnarled, pale flesh, hunched over, two clawed hands at the ready. It had no face, but wild writhing under translucent skin. In place of a mouth, it had something like a sphincter, which continually opened and closed, and from which a black ichor spilled.
+Aledonus raised his spear high, and an arrow from Zandrilos' bow whistled past him. The Curator, at the last moment, knocked it aside with his claw. It shrugged off its cloak, and revealed a naked mass of gnarled, pale flesh, hunched over, two clawed hands at the ready. It had no face, but *something* writhed under the translucent skin. In place of a mouth, it had something like a sphincter, which continually opened and closed, and from which a black ichor spilled.
 
-The Curator lunged at them, so fast that the men did not see its movement. It struck against two shields. When two spearheads penetrated its flesh, it at once screamed and chortled, and then backed away. The wounds in its side, faded within seconds, and no blood had spilled from them. The earlier distortions returned, and all but overwhelmed the party's vision, and then it disappeared into the air, as though it were some dark lake. The party quickly formed into a defensive half-circle, shields touching, and fell back to the open door. 
+The Curator lunged at them, so fast that the men did not see its movement. It struck against two shields. When two spearheads penetrated its flesh, it at once screamed and chortled, and then backed away. The wounds in its side, faded within seconds, and no blood spilled from them. The earlier distortions returned, and all but overwhelmed the party's vision, and then it disappeared into the air, as though it sunken into a dark lake. The party quickly formed into a defensive half-circle, shields touching, and fell back to the open door. 
 
-Detecting a subtle shift in the temperature, and a sudden tension in the air near him, Aledonus blocked the claw, which screeched against the boss of his shield as though also made of steel itself. The Curator materialized as he did that, recieved another stab, and then again backed away and disappeared. Violent vibrations rocked the room. Aledonus rushed forward, yelling, and pierced the monster's thigh, rendering it visible, but he did not withdraw his spear. The Curator swiped at Aledonus, who, barely, was able to block.
+Detecting a subtle shift in the temperature, and a sudden tension in the air near him, Aledonus blocked the claw, which screeched against the boss of his shield as though also made of steel itself. The Curator materialized as he did that, recieved another stab, and then again backed away and disappeared. Violent vibrations rocked the room. Aledonus rushed forward, yelling, and pierced the monster's thigh, rendering it visible, but he did not withdraw his spear. The Curator swiped at Aledonus, who, just barely, blocked.
 
-"Enough!" it screamed, and, with both of its clawed hands, grabbed Aledonus' shield and wrested it from him, tossing him to the ground. As it prepared to finish him, an arrow struck its mass, and as it pulled both the arrow and the spear free, and again turned invisible, Aledonus rolled onto his front and sprung to his feet. He did not try and retrieve his spear, but drew his gladius. Hundred year-old wine flooded the antechamber. Aledonus, along with Pannanus and Titus returned to formation; the two returned their handaxes to their belts and took back in-hand their spears.
+"Enough!" it screamed, and, with both of its clawed hands, grabbed Aledonus' shield and wrested it from him, tossing him to the ground. As it prepared to finish him, an arrow struck its mass, and as it pulled both the arrow and the spear free, and again turned invisible, Aledonus rolled onto his front and sprung to his feet. He did not try and retrieve his spear, but drew his gladius. Hundred year-old wine flooded the antechamber. 
 
-The men could see the Curator's steps, splashing. It sought to press the attack immediately, but frozed momentarily as it realized it no longer was invisible
+The men could see the Curator's steps, splashing. It sought to press the attack immediately, but froze momentarily as it realized it no longer was hidden.
 
-The Curator looked about, in all directions, frantic. Then he rematerialized, stilling himself. Its body shivered in glee, and the writhing under its face quickened, before it sank down into the darkness of the stairway. 
+The Curator looked about, in all directions, frantic. Then it rematerialized, stilling himself. Its body quivered in glee, and the writhing under its face quickened, before it sank down into the darkness of the stairway. 
 
 The party hurried in pursuit. The screams of children arose from below. At the bottom of the stairs sat a hallway with a single door. The Curator had torn it open, and within, the children huddled to each side of the sub-basement chamber, against stacks of crates, or against stone walls, covered in chalk drawings. The Curator stood in their midst. A wet, bony pipe emerged, regurgitated, from its sphincter-mouth. Holes dotted its shaft. With its free hand, it began to play a melody. The children all arose from their hiding places, pain and fear upon their faces, but their bodies were obedient to the music.
 
@@ -1818,25 +1819,36 @@ The party hurried in pursuit. The screams of children arose from below. At the b
 
 "Do not try and bluff. I know you have come to save them, to take them from Nemon. But they love me, they love the ichor; they will kill for me."
 
-"Only the abyss awaits you. Do you think children can stop me before I cut open your face?" He stepped forward, and then again.
+"Only the abyss awaits you. Do you think children can stop me before I cut open your face?" 
+
+The curator paused his tune, and one of the children said aloud, "It is the prince!"
+
+Aledonus glanced at the children; something else, not just fear, appeared on their faces. The Curator resumed playing. Aledonus stepped forward. The children resisted the music; they strained their muscles against the flute's compulsion. Aledonus stepped forward again.
 
 As soon as Aledonus exited the range of his companions' spears, the Curator lunged at him with its preternatural speed. Aledonus blocked, but its claw swiped the sword from his hand. With the other claw, it swung down onto him, and sliced the side of his face, his left shoulder, and his armor, sending him to the floor.
 
 The rest of the party charged the Curator, their spears pointed forward, but the abomination held Aledonus high, a razor-sharp finger at his throat. It had ceased playing its melody though the flute remained hanging in its mouth. It spoke aloud, its voice booming so that it could be heard through their earplugs. "I will kill the prince. Leave now and I shall let him loose."
 
-Claws poked into the the flesh of his arms, and into the chain links of his body armor. To be held this way was agony, like being upheld by hooks. Aledonus groaned. "Okay! Fine!" he yelled. "Let me down, and I will leave you. I do not wish to die!"
+Claws poked into the the flesh of his arms, and into the chain links of his body armor. To be held this way was agony, like being upheld by hooks. Aledonus groaned. The children looked on in fear, their newfound confidence shaken. 
 
-Again, the abomination shivered with joy. Aledonus could feel the writhing quicken under its skin. "You must order them to back away, up the stairs."
+Again, the abomination quivered with joy. Aledonus could feel the writhing quicken under its skin. "You must order them to back away, up the stairs. Or else you shall die."
 
-"If I do, you will simply kill me."
+"Let him go!" shouted a boy, a quiet girl with a scarred face at his side. The Curator swung its head at the child and a feeling of such hatred filled the room that the children all cowed anew. But the boy did not. The Curator straightened the flute and prepared to play. It would punish such boldness.
 
-"Very well, but know that I can hurt these little ones if you try anything." He began to lower Aledonus, and as he passed by the Curator's face, he shot out his arm, took firm hold of the bone flute, and pulled hard. Instead of cutting Aledonus' throat, its claw rushed to the flute, but spears slid between its fingers and kept them away from Alé.
+Then, Aledonus shot out his arm. 
 
-He drew a dagger from the back of his belt as he kept hold of the flute, and then he began to hack away at the stringy flesh by which it attached to its vocal chords, just inside the sphincter-mouth. With each strike, the Curator screamed and tried to free itself of Aledonus, but spears and then shield kept his claws away. At last, the flute broke free, ichor spilled liberally from its new wound.
+He took firm hold of the bone flute, and pulled, hard. Instead of cutting Aledonus' throat, its claw rushed to the flute, instinctively, but spears slid between its fingers and kept them away from Alé. His companions had eased their way forward with every distraction.
+
+Aledonus drew a dagger from the back of his belt as he kept hold of the flute, and then he began to hack away at the stringy flesh by which it attached to the abomination's vocal chords, just inside the sphincter-mouth. With each strike, the Curator screamed and tried to free itself of Aledonus, but spears and then shields kept his claws away. At last, the flute broke free, ichor spilled liberally from its new wound.
 
 The Curator backed away, and then it lunged the party. It flew past their shields and endured what stabs they delivered as it passed. In a flurry, imperceptible to the eye, it ran up the stairs, and out of the temple complex.
 
-⁂
+The children rushed to Aledonus as he lay wounded on the floor. Many among them shed tears of joy.
+
+\
+\
+**Chapter XIX**\
+(19 Early Spring IA129)
 
 "What do you mean, Mezkyos already sent someone?!" shouted Bopor. *Fuck Mezkyos' orders.* He was going to kill that self-righteous fool, Aledonus, tonight.
 
@@ -1956,7 +1968,7 @@ An arrow struck the man next to Galagos, on the left, in the head. A javelin kil
 
 Aledonus lowered his lance and charged, Amnar's horse galloping--and then running--at his side. The click of hooves echoed against paved stone. Ahead, Galagos demanded his men hold formation, a handful frantically trying to prepare a spear wall, but they had not drilled for this; it was evident. And when the two lances struck their first targets, the rest scattered. Aledonus and Amnar charged right through; three had been killed. Several more had tumbled, including Bopor. Then more arrows and javelins, and more men fell.
 
-A small group of enforcers broke open a door and rushed toward the market complex; Pannanus threw one more javelin, right into Bopor's shoulder as he returned to his feet, and then fled. Aledonus and Amnar turned around, and seeing men ready to enter the insula on the left, charged them, felling two more. 
+A small group of enforcers broke open a door and rushed toward the market complex; Pannanus threw one more javelin, grazing Bopor's shoulder as he returned to his feet, and then fled. Bopor also fled, out of control with terror, clutching his wound as he ran into the dark. Aledonus and Amnar turned around, and seeing men ready to enter the insula on the left, charged them, felling two more. 
 
 Galagos shouted at his men, "Cowards, form up and fight!" He grabbed a man of his, one who sought to flee by cutting across in front of him, and threw him to the ground. "It is I you should fear, not that fool!" 
 
@@ -2020,7 +2032,7 @@ Amnar heard footsteps in the hallway, no longer distant. They were outside. "Al�
 
 Amnar drew his gladius, and unslung his shield. "It has been an honor, Miodomo." He exited the apartment, and closed the door behind him. 
 
-Aledonus understood with a heavy heart.
+Aledonus understood with a heavy heart. As tears welled in his eyes, he set himself to work, fulfilling his teacher's final instruction.
 
 ⁂
 
@@ -2052,7 +2064,7 @@ Amnar turned to face the rest of his foes. Only one stood. After Galagos fell, o
 
 Amnar's legs strained to carry him against the nearest wall. He rested, sliding down it, a crimson streak. He looked upon the wounded Kleoba enforcers still with him. One had died already. Galagos too. The others were focused on escape, dragging themselves away from him. It did not matter. He had bought Alé time. Had he not completed his duty? He was ready to go home now. He closed his eyes as he fell. He was tired. In the calm dark his Tsane whispered again to him, "Not yet, my love." And so, Amnar breathed deep, and pressed his hands against the wall; he forced himself back onto his feet, careful not to slip. Then, slowly, he made his way down the hall. 
 
-He knew a physician who lived not too far away. 
+He knew a healer who lived not too far away. 
 
 ⁂
 
@@ -2076,19 +2088,19 @@ Aledonus laid on his back a while, staring at the unadorned ceiling above him. L
 
 It said no words, but he could feel a thousand laughing voices in his mind. Its mouth-sphincter pulsed. Rancid, black ichor dribbled onto his forehead, nose, and lips. It tasted sweet despite its awful smell; Aledonus spit it out. 
 
-The Curator shivered with excitement. He moved its claw from Aledonus' neck to his arm, and slowly sliced down the bicep. Aledonus groaned and then screamed. It chortled. Then it heard footsteps approaching from the stairs.
+The Curator shivered with excitement. It moved its claw from Aledonus' neck to his arm, and slowly sliced down the bicep. Aledonus groaned and then screamed. It chortled. Then it heard footsteps approaching from the stairs.
 
 It lifted itself from Alé, and looked. When it spotted Titus, wounded yet blade ready, it turned invisible. It would make quick work of him, and then return to its favored prey. As it approached, unseen, it saw the fear in Titus' eyes, facing the wrong way, and savored it. How confident they had been in its chamber beneath the Temple; how helpless they were here, unprepared. Then, it heard the music.
 
-Aledonus lay bleeding upon the street, but he played the bone flute, slimy and rancid though it was. His fingers danced along its holes. He played an ancient tune, which Old Holtarna had taught him long ago: a song of vengeance, a song of judgement, a song of the end of all things.
+Aledonus lay bleeding upon the street, but he played the bone flute, slimy and rancid-smelling though it was. His fingers danced along its holes. He played an ancient tune, which Old Holtarna had taught him long ago: a song of vengeance, a song of judgement, a song of the end of all things.
 
-The Curator rematerialized, against its will. Audibly, it begged Aledonus stop. Its claws crawled up to its own throat, arms shaking. It tried to force them down, but it could not resist the desire. The things writhing within him danced violently, threatening to burst through its flesh.
+The Curator rematerialized, against its will. Audibly, it begged Aledonus stop. Its claws crawled up to its own throat, arms shaking. It tried to force them down, but it could not resist the desire for long. The things writhing within him danced violently, threatening to burst through its flesh.
 
 "I will leave the city. I will never hurt another soul. I swear it! Please!"
 
 Aledonus did not listen. He continued to play.
 
-Damnation awaited the Curator. It spoke aloud, now desperately trying to persuade itself not to, but its words could not convince it. Then, its gnarled, pale muscle mass relaxed, and it tore open its face. Ichor began spilling everywhere. The Curator kept cutting open new gashes in its flesh, alight with the joy of a sinner no longer resisting. Chunks of pale flesh fell to the floor along with the ichor, and nematodes wriggled within the growing black pool. Titus helped Aledonus back up, and they backed away from the abomination. After a while, the Curator collapsed into the ichor. 
+Damnation awaited the Curator. It spoke aloud, now desperately trying to persuade itself not to, but its words could not convince it. Then, its gnarled, pale muscle mass relaxed. And it tore open its face. Ichor began spilling everywhere. The Curator kept cutting open new gashes in its flesh, alight with the joy of a sinner no longer resisting. Chunks of pale flesh fell to the floor along with the ichor, and nematodes wriggled within the growing black pool. Titus helped Aledonus back up, and they backed away from the abomination. After a while, the Curator collapsed into the ichor. 
 
 Its remains twitched and jerked, but it then began to dissolve, as though it had been held together not by nature, but by some, now absent, force-of-will alone.
 
@@ -2098,7 +2110,7 @@ As the two men walked and limped away, Aledonus glanced back. The fire reminded 
 
 \
 \
-**Chapter XIX**\
+**Chapter XX**\
 23-26 Early Spring IA129 
 
 Wagon wheels rolled through the muddy road just before the gates of Huporpol. The road was forgotten, left to its own fate, with missing stones and patches of grass sprouting among its remains. The air was still, the sky overcast. Mara sat, hands bound, in the back of the uncovered wagon. A masked man, his ceramic face still and cold, watched her in-case she should seek escape. But as the high-priest had said, lifting her into the wagon, "Where would you even go?" She had been afraid then, and for some time after, but now she struggled to keep her eyelids open, and her thoughts wandered off to distant memories. The masked man had periodically forced her to drink from a bottle throughout their journey; its liquid numbed her tongue as she swallowed, and it made her weak and tired.
