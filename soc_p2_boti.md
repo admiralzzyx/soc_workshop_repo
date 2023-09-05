@@ -1396,7 +1396,81 @@ She could not wait to be out of this room, and so skipped all formalities or ple
 **Chapter XIV**\
 16 Early Spring IA129
 
-[Add Chapter: Lira and the heroes enter the undercity of Helyopol (the Izmosenka) in pursuit of knowledge of the Temple basement]
+The four of them entered the Izmosenka through a non-descript cellar in an abandoned shop which vagrants had taken to on the first floor of some insula in Zotiripol. Said vagrants said nothing as Aledonus, Amnarillaeus, Lucius, and Lira passed them by. They knew better than to interrupt a party clad in armor, weapons at their sides. The old shop had long been cleared of furniture, shards of pottery and various stains littered the dirt floor. Even its tiles had been pillaged some time ago, and the only wood remaining within was a couple of cups in the vagrants' hands, and the door leading down into the undercity. Lira opened that door.
+
+They descended into a cellar, where a pair of vagrants stopped their passionate embrace immediately upon spotting the party. A third who had been spectating, scurried to get out of their way as they approached an archway which led down a long and narrow tunnel. Here, they prepared their lanterns, and pressed on until it opened into a stone stairway which once had led upwards, but now led only downwards. So, again they descended.
+
+Near the base of the stairs, an aged and ragged woman sat and pricked her skin repeatedly with the long and delicate spine of the Diadem-Star Sea Urchin, whose venom was said to be like the kiss of a goddess. This woman did not move as they approached her, so they walked around her instead, and they kept walking downwards until the stairs opened into a complex of ruined corridors and room which had many years ago been shops, houses, and streets. 
+
+To navigate through this place, they had to step over rubble, and squeeze through cracks in walls. In some places, the floor was thick and muddy as water seeped in from above. Wherever, a body could access, they found either people or signs of recent habitation--blankets, molded crusts of bread, and even makeshift childrens' toys.
+
+In one muddy room, half filled with brick rubble, a man sat alone, stirring a cup of something. He shielded his eyes with an arm when the latern light came upon him. Lira handed him a few asarii and said, "I'm looking for Anthon. Is he down here?"
+
+The man accepted the coppers and put his cup down by his side. "He's always down here. But no he's not deeper in right now; he sold me this..." The man tapped his small cup of moonmilk, diluted with water. "He's in the next room, with one of his ladies. I'm just glad it ain't a troglodyte girl this time..."
+
+Lira thanked him and the party approached an opening in the exposed wall, covered by a hanging and moth-eaten woolen sheet. However, the vagrant braved bothering them a little more. 
+
+"You lot really going down deeper?"
+
+Lira turned around and nodded. "Why do you ask?"
+
+"Just be careful down there. The troglodytes have been more violent, more paranoid, lately. If you're not Anthon or one of the other scavengers they have known a long time, they'll kill you on sight if they think they can win."
+
+"Thank you," Lira replied. "We'll be careful."
+
+Amnar spoke to the vagrant. "Any idea what's changed? Why they're more dangerous than normal?"
+
+He shook his head. "Not really. One troglodyte girl who came up here with Anthon a week back maybe said her people's been getting killed down there; eaten too. Maybe they've got themselves a troglodyte tribal war going on down in the ancient catacombs. But I don't know the truth of it.
+
+"My name's Philô, by the way. Is it alright I ask who you folks are? Are you...Kleoba?"
+
+Lira looked toward the others, watching for their response. Aledonus spoke. "We are not."
+
+Philô seemed relieved to hear that, but then he squinted his eyes as he examined Aledonus in the lanternlight. "I think I've seen you before..."
+
+"Perhaps a week and a half ago, in the Square of Zophye."
+
+"Yes!" He almost giggled with glee. "That's where! I loved that speech. You called them out...you call *us* out." He bowed, a hand on his belly. "Thank you, Miodomo Macander. And all of my condolensces for your family."
+
+Aledonus smiled slightly, surprised. "I am honored, Philô. I will not forget your words." He glanced toward Philô's cup. "Don't let it kill you. You may yet have an important role to play, and it would be best not to leave the stage early." With a nod of his head, Aledonus turned away, lifted the cloth, and entered the next room, followed by his companions.
+
+Philô looked at the small cup at his feet, ashamed. In a moment of passion, he kicked it over, its contents spilling and thickening the dirt. "Gods damnit," he whispered as he regretted doing that.
+
+In the next room, a curly-haired man sat with a dwarf-woman at his side. He proudly displayed his stout and hairy chest, and he, along with his lover, smoked hashish from a long pipe, which they shared. The man laughed heartily as the party entered. His voice was high-pitched and nasally, but full of unfazed bravado. "Lira, dear!" he said. "Who are these guests of yours? Tell me, what can Anthon do for you?"
+
+"Hello, Anthon," she replied. 
+
+He shooed the dwarf woman away, slapping the pipe out of her hand when she tried to keep it. After she began to scurry off, he wore his smile anew.
+
+"These are Aledonus, Amnarillaeus, and Lucius. They are investigators, and beyond that, their purpose is theirs to share or hide as they please. They would hire you as a guide for the deeper reaches of the Izmosenka." She turned to Aledonus and the others. "This is Anthon ek Helyopoli, scavenger, tour guide, and beggar king. He claims the whole Izmosenka as his domain...save those places which belong to the troglodytes. Did I introduce you well, Anthon?"
+
+"You did! I am flattered. And if your friends have coin, I have knowledge of the winding tunnels and forgotten passages of the endless undercity. And the troglodytes and I are...as close to friends as they are wont to have. Where would you have me take you, gentlemen?"
+
+Amnar answered, "Do you know a back way into the basements of the Temple of Draconus and Heror?"
+
+Anthon's eyes grew wide, alight with excitement. "An intriguing request...and if I did know such a way...what would my guidance be worth?" 
+
+In the corner, a pile of unsorted treasures and sundries sat undisturbed--silver necklaces and old coins, a bottle of wine whose label was written in the calligraphy of a bygone age, and more. When Anthon caught Aledonus eyeing his horde, his mouth curled into a grin.
+
+"None dare to touch it," he said.
+
+"Add this to your pile." Aledonus unclasped a sica from his belt and tossed it onto the floor. 
+
+"What is this?" Anthon pushed himself up and crawled to the blade. He examined it with curiosity and care. "An iron shortsword, of a form popular among...Kleoba enforcers."
+
+"It is steel, not mere iron," Aledonus replied.
+
+"How did you get it? No wait, nevermind, don't tell me. I don't wish to know." He tapped upon the blade gently with a small hammer, his ear hovering close by, and he listened to its noise as though it were music. He nodded, and smiled, and he said, "Yes, this will do. I will show you the way to the Temple's sub-basement. Through the hole where once rested a sarcophagus, where once rested a man, who once lived countless ages past, there is passage between the ancient catacombs beneath the Nekropol and Stefanus' temple.
+
+"I will take you along a long and winding way, and we will go further not closer to our destination for most of it, but we shall not disturb the territory of the troglodytes, for no amount of treasure is worth their emnity to me. And if we should encounter them, stay your hands. They are ghastly to look upon, but show them no harm, and no harm shall come to you, so long as we do not enter those places which they call their homes. Is all of this understood?"
+
+"It is," replied Aledonus.
+
+"Then come with me, and I do as I say, for the Izmosenka is my domain, not by virtue of conquest, nor by virtue of a vote, but because I, and I alone, *know* her. Come, come." As he spoke he slipped on a dirty tunic, and he grabbed a walking stick and a rucksack, already prepared. He passed through the woolen cloth; Philô bowed his head. The party followed Anthon past the buried neighborhood and to a rusted iron gate. He opened it. Within, a great cistern extended above into light and below into darkness. Thin and slick stairs spiralled down its rim. Upon them, they continued their descent.
+
+⁂
+
+<!--I did not think I'd add as much detail as I ended up adding. I will be updating the nightly build with more of this chapter, all unedited and raw. My intention is to have this chapter's rough draft pushed to github over the next couple of days.-->
 
 \
 \
@@ -1783,7 +1857,6 @@ When she concluded her dark meditation, clouds hid the evening sky. There was no
 "Mezkyos sent me. We'll need access to the sub-basement." Aledonus spoke to the temple guardsmen at the complex's back gate. Four wagons, four oxen, two horses and his companions, armed and armored, stood at his back. In addition to Amnarillaeus and Lucius, Pannanus, Zandrilos, and one of Vorena's own bodyguards--named Titus Orso--had also come. The gate guards looked at Aledonus in disgust as they heard his words, but they opened the gate, and let him and his party through.
 
 They passed through a narrow courtyard, its garden overgrown, dead olive trees and the chirping of countless insects lined the cobblestone path which cut through its center. The door at this path's end opened into a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement, wherein a new maze of corridors and doors awaited. Following the plans of Anax Izikyos, they opened one of the countless doors. Inside were cobwebbed pillars, forgotten crates, and rat skeletons scattered about. Against a wall, large barrels of ritual wine, untouched for decades, laid on their sides, their iron spigots rusted. With handaxes, Zandrilos and Titus struck off those spigots, and let the wine spill freely. 
-    <!--Author's note: We learn of the Curator's invisibility powers in the Izmosenka chapter.-->
 
 It was dark; the room was not large, but it held a second door within, its texture like the wall's, its outline nearly invisible even in light. As Aledonus, followed closely by his companions, approached it, a thought suddenly occured to all of them.
 
