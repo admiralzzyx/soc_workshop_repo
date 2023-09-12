@@ -1400,7 +1400,7 @@ The four of them entered the Izmosenka through a non-descript cellar in an aband
 
 They descended into a cellar, where a pair of vagrants stopped their passionate embrace immediately upon spotting the party. A third who had been spectating, scurried to get out of their way as they approached an archway which led down a long and narrow tunnel. Here, they prepared their lanterns, and pressed on until it opened into a stone stairway which once had led upwards, but now led only downwards. So, again they descended.
 
-Near the base of the stairs, an aged and ragged woman sat and pricked her skin repeatedly with the long and delicate spine of the Diadem-Star Sea Urchin, whose venom was said to be like the kiss of a goddess. This woman did not move as they approached her, so they walked around her instead, and they kept walking downwards until the stairs opened into a complex of ruined corridors and room which had many years ago been shops, houses, and streets. 
+Near the base of the stairs, an aged and ragged woman sat and pricked her skin repeatedly with the long and delicate spine of the Diadem-Star Sea Urchin, whose venom was said to be like the kiss of a goddess. This woman did not move as they approached her, so they walked around her instead, and they kept walking downwards until the stairs opened into a complex of ruined corridors and room which had many years ago been the rooms and halls of a mansion basement. 
 
 To navigate through this place, they had to step over rubble, and squeeze through cracks in walls. In some places, the floor was thick and muddy as water seeped in from above. Wherever, a body could access, they found either people or signs of recent habitation--blankets, molded crusts of bread, and even makeshift childrens' toys.
 
@@ -1466,11 +1466,65 @@ In the corner, a pile of unsorted treasures and sundries sat undisturbed--silver
 
 "It is," replied Aledonus.
 
-"Then come with me, and I do as I say, for the Izmosenka is my domain, not by virtue of conquest, nor by virtue of a vote, but because I, and I alone, *know* her. Come, come." As he spoke he slipped on a dirty tunic, and he grabbed a walking stick and a rucksack, already prepared. He passed through the woolen cloth; Philô bowed his head. The party followed Anthon past the buried neighborhood and to a rusted iron gate. He opened it. Within, a great cistern extended above into light and below into darkness. Thin and slick stairs spiralled down its rim. Upon them, they continued their descent.
+"Then come with me, and I do as I say, for the Izmosenka is my domain, not by virtue of conquest, nor by virtue of a vote, but because I, and I alone, *know* her. Come, come." As he spoke he slipped on a dirty tunic, and he grabbed a walking stick and a rucksack, already prepared. He passed through the woolen cloth; Philô bowed his head. The party followed Anthon past the buried neighborhood and to a rusted iron gate. He opened it. Within, a great cistern extended above into light and below into dark water. Thin and slick stairs spiralled down its rim. Upon them, they continued their descent.
 
 ⁂
 
-<!--I did not think I'd add as much detail as I ended up adding. I will be updating the nightly build with more of this chapter, all unedited and raw. My intention is to have this chapter's rough draft pushed to github over the next couple of days.-->
+For a long while, the five of them, in a line with Anthon at the front and Amnar at the rear, ventured down the central vein of the sewers, wading through rank water and sludge. Unlike two days prior, this time, Aledonus and Amnar--and the others--wore tall leather boots on their feet, and masks with aromatic herbs on their faces. Layer upon layer of graffiti adorned the brick and stone walls above the water-line, so much so that, were it not for Anthon, none would have spotted the hole they sought, just large enough for a man to crawl into.
+
+"Centuries ago," began Anthon as they approached this hole, "during the Great Nereorum War, the Tauromites besieged Helyopol. Soon, her people faced starvation and the loss of their beloved city. The leaders of her democracy needed to get word to allied armies campaigning in the south to come and rescue their city. Rumors and hearsay would not bring them, no...only a visit from a Helyopolitan of stature and skilled in rhetoric would do.
+
+"But the Tauromites watched each gate, and each segment of the land walls and the sea walls too, very carefully. And the bay they blockaded with such efficiency, that not a single anchovy could bypass it without their notice. However, on the seaward side of the peninsula...they did not watch the water there.
+
+"Now unbeknownst to the Tauromites, there are caves beneath the city. They are not large, and they are not many, but they are there. They were there long before the city. One passage of these caves leads to see, if one dares to dive into its sunken tunnels. If one knows the way, and the gods bless him so that during his dive *nothing* goes wrong, then he has just enough air, if he has mighty lungs, to emerge from the caves and into the Nereorum Sea. 
+
+"So, the Helyopolitan assembly chose an athlete and ambitious statesman named Mikhô Ekramou to crawl and then swim these caverns, and to travel to the allied armies, and convince them to march to Helyopol's relief. To the delight of many, Mikhô succeeded. Over the long years of the remainder of the war, Helyopol found itself besieged again and again. The caves became a secret way in and out of the city which the Tauromites never discovered, but the way down was arduous, and much time and energy was lost in just reaching the sunken portions. Not to mention that troglodytes often kill those who wander into the caves..."
+
+Anthon stopped the party at the hole, which was not more than a few missing bricks amid so many overlapping, black wall-paintings that it all but blended in. The beggar-king continued, "They built a little tunnel where the sewer comes closest to the caverns--a mere two hundred feet, give or take. Not so bad for a crawl. Smugglers and scavengers like myself have maintained this little hole in the intervening years. This, gentlemen and lady, is our path." He motioned toward it. If they kept on their rucksacks, or even their armor, only Lira and Anthon would fit.
+
+"Does the tunnel narrow further in?" Lucius asked.
+
+Anthon shook his head. "Nor does it widen. I will go first, and I will carry our lantern. No other lanterns should be lit save mine. You can tie your packs...and armor...to your feet, or push them in front of you, as you like. If any of you cannot bear confined spaces, turn back now, for this will not be the only one."
+
+None turned back. Slowly, the party crawled through the dark hole. For those in the back, Anthon's light seemed distant and dim, and the cramped tunnel never seemed to end. More than once, Aledonus' chainmail, or Lira's rucksack, seemed stuck, or snagged. Calmly, patiently, they wiggled it free, or shifted some loose stone out of the way. Many times, Aledonus felt some jagged rock scrape against his belly as he crawled. Lira grunted when something cut her arm.
+
+Eventually, each of the five emerged into a damp limestone cave. It smelled almost sweet compared to the sewers. They re-lit their lanterns and rested a while.
+
+"What should we know of the troglodytes?" asked Amnar.
+
+"They consider these caverns theirs," Anthon replied, "and none have yet challenged that claim successfully. Other than a few blind fish and some rather foul fungus, there is no food down here. So, they will trade safe passage for food...if believe they can trust you. Frankly, I don't know how they've survived, but they have, and they say they've been down here longer than that city has been up there." He shrugged. "Perhaps it's true. There is a couple of rules. First, should we run into any as we pass through the caverns, they will demand a toll in food. You will give them bread and whatever else you have that they ask for. If you do not, they will kill you, and I will not try and stop them.
+
+"Second, there are some tunnels marked by cairns built of human bone. Do not go down these tunnels. They will kill you. Now, I see that you are armed and armored, and I have heard the stories of what you've done in your time in Helyopol; I have no doubt you are skilled fighters. The troglodytes will likely avoid you while you are thusly attired. Do not be arrogant. If you should anger them, you will learn as several other skilled warriors have--that your sword will not aid you when they patiently wait for you to enter some narrow hole, and then poke you full of holes as you exit, or worse...trap you within until you die."
+
+After a quick and cold meal, and a draft from their waterskins, Anthon led the party down into deeper caves, and in many places, they could only proceed by squeezing through some gap, or crawling through some hole. Though, thankfully, none proved so lengthy as the first. In a few places, they spotted a lone graffito, painted by some brave soul in unknown decades past, but as they descended, these became rarer and rarer until they ceased completely.
+
+Not once did they encounter anyone else--troglodytes or otherwise--until they emerged from one tight tunnel, not special in anyway. They had allowed Anthon to emerge, but as Lira poked her head out, several flint spearheads hovered about her face and neck. She did not have to say anything. When she stopped at the tunnel's mouth, the others behind her knew something had gone wrong. 
+
+Their accosters spoke some unknown tongue, full of clicks. Anthon translated. "They want to know why you have come."
+
+Lira said, "Well, Anthon, tell them why."
+
+Anthon shrugged and did so, speaking the strange tongue himself, albeit slowly and with a Pounosian accent. They responded, and Anthon translated, "They say they have been watching you. They want all the bread, the cheese, and the dried fish."
+
+"Well tell them, we'd be happy to give it to them, but we need to get out of the tunnel first."
+
+"No, they say your packs must come out first. They are adamant that you have the space for it."
+
+Aledonus untied Lira's rucksack from her ankle, and pushed it forward until Lira could use her body to continue pushing it, wiggling as her hands could not reach. As soon as it appeared at the tunnel's mouth, a pale troglodyte hand snatched it. For the next several minutes, the party repeated this process with the tree remaining packs. When the troglodytes hunched over to search and loot them, Aledonus caught his first glimpse of one.
+
+White flesh, not sickly, but like ivory. Their lips were almost blue. Hair covered more of their bodies than not, and their eyes were atrophied and milky; they did not see. At last, Anthon informed them that they were free to leave the tunnel, and when they emerged, not one of the troglodytes was present. Their packs remained; their food and waterskins did not. Surprisingly, nothing else they had brought had interested them.
+
+They did not see the troglodytes again that day. As Anthon led them onwards through more caves, they spotted a couple of those junctions where skulls flanked one way. Eventually, the descent became an ascent, and the caverns widened into the spacious passages of an ancient quarry.
+
+The walls became more rigid, square and smooth, and the air froze in place. The water, always dripping, flowing through the caves was still here, existing in sagnant ponds. Talk of the troglodytes, and then Anthon's meandering monologues, had filled the silence as they traveled, but here, all quieted.
+
+Something watched them.
+
+What and how, none could say. Aledonus had felt it before, in the sewers two days ago, Mudi's blood still staining his hands. In his mind's eye, he saw the faceless face, not as one summons a memory or an imagining, but as though something pressed itself into his intellect. 
+
+In the middle of a carved corridor, a pile of bones sat, neatly stacked. Some black substance, like blood but thicker, stained them. As they approached, Aledonus saw that, if one stared at it with focus, this ichor moved.
+
+<!--wip: reminder to add some conversations on the re-read-->
 
 \
 \
