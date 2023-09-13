@@ -1512,7 +1512,7 @@ Anthon shrugged and did so, speaking the strange tongue himself, albeit slowly a
 
 Aledonus untied Lira's rucksack from her ankle, and pushed it forward until Lira could use her body to continue pushing it, wiggling as her hands could not reach. As soon as it appeared at the tunnel's mouth, a pale troglodyte hand snatched it. For the next several minutes, the party repeated this process with the tree remaining packs. When the troglodytes hunched over to search and loot them, Aledonus caught his first glimpse of one.
 
-White flesh, not sickly, but like ivory. Their lips were almost blue. Hair covered more of their bodies than not, and their eyes were atrophied and milky; they did not see. At last, Anthon informed them that they were free to leave the tunnel, and when they emerged, not one of the troglodytes was present. Their packs remained; their food and waterskins did not. Surprisingly, nothing else they had brought had interested them.
+White flesh, not sickly, but like ivory. Their lips were almost blue. Hair covered more of their bodies than not, and their eyes were atrophied and milky-pink; they did not see. At last, Anthon informed them that they were free to leave the tunnel, and when they emerged, not one of the troglodytes was present. Their packs remained; their food and waterskins did not. Surprisingly, nothing else they had brought had interested them.
 
 They did not see the troglodytes again that day. As Anthon led them onwards through more caves, they spotted a couple of those junctions where skulls flanked one way. Eventually, the descent became an ascent, and the caverns widened into the spacious passages of an ancient quarry.
 
@@ -1522,9 +1522,49 @@ Something watched them.
 
 What and how, none could say. Aledonus had felt it before, in the sewers two days ago, Mudi's blood still staining his hands. In his mind's eye, he saw the faceless face, not as one summons a memory or an imagining, but as though something pressed itself into his intellect. 
 
-In the middle of a carved corridor, a pile of bones sat, neatly stacked. Some black substance, like blood but thicker, stained them. As they approached, Aledonus saw that, if one stared at it with focus, this ichor moved.
+In the middle of a carved corridor, a pile of bones sat, neatly stacked. Not a scrap of meat remained on them, but rather some black substance, like blood but thicker, stained them. Aledonus approached it and crouched. Upon close inspection, this fluid shifted about ever so slightly, such that he could not be sure if it were truly moving or not."Anthon, have you seen remains like these before?"
 
-<!--wip: reminder to add some conversations on the re-read-->
+The beggar-king shook his head, his eyes wide. "But that looks like a troglodyte's skull."
+
+"We need to burn it," Amnar said. He produced his tinder box and carefully placed some among the bones; with fire from his lantern, he set the remains ablaze. "Black ichor. If it seeps into you, it is like a disease with a mind of its own. It may do nothing at all, or it may seize your heart and stop its beating...or it may slowly kill you over many years. Only fire seems to destroy it."
+
+"You have seen this stuff before?" Anthon asked.
+
+"My brotherhood has, from time to time, over the decades, seen it. I read about it and our scrolls. It is not from Mundus. And I have seen it before, yes...in Poenica, ever since Nemon appeared."
+
+Lucius said, "It seems quite flammable."
+
+"It ever seeks warmth and light," replied Aledonus. "Its hunger is its strength and its weakness."
+
+Amnar smiled. "You're well read, Alé. I hadn't expected you to know of the ichor. Until recently, it was little more than a bit of Brotherhood esoterica."
+
+"I have read of it, yes," Aledonus said, "but it seeks to *speak* to me when I am near. As does the creature from which this sample came. It was in the sewers too..."
+
+Anthon huffed, but his lip quivered until he willed it to stop. Lira looked about the empty quarry corridor, anxious.
+
+*Why have you come, Macander?* an alien thought asked Aledonus.
+
+"We should be on our guard, and we need to move as quickly as possible," Aledonus said.
+
+Anthon led the party forward at a rushed pace, no more stories, no more talk. Thankfully, the tight spaces of the caves remained behind them. The empty quarry corridors became ossuaries. Anthon then said only that they were under the *Nekropol*, and that meant they were near the Temple of Draconus and Heror.
+
+Row after row of ancient urns, long-forgotten, and heavy stone sarcophagi lined the halls here. Shrines to ancestors and household deities, unvisited for centuries, starving for sacrifice and worship, sat among the dead. Something raced toward them. Aledonus could feel it approaching.
+
+Anthon came to a door of iron, its hinges rusted, its rim adorned with orichalcum and gold. "It leads to the sub-basement you seek," Anthon said. "It was built centuries ago, to connect these ossuaries to the temple complex. None have opened it in many, many years, neither myself, nor my predecessors. But look..." He motioned to a crack in the wall just to the right of the door, broad enough for even a large man to squeeze through. "While iron stood strong, brick did not. It is through this breach that you may enter."
+
+"Have you explored the sub-basement yourself?" Aledonus asked.
+
+"I have, though of late, I do not. You know why...I have seen Kleoba men dragging children about within. And I have seen worse things. You feel *its* presence, don't you, Master Aledonus? I can see the hairs standing erect on the nape of your neck, and gooseflesh, as it approaches. I have made my peace with it. As I have guided you, so have I guided it in these tunnels and caves, where it feeds. It knows why you have come here, Aledonus, and it is coming for you. Go, now, quickly. The door you seek is the one of the few with foot prints leading to it. Do what you have come to do, and return to the surface through the temple complex. Act with haste. If it finds you...you will surely die. May the gods be with you." Anthon turned around and began back the way they had come.
+
+The party made their way through the breach and entered the sub-basement of the Temple of Draconus and Heror. Square corridors and a packed-dirt floor, it looked little different from the ossuaries, though without the dead lining it. Eventually, the hallways began to fork and old doors appeared in the walls. Aledonus did not cease to sense the approach of that faceless thing he had met in the sewers, the Curator. They searched about for footprints, and indeed found only a few, but as they proceeded onward, on the approach toward a particular door, many footprints had come and gone. Nothing whatsoever marked this door; it seemed identical to the others down here--hardwood, brass knob, and heavy. 
+
+The four of them drew their blades, and Amnar turned the knob, carefully listening for any sound on the opposite side. He pushed the door open. Within was an empty storeroom, where linens, grain, wine, and oil for rituals--not for the temple above, but for the ossuaries--had once been stored. Anything of worth which a man or two might carry out had long ago been looted, but some treasures remained which could not be brought back, save by going upwards, right by the temple guard. They explored the room, and discovered indeed, that past it, through another door all but hidden within, the Kleoba kept the captured children hidden away here.
+
+As the party looked down the staircase which led to the children, Aledonus whispered, "We must go now. The Curator which Bopor spoke of will return soon. Already, he is under the Nekropol. Do not let the children hear us." 
+
+Amnar nodded, and they departed. On the way out, upon the door, Lucius marked it with his dagger. They found the stairs to the upper basement, and then snuck into the Temple proper, where Aledonus made prayers and offerings to Draconus and Heror. When he finished, they entered the open air of Helyopol, overlooking much of the city, bathed in twilight.
+
+<!--self-reminder: add some conversations on the re-read-->
 
 \
 \
@@ -1801,7 +1841,7 @@ Aledonus undid the leather straps holding together his sweat-stained linothorax 
 
 Zandrilos excused himself, and returned to the forge, where he would help Pannanus finish the day's work and prepare baths for their guests. Lucius sat on a bench in the shade, though easily within earshot of the others. He continued to write something into a wax tablet, an open codex laying at his side, stopping only to greet his friends as they sat to drink. He had earlier spent hours in a healing meditation which Amnar had long ago taught them, and the swelling and bruises on his face had already visibly reduced.
 
-The night after next, they would execute on their plan to rescue the children from the Temple sub-basement. Everything they needed was ready. Vorena had given them the name of an archivist in the Tauroneum--Helyopol's academy of higher learning. A bribe then got them access to the nearly century-old floor layout of Anax Izikyos' basement extension. The Reverend-Mother had also provided for them a safe place to deliver the children to, and even one of her most trusted bodyguards to accompany them (a talented swordsman and archer named Titus Orso).
+The night after next, they would execute on their plan to rescue the children from the Temple sub-basement. Everything they needed was ready. Vorena would provided for them a safe place to deliver the children to, and even one of her most trusted bodyguards to accompany them (a talented swordsman and archer named Titus Orso).
 
 With the funds Nereus had left behind, they had been able to rent wagons and oxen enough for just shy of a hundred children if need be. They had also studied the streets of Helyopol meticulously, and had decided on a route as well as contingency routes. 
 
@@ -1910,7 +1950,7 @@ When she concluded her dark meditation, clouds hid the evening sky. There was no
 
 "Mezkyos sent me. We'll need access to the sub-basement." Aledonus spoke to the temple guardsmen at the complex's back gate. Four wagons, four oxen, two horses and his companions, armed and armored, stood at his back. In addition to Amnarillaeus and Lucius, Pannanus, Zandrilos, and one of Vorena's own bodyguards--named Titus Orso--had also come. The gate guards looked at Aledonus in disgust as they heard his words, but they opened the gate, and let him and his party through.
 
-They passed through a narrow courtyard, its garden overgrown, dead olive trees and the chirping of countless insects lined the cobblestone path which cut through its center. The door at this path's end opened into a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement, wherein a new maze of corridors and doors awaited. Following the plans of Anax Izikyos, they opened one of the countless doors. Inside were cobwebbed pillars, forgotten crates, and rat skeletons scattered about. Against a wall, large barrels of ritual wine, untouched for decades, laid on their sides, their iron spigots rusted. With handaxes, Zandrilos and Titus struck off those spigots, and let the wine spill freely. 
+They passed through a narrow courtyard, its garden overgrown, dead olive trees and the chirping of countless insects lined the cobblestone path which cut through its center. The door at this path's end opened into a non-descript corridor, and an unmarked door some ways down it led to stairs which descended to the basement, wherein a new maze of corridors and doors awaited. They opened one of the countless doors, the one they had marked days before. Inside were cobwebbed pillars, forgotten crates, and rat skeletons scattered about. Against a wall, large barrels of ritual wine, untouched for decades, laid on their sides, their iron spigots rusted. With handaxes, Zandrilos and Titus struck off those spigots, and let the wine spill freely. 
 
 It was dark; the room was not large, but it held a second door within, its texture like the wall's, its outline nearly invisible even in light. As Aledonus, followed closely by his companions, approached it, a thought suddenly occured to all of them.
 
