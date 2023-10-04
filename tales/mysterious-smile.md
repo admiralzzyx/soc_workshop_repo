@@ -1,4 +1,5 @@
 # Mysterious Smile
+
 **Late Spring IA40**
 
 Razor teeth and empty eye-sockets, it smiled Mother's smile as it beheld me with love. My lover's blood dripped from its smile. Father's strong arms, sculpted muscles and skin like hot ash, cradled my lover's body in black-clawed hands, like a babe, so tender. Its tail, an over-long phallus tucked between its legs, curled overhead, swung playfully in the air, the bony & nerve-rich spearhead quivering. Not a strand of hair marred its form...not one scar, nor mole, nor any blemish. It was perfection. I, Theadoron Ekxanthou, could not then but recall the sight of the nude athletes, oiled and toned, in the stadium sands, or the boys who sang lewd verses in the bathhouse, or the masterwork statues of solar gods that lined the temple mount. Somewhere in my nous existed the knowledge, dry and detached, not so much known as recited, that I ought to be afraid. 
