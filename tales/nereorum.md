@@ -15,70 +15,104 @@ He would have to write far faster if he wished to finish this history before his
 
 Aledonus put the pen down. He wondered why he had come to Gora. He had told his family that he wished to become a scholar, as some of his ancestors had, and to someday establish a university not unlike Gora's, somewhere near the idyllic Daebariae Macandrorum where he had grown up. 
 
-Gods, how he wanted to take a boat into the city, find a nice taberna, and have a drink and a woman. That, and gambling, is how his men spent the long, dark winters in Thur, either within the occupied towns, or among the camp followers while besieging this hillfort or that abbey. When one is young, the body has a great capacity for abuse, and in the cold, in the unending snow and blood, he understood why they brought it again and again to its limit in exchange for fleeting pleasures.
+He entertained the notion of heading into the city, finding a nice taberna, and having a few drinks and a woman. That, and gambling, is how his men spent the long, dark winters in Thur, either within the occupied towns, or among the camp followers while besieging this hillfort or that walled abbey. When one is young, the body has a great capacity for abuse, and in the cold, in the unending snow and blood, he understood why they brought it again and again to its limit in exchange for fleeting pleasures.
 
-He had tried it once. It went against his upbringing. His face had flushed with the warmth of mead and the jarl's widow's fireplace. He had felt a joy which he knew would not last, and which he knew to be fragile. She was his first love, though now he knew it was not love. She had taught him of the customs of the Vintyrmen, and he had taught her of the Aestian ways. They had, together, sung the songs of their peoples. They had shared stories of their gods and their families. The boredom of the occupation and of the winter had driven Alé into her manorhouse one night.
+He had tried it once. It went against his upbringing. His face had flushed with the warmth of mead and the jarl's widow's fireplace. He had felt a joy which he knew would not last, and which he knew to be fragile. She was his first love, in a sense. At first, they had formed a sort of friendship, she had taught him of the customs of her people, the Vintyrmen, and he listened to her sorrows and, despite himself, did all he could to help her. She wanted an ally within the Legion. He wanted warmth in the cold. And on one night, as the air froze to the point that Alé could feel it in his bones, he accepted her invite into the dead jarl's house.
 
-As he now watched the sea, he saw its waves calm, and the winds above slowed. He remembered her green eyes as they stared into his own. He remembered her smile in the firelight. He remembered how Arcturus knocked hard on their door. His elder brother, and his commander, pulled him out of that manor house, all but dragging him by the ear, and thus had preserved his virtue. How he had hated him for it, but he later thanked him.
+As he now watched the sea, he saw its waves calm, and the winds above slowed. He remembered her green eyes as they stared into his own. He remembered her smile in the firelight. He remembered her undressing. Then, he remembered how Arcturus knocked hard on their door. His elder brother, and his commander, pulled him out of that manor-house, all but dragging him by the ear, and thus had preserved his virtue. How he had hated him for it, but would later thank his brother.
 
-"My son," his father had once, long ago, said, "such vices bring delight to a man's soul, but slowly rob him of all other delights. You are yet curious, and look upon the world with awe. You yet see the world as it is. Do not ever lose that."
+Here on Gora, it wasn't cold, and it wasn't dark. Still, Aledonus yearned. He left his hut and stood upon the beach barefoot. If he dared to just shut up, then he could hear the spirits and the gods, and the one they served, in the daily motions of nature. 
 
-Here on Gora, it wasn't cold here, and it wasn't dark. Still, Aledonus yearned. He left his hut and stood upon the beach barefoot. If he dared to just shut up, then he could hear the spirits and the gods, and the one they served, in the daily motions of nature. 
+And an old, familiar face approached him, walking across the sand, hands tucked into his tunic's belt. Lucius. Aledonus waved, and Lucius waved back. When he was near enough to hear, Lucius shouted, "It is not befitting an aristocrat of the Republic to seek solitude alone, Miodomo." He spoke normally as he came closer. "When I heard you came here alone, I expected to find at least a small retinue of maids, cooks, and bodyguards."
 
-And an old, familiar face approached him, walking across the sand, hands tucked into his tunic's belt. Lucius. Aledonus waved, and Lucius waved back. When he was near enough to hear, Aledonus shouted, "Dear friend, did you not receive word that I am here to contemplate many deep and philosophical matters in *solitude*?"
+"You remember when Amnar had us survive out in the wilds for a week, no servants, no luxuries? I got nostalgic."
 
-"It is not befitting an aristocrat of the Republic to seek solitude alone, Miodomo. Where is your bodyslave? Where are your maids and gardeners and cooks? Honestly, how are you even alive?"
-
-"I admit, Lucius, I've had to learn...a few, basic, skills..."
-
-Lucius closed the distance, and hugged his old friend. "It is good to see you, Alé, especially in a sunny place and not wearing your lorica."
+Lucius closed the distance, and hugged his old friend. "It is good to see you, Alé, especially in a sunny place, not wearing your lorica."
 
 Aledonus looked Lucius in the eyes. "Thank the gods, that business is done."
 
-"Aye. Thank the gods."
+"Aye. Thank the gods, brother."
 
 "So, what brings you to my attempt at escaping the world and its woes?"
 
-"Well, somehow, Helyopol's criminal underbelly calmed down some, and my teacher, Uncle Nereus, decided I ought to visit my old friend before the killings and muggings come back in force. Including travel time, I've got a month free. And who else am I going to visit? Amnar? Gods even knows where he is."
+"Well, somehow, Helyopol's criminal underbelly calmed down, and the sudden lessening of investigatorial work inspired Uncle Nereus to suggest I visit my old friend before the killings and robberies come back in force. Including travel time, I've got a month free. And who else am I going to visit?"
 
-"I'd wager he's in the Nedermundus hunting skin-wearing blood nymphs in the pocket realm of Vulpacelodes, or some other such things, for the Brotherhood."
+"Family?"
 
-Lucius chuckled. "Sounds beneath his pay grade. How have you been?"
+"No, I'd rather not spend the month helping my old man read through petitions and ledgers. I'll catch him next break. Besides, it wouldn't feel right going to the Daebariae without visiting you first. I know you miss it. Speaking of, why here and not there?"
 
-Aledonus shrugged. "I keep busy. I spend a good amount of time at the university, reading. The rest of it, I'm here, chopping firewood, fishing, hunting, drawing water, cooking, writing. A couple times a week, Palmer Balbus has me help him during lectures and in grading tests and essays."
+"I don't know...it's been so long. I can't help but think if I visit, I'll see it as just another place. I want to remember it as a child would, at least for a while longer."
+
+"It'll never be just another place, Alé. It's home." Lucius took a look around. The only structures in sight were the hut and a small dock in the distance, a row-boat moored to it. "How are things here?"
+
+Aledonus shrugged. "I keep busy. I spend a good amount of time at the university, reading. The rest of it, I'm here, chopping firewood, fishing, drawing water, cooking, writing. A couple times a week, Palmer Balbus has me help him during lectures, and in grading tests and essays."
 
 "That sounds...comfortable."
 
-"It's boring, Lucius." Aledonus smiled. "But I think I want boring."
+"It's boring, Lucius." Aledonus smiled. "But I want boring."
 
 "For the most part, Thur was boring too."
 
 "Until it wasn't."
 
-"Yeah." Lucius walked toward the sea. "Gods, the water here is so much nicer than in Helyopol. You get used to the smell of waste when you live in a big city, but then you come out here, and, you realize that air isn't supposed to smell like that." He sat in the sand, and ran his fingers through it. He grasped a handful and watched as it fell back down in a stream. "How can you be bored out here, Alé? It's worlds better than Thur or Helyopol or the Ubercora."
+"Yeah." Lucius walked toward the sea. "Gods, the water here is so much nicer than in Helyopol. You get used to the smell of waste when you live in a big city, but then you come out here, and, you realize that air isn't supposed to smell like that." He sat in the sand, and ran his fingers through it. He grasped a handful and watched as it fell back down in a stream, and the wind scattered it before it could touch the ground. "How can you be bored out here, Alé? It's worlds better than Thur or Helyopol or the Ubercora."
 
 "Same way you get used to the smell of Helyopol I suppose." Aledonus sat down beside Lucius.
 
 "No, it's not the same thing. I don't believe that."
 
-"No, it's not really the same thing. I know. I like it out here. It's something else, and I'm still figuring out what."
+"No, it's not really the same thing. I know. I like it out here. It's something else, and I don't yet know what."
 
-Lucius stared at the water a while. His mind pondered the waves. Then he turned to Alé. "You said you fish?"
+Lucius stared at the water a while. He could see the reefs, and the sea-stars, and the many-colored swimming fish through the azure waves. "You said you fish?"
 
-"I do, but it's really just time where I sit and think. I am...not good at it. I don't catch much. I spend more time replacing line than anything else."
+"I do, but it's really just time where I sit and think. I am not good at it, still don't catch much. I spend more time replacing line than anything else."
 
 "You never did learn how to fish..."
 
 "Even so, it was easier in the Lagu Asteriana. These oceanic fish are something else."
 
-"Excuses, my old friend."
+"Excuses, my old friend. Excuses."
 
-"I'm not fishing with you, Lucius. Fish come to your line as though you were a siren beckoning them. It would be embarassing, and such embarassments do not befit an Aestian aristocrat. Diving on the other hand..."
+"I'm not fishing with you, Lucius, you won't goad me into it. Fish come to your line as drunk sailors to a singing siren. It would be embarassing, and such embarassments do not befit an aristocrat of the Republic. Diving on the other hand..."
 
 "Diving?"
 
 "Yes, diving. I've taken to diving. I've had a lot of time to practice. Rock lobsters, clams, urchins, oysters, all of them await the intrepid diver. Or even the non-intrepid one. The water here is...calm. It is warm."
 
-Lucius could see the sand, and the sea stars, and the many-colored swimming fish, beneath the azure waves. "Let's dive."
+Lucius nodded. "Let's dive."
 
-Aledonus nodded. "We'll need to catch our dinner." The stripped off their tunics and laid them in the hut. In the water, Aledonus instructed Lucius in how to fill his lungs with many breaths to last longer under, and how to go about popping his eardrums to relieve the pain of deeper depths. 
+"We'll need to catch our dinner, so let's not waste any more time," They stripped off their tunics and laid them in the hut. In the water, Aledonus instructed Lucius in how to fill his lungs with many breaths, so as to last longer under. He taught him pop his eardrums, swallowing or faux-exhaling, to relieve the pressure-pain of deeper depths.
+
+The colors came alive beneath the waves; what was distorted became clear, even as the salt stung at unaccustomed eyes. The two men wielded harpoons as they swam. Neither stood a chance against the swift rainbow wrasses and parrotfish. Among the algae-painted rocks, combers sauntered about as they approached, seemingly unconcerned, but always ready to dodge their harpoon thrusts. The two surfaced many times empty-handed as the sun gradually waned, but the thought of supping on barley gruel kept hardened their resolve.
+
+In the shadow of an overhanging boulder, tucked behind lumps of coral, a fat rock lobster sat still staring at Lucius and Aledonus as they approached. It showed not a hint of fear, displaying its pearlescent carapace, its mighty antennae. Lucius thrust his harpoon, and the lobster casually sidestepped it, scoughing at the pathetic attempt on its life. Even the triggerfish could not defeat it, and these land creatures, armed with their slow-moving sticks dared to presume...five firm fingers grasped its back and lifted it. As its legs left the sand, it writhed violently, seeking escape, but all in vain. Its chitin scraped against the rock and then it ascended and ascended. It saw the the threshold between sea and sky approaching, and it at last understood that in its pride, it had, fatally, underestimated the guile of man. The pointed sticks had been but a diversion, and had goaded it from its cave and into the hands of death. As it looked once more upon the blurred sun, growing ever brighter, it resigned itself to its fate, and crashed through into the inhospitable air at last.
+
+Over a campfire on the beach, as the sun set, Lucius and Alé ate the lobster with a sauce of pepper and vinegar and honey. They shared a bottle of white wine, and they spoke of matters from before and after the war. Lucius had more to say, as he had seen his share of murders, fights, and scandals as an investigator's apprentice in Helyopol. 
+
+As the drink flowed, Alé shared what was on his heart. "I don't know what I'm doing out here, Lucius, as nice a place as it is."
+
+"Is it truly such a mystery to you? You're trying to escape who you are; it's plain as day from where I'm sitting."
+
+Aledonus raised an eyebrow, and drained his wine cup. 
+
+"Whether you like it or not, you're Macander. You shouldn't be out here trying to find yourself or turn some academic hobby into a calling." Lucius hesitated a moment. "You should be...fighting...for your house."
+
+Lips pursed, Aledonus looked away, into the moonlit sea. "Maybe, Lucius, but I'm not as convinced as you are that the House of Macander is good."
+
+"They're your family. Hell, they're like my family too. How can you think like that?"
+
+"I know, it's adolescent. It's petulant. But you were there with me, in the north, in Thur. My father knew where he was sending us. He knew it wasn't a just war...I'm not rebelling against my own house, I just...don't want to go home yet. That's all."
+
+Lucius nodded. He grabbed the bottle and drank straight from it, and then warmed his hands by the fire. "Still, even if you don't go home, you need to act like Macander, or what Macander ought to be. You're an aristocrat. You shouldn't be hiding away like this."
+
+"I know," Aledonus sighed. Before the war, before the Urbecora, as a child in the Daebariae, on the Villa Viti of his youth, he had had a thousand thousand plans. He had been trained from his earliest memories to outcompete the corrupt, the conniving, the serpents and worms of the Republic. Many despised his name, *Macander*, and many looked to it with hope, but all knew it. "Tomorrow, Lucius, if it will shut you up, we will go and visit Old Holtarna, and I will inquire as to how I might...do more."
+
+Lucius dropped it after that; he apologized for his forthrightness, and Aledonus thanked him for it. Soon thereafter, they slept under the stars until the morning came.
+
+\
+\
+**Chapter II**\
+05 Mid-Summer IA127
+
+wip
+
