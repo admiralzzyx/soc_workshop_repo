@@ -114,5 +114,61 @@ Lucius dropped it after that; he apologized for his forthrightness, and Aledonus
 **Chapter II**\
 05 Mid-Summer IA127
 
-wip
+Before him, Aledonus heard the waves crashing against the shore, the rising sun red on the horizon; behind him, he heard Lucius snorring on his bedroll. He sat upon a boulder, inhaling the salt air. He heard the patter of feet in sand approaching from his side, soft steps, anxious steps. He glanced at her for only a moment, before returning his eyes to the sea, though he wanted to look again. The auburn-haired girl, skin kissed by the sun, sped toward him as best she could, holding up the long skirt of her stola as she walked.
+
+"Ariela," Aledonus said as a greeting.
+
+"Aledonus," she began, an urgency in her tone, but he asked her to lower her voice, motioning toward sleeping Lucius. She lowered her voice to almost a whisper, and kept her eyes on Lucius a while as she continued. "Holtarna's in trouble."
+
+He stood at once, and faced her.
+
+"He's *fading*. You need to come to his tower, right now. I don't know how long he has, and he won't explain to me anything."
+
+"Fading?"
+
+"Yes, he's fading. I saw it with my own eyes. We shouldn't waste any time. He said he'd explain everything once you arrived." She looked again at Lucius. "Who is he?"
+
+"Lucius Raquilus," he answered. "He'll be coming with us. He's a friend, and Old Holtarna tutored him alongside me growing up. We can trust him, don't worry. I'm going to put on a tunic and grab a couple of things for the road."
+
+"Okay, but hurry," Ariela said.
+
+Aledonus nudged Lucius awake with his foot. "We're going to go visit Old Holtarna; it's urgent, apparently."
+
+Lucius stirred and nodded as Aledonus spoke, and then he opened his eyes. He caught sight of Ariela, towering above him. As though struck by an arrow, his heart raced upon seeing her such that, before sense could shake him from the idea, he sincerely believed that the goddess Nimfe herself had manifested before his sight. He smiled before he could consider whether or not to smile, and slipped his hands behind his head, flexing his biceps, as he said, "Lucius Raquilus. A pleasure to meet you, Miadoma."
+
+Ariela smiled back, and smoothed out her dress. "Ariela." She blushed. "Aledonus says you're a friend...you know Holtarna?"
+
+"Since childhood, on both accounts. I grew up in the Macander household, a freedman's son. Alé and I served in the Thuric War together too...in the cavalry. We were exploratores." He remained laying down as Aledonus entered his hut.
+
+"Wow, that must have been really scary..."
+
+"It was, but soldiers of the Legion must their duty do."
+
+Aledonus shouted from afar, "Lucius, wake up! We have to get moving, already." 
+
+Lucius tossed the blanket aside, revealing a lean and tan body, clad only in a pair of old, knee-length trousers. Ariela blushed and averted her eyes. Lucius arose, and stretched before heading to his rucksack. "At any rate, Miadoma, it's a pleasure meeting you."
+
+"Are you Brotherhood?" Ariela asked, her eyes locked on Lucius still.
+
+"Not yet," Lucius said, raising an eyebrow. "I'm apprenticing as an investigator under Master Nereus, and then I'll head to the Academy in the Daebariae. Why do you ask?" He slipped on his tunic.
+
+"Oh, I was just curious," she replied. "It feel like I should've met you and Aledonus earlier; we know all the same people."
+
+"Better late than never." Lucius smiled.
+
+Aledonus came back outside, attired in tunic and cloak, a dagger and a bag of coin on his belt. "Are you two ready to get going? I thought this was an urgent matter."
+
+Ariela turned from Lucius to Aledonus and nodded. "It is. Come on, let's move. We all care about Master Holtarna, and he's in danger."
+
+Lucius' smile disappeared. "Wait...Holtarna's in danger?"
+
+"He's fading," Aledonus said.
+
+"He's dying?" Lucius swallowed hard, a sudden knot appeared in his stomach.
+
+"Not exactly," Ariela replied. "You'll see what I mean when we get to his tower. But we need to get going."
+
+The three of them headed off the beach and onto a trail. They quickly fastened sandals to their feet, and then walked on until they found the coast-hugging road. Upon it, they traveled north.
+
+
 
