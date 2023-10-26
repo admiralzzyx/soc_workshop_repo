@@ -168,7 +168,85 @@ Lucius' smile disappeared. "Wait...Holtarna's in danger?"
 
 "Not exactly," Ariela replied. "You'll see what I mean when we get to his tower. But we need to get going."
 
-The three of them headed off the beach and onto a trail. They quickly fastened sandals to their feet, and then walked on until they found the coast-hugging road. Upon it, they traveled north.
+The three of them headed off the beach and onto a trail. They quickly fastened sandals to their feet, and then walked on until they found the coast-hugging road. Upon it, they traveled northward.
 
+⁂
 
+The tower stood atop a rocky promontory, a tall and angular structure of slate. Once, many centuries past, it had served as a donjon for a long-gone civilization--the same whose ruins dot the whole of the island of Taurom. For as long as anyone could remember, a reclusive monstrosity, a *philoter*, had inhabited it since the Tauromite Rapture disappeared the Derhokmoi people who had built it. People knew not to approach the lone tower too closely, and, in-turn, its inhabitant did not leave it, save for a quick nighttime foray into the surrounding villages to capture a solitary victim every ten to twenty years.
 
+This had become the norm under the Heremyoic anaxes, and continued to be the norm under the Republic. That is, until Old Holtarna entered the tower in IA121, cane in-hand, spatha on his belt, and emerged holding high the philoter's severed head. By right of conquest, the tower became his, and none contested it. He had furniture, and all the other comforts of Pouno-Aestaic civilization, brought in soonthereafter, and it became his home.
+
+The philoter-slayer, the master of the Brotherhood of the Forgotten Heart, and the mysterious traveler whose place-of-origin none knew--the sage whom Aledonus and Lucius and Ariela had each called *teacher*--now paced about his laboratory-bedroom, amid the alembics and retorts, the hanging bunches of alien herbs, and the stacks of strange books on desk and floor alike. The three of them had entered and beheld him. His wrinkles seemed more pronounced; his expression the weariest any of them had ever seen it; his skin was so pale. The orb in the center of the room, which Holtarna always called his window, illuminated the room with natural sunlight, but now it flickered on an off...or perhaps open and closed. And so did Old Holtarna.
+
+"Truly, he is fading," said Aledonus, at a loss for words. 
+
+His two companions likewise remained silent, unable to muster an appropriate greeting.
+
+"Indeed, it is so," said Holtarna. "That bastard-god Quassus has weakened my anchor, and he knows well that by Draconus' decree, my work here is not yet done."
+
+"Quassus?" asked Aledonus.
+
+"Yes, the one and only. Though, some might argue, that he is not himself. It was Quassus Cabrus who did this to me. No, who *is doing* this to me."
+
+"It's summer," said Lucius. "I thought Quassus did not become the goatman until the winter?"
+
+"Times are changing, and events on Mundus, nay, in the whole Cosmos, are coming to a head. Many strange things happened just beyond the perception of normal men. That Quassus is now *permanently* Quassus Cabrus, is one such occurrence."
+
+"Well, why doesn't Draconus order him to stop weakening your anchor?" asked Aledonus.
+
+Holtarna squinted and stratched his beard as he pondered the question. "He is absent from the Nube Diorum at this tme. Last I heard he was...walking upon Mundus in disguise, searching for a means to stop the World-Eater to come."
+
+Ariela asked, "Is there nothing we can do?!"
+
+"Quassus Cabrus can, for a while, allow Quassus Solarius--that is, the solar-hero Quassus, the normal Quassus--to take-over. And surely, the Solar Quassus will restore my anchor. The question is how to convince Quassus Cabrus to do such a thing."
+
+"Surely, you must know of a way," said Aledonus.
+
+"Surely, I do, and thus have I called you here. Do you know why Quassus Cabrus is now dominant even in spring and summer, or can you guess?"
+
+"I do not know, Master Holtarna," Aledonus replied, "but if I had to guess, I would guess that something has weakened Draconus' authority over him. That is to say, that on both heaven and on the earth, Quassus Cabrus no longer fears the divine-royal authority."
+
+"You are correct." Holtarna smiled. "In the Nube Diorum, Draconus' absence has freed Quassus Cabrus to stay even as the spring returns. And on Mundus, the absence of any reigning anax has done likewise. This is why I need your help, Aledonus Macander."
+
+Ariela interjected, "Does Aledonus know something of a missing anax?"
+
+"He is the missing anax, girl, or close enough at any rate," said Holtarna.
+
+She looked at Aledonus incredulously.
+
+"In a technical, legalistic, sense, Holtarna is right. By the primogeniture succession law of the Old Helyopolitan Empire, my father is the heir of Heror, and he has granted, strictly ceremonially, both my older brother and I the right to act in his proxy," said Aledonus. "Master Holtarna, should I dawn the purple toga and the laurel crown, make royal offerings, and then command Quassus Cabrus to make way for Quassus Solarius?"
+
+"You should, but not yet, for Quassus would not listen."
+
+"Because you occupy no throne..." Ariela commented, almost whispering.
+
+"Correct, girl."
+
+"So you need Aledonus to get Doxe Almius to do all of that?" Lucius asked.
+
+"No, the doxeship is no throne, not as it is. It is not an office tied to the sacred bloodline of Heror, nor is it tied to the royal priesthood of Draconus. What I need is for Aledonus to acquire a relic of anaxial authority. We must fool Quassus. It is the only chance, short of overthrowing the Republic and installing a Macander as anax, that we shall have."
+
+"Fool Quassus?" asked Aledonus.
+
+"Yes, if you were to perform the anaxial rites and offerings, but while in possession of the *World-Tree Orb of Anax Heror Girmizorodon III*...then I am sure that Quassus Cabrus would flee at once. The Solar Quassus could return for long enough to restore my anchor."
+
+"But, where are we going to find this orb? It hasn't been seen for six centuries," asked Lucius.
+
+"I know where it is," Holtarna said, beaming. Ariela's own dread-stricken face relaxed and her eyes grew wide with hope as she heard this. "It is somewhere in the Nereorum Sea."
+
+"Where?" Ariela asked.
+
+"I don't know more specifically, I'm afraid," Holtarna said. "But I have complete faith in the three of you. Together, I'm sure you can find it, perform the necessary ritual, and save me from fading before my time runs out."
+
+Ariela began to cry, collapsing onto the slate floor, and Lucius rushed to comfort her.
+
+"How long do you have, Master?" Aledonus asked.
+
+"Just long enough, if you three act with haste, and with hopeful hearts. Trust in Heaven." Holtarna kneeled and put his hand on Ariela's shoulder. She forced herself to hold her tears in, sniffling as she faced her old teacher. "Have faith, Ariela. I do not think you three shall fail if you do not wish to fail. So go forth with confidence, meet the challenges ahead knowing that Draconus stands by you, and do not fail."
+
+\
+\
+**Chapter III**\
+05 Mid-Summer IA127
+
+[Wherein Ariela tries to use necromancy to scry the World-Tree Orb's location.]
