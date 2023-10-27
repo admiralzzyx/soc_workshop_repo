@@ -249,4 +249,24 @@ Ariela began to cry, collapsing onto the slate floor, and Lucius rushed to comfo
 **Chapter III**\
 05 Mid-Summer IA127
 
-[Wherein Ariela tries to use necromancy to scry the World-Tree Orb's location.]
+Back at the hut, under the noontide sun, Aledonus packed for a longer journey. In practice, this meant he packed an extra tunic and trousers, and also no small amount of coin. He had packed his scrolls and codeces upon the mule which Holtarna had lended them, to be delivered to safe-keeping at Palmer Balbus' house in Gora.
+
+Lucius entered. "Alé?"
+
+"Yes, Lucius, are you ready to head southward?"
+
+"I am. I travel light," he replied. "Ariela's trying to summon spirits on the beach."
+
+Aledonus paused. He opened his hut's shutters. Ariela had drawn some intricate, circular seal in the sand. At various evenly-spaced spots upon the seal's edge, she lit small wooden balls of incense. She just began to chant her evocations when Aledonus interrupted, asking, "What are you doing?" Aledonus stormed onto the beach, leather boots on his feet and rucksack on his back.
+
+"The situation is desperate, Aledonus. I must use my arts--"
+
+"Do you have any idea how dangerous summoning a daemon is?"
+
+Ariela pursed her lips as he scolded her. "I know what I am doing. The seal will keep it contained. I just need to ask one question." 
+
+"Even if your seal...which, by the way, you drew on *sand*, holds, there's no guarantee the spirit won't just lie."
+
+"The weather is mild! I'm not trying to summon some devil for gods' sake; I just want to interrogate a sea nymph. We need to find the orb and fast. I know how to be careful."
+
+
