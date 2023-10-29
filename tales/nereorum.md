@@ -269,4 +269,23 @@ Ariela pursed her lips as he scolded her. "I know what I am doing. The seal will
 
 "The weather is mild! I'm not trying to summon some devil for gods' sake; I just want to interrogate a sea nymph. We need to find the orb and fast. I know how to be careful."
 
+"You're not doing sorcery, not on my beach." Aledonus spoke in a low rumble. He furrowed his brow, and narrowed his gaze. "I will lock you in irons and have you hauled back to the university before allowing you to summon some demoness."
+
+"I don't think Old Holtarna would approve, Ariela," Lucius said.
+
+Ariela stared, silently furious, at Aledonus. No one said anything, not a word, for a long, tense, while. "How do you plan on finding the orb?" she asked, finally uncrossing her arms.
+
+"I don't know, but we can start by getting hold of a boat," Aledonus replied. "Oukyenos' eatery is enroute to Gora. We'll ask to borrow his skiff. Once he knows Holtarna's life is at stake, he won't refuse us."
+
+Ariela softened. "Aledonus, I need more than an *I don't know*. Holtarna's been like a father to me..." 
+
+"I don't want him to disappear either, but desperation won't help us. In Gora, we will research the artifact. There is no greater archive than the university-library's. Some obscure scroll or another will give us a good enough lead. We will retrace the orb's journey until we find it."
+
+"A Nereid would likely just know. It would save us precious time."
+
+"They are cleverer than us, Ariela. You know that. You know it well."
+
+She sighed and shook her head. Then, the three of them and Holtarna's mule left behind the hut and the beach and journeyed southward.
+
+⁂
 
