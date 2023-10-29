@@ -285,7 +285,7 @@ Ariela softened. "Aledonus, I need more than an *I don't know*. Holtarna's been 
 
 "They are cleverer than us, Ariela. You know that. You know it well."
 
-She sighed and shook her head. Then, the three of them and Holtarna's mule left behind the hut and the beach and journeyed southward.
+She sighed and shook her head. Then, the three of them and Holtarna's mule left behind the hut and the beach and journeyed southward. At their backs, a gust of wind blew over the sand, and began to erode Ariela's seal. 
 
 ⁂
 
