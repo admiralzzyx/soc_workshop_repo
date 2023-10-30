@@ -92,9 +92,13 @@ His father had dreamt that the light would someday return and show itself, and o
 
 It would begin in here, in Helyopol, where, as per his father's dying wish, Aledonus sought a certain artifact: an heirloom red diamond, the *Forgotten Heart*. His father had cherished it, as had his father before him, and so on, to the ancient and divine origin of his bloodline. Now, it fell to him. The same wretch who had betrayed his family had stolen it too. With the help of his friends, he had hunted both man and gem to this city.
 
-He prayed to Draconus. "Let us do a trade." With rubine eyes, the icon of the Lion-Dragon returned his stare. "I find your Forgotten Heart, and, in exchange, grant me vengeance."
+He prayed to Draconus. “O vengeful god, you take far more than is yours to take, and yet even your mercies are cruel, that I should yet live.” Aledonus looked at those gold-scaled hands, handing to his forefather, Vitus, that red diamond, whose mystery at once drew him in and filled him with searing anger. “Was it that I should fulfill one last duty for you, O dragon-god? That I recover the prized gem stolen from your horde?” Quiet tears streamed down his face and he met eyes once again with the king of the gods. With rubine eyes, the icon of the Lion-Dragon returned his defiant stare. “Let us do a trade. If I recover your red diamond, as is both your will and that of my father in the Hidden Valley of Heroes, you must grant me *vengeance*."
 
-Through the room’s door, an unfamiliar woman's voice offered a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--ate their breakfast. Nereus spoke to the unfamiliar woman. "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. I am honored to have you in my house. Might I offer you anything--food, drink?" 
+He sat in silence. These past five days, he had eaten only a little bread, and drank too much wine. He had been asleep more than he had been awake. His dreams had been worse than nightmares, for they had been full of fond memories of better times, remembrances of home. These long-past better days, much to his surprise, somehow echoed into eternity, and thus, haunted his dreams. As is so often the case, he did not cherish them until he had lost them.
+
+Aledonus knew that these sweet dreams were the comforts of his compassionate mother, sent to him from the next life. And as much as they stung him when he awoke, he dared not even think to wish them away, and even as his heart ached with loss in the morning, he felt an inner warmth too and then his mind could not but move itself to two thoughts--first, of his mother Helena, and second, of that red diamond--before his wrath resumed.
+
+Through his room’s door, an unfamiliar woman's voice offered a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--ate their breakfast. Nereus spoke to the unfamiliar woman. "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. I am honored to have you in my house. Might I offer you anything--food, drink?" 
 
 "And I am honored to be your guest, if only just briefly," replied the high-priestess of Agapa. "The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long. I come to you, as one in need, for I must rely on your services. You are an investigator of skill and discretion, no? It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, some from my own temple's orphanage."
 
@@ -280,7 +284,7 @@ Painted plaster and brick buildings, two or three stories high, roofed with red 
 
 "I wouldn't be so quick to dismiss the possibility of coincidence. There's plenty of reasons for orphans to have night terrors. At the same time, there's plenty of monsters--the human kind--ready to make those terrors all too real."
 
-"I will follow wherever wisdom guides us, but I could feel it back in the orphanage--something evil and unnatural is in the air there." Aledonus dug his hands deep into the pockets of his cloak.
+"I will follow wherever wisdom guides us, but I could feel it back in the orphanage--I could feel it in my veins--something evil and unnatural is in the air there." Aledonus dug his hands deep into the pockets of his cloak.
 
 "And I don't doubt that at all, Alé. But you know as well as I that great tragedy and great transgression attract such somethings with or without a sorcerer."
 
@@ -519,7 +523,7 @@ The tavernkeeper stared at the pouch, then said, "Of course, my friends. Please,
 
 "I'd say you've earned your eight denarii, but if you can tell me something more about how to find the diamond, I'll make it twelve," said Nereus.
 
-Mikhô's mouth briefly went agape at the number. "Well, if anyone knows where Mezkyos is keeping it, Lira would. She is fucking him after all. Why she'd share said information with you, however, is another question...unless..." Nereus began placing the silver coins, one by one, on the table. "She's been asking other House of Delight enforcers for help on a sort of personal project of hers. She's trying to rob silphyon herb from another Kleoba underboss in the city--Mudi, who has the monopoly on it--but she needs help, and everyone is too afraid of going against Nemon's insistence on peace between the Helyopolitan gangs in the city; the Kleoba's meant to be one big league of outfits, no infighting allowed. Even Mezkyos won't give her this one, and he's completely in love with her. Whatever this is about, it's important to her, so...I don't know, but maybe she'll tell you whatever you want to know if you do find her some help."
+Mikhô's mouth briefly went agape at the number. "Well, if anyone knows where Mezkyos is keeping it, Lira would. He is fucking her after all. Why she'd share said information with you, however, is another question...unless..." Nereus began placing the silver coins, one by one, on the table. "She's been asking other House of Delight enforcers for help on a sort of personal project of hers. She's trying to rob silphyon herb from another Kleoba underboss in the city--Mudi, who has the monopoly on it--but she needs help, and everyone is too afraid of going against Nemon's insistence on peace between the Helyopolitan gangs in the city; the Kleoba's meant to be one big league of outfits, no infighting allowed. Even Mezkyos won't give her this one, and he's completely in love with her. Whatever this is about, it's important to her, so...I don't know, but maybe she'll tell you whatever you want to know if you do find her some help."
 
 "Thank you, Mikhô," said Nereus, "and one more thing..." He pushed the twelve coins toward the barkeep. "Could you deliver to Lira a message on our behalf? Don't mention our names, merely that there are two of us and we might be willing to help her with the silphyon. Tell her to meet us, today, at noon under the colonnades just outside the odeon in the Palatial Agora, a nice public place."
 
@@ -672,6 +676,38 @@ The corner of his lips curled upward, ever so slightly. Aledonus replied, "Yes, 
 "To the very end, Alé."
 
 They watched the sunset together a while longer, in silence, and when the moment passed, the two rose from the bench and continued their journey home.
+
+⁂
+
+As Nereus entered his front door, and unfastened his cloak, he smiled, seeing his son and daughter arguing over a game of marbles in the atrium. Debina spotted him and complained that her older brother, Caius, was cheating. Nereus knelt and took a marble from his son's feet in-hand and another from his daughter. He weighed them, and raised an eyebrow in shock. "Son," he said, "yours is heavier. Much heavier. I've always admired your competitive streak, but...you're playing against your eleven year-old sister." He gave the marbles back. "Save the cheating for when you're playing for money against the other Academy boys next year, okay?" Caius was due to begin the long initiation into the Brotherhood of the Forgotten heart soon. The boy nodded at his father. He had so much growing up to do yet. "Children, where is your mother?"
+
+"She's in the kitchen with Ramye and Uli, making a supper for you," replied Debina.
+
+Nereus entered the kitchen and stole a taste of the hot dessert Ramye was putting the finishing touches on. The old servant-woman scowled at him, and Nereus fled her to plant a kiss on his wife's lips. Debye melted in her husband's arms, but once he let her go, she shook her head clear of any spousal affections and scolded him. 
+
+"Why did you miss the afternoon meal?" she asked.
+
+"Work, dear." He smiled, putting a hand on her shoulder. "Amnar and I ate with an informant."
+
+Uli shuffled slowly out of the kitchen and into the dining area, staring intently at the bowl of hot soup in his hands, ever threatening to spill.
+
+"I had a nightmare last night, Neré," Debye said. "Something feels off here in Helyopol. I'm scared for our family."
+
+"It's Helyopol. Something *is* off." Nereus chuckled to himself.
+
+"I'm not joking! Promise me you'll be extra careful." She looked at him with those girlish doe eyes that, despite being well her forties, retained their power over him.
+
+"I promise. I will always put our family first. You know that."
+
+"You're not just saying that to make me calm down, right?"
+
+Nereus rolled his eyes. "No, I'm not. I mean it. Everything is fine right now. Come, serve me, eat with me."
+
+The two of them went into the table and sat. Hot leek soup, a small flask of fish sauce, some day-old bread, and the promise of a cherry-tart after--it was almost enough to make Nereus forget the fact that, for once, his wife's anxieties were not utterly unfounded.
+
+Nemon would not accept the loss of the red diamond. And fearing Nemon, nor would Mezkyos, nor the rest of the Kleoba underbosses in Helyopol. Very soon, he and his family would have to flee the city. Very soon, each of them would be a target for some of the deadliest men--and worse--walking the face of Mundus. This was his duty as a Brotherhood man. Whatever evil the Kleoba might inflict upon him and his, the wrath of the gods would be worse. At times like this, he understood why some of the other Brotherhood men chose celibacy, but he loved his wife, and his children. 
+
+Very soon, he would have to tell them that they must begin packing their things...but not tonight.
 
 ⁂
 
@@ -994,7 +1030,7 @@ Aledonus remembered that the red diamond was somewhere in Mezkyos' bedroom, and 
 
 The guard was stunned, enraged as he bled from his torso. He dropped his sword to grab onto Aledonus' cloak, and then he sank to the floor. "I'll kill you," he gasped as he passed from consciousness, and from this life. Aledonus knelt and looked at the man, unsure of what he ought to do. There was no time. The dead man's grip held tight to the cloak, and Aledonus had to unclasp it to move on.
 
-He entered Mezkyos' bedroom. Inside was another guard, in the midst of reloading a crossbow. "Please...leave," Aledonus said. And seeing the fresh blood on his clothing, the stained gladius in his hand, the guard dropped the bow and cautiously left the room before running downstairs.
+He entered Mezkyos' bedroom. Inside was another guard, in the midst of reloading a crossbow. "Leave," Aledonus said. And seeing the fresh blood on his clothing, the stained gladius in his hand, the guard dropped the bow and cautiously left the room before running downstairs.
 
 Aledonus looked around the room. He knew that Mezkyos kept it somewhere in here, but where? He looked about, and he saw two windows, the bed, its pillows, the drawers and the wardrobe, a jewelry box on a stand. *Guide me*, he whispered, and his eyes were drawn, gently tugged, to the chest at the foot of the bed. He had not seen it earlier. He knew that it was within. From his satchel, he readied the hammer and the chisel. He again knelt, and he forced open the lock with a single, firm blow. He opened the chest--papyri and parchments of some import on one side, ingots of silver and bags of gold coin on the other. In the center, there was the small leather pouch.
 
