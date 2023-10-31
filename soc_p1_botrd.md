@@ -826,7 +826,7 @@ Lira summoned a false smile from within, and she leaned down to him, and gave hi
 
 "It's just a diamond," Mezkyos said. "But all the same, we need to make sure this reaches Nemon. Whatever it is, it's important to him, and I don't ever want to see that madman angry. You remember what he did to the Galdienese."
 
-And she did. She remembered when the Galdienese refused to submit to Nemon when he entered the city with his bandit-army. She remembered when her first love, Dareon, died fighting when Nemon ordered Mezkyos to war with them. She remembered accompanying Mezkyos' men, after they won, as they demanded each Galdienese family relinquish a child of their choice or be slaughtered. 
+And she did. She remembered when the Galdienese refused to submit to Nemon--refused to become *Kleoba*--when he entered the city with his bandit army. She remembered when her first love, Dareon, died fighting when Nemon ordered Mezkyos to war with the Galdienese. She remembered accompanying Mezkyos' men, after they won, as they demanded each Galdienese family relinquish a child of their choice or be slaughtered. 
 
 She remembered delivering the Galdienese children across the Pounosian countryside to the gates of Huporpol, where they would be sacrificed to devils--the first such delivery. She remembered meeting Nemon, who came out to greet her, his pitch-black right eye and blood-spattered skin, and his brilliant smile. It was not a madman's smile, but a warm and tender smile. The same smile that Dareon had shown her many times. 
 
