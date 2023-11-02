@@ -1361,7 +1361,7 @@ Lira shook her head. "No...I'll be fine. Thank you." Slowly, she put one bruised
 
 ⁂
 
-Lira shifted in the chair across from High Priest Stefanus, everything still hurt, and no position seemed comfortable; still, she preferred it to walking. Every step from her apartment to the rickshaw had been agony. She had come to the Temple offices reluctantly, fearing another visit from Laurus if she did not make this meeting.
+As Lira shifted in the chair across from High Priest Stefanus, everything still hurt, and no position seemed comfortable; still, she preferred it to walking. Every step from her apartment to the rickshaw had been agony. She had come to the Temple offices reluctantly, fearing another visit from Laurus if she did not make this meeting.
 
 He sucked on a confection, in the shape of a white rosebud, sitting behind his black marble desk. In an alcove behind him sat the ebony statue of the naked goddess, screaming in rage, holding in both her hands severed heads, standing atop a pyramid of skulls. It made her uncomfortable--afraid. It radiated humming, low, vibrations whenever she focused upon it. Whatever dark deity it commemorated, it was not Draconus; it was not Heror. Noticing her staring at it, Stefanus plopped the confection from his mouth and said, "I collected it during a trip to the Lyhevland. She is Radynshäk'a--Mother Chaos." It was the only decoration in the office, with its smooth white walls and black marble floor. The windows were high on the wall; it was duskfall.
 
@@ -1400,7 +1400,27 @@ She could not wait to be out of this room, and so skipped all formalities or ple
 **Chapter XIV**\
 16 Early Spring IA129
 
-The four of them entered the Izmosenka through a non-descript cellar in an abandoned shop which vagrants had taken to on the first floor of some insula in Zotiripol. Said vagrants said nothing as Aledonus, Amnarillaeus, Lucius, and Lira passed them by. They knew better than to interrupt a party clad in armor, weapons at their sides. The old shop had long been cleared of furniture, shards of pottery and various stains littered the dirt floor. Even its tiles had been pillaged some time ago, and the only wood remaining within was a couple of cups in the vagrants' hands, and the door leading down into the undercity. Lira opened that door.
+Amnar pounded on her door, waking Lira up. She had collapsed onto her bed just after returning from her meeting with Stefanus yesterday, and she slept well into the morning. Rolling out of bed as the pounding continued, she scrambled across her apartment, and answered the door. Aledonus, Amnarillaeus, and Lucius stood outside.
+
+"We need your help," Lucius said. "We need to descend into the Izmosenka."
+
+Lira rubbed her eyes, and tried to will away the groginess. "Why?"
+
+"I bet there's a way into the Temple's sub-basement through it," Aledonus replied. "And I bet you know someone who knows the Izmosenka well."
+
+She did. She knew exactly who would know, and where he likely could be found. The cuts on her feet had turned out superficial, and she felt that, though it would not be pleasant, she could endure a long hike under the city. She needed to get into their good graces, and so far, she had failed to do so. "I know the man you seek. I'll prepare for the expedition, and meet you boys downstairs in a few minutes."
+
+Amnar turned around without another word, and began to walk.
+
+"Also," Lira said to Lucius and Aledonus, "I owe you two my gratitude. You saved my life two days ago. Thanks."
+
+Lucius smiled at her.
+
+"I'll see you downstairs," Aledonus said.
+
+⁂
+
+The four of them entered the Izmosenka through a cellar in an abandoned shop on the first floor of some insula in Zotiripol. The vagrants who occupied the shop said nothing as Aledonus, Amnarillaeus, Lucius, and Lira passed them by. They knew better than to interrupt a party clad in armor, weapons at their sides. The old shop had long been cleared of furniture, shards of pottery and various stains littered the dirt floor. Even its tiles had been pillaged some time ago, and the only wood remaining within was a couple of cups in the vagrants' hands, and the door leading down into the undercity. Lira opened that door.
 
 They descended into a cellar, where a pair of vagrants stopped their passionate embrace immediately upon spotting the party. A third who had been spectating, scurried to get out of their way as they approached an archway which led down a long and narrow tunnel. Here, they prepared their lanterns, and pressed on until it opened into a stone stairway which once had led upwards, but now led only downwards. So, again they descended.
 
@@ -1470,9 +1490,7 @@ In the corner, a pile of unsorted treasures and sundries sat undisturbed--silver
 
 "It is," replied Aledonus.
 
-"Then come with me, and I do as I say, for the Izmosenka is my domain, not by virtue of conquest, nor by virtue of a vote, but because I, and I alone, *know* her. Come, come." As he spoke he slipped on a dirty tunic, and he grabbed a walking stick and a rucksack, already prepared. He passed through the woolen cloth; Philô bowed his head. The party followed Anthon past the buried neighborhood and to a rusted iron gate. He opened it. Within, a great cistern extended above into light and below into dark water. Thin and slick stairs spiralled down its rim. Upon them, they continued their descent.
-
-⁂
+"Then come with me, and I do as I say, for the Izmosenka is my domain, not by virtue of conquest, nor by virtue of a vote, but because I, and I alone, *know* her. Come, come." As he spoke he slipped on a dirty tunic, and he grabbed a walking stick and a rucksack, already prepared. He passed through the woolen cloth; Philô bowed his head. The party followed Anthon past the buried neighborhood and to a rusted iron gate. He opened it. Within, a great cistern extended above into light and below into dark water. Thin and slick stairs spiralled down its rim. Upon them, they continued their descent until they reached an archway--entrance into the sewers.
 
 For a long while, the five of them, in a line with Anthon at the front and Amnar at the rear, ventured down the central vein of the sewers, wading through rank water and sludge. Unlike two days prior, this time, Aledonus and Amnar--and the others--wore tall leather boots on their feet, and masks with aromatic herbs on their faces. Layer upon layer of graffiti adorned the brick and stone walls above the water-line, so much so that, were it not for Anthon, none would have spotted the hole they sought, just large enough for a man to crawl into.
 
@@ -1494,9 +1512,25 @@ None turned back. Slowly, the party crawled through the dark hole. For those in 
 
 Eventually, each of the five emerged into a damp limestone cave. It smelled almost sweet compared to the sewers. They re-lit their lanterns and rested a while.
 
-"What should we know of the troglodytes?" asked Amnar.
+Lira sat beside Aledonus and began to bandage the sliced flesh on her arm. "Why did you do it?" she asked him. "Why did you kill Mudi?"
 
-"They consider these caverns theirs," Anthon replied, "and none have yet challenged that claim successfully. Other than a few blind fish and some rather foul fungus, there is no food down here. So, they will trade safe passage for food...if believe they can trust you. Frankly, I don't know how they've survived, but they have, and they say they've been down here longer than that city has been up there." He shrugged. "Perhaps it's true. There is a couple of rules. First, should we run into any as we pass through the caverns, they will demand a toll in food. You will give them bread and whatever else you have that they ask for. If you do not, they will kill you, and I will not try and stop them.
+He did not turn to look at her. Aledonus replied, "He kidnapped Lucius."
+
+"Bullshit. He probably offered to trade Lucius for your leaving this city. You took a huge risk doing him the way you did."
+
+He turned to her. "You wanted me to kill Mudi, no?"
+
+"I didn't expect you'd kill him in the open like that I guess. I didn't expect you'd do it at all."
+
+"Circumstances changed in the course of our negotiations. I had to kill him."
+
+"Why though?" she pressed.
+
+"Be content that you still live," he said, standing, "and that your enemy is dead." He walked away and left her alone.
+
+On the other side of the chamber, Amnar asked Anthon, "What should we know of the troglodytes?"
+
+"They consider these caverns theirs," Anthon replied, "and none have yet challenged that claim successfully. Other than a few blind fish and some rather foul fungus, there is no food down here. So, they will trade safe passage for food...if they believe they can trust you. Frankly, I don't know how they've survived, but they have, and they say they've been down here longer than that city has been up there." He shrugged. "Perhaps it's true. There is a couple of rules. First, should we run into any as we pass through the caverns, they will demand a toll in food. You will give them bread and whatever else you have that they ask for. If you do not, they will kill you, and I will not try and stop them.
 
 "Second, there are some tunnels marked by cairns built of human bone. Do not go down these tunnels. They will kill you. Now, I see that you are armed and armored, and I have heard the stories of what you've done in your time in Helyopol; I have no doubt you are skilled fighters. The troglodytes will likely avoid you while you are thusly attired. Do not be arrogant. If you should anger them, you will learn as several other skilled warriors have--that your sword will not aid you when they patiently wait for you to enter some narrow hole, and then poke you full of holes as you exit, or worse...trap you within until you die."
 
@@ -1504,7 +1538,7 @@ After a quick and cold meal, and a draft from their waterskins, Anthon led the p
 
 Not once did they encounter anyone else--troglodytes or otherwise--until they emerged from one tight tunnel, not special in anyway. They had allowed Anthon to emerge, but as Lira poked her head out, several flint spearheads hovered about her face and neck. She did not have to say anything. When she stopped at the tunnel's mouth, the others behind her knew something had gone wrong. 
 
-Their accosters spoke some unknown tongue, full of clicks. Anthon translated. "They want to know why you have come."
+Their accosters spoke some unknown tongue full of clicks. Anthon translated. "They want to know why you have come."
 
 Lira said, "Well, Anthon, tell them why."
 
@@ -1540,7 +1574,7 @@ Lucius said, "It seems quite flammable."
 
 "It ever seeks warmth and light," replied Aledonus. "Its hunger is its strength and its weakness."
 
-Amnar smiled. "You're well read, Alé. I hadn't expected you to know of the ichor. Until recently, it was little more than a bit of Brotherhood esoterica."
+Amnar smiled. "You're well read, Alé. I hadn't expected you to know of the ichor. Until recently, it was little more than a scrap of Brotherhood esoterica."
 
 "I have read of it, yes," Aledonus said, "but it seeks to *speak* to me when I am near. As does the creature from which this sample came. It was in the sewers too..."
 
@@ -1558,17 +1592,19 @@ Anthon came to a door of iron, its hinges rusted, its rim adorned with orichalcu
 
 "Have you explored the sub-basement yourself?" Aledonus asked.
 
-"I have, though of late, I do not. You know why...I have seen Kleoba men dragging children about within. And I have seen worse things. You feel *its* presence, don't you, Master Aledonus? I can see the hairs standing erect on the nape of your neck, and gooseflesh, as it approaches. I have made my peace with it. As I have guided you, so have I guided it in these tunnels and caves, where it feeds. It knows why you have come here, Aledonus, and it is coming for you. Go, now, quickly. The door you seek is the one of the few with foot prints leading to it. Do what you have come to do, and return to the surface through the temple complex. Act with haste. If it finds you...you will surely die. May the gods be with you." Anthon turned around and began back the way they had come.
+"I have, though of late, I do not. You know why...I have seen Kleoba men dragging children about within. And I have seen worse things. You feel *its* presence, don't you, Master Aledonus? I can see the hairs standing erect on the nape of your neck, and gooseflesh, as it approaches. I have made my peace with it. As I have guided you, so have I guided it in these tunnels and caves, where it feeds. It knows why you have come here, Aledonus, and it is coming for you. Go, now, quickly. The door you seek is the one of the few with foot prints leading to it. Do what you have come to do, and return to the surface through the temple complex. Act with haste. If it finds you, you will surely die. May the gods be with you." Anthon turned around and began back the way they had come.
 
-The party made their way through the breach and entered the sub-basement of the Temple of Draconus and Heror. Square corridors and a packed-dirt floor, it looked little different from the ossuaries, though without the dead lining it. Eventually, the hallways began to fork and old doors appeared in the walls. Aledonus did not cease to sense the approach of that faceless thing he had met in the sewers, the Curator. They searched about for footprints, and indeed found almost none, but as they proceeded onward, on the approach toward a particular door, several footprints had come and gone, known only by the impressions of hobnails on the shoes of those who made them. Nothing whatsoever marked this door; it seemed identical to the others down here--hardwood, brass knob, and heavy. 
+The party made their way through the breach and entered the sub-basement of the Temple of Draconus and Heror. Square corridors and a packed-dirt floor, it looked little different from the ossuaries, though without the dead lining it. Eventually, the hallways began to fork and old doors appeared in the walls. Aledonus did not cease to sense the approach of that faceless thing he had met in the sewers, the Curator. They searched about for footprints, and indeed found almost none, but as they proceeded onward, on the approach toward a particular door, several footprints had come and gone, known only by the impressions of the hobnails on the shoes of those who made them. Nothing else whatsoever marked this door; it seemed identical to the others down here--hardwood, brass knob, and heavy. 
 
-The four of them drew their blades, and Amnar turned the knob, carefully listening for any sound on the opposite side. He pushed the door open. Within was an empty storeroom, where linens, grain, wine, and oil for rituals--not for the temple above, but for the ossuaries--had once been stored. Anything of worth which a man or two might carry out had long ago been looted, but some treasures remained which could not be brought back, save by going upwards, right by the temple guard. They explored the room, and discovered indeed, that past it, through another door all but hidden within, the Kleoba kept the captured children hidden away here.
+The four of them drew their blades, and Amnar turned the knob, carefully listening for any sound on the opposite side. He pushed the door open. Within was an empty storeroom, where linens, grain, wine, and oil for rituals--not for the temple above, but for the ossuaries--had once been stored. Anything of worth which a man or two might carry out had long ago been looted, but some treasures remained which could not be brought back, save by going upwards, right past the temple guard. They explored the room, and discovered indeed, that through another door all but hidden within, the Kleoba kept the captured children hidden away here.
 
-As the party looked down the staircase which led to the children, Aledonus whispered, "We must go now. The Curator which Bopor spoke of will return soon. Already, he is under the Nekropol. Do not let the children hear us." 
+As the party looked down the staircase which led to the children, Aledonus whispered, "We must go, now. The Curator which Bopor spoke of will return soon. Already, he is under the Nekropol. Do not let the children hear us." 
 
-Amnar nodded, and they departed. On the way out, upon the door, Lucius marked it with his dagger. They found the stairs to the upper basement, and then snuck into the Temple proper, where Aledonus made prayers and offerings to Draconus and Heror. When he finished, they entered the open air of Helyopol, overlooking much of the city, bathed in twilight.
+Amnar nodded, and they departed in silence. On the way out, Lucius marked the door with his dagger. Far behind them, Aledonus spotted not more than a distortion against the light of a lantern they had lit on their way. *It* was here. It could see them, and though it stood, nothing between it and the party, they could not see it. But now, they too *sensed* it. "Run," Aledonus said.  
 
-<!--self-reminder: add some conversations on the re-read-->
+They darted down the corridor, and Aledonus felt it approach faster than they could will their legs to move. In little time, it would overcome them. It would kill them. They could neither fight it nor outrun it. Aledonus turned around. He felt it speeding toward him, a sadistic lust in its alien heart. Aledonus lifted his lantern high, and through it hard against the floor, smashing its glass, freeing its flame. The fire gave the Curator pause. It was only just enough. 
+
+The party found the stairs to the upper basement, closing the heavy doors behind them, and then snuck into the Temple proper, where Aledonus made prayers and offerings to Draconus and Heror. When he finished, they entered the open air of Helyopol, overlooking much of the city, bathed in twilight.
 
 \
 \
@@ -1718,7 +1754,11 @@ Megalye continued. "If it's alright with Amos, if you help us, we'll give a thir
 
 While the vendor was distracted, haggling with two angry older women, their faces caked with leaden powders and kohl, fake silk ribbons in their wiry hair, Rokô stole two oranges from his stall. Barefoot, he quietly slipped away into the shadows of a tight side-street which led to an alley where Parakeet slept in the shade, curled in a worn sheet of linen cloth. She was his best friend, and, because she was mute, he didn't know her real name, but with her fingers she had told him that she was five. That was last year. Rokô was nine.
 
-As she heard Rokô approach, she opened her eyes, and smiled when she spotted the fruit in his hands. Rokô examined the healing cut across the whole of her face as he handed her an orange. She deftly peeled it, and ate it, plopping one slice into her mouth at a time. Rokô watched her as he took longer to peel his. Admittedly, since the two of them met, Parakeet had mostly listened to Rokô when he spoke, and the two would often just sit together, enjoying shade, or food, or cool water, or watching strange people pass by, or a street play, or the muffled music from taverns. Before Chicken-Eyes, when it was a little safer, they'd play hide-and-seek or tag, but he knew better than to split-up any longer than necessary now.
+As she heard Rokô approach, she opened her eyes, and smiled when she saw the fruit in his hands. Rokô saw the healing cut across the whole of her face as he handed her an orange. It had been the work of Chicken-Eyes, an older boy of thirteen, cruel and petty. He liked hurting younger children, and led a small gang--boys who followed them because he knew how to rob food and wine better than they did. He had cut Parakeet's face as a joke, or so he said when his gang asked him what he was doing. Rokô had knocked him down to defend his friend; he thought Chicken-Eyes would kill her. 
+
+After he had done it, Rokô was sure that Chicken-Eyes would kill him. He had killed a little boy once before, Rokô had heard, and so he had braced himself to die, but a group of Kleoba enforcers passing through dispersed the children. Rokô took Parakeet by the hand and ran. They'd been running from Chicken-Eyes since. Rokô had considered taking shelter in one of the orphanages, but the good one was full, and it turned out Reverend-Sister Selena was a demon, so maybe it wasn't so good anymore. The other orphanages wouldn't keep Chicken-Eyes out, and the food was bland and they were dirty too.
+
+Parakeet deftly peeled her orange, and ate it by plopping one slice into her mouth at a time. Rokô watched her as he took longer to peel his. Admittedly, since the two of them met, she had mostly listened to Rokô when he spoke, and the two would often just sit together, enjoying shade, or food, or cool water, or watching strange people pass by, or a street play, or the muffled music from taverns. Before Chicken-Eyes, when it was a little safer, they'd play hide-and-seek or tag, but he knew better than to split-up any longer than necessary now.
 
 Rokô closed his eyes to savor his first bite of the orange, finally peeling enough skin off to take it. Then the shade became a little darker. He opened his eyes, and his heart dropped. At the mouth of the alley stood Chicken-Eyes and his gang. "Finally found you two," he said; he had his knife out. 
 
@@ -1794,7 +1834,7 @@ Then the door to the sub-basement opened. Accompanied by a single enormous guard
 
 The high-priest walked over, slowly, to Parakeet. His stride was like that of someone floating and gliding through the air under his long cloak. His eyes studied her drawing. "The Sky Father isn't dead," he spoke loudly, so that all the children would here him. "He's very much alive. I have met him. He hates each of you. Now, eat."
 
-His giant guard released his cloak, dropping it to the floor, and revealing his body. It was inhuman. It had no face, save a small and pulsing mouth, which lacked lips and teeth and tongue. Its posture hunched, its flesh was a gnarled mass atop a pair of muscular legs and large feet, shaped like that of a dog. Its skin was like pearl in color, but slimy, and underneath it countless little things writhed.
+His giant guard removed its hood, dropping it to the floor, and revealing his face. It had no face. It was inhuman. 
 
 Parakeet had closed her eyes tight upon seeing it. Rokô wished he could look away, but could not, even as its smell and sight nauseated him. The high-priest placed a large ceramic bowl beneath its head, and from its mouth, it spilled a viscous black substance until it filled the bowl.
 
@@ -1823,7 +1863,7 @@ He always had spoken harshly during training; he had always demanded perfection 
 
 Amnar's demeanor softened. "I made the same error many times in my own youth," he said. "Recall what I, and Old Holtarna for that matter, have taught you as concerns this error, of the hierarchy of human powers."
 
-"Willpower supercedes whim," Aledonus began saying before Amnar could repeat the same, "Foresight supercedes willpower, habit supercedes foresight, and inspiration supercedes habit." Each power had its purpose, but the hierarchy began with the most immediate motion of the will, and each tier extended the will in time, until the very last, wherein a man became receptive to that will which is eternal.
+"Willpower supercedes whim," Aledonus began saying before Amnar could repeat the same, "Foresight supercedes willpower, habit supercedes foresight, and inspiration supercedes habit." Each power had its purpose, but the hierarchy began with the most immediate motion of the will, and each tier extended the will in time, until the very last, wherein a man became receptive to that Will which is eternal.
 
 "Our daily meditation," Amnar said, "makes a habit of keeping the mind receptive to inspiration, such that we might move with the Logos. When we are facing Mezkyos' thugs, habit, willpower, and foresight do suffice, but Nemon has far greater threats in store, and for these too we must be prepared."
 
@@ -1920,7 +1960,7 @@ She considered the word. It stung her a little. Who did she owe? How could she p
 
 "Lira," Lucius said, "I'm not going to give you Nereus' location."
 
-"No you don't understand...I don't have any loyalty to Mezkyos, you have to know that. My service to the Kleoba is a slavery I resent."
+"No, you don't understand...I don't have any loyalty to Mezkyos, you have to know that. My service to the Kleoba is a slavery I resent."
 
 "I want to believe you, but I won't take the risk. I'm sorry."
 
@@ -1956,7 +1996,7 @@ It was dark; the room was not large, but it held a second door within, its textu
 
 *Do not enter.*
 
-Past this door was the stairwell which led downward, as well as its antechamber. Everyone placed waxen plugs in their ears, unsure if it would matter one way or the other. Amnarillaeus found a lock, hidden beneath dust, and then picked it. With everyone standing with their weapons at the ready, lanterns hooked to belts or armor, he pushed open the door. Lucius' bullseye lantern shone a beam into a vast and open room before them, entirely empty save for smooth stone blocks. At its far end, stairs like a ramp, descended into darkness.
+Past this door was the stairwell which led downward, as well as its antechamber. Everyone placed waxen plugs in their ears, unsure if it would matter or not, to protect them from the Curator's flute. Amnarillaeus found a lock, hidden beneath dust, and then picked it. With everyone standing with their weapons at the ready, lanterns hooked to belts or armor, he pushed open the door. Lucius' bullseye lantern shone a beam into a vast and open room before them, entirely empty save for ashlar blocks. At its far end, stairs like a ramp, descended into darkness.
 
 None within the party saw the *Curator*, but all felt its presence, eyes on them from every direction, and yet not as though from a multitude of watchers, but from one alone. Their skin rose with sudden chill, as though the room ahead were full of ice. The hint of rotting food greeted their nostrils. Shields and spears up, step-by-step, they proceeded forward in unison.
 
@@ -1966,13 +2006,13 @@ They heard the melody, soft and muffled, almost not at all. Something in the sha
 
 Then, they heard the voice yet again, but no longer in their minds, but in their ears. "You are not Kleoba; why have you come?" A giant cloaked and hooded figure, nearly filling the breadth of the antechamber, walked half-way into their light. A pale, clawed hand emerged from under its clothing. The party halted at once.
 
-Aledonus raised his spear high, and an arrow from Zandrilos' bow whistled past him. The Curator, at the last moment, knocked it aside with his claw. It shrugged off its cloak, and revealed a naked mass of gnarled, pale flesh, hunched over, two clawed hands at the ready. It had no face, but *something* writhed under the translucent skin. In place of a mouth, it had something like a sphincter, which continually opened and closed, and from which a black ichor spilled.
+Aledonus raised his spear high, and an arrow from Zandrilos' bow whistled past him. The Curator, at the last moment, with superhuman speed, knocked it aside with his claw. It shrugged off its cloak, and revealed a naked mass of gnarled, pale flesh, hunched over, two clawed hands at the ready. It had no face, but *something* writhed under the translucent skin. In place of a mouth, it had something like a sphincter, which continually opened and closed, and from which a black ichor spilled.
 
 The Curator lunged at them, so fast that the men did not see its movement. It struck against two shields. When two spearheads penetrated its flesh, it at once screamed and chortled, and then backed away. The wounds in its side, faded within seconds, and no blood spilled from them. The earlier distortions returned, and all but overwhelmed the party's vision, and then it disappeared into the air, as though it sunken into a dark lake. The party quickly formed into a defensive half-circle, shields touching, and fell back to the open door. 
 
-Detecting a subtle shift in the temperature, and a sudden tension in the air near him, Aledonus blocked the claw, which screeched against the boss of his shield as though also made of steel itself. The Curator materialized as he did that, recieved another stab, and then again backed away and disappeared. Violent vibrations rocked the room. Aledonus rushed forward, yelling, and pierced the monster's thigh, rendering it visible, but he did not withdraw his spear. The Curator swiped at Aledonus, who, just barely, blocked.
+Detecting a subtle drop in the temperature, and a sudden tension in the air near him, Aledonus blocked the claw, which screeched against the boss of his shield as though also made of steel itself. The Curator materialized as he did that, recieved another stab, and then again backed away and disappeared. Violent vibrations rocked the room. Aledonus rushed forward, yelling, and pierced the monster's thigh, rendering it visible, but he did not withdraw his spear. The Curator swiped at Aledonus, who, just barely, blocked.
 
-"Enough!" it screamed, and, with both of its clawed hands, grabbed Aledonus' shield and wrested it from him, tossing him to the ground. As it prepared to finish him, an arrow struck its mass, and as it pulled both the arrow and the spear free, and again turned invisible, Aledonus rolled onto his front and sprung to his feet. He did not try and retrieve his spear, but drew his gladius. Hundred year-old wine flooded the antechamber. 
+"Enough!" it screamed, and, with both of its clawed hands, grabbed Aledonus' shield and wrested it from him, tossing him to the ground. As it prepared to finish him, an arrow struck its center mass, and as it pulled both the arrow and the spear free, and again turned invisible, Aledonus rolled onto his front and sprung to his feet. He did not try and retrieve his spear, but drew his gladius. Hundred year-old wine flooded the antechamber. 
 
 The men could see the Curator's steps, splashing. It sought to press the attack immediately, but froze momentarily as it realized it no longer was hidden.
 
@@ -2039,9 +2079,7 @@ Then Bopor realized that, indeed, there was a slim chance that Aledonus would re
 
 "Aye, Bopor," both Purbakos and Amos replied in unison.
 
-⁂
-
-Purbakos heard the click as he picked the lock to the high-priest's office. With care, he turned the knob and opened the heavy door, adorned with a carving of Draconus on one side and of Heror on the opposite. Easing it forward, ready to stop at the slightest hint of a sound. No audible creaks. He had taken off his sandals some ways back in the hall so as to further reduce his noise, and Amos had done the same.
+They waited until Bopor and the others had left their sight. Then they slipped into the Temple complex and began to sneak about its hallways. They removed their sandals, and proceeded barefoot to reduce the noise of their movements. Before long, they reached the high-priest's office. Purbakos heard the click as he picked the lock on its door. With care, he turned the knob and opened it, adorned with a carving of Draconus on one side and of Heror on the opposite. Easing it forward, ready to stop at the slightest hint of a sound. No audible creaks. 
 
 Both heard a voice from within the office. An elderly man in white silken robes stood over a circular chalk-drawn seal, its edge lined with sigils written in blood. His desk had been pushed to the side of the room, and his back was to the doorway as he muttered incantations in some strange tongue. An old candle, no more than a small pool of beeswax, sat at the foot of their target--the ebony statue of whatever demon-goddess it was. Purbakos suppressed a chuckle; such idols, albeit of cheaper material, were common among unmarried women in the slums. They would recite curses before it to get vengeance on romantic rivals, or overbearing mothers, or anyone else who had slighted them in some way. 
 
@@ -2117,7 +2155,7 @@ Earlier, Lucius had warned him that Lira might bring the wrath of the House of D
 
 Lucius spoke. "We have to slow them down. Mezkyos' men move faster than oxen."
 
-Aledonus nodded. From the side of his horse he took an iron helmet and donned it. As he secured its leather straps, he said, "Lucius, you and Zandrilos take charge of the caravan, get to the alternative route, cut through the insulae courtyards." And Lucius and Zandrilos began to do so. "Amnar, prepare lance and shield with me." Amnar donned his own helmet, and strapped shoulder plates onto his chainmail armor. 
+Aledonus nodded. From the side of his horse he took an iron helmet and donned it. As he secured its leather straps, he said, "Lucius, you and Zandrilos take charge of the caravan, get to the alternative route, cut through the insulae courtyards." And Lucius and Zandrilos obeyed. "Amnar, prepare lance and shield with me." Amnar donned his own helmet, and strapped shoulder plates onto his chainmail armor. 
 
 "Pannanus," Aledonus continued, "ready your javelins and head onto that rooftop." He pointed toward a semi-circular, five-story market complex on his right, which overshadowed the road leading deeper into the city. "Once the enemy enters, leave at once." 
 
@@ -2133,7 +2171,7 @@ Aledonus brought his horse to a stop, and then he shouted. "Now!"
 
 An arrow struck the man next to Galagos, on the left, in the head. A javelin killed another behind him. Then another arrow and another kill. A second javelin struck the floor only inches in front of Galagos. The men, all save Galagos, panicked and began to rush for cover, seeking windows and trying to force open doors. 
 
-Aledonus lowered his lance and charged, Amnar's horse galloping--and then running--at his side. The click of hooves echoed against paved stone. Ahead, Galagos demanded his men hold formation, a handful frantically trying to prepare a spear wall, but they had not drilled for this; it was evident. And when the two lances struck their first targets, the rest scattered. Aledonus and Amnar charged right through; three had been killed. Several more had tumbled, including Bopor. Then more arrows and javelins, and more men fell.
+Aledonus lowered his lance and charged, Amnar's horse cantering--and then galloping--at his side. The click of hooves echoed against paved stone. Ahead, Galagos demanded his men hold formation, a handful frantically scrambling to form a spear wall, but they had not drilled for this; it was evident. And when the two lances struck their first targets, the rest scattered. Aledonus and Amnar charged right through; three had been killed. Several more had tumbled, including Bopor. Then more arrows and javelins, and more men fell.
 
 A small group of enforcers broke open a door and rushed toward the market complex; Pannanus threw one more javelin, grazing Bopor's shoulder as he returned to his feet, and then fled. Bopor also fled, out of control with terror, clutching his wound as he ran into the dark. Aledonus and Amnar turned around, and seeing men ready to enter the insula on the left, charged them, felling two more. 
 
@@ -2141,7 +2179,7 @@ Galagos shouted at his men, "Cowards, form up and fight!" He grabbed a man of hi
 
 "The gods favor him!" the enforcer retorted.
 
-Galagos struck the man. "If you run, the gods will not save you from my wrath!"
+Galagos struck the man. "The gods aren't here now, I am!"
 
 Aledonus and Amnar prepared a third charge as Titus loosed another arrow, which found its target. Galagos took up his spear and hurled it at Aledonus; it missed. As Aledonus began to gallop toward him, Galagos produced a throwing-dart, and he tried again; this time it pierced Aledonus' thigh. Shocked, he cried out in pain, and fell from his horse. The shock of his back striking the hard stone rippled through him, and his cry became a gasp. The enforcers regrouped, and with swords drawn rushed Alé. But Amnar's steed charged Galagos, and knocked him aside; he swung his sword and galloped at the frightened enforcers, keeping them back, and when another arrow struck one, they again scattered for shelter.
 
@@ -2207,17 +2245,25 @@ There were many of them. Shouting from a window, Galagos had ordered the men cov
 
 The last of the enforcers arrived, and eleven now stood before Amnar. Two men wide, five deep. Galagos stood in front, staring fiercely ahead. He spoke to Amnar. "I know he's in there," he said, "and I know you're desperate. You're trying to buy time, but we'll cut through you fast, and then I'm going to kill him."
 
-Amnar's grip tightened around the handle of his gladius. He exhaled, and focused his mind on the task at hand; his enemy's taunts were mere breath; he put them out of his mind. Instead, he considered the Logos, and of prophecy. It had been foreseen a century ago, his student and his friend, Aledonus Macander, the promised prince. He would deliver the City of the Sun from the night, he would wear a crown upon his head, and lead the armies of men against the forces of the Abyss. For this, Amnar, was happy to die. His enemy now before him, they lived for nothing. Tonight, some among them would die for nothing. But Amnar, he would die for the name and the blood of Macander. Under his breath, he whispered a prayer, "Mirmus, Naliarus, Draconus, grant me a good death." 
+Amnar's grip tightened around the handle of his gladius. He exhaled, and focused his mind on the task at hand; his enemy's taunts were mere breath; he put them out of his mind. Instead, he considered the Logos, and prophecy. It had been foreseen a century ago, his student and his friend, Aledonus Macander, the promised prince. He would deliver the City of the Sun from the night, he would wear a crown upon his head, and lead the armies of men against the forces of the Abyss. For this, Amnar, was happy to die. His enemy now before him lived for nothing. Tonight, some among them would die for nothing. But Amnar, he would die for the name and the blood of Macander. Under his breath, he whispered a prayer, "Mirmus, Naliarus, Draconus, grant me a good death." 
 
-And he charged the enemy, his eyes flaring, Amnar's throat was like the fires of a furnace, roaring his war cry, "I walk in shadow!" Some ran forward to meet him, preparing to surround him, but he struck an enemy in the head with his sword, and Galagos he knocked down with his shield. A third, he kicked into the rest. "Death surrounds me!" He swung, chopping half-through an arm. He thrust his blade, down, into an enemy's thigh. "I fear no evil!" His voice overpowered the cry of pain. A sword struck his chainmail with force, and another nicked his forearm. And Amnar slashed open a throat before him; blood painted his face. "I have seen the bones rise from dust!" he cried, blocking a strike. Another man, Amnar cleaved into his belly, his blade met mail, but the man clutched his body and collapsed into groans and bloody coughs. Then, a hard blow struck Amnar, against his back, and he gasped.
+Facing his foe, Amnar said, "You face a warrior of the Brotherhood of the Forgotten Heart; I will spare none of you." He made concentrated his energy into the muscles of his arm, giving them a strength and swiftness beyond that of men. He slowed his perception of time, made his awareness keen, and he charged them, his eyes flaring, Amnar's throat was like the fires of a furnace, roaring his war cry, "I walk in shadow!" 
+
+Some ran forward to meet him, preparing to surround him, but he struck an enemy in the head with his sword, and Galagos he knocked down with his shield. A third, he kicked into the rest. "Death surrounds me!" 
+
+He swung, chopping half-through an arm. He thrust his blade, down, into a thigh. "I fear no evil!" 
+
+His voice overpowered the cry of pain. A sword struck his chainmail with force, and another nicked his forearm, but he felt no pain. Amnar slashed open a throat before him; blood painted his face. "I have seen the bones rise from dust!" he cried, blocking a strike. 
+
+Another man, Amnar cleaved into his belly, his blade met mail, but the man clutched his body and collapsed in groans and bloody coughs. Then, a hard blow struck Amnar, against his back, and he gasped.
 
 Galagos had swung a handaxe into him, through his armor. His shield had fallen from him, and someone kicked his sword out of his hand. His knees were weak, and he fell onto them. The enemy stood back, and they watched him, hesitant to approach.
 
 "Someone finish this," said Galagos, wiping his brow, and pulling his handaxe from Amnar's flesh.
 
-One among them came forward; he held a curved sica, and lifted it above his head, ready to strike the killing blow. But Amnar sprung forward, and with one hand held the enemy sword back. With the other, he grabbed the enemy's throat and threw him against the two others. They stumbled back, slipping on the blood-wet tile floor. Amnar then drew his dagger, turning around, and, as Galagos ran at him, Amnar thrust the blade at his groin and cut. A spray erupted from Galagos' fresh wound, his femoral artery severed. Then a sword hit Amnar's back. Again, he fell.
+One among them came forward; he held a curved sica, and lifted it above his head, ready to strike the killing blow. But already, Amnar could feel his spirit binding his wounds. He could feel it invigorating his heart. He sprung forward, and with one hand held the enemy sword back. With the other, he grabbed the enemy's throat and threw him against two others. They stumbled back, slipping on the blood-wet tile floor. Amnar then drew his dagger, turning around, and, as Galagos ran at him, Amnar thrust the blade at his groin and cut. A spray erupted from Galagos' fresh wound, his femoral artery severed. Then a sword hit Amnar's back. Again, he fell.
 
-Three pairs of feet arranged themselves around him, shuffling, ready to end him. He saw Galagos panic as blood poured from his thigh, he clutched at the wound, but to no avail, and then he collapsed. A foot neared Amnar and he stabbed at it, then the rest scattered, backing away--nervous feet. One lept forward and kicked his face, hard. Another enforcer grabbed Amnar's chin from behind, lifting him so that he knelt, dazed, weak. Amnar tried to pry his enemy's hand away, but lacked the strength. He was so tired; it was useless. "Stop fighting," said some voice, "this'll be over in just a bit." He felt iron against his throat. 
+Three pairs of feet arranged themselves around him, shuffling, ready to end him. He saw Galagos panic as blood poured from his thigh, he clutched at the wound in vain, and then he collapsed. A foot neared Amnar and he stabbed at it, then the rest scattered, backing away--nervous feet. One lept forward and kicked his face, hard. Another enforcer grabbed Amnar's chin from behind, lifting him so that he knelt, dazed, weak. Amnar tried to pry his enemy's hand away, but lacked the strength. He was so tired; it was useless. "Stop fighting," said some voice, "this'll be over in just a bit." He felt iron against his throat. 
 
 "I have seen flesh rise from ash," Amnar whispered. He heard his little Sara, his daughter, singing her silly songs as she fed the chickens. The humid heat of summer had ended. It was early autumn on the farm in the Daebariae in Aestia. Winter's cold had not yet come. A breeze blew across the barley stalks. Tsane, his wife, her mother, his beauty, she sang with her daughter as she hung the clothes to dry. The stream sang, gently, with them too. It was real. Amnar had awoken from a violent dream, and now he ran his fingers through the stream's water. He called out to his beloved, and she beckoned him, and he came to her. He held her face in his calloused and bloody hands. 
 
@@ -2225,7 +2271,7 @@ Three pairs of feet arranged themselves around him, shuffling, ready to end him.
 
 She placed her hands atop his, and she answered him, "Not yet, my love."
 
-A cold and alien wind whistled through and flooded the dark apartment hallway. Life surged into Amnar, as the wind's breath entered into the open holes of his wounds, into his veins and arteries, into his blood. His hand found his own dagger on the floor. Then, he grabbed the arm that held the knife at his neck, and he shoved it away. In a single and swift motion, he rose, spun, and stabbed the enemy enforcer. He withdrew the blade and put another wound in his enemy's head, and a third in his side, and he put further wounds in him. And he did not stop until his enemy moved no more. 
+A cold and alien wind whistled through and flooded the dark apartment hallway. Life surged into Amnar, as the wind's breath entered into the open holes of his wounds, into his veins and arteries, into his blood. His hand found his own dagger on the floor. Then, he grabbed the arm that held the knife at his neck, and he squeezed it tight, pouring his power into the grip. Bones cracked, and in a single and swift motion, he threw the enforcer to the floor, and stabbed him with his own blade. Amnar withdrew it and put another wound in his enemy's head, and a third in his side, and he put further wounds in him. He did not stop until his enemy moved no more. 
 
 Amnar turned to face the rest of his foes. Only one stood. After Galagos fell, one had run away. The others were dead, or on the floor, holding their wounds and moaning, if they still had strength to moan. The remaining man looked at him with terror. The wind chilled him within and without. Five firm fingers Amnar had wrapped around the grip of his dagger, its iron chipped and dripping red. He took a step forward, toward the man. That man backed away a step, but Amnar took two, and stabbed, pushing his enemy's shield down, plunging his knife into his enemy's neck. 
 
@@ -2269,7 +2315,7 @@ Aledonus did not listen. He continued to play.
 
 Damnation awaited the Curator. It spoke aloud, now desperately trying to persuade itself not to, but its words could not convince it. Then, its gnarled, pale muscle mass relaxed. And it tore open its face. Ichor began spilling everywhere. The Curator kept cutting open new gashes in its flesh, alight with the joy of a sinner no longer resisting. Chunks of pale flesh fell to the floor along with the ichor, and nematodes wriggled within the growing black pool. Titus helped Aledonus back up, and they backed away from the abomination. After a while, the Curator collapsed into the ichor. 
 
-Its remains twitched and jerked, but it then began to dissolve, as though it had been held together not by nature, but by some, now absent, force-of-will alone.
+Its remains twitched and jerked, but it then began to dissolve, as though it had been held together not by nature, but only by some, now absent, force-of-will.
 
 Aledonus grabbed a torch from a sconce mounted on a nearby wall, and put the ichor and the rotting remains to flame. Aledonus saw the rat-woman fleeing in the periphery of his vision as Titus bandaged his arm.
 
