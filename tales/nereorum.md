@@ -275,7 +275,7 @@ Ariela pursed her lips as he scolded her. "I know what I am doing. The seal will
 
 Ariela stared, silently furious, at Aledonus. No one said anything, not a word, for a long, tense, while. "How do you plan on finding the orb?" she asked, finally uncrossing her arms.
 
-"I don't know, but we can start by getting hold of a boat," Aledonus replied. "Oukyenos' eatery is enroute to Gora. We'll ask to borrow his skiff. Once he knows Holtarna's life is at stake, he won't refuse us."
+"I don't know, but we can start by getting hold of a skiff," Aledonus replied. "Oukyenos' eatery is enroute to Gora. We'll ask to borrow his. Once he knows Holtarna's life is at stake, he won't refuse us."
 
 Ariela softened. "Aledonus, I need more than an *I don't know*. Holtarna's been like a father to me..." 
 
