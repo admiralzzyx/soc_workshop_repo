@@ -154,50 +154,50 @@ So he closed his, and pushed. He heard her gasp, felt the spray of blood upon hi
 <br>
 
 ## Part III: Book of the Justiciar ##
-<!--Add Fictional Quote-->
+"For my father was terrible and mighty. Words could not sway him, and he took no bribes. On behalf of the orphan and widow, he executed his justice. And he loved the sojourner, feeding and clothing him."
 
--- Author, *Work*
+-- The Oracles of Nalyos, *Sayings of the Divine Justiciar*
 
 <br>
 
 **Chapter XXI**\
 26 Early Spring IA129
 
-The prairie-lands of Dora were particularly verdant at this time of year. The wind blew before him gently, shaping waves of green and sunlit gold; its breath, giving and then receding as though a person’s breath, was the only sound. From the back of his old horse, the only friend left from his life as a Brother of the Forgotten Heart, Naevius saw that he was alone on the highway between Dorepol and the sacred city of Dogor. No other travelers walked beside him, or anywhere in sight. No homesteads or inns, no shepherds and their flocks, no pilgrims or camps. He could see only the grass sea, and an old worn stele, bearing an engraving of the First Khara and a word--a word which he could not understand--carved carefully long ago in the curvy, ancient script of the Kharaxite people native to these lands. To him, the characters looked as if the wind were itself entombed within the stone.
+The prairie-lands of Dora were particularly verdant at this time of year. The wind blew before him gently, shaping waves of green and sunlit gold; its breath, giving and then receding as though a person's breath, was the only sound. From the back of his old horse, the only friend left from his life as a Brother of the Forgotten Heart, Naevius saw that he was alone on the highway between Dorepol and the sacred city of Dogor. No other travelers walked beside him, or anywhere in sight. No homesteads or inns, no shepherds and their flocks, no pilgrims or camps. He could see only the grass sea, and an old worn stele, bearing an engraving of the First Khara and a word--a word which he could not understand--carved carefully long ago in the curvy, ancient script of the Kharaxite people native to these lands. To him, the characters looked as if the wind were itself entombed within the stone.
 
 The uncommon tranquility of the scene at first caught Naevius by surprise. He had no thoughts but smiled without meaning to, and then like waking from a dream, he remembered with bitterness the bygone days when he still believed he might find serenity untainted--peace not at odds with conscience. In those days, such scenes as he now saw were heavenly reminders of a vague and higher hope, of a world without evil. Now, though, he understood that these sights and the ideals they inspired were no more gifts than the temptations which used to torment him. To sit there in his saddle and contemplate what he saw, as he once would have, would be hypocrisy, and now at least, he was no hypocrite.
 
-He took one last glance at the engraving of the First Khara; though far from naturalistic, she somehow exuded a certain elegant beauty. He would soon see, by nightfall, the ninety-first Khara--his Phyebe. She was the current high-priestess of the Kharaxite people, the Ceremonial Megarchon of the Republic of Dora, and the love of his life. The quietly joyful eyes of the First Khara reminded him suddenly and with a jolt of terror--as though a flash of lightning--of Helena Macander. “How will you ever find peace?” she had said.
+He took one last glance at the engraving of the First Khara; though far from naturalistic, she somehow exuded a certain elegant beauty. He would soon see, by nightfall, the ninety-first Khara--his Phyebe. She was the current high-priestess of the Kharaxite people, the Ceremonial Megarchon of the Republic of Dora, and the love of his life. The quietly joyful eyes of the First Khara reminded him suddenly and with a jolt of terror--as though a flash of lightning--of Helena Macander. "How will you ever find peace?" she had said.
 
-“With my Phyebe,” he now replied, calming himself. She was his reason. She was why he had betrayed the Brotherhood and the House of Macander. A month ago, he had fled from Macandria Urbecora in the night for Helyopol after failing to find Aledonus. He had handed that accursed *Red Diamond* to Mezkyos Ekganta and wasted little time in leaving the city the next morning. In the port of Reba in Aestia, he had met with Zarekos Myekanadyi, who had awarded him with a ship full of gold ingots--payment for his retrieval of the diamond and for his tyrannicide. Then he had traveled to Tainsget, where he purchased from its jol, Lain IV, a noble title--the Saindom of Enhënfil.
+"With my Phyebe," he now replied, calming himself. She was his reason. She was why he had betrayed the Brotherhood and the House of Macander. A month ago, he had fled from Macandria Urbecora in the night for Helyopol after failing to find Aledonus. He had handed that accursed *Red Diamond* to Mezkyos Ekganta and wasted little time in leaving the city the next morning. In the port of Reba in Aestia, he had met with Zarekos Myekanadyi, who had awarded him with a ship full of gold ingots--payment for his retrieval of the diamond and for his tyrannicide. Then he had traveled to Tainsget, where he purchased from its jol, Lain IV, a noble title--the Saindom of Enhënfil.
 
-“But we cannot marry, my love, while you are yet a commoner in the sight of our law,” Phyebe had written to him.
+"But we cannot marry, my love, while you are yet a commoner in the sight of our law," Phyebe had written to him.
 
-Soon, he would come to her as a lord and an emissary of Tainsget. To the public, theirs would be a political union--a symbol of friendship between the Joldom and the Republic of Dora; Phyebe would negotiate the specifics of the arrangement with her First Magistrate. In truth, theirs would be a union of love, the culmination of years of secret passion and yearning. Gato, a founding master of his old Brotherhood, had once taught, over a century ago, that the mystery of divine love was the justification for the great suffering of this life. Naevius’ long suffering--the scruples, the torments, the sins--would find their justification in the embrace of his goddess, his Phyebe.
+Soon, he would come to her as a lord and an emissary of Tainsget. To the public, theirs would be a political union--a symbol of friendship between the Joldom and the Republic of Dora; Phyebe would negotiate the specifics of the arrangement with her First Magistrate. In truth, theirs would be a union of love, the culmination of years of secret passion and yearning. Gato, a founding master of his old Brotherhood, had once taught, over a century ago, that the mystery of divine love was the justification for the great suffering of this life. Naevius' long suffering--the scruples, the torments, the sins--would find their justification in the embrace of his goddess, his Phyebe.
 
-Torment, ever his companion, like a miracle, vanished in the gyrations of her dance on that night they met, years ago. The firelight on her oiled flesh, its gleam on her jewelry, the controlled hunger in her eyes. She had hired him to protect her, and he had accepted, convincing himself that in proximity to her he could fulfill his Brotherhood’s mission. All day, since the moment of their meeting, she had enticed him, not with subtlety but with a single offer.
+Torment, ever his companion, like a miracle, vanished in the gyrations of her dance on that night they met, years ago. The firelight on her oiled flesh, its gleam on her jewelry, the controlled hunger in her eyes. She had hired him to protect her, and he had accepted, convincing himself that in proximity to her he could fulfill his Brotherhood's mission. All day, since the moment of their meeting, she had enticed him, not with subtlety but with a single offer.
 
-He recalled Phyebe, in the mid-morning of that day, she stood on the balcony of the hunting lodge, before the mounted skull of a great lizard slain long ago. She towered above Naevius as he patrolled the forested perimeter. Her dress was revealing--blood-red and purple silk--and she was beautiful. The first words of meaning she spoke to Naevius there and then, “Come to me tonight.” And he saw almost nothing of her for the rest of the day, as he stayed in her study. Old, familiar torment ensued. How many times had beauty enticed him to betray his wife. She understood. She always forgave him. She knew he was weak. She was a good woman. He would not betray her this time; he owed her more--a brief moment’s peace. But Phyebe was beautiful. He ought to leave. But the Brotherhood needed to know the location of the Puzzle Box, and Phyebe knew, for she too coveted its secret knowledge. As Gato taught, Heaven often chooses the weak to do even its important work. He must resist. But Phyebe was beautiful.
+He recalled Phyebe, in the mid-morning of that day, she stood on the balcony of the hunting lodge, before the mounted skull of a great lizard slain long ago. She towered above Naevius as he patrolled the forested perimeter. Her dress was revealing--blood-red and purple silk--and she was beautiful. The first words of meaning she spoke to Naevius there and then, "Come to me tonight." And he saw almost nothing of her for the rest of the day, as he stayed in her study. Old, familiar torment ensued. How many times had beauty enticed him to betray his wife. She understood. She always forgave him. She knew he was weak. She was a good woman. He would not betray her this time; he owed her more--a brief moment's peace. But Phyebe was beautiful. He ought to leave. But the Brotherhood needed to know the location of the Puzzle Box, and Phyebe knew, for she too coveted its secret knowledge. As Gato taught, Heaven often chooses the weak to do even its important work. He must resist. But Phyebe was beautiful.
 
 When she began her dance, after he had knocked on her door in the dusk, after she had led him into the parlor, then did he know that the decision he had made, he had made the moment she offered herself to him in the morning. He allowed what was before his eyes to delight him, and he forgot his troubles. And when they finished, he hated her.
 
-She reached out to caress him, and he grabbed her arm and shoved it away. He sprung up and began to gather his tunic and trousers. He heard a laugh to his back. “Hypocrite,” she said. For a moment, he froze, and then he turned to face her, his every muscle tensed, a scowl upon his face. She continued, “How many times have you put on this little performance for yourself?”
+She reached out to caress him, and he grabbed her arm and shoved it away. He sprung up and began to gather his tunic and trousers. He heard a laugh to his back. "Hypocrite," she said. For a moment, he froze, and then he turned to face her, his every muscle tensed, a scowl upon his face. She continued, "How many times have you put on this little performance for yourself?"
 
-Naevius did not respond. He put his trousers on, and then he replied, “you seduced me, whore. And now you’re going to tell me where the Puzzle Box of Aster is. And then, I’m going to leave.”
+Naevius did not respond. He put his trousers on, and then he replied, "you seduced me, whore. And now you're going to tell me where the Puzzle Box of Aster is. And then, I'm going to leave."
 
-She smirked at his threat. “Of course I’ll tell you. You’re going to steal it for me.”
+She smirked at his threat. "Of course I'll tell you. You're going to steal it for me."
 
-“Do you think that because you opened your legs that I’m your puppet?”
+"Do you think that because you opened your legs that I'm your puppet?"
 
-“Gods, you’re pathetic,” she said. “I *opened my legs* because I liked you. I wanted to have a good time, and I thought you did too. What is this anger after the fact? Is this how you justify doing whatever you want beforehand? It’s all okay as long as you pretend you hated it afterward?”
+"Gods, you're pathetic," she said. "I *opened my legs* because I liked you. I wanted to have a good time, and I thought you did too. What is this anger after the fact? Is this how you justify doing whatever you want beforehand? It's all okay as long as you pretend you hated it afterward?"
 
-“I do hate it!” he roared. “It’s disgusting. It’s vile--”
+"I do hate it!" he roared. "It's disgusting. It's vile--"
 
-“Just shut up.” She put her face in her hands, and ran them through her hair. “Maybe enjoying the few pleasures life offers is vile, but at least I know who I am.” She looked him in the eye. “I don’t lie to myself all day and feast like a pig in the night, and then throw people away when I’m sated because I hate myself. When you were on top of me, I saw a happy man.”
+"Just shut up." She put her face in her hands, and ran them through her hair. "Maybe enjoying the few pleasures life offers is vile, but at least I know who I am." She looked him in the eye. "I don't lie to myself all day and feast like a pig in the night, and then throw people away when I'm sated because I hate myself. When you were on top of me, I saw a happy man."
 
-He was silent, returning her stare with a cooling fury as he recalled his pleasure. But then, again, disgust. “Where is the Puzzle Box?”
+He was silent, returning her stare with a cooling fury as he recalled his pleasure. But then, again, disgust. "Where is the Puzzle Box?"
 
-Phyebe stood and gathered her clothes in her arms. “I’ll see you tomorrow.” And she left Naevius alone in the parlor.
+Phyebe stood and gathered her clothes in her arms. "I'll see you tomorrow." And she left Naevius alone in the parlor.
 
 His memory ended there, and his awareness returned to the present. There remained not a soul in sight as far as the horizon.
 
@@ -209,25 +209,25 @@ He remembered their first meeting after Phyebe had been ordained High-Priestess 
 
 Naevius recalled the sight of this mansion, which she had owned before her ordination. Furniture carved expertly from tropical hardwoods, plates and cups of gold about the dining table, warm candles of scarlet wax, buttered-crusted pork pies and an array of roasted meats, fiery spiced wines in silver pitchers, and detailed frescoes on the walls. 
 
-On a cushioned recliner, Phyebe lay, dressed in her loose silks and not the regalia of her office. When Naevius’ eyes finished lingering on her figure, as she drank from one of the golden goblets, smiling invitingly at him, he took note of a particular fresco. It was particular because it was, to his traditional upbringing, blasphemous. A nude man and woman, each with perfect physique and determined countenance, stood over the corpse of a mangled and unkempt old man. The naked man held a lance in his hands, which had pierced and killed the old man, from which a stream of blood flowed.
+On a cushioned recliner, Phyebe lay, dressed in her loose silks and not the regalia of her office. When Naevius' eyes finished lingering on her figure, as she drank from one of the golden goblets, smiling invitingly at him, he took note of a particular fresco. It was particular because it was, to his traditional upbringing, blasphemous. A nude man and woman, each with perfect physique and determined countenance, stood over the corpse of a mangled and unkempt old man. The naked man held a lance in his hands, which had pierced and killed the old man, from which a stream of blood flowed.
 
 After approaching Phyebe and sharing a prolonged kiss, Naevius sat on a recliner by her side. He had been famished, and so he grabbed a leg of mutton and bit into it. He tore away flesh, and chewed and swallowed, and then he poured himself a cup of wine and drank deeply. He recognized the subject of the fresco; it was the Protopatricide, the death of God. Only, the perpetrators of this primordial murder were not the foolish and regretful man and woman he had grown up hearing about. Rather, they were heroic figures--liberated figures. 
 
-“Pious artwork?” Naevius asked Phyebe.
+"Pious artwork?" Naevius asked Phyebe.
 
-“Hardly,” she laughed. “None come to this chamber, save those I invite. It is no place for civil officials or the moktoyoy teachers. I had this commissioned for me.”
+"Hardly," she laughed. "None come to this chamber, save those I invite. It is no place for civil officials or the moktoyoy teachers. I had this commissioned for me."
 
-“I thought you did not believe in such fables,” Naevius said, smirking at her, but genuinely curious.
+"I thought you did not believe in such fables," Naevius said, smirking at her, but genuinely curious.
 
-“Of course the Protopatricide is impossible, a ridiculous tale if considered as some historical event,” she replied. “It spits in the face of philosophy; the finite cannot kill the infinite. But, myths, even if not factual, appeal to us for a reason. Before I was a courtesan, when I was training to become one, much of what I learned involved art--music, dance, storytelling even. I sang to men of stories which never happened, save in the imagination of some artist. Nonetheless, these fictions spoke to something true. I think the story of the Protopatricide speaks of the strangest of paradoxes--of our longing for a just existence which never was, save in our imaginations. Further...if I’m not boring you already of course,” she giggled.
+"Of course the Protopatricide is impossible, a ridiculous tale if considered as some historical event," she replied. "It spits in the face of philosophy; the finite cannot kill the infinite. But, myths, even if not factual, appeal to us for a reason. Before I was a courtesan, when I was training to become one, much of what I learned involved art--music, dance, storytelling even. I sang to men of stories which never happened, save in the imagination of some artist. Nonetheless, these fictions spoke to something true. I think the story of the Protopatricide speaks of the strangest of paradoxes--of our longing for a just existence which never was, save in our imaginations. Further...if I'm not boring you already of course," she giggled.
 
-“I may look it, Phyebe, but I’m no brute. Hearing you muse about life, the cosmos, right and wrong is always a delight. You’re more fit for this new office than even the moktoyoy know. You, more than any other woman I’ve ever met, sing wisdom when you speak.”
+"I may look it, Phyebe, but I'm no brute. Hearing you muse about life, the cosmos, right and wrong is always a delight. You're more fit for this new office than even the moktoyoy know. You, more than any other woman I've ever met, sing wisdom when you speak."
 
-“No,” she said, “you’re not a brute, not anymore. I think there are two ways to see the myth of the Protopatricide. One is traditional, wherein God’s death is a tragic error, and the horrors of life are the consequence. In this view, he is seen as the *Pader* who is the source of all goodness slain by the wiles of Mentax and the weaknesses of men. In other words, the source of our imagined ideals is that they were once true, and have become untrue because of sin. I hold to another view.
+"No," she said, "you're not a brute, not anymore. I think there are two ways to see the myth of the Protopatricide. One is traditional, wherein God's death is a tragic error, and the horrors of life are the consequence. In this view, he is seen as the *Pader* who is the source of all goodness slain by the wiles of Mentax and the weaknesses of men. In other words, the source of our imagined ideals is that they were once true, and have become untrue because of sin. I hold to another view.
 
-“I call the Protopatricide, in my more uninhibited moments, the *Prototyrannicide*. For God is not a father--he is not a *he* at all, but an *it*. It is a cold, albeit intelligent, law from which the cosmos as we know it is formed. God is a pattern which governs all and yet exists for no purpose, that is all. In this sense, God is a tyrant, because the result of these aimless divine motions has been the creation of a physical world in which suffering has always dominated, from the days in which only animals and plants roamed Mundus, to the present age.
+"I call the Protopatricide, in my more uninhibited moments, the *Prototyrannicide*. For God is not a father--he is not a *he* at all, but an *it*. It is a cold, albeit intelligent, law from which the cosmos as we know it is formed. God is a pattern which governs all and yet exists for no purpose, that is all. In this sense, God is a tyrant, because the result of these aimless divine motions has been the creation of a physical world in which suffering has always dominated, from the days in which only animals and plants roamed Mundus, to the present age.
 
-“Now, humanity and our minds, which we hold as special but in truth are not, emerged from the aeons as aimlessly as everything else. This accident is at once tragic and yet lucky. Tragic in that conscious beings can suffer more profoundly, it would seem, than any other. Lucky in that we can bend nature to our will, and so, perhaps, alleviate this suffering. The precipice of the use of our minds to solve the problem of suffering, well, I’d say killing the One Who Is is an apt metaphor for that.” 
+"Now, humanity and our minds, which we hold as special but in truth are not, emerged from the aeons as aimlessly as everything else. This accident is at once tragic and yet lucky. Tragic in that conscious beings can suffer more profoundly, it would seem, than any other. Lucky in that we can bend nature to our will, and so, perhaps, alleviate this suffering. The precipice of the use of our minds to solve the problem of suffering, well, I'd say killing the One Who Is is an apt metaphor for that." 
 
 Phyebe and Naevius spent the evening feasting and talking and making love. It was all a rebellion against the Dead God--to have pleasure in the face of suffering. How Naevius relished this rebellion, which in morning light would have to end, and he knew his Phyebe relished it too. In the warm air, thick with the sweat and scent of their passions, Phyebe drained a goblet of wine, though all Naevius could see was her silhouette in the room lit only dimly by a red lantern in a distant corner.
 
@@ -240,413 +240,423 @@ Rainbow lights swirled about him in the depth of his slumber, and as he sank dow
 
 Aledonus opened his eyes. His leg, now bandaged, ached; he let the pain pass through him. The sunlight shining through the slits of the window shutter to his right had begun to dim. He pushed the linens aside and pulled himself upward, so that his back was against the bed-frame, and he could sit rather than lie. The motion hurt his leg. 
 
-There were five other beds in the high-ceilinged room, four of which were empty. Tending to Titus in a bed across the room from him, Aledonus saw the physician Theyomnon, whom he had met at Bopor’s party some days before.
+There were five other beds in the high-ceilinged room, four of which were empty. Tending to Titus in a bed across the room from him, Aledonus saw the physician Theyomnon, whom he had met at Bopor's party some days before.
 
 Titus made a delighted sound through his nose, his jaw bandaged tightly.
 
-“That’s right you’re not dead,” Theyomnon said, looking at Aledonus. “And you have me to thank for it. This friend of yours dragged you to my door--to my home. He was far worse off then you. He bled everywhere. I have no idea how he persevered through that injury. 
+"That's right you're not dead," Theyomnon said, looking at Aledonus. "And you have me to thank for it. This friend of yours dragged you to my door--to my home. He was far worse off then you. He bled everywhere. I have no idea how he persevered through that injury. 
 
-"At first I took you two for Kleoba thugs, wounded in some scuffle, but then I recognized your voice as you began mumbling in your unconscious state, Hero of Helyopol.”
+"At first I took you two for Kleoba thugs, wounded in some scuffle, but then I recognized your voice as you began mumbling in your unconscious state, Hero of Helyopol."
 
-“Theyomnon the Physician,” Aledonus replied. “Thank you for healing me. How is Titus?”
+"Theyomnon the Physician," Aledonus replied. "Thank you for healing me. How is Titus?"
 
-“Fortunately, his jaw-bone remained unbroken, though the blade did cut to the bone. Very painful no doubt. I sutured the flesh back together and have given him a strong analgesic--Moonmilk.” He turned to Titus, “Now be careful if you haven’t had Moonmilk before. It feels amazing, but as soon as the pain is bearable again, stop using it or you’ll become overly fond, and I assure you it’s not cheap.” Then he turned back to Aledous. “In any case, it is my pleasure to treat you two. I am guessing that you received these wounds acting on the speech you made in Zophye’s Square?”
+"Fortunately, his jaw-bone remained unbroken, though the blade did cut to the bone. Very painful no doubt. I sutured the flesh back together and have given him a strong analgesic--Moonmilk." He turned to Titus, "Now be careful if you haven't had Moonmilk before. It feels amazing, but as soon as the pain is bearable again, stop using it or you'll become overly fond, and I assure you it's not cheap." Then he turned back to Aledous. "In any case, it is my pleasure to treat you two. I am guessing that you received these wounds acting on the speech you made in Zophye's Square?"
 
-“Yes,” Aledonus said.
+"Yes," Aledonus said.
 
-“Well, I got word this morning of a battle in the streets from last night. I was rushed to treat the handful of wounded survivors. Mezkyos himself told me that he lost around twenty men, and worse yet, the talk is that no enemy corpses have been found. Between that and the beating you gave Bopor, you and your friends really must know how to fight.”
+"Well, I got word this morning of a battle in the streets from last night. I was rushed to treat the handful of wounded survivors. Mezkyos himself told me that he lost around twenty men, and worse yet, the talk is that no enemy corpses have been found. Between that and the beating you gave Bopor, you and your friends really must know how to fight."
 
-“Did you tell him you had the man responsible wounded and in your apartment?” 
+"Did you tell him you had the man responsible wounded and in your apartment?" 
 
-“No, and to be frank, I’m not sure why not.” He paused for a long while, walking over to a spouted pot sitting on a countertop alongside jars of herbs and various surgical instruments. He poured a cup of tepid tea, and sipped. “If he ever finds out, he’ll probably kill me.”
+"No, and to be frank, I'm not sure why not." He paused for a long while, walking over to a spouted pot sitting on a countertop alongside jars of herbs and various surgical instruments. He poured a cup of tepid tea, and sipped. "If he ever finds out, he'll probably kill me."
 
-“Perhaps then you’re not so different than the starry-eyed Hero of Helyopol yourself,” Aledonus said. Theyomnon chuckled dryly.
+"Perhaps then you're not so different than the starry-eyed Hero of Helyopol yourself," Aledonus said. Theyomnon chuckled dryly.
 
-“I’m no hero, but it would be a shame if your adventure in our city ended this way. I don’t want to see it go down like that I guess. And, apparently, I’d rather risk dying than see it go down like that.”
+"I'm no hero, but it would be a shame if your adventure in our city ended this way. I don't want to see it go down like that I guess. And, apparently, I'd rather risk dying than see it go down like that."
 
-“I owe you my life, physician, and I will not forget that, even if I should die.”
+"I owe you my life, physician, and I will not forget that, even if I should die."
 
-“Any time,” Theyomnon replied, “Aledonus Macander.” He grabbed a vial full of a milky substance and a simple oaken cane. He handed both to Aledonus. "The cane is to help you walk, but please don't do it much, not for a while. Hire a cart, or a mule. The Moonmilk is for when you really need it.”
+"Any time," Theyomnon replied, "Aledonus Macander." He grabbed a vial full of a milky substance and a simple oaken cane. He handed both to Aledonus. "The cane is to help you walk, but please don't do it much, not for a while. Hire a cart, or a mule. The Moonmilk is for when you really need it."
 
-“Thank you again.”
+"Thank you again."
 
-Theyomnon handed Aledonus his satchel. “Now, alas, I must ask you to leave. I may not know what came over me, but I am not yet suicidal. I’d rather minimize the chances Mezkyos ever learn you were here, if you don’t mind. Your friend Titus will stay with me a little longer. He is not so notorious as you, hero.”
+Theyomnon handed Aledonus his satchel. "Now, alas, I must ask you to leave. I may not know what came over me, but I am not yet suicidal. I'd rather minimize the chances Mezkyos ever learn you were here, if you don't mind. Your friend Titus will stay with me a little longer, but only a little. He is not so notorious as you, hero."
 
-Aledonus nodded, put the vial in the satchel and, planting the cane firmly on the floor, arose. After putting on his cloak, he thanked and said goodbye to Titus with a hand to the shoulder, and then left the apartment. Fortunately, Theyomnon’s home and clinic was on the ground floor, so it was only a short walk down a wide corridor and through an archway before Aledonus emerged onto the streets of Old Helyopol. He pulled the hood of his cloak over his hair, knowing he would be a target, and hurried toward the house of Pannanus.
-
-However, on the road, his good fortune came to an end. A patrol of watchmen recognized him as he passed a sandwich vendor’s counter where they had stopped to sup. Aledonus’ leg meant that he could not outrun them, and there were too many to fight. Surrounded by their clubs and red cloaks, he did not resist.
-
-One of them stammered, “Drop your weapon…” He spotted the sword on Aledonus’ side. “...your weapons. You’re under arrest for the murder of citizen Mudi Primus.” 
-
-Aledonus allowed his cane to fall to the ground. He unbuckled the sheathed blade from his belt, and threw it down, and he surrendered himself into their custody.
+Aledonus nodded, put the vial in the satchel and, planting the cane firmly on the floor, arose. After putting on his cloak, he thanked and said goodbye to Titus with a hand to the shoulder, and then left the apartment. Fortunately, Theyomnon's home and clinic was on the ground floor, so it was only a short walk down a wide corridor and through an archway before Aledonus emerged onto the streets of Old Helyopol. He pulled the hood of his cloak over his hair, knowing he would be a target, and hurried toward the house of Pannanus.
 
 ⁂
 
 The fragrance of the medicinal poultice all but lulled him back into carefree slumber and, as Ariela mechanically applied it, his myriad bruises were soothed. She did not like to converse when she was working, trying to pay attention, absorbed even in the most routine of tasks. As she had agreed to heal Amnarillaeus without pay, and as he surrendered to relaxation, he would respect her preference for silence. Long ago, Ariela had a couch moved into this mortuary. There Amnar had spent the night. And it was no plain bench, but rather its frame had been carved ornately and lacquered, and its cushion was stuffed, not with straw, but with down. She had told him that it was for when work demanded she not return to her house, and she had once told him that this happened more than often enough to justify the expense.
 
-The couch was opposite the rows of coffins where she stored the corpses. The smell of embalming fluid mixed with herbal aromatics, and just a bit of the city’s smell too, permeated the dark chamber; Ariela tended to his wounds by candlelight, though it was daytime. The high windows’ shutters she always kept more closed than not.
+The couch was opposite the rows of coffins where she stored the corpses. The smell of embalming fluid mixed with herbal aromatics, and just a bit of the city's smell too, permeated the dark chamber; Ariela tended to his wounds by candlelight, though it was daytime. The high windows' shutters she always kept more closed than not.
 
-She finished applying the poultice, and then sat on one of the coffins opposite him, crossing her legs under her long dress. “That should do it for now,” she said.
+She finished applying the poultice, and then sat on one of the coffins opposite him, crossing her legs under her long dress. "That should do it for now," she said.
 
-“Your prognosis?” Amnar asked.
+"Your prognosis?" Amnar asked.
 
-“Last night you lost a lot of blood. Now, you’re swollen all over, and your arms and legs and back are covered in bandages. No ligaments nor important nerves were severed, so, most likely, you won’t become a cripple. You also took an axe to your back, broke several ribs, and should be dead, but all of that will heal with a lot of time and care, and it will hurt for the rest of your life after that. As for before that, everything else will hurt. Oh, and it’s also too early to know if you’ll die from an infection or not. So, all things considered, my professional opinion is that the gods favored you last night.”
+"Last night you lost a lot of blood. Now, you're swollen all over, and your arms and legs and back are covered in bandages. No ligaments nor important nerves were severed, so, most likely, you won't become a cripple. You also took an axe to your back, broke several ribs, and should be dead, but all of that will heal with a lot of time and care, and it will hurt for the rest of your life after that. As for before that, everything else will hurt. Oh, and it's also too early to know if you'll die from an infection or not. So, all things considered, my professional opinion is that the gods favored you last night."
 
-“No,” Amnar said, “rather, I owe them yet. Until I have paid that debt, they will not let me take my rest, from an infection or otherwise.” He stood and then paced about, to let the blood flow through his body and see how he felt. Pain. “No, indeed, I have much still to pay.” Amnar quickly returned to the couch, and addressed Ariela. “How have things been going for you since we last spoke?”
+"No," Amnar said, "rather, I owe them yet. Until I have paid that debt, they will not let me take my rest, from an infection or otherwise." He stood and then paced about, to let the blood flow through his body and see how he felt. Pain. "No, indeed, I have much still to pay." Amnar quickly returned to the couch, and addressed Ariela. "How have things been going for you since we last spoke?"
 
-“For the most part, this profession continues to afford me solitude,” she said. “Don’t worry about me, Amnar. I’m happy.”
+"For the most part, this profession continues to afford me solitude," she said. "Don't worry about me, Amnar. I'm happy."
 
-Many doubtless wondered why she chose to work here. Her mother was a princess of the city-state of Prista, and that princess’ husband was an Aestian nobleman, but Ariela’s actual father was another, whom her mother had called a visitor from another world. The Brotherhood had their own theories, but whoever this father was, he seized his daughter when she came of age, and, for years, kept her imprisoned--both in body and in mind. There, she learned many secret arts, the most palatable of which was medicine.
+Many doubtless wondered why she chose to work here. Her mother was a princess of the city-state of Prista, and that princess' husband was an Aestian nobleman, but Ariela's actual father was another, whom her mother had called a visitor from another world. The Brotherhood had their own theories, but whoever this father was, he seized his daughter when she came of age, and, for years, kept her imprisoned--both in body and in mind. There, she learned many secret arts, the most palatable of which was medicine.
 
-When Amnar and Nereus came upon her father’s house, in the course of their work for the Brotherhood, they rescued her. Ever since--save for a year she had spent studying at Holtarna’s estate on Gora--she remained in Helyopol. And last night, Amnar had been glad of it. She was not the best healer in the city, but she was the one that Amnar could trust. 
+When Amnar and Nereus came upon her father's house, in the course of their work for the Brotherhood, they rescued her. Ever since--save for a year she had spent studying at Holtarna's estate on Gora--she remained in Helyopol. And last night, Amnar had been glad of it. She was not the best healer in the city, but she was the one that Amnar could trust. 
 
-Her being here, spending most of her hours alone and among the dead, many miles from both her mother’s palace and her demoniac father’s lair, was a gift that Amnar and the Brotherhood had afforded her. And so, last night, Amnar had entrusted her with yet another thing, just before passing into slumber--if she could send a message for him to the house of Pannanus, to have its owner meet him at the mortuary the next day. She did as asked, delivering it herself at the first hint of dawn. Now, knocking was heard. Ariela received Pannanus, and soon he took a seat atop a coffin too. He laid a rucksack on the floor beside him. “How are you holding up, sir?” he asked.
+Her being here, spending most of her hours alone and among the dead, many miles from both her mother's palace and her demoniac father's lair, was a gift that Amnar and the Brotherhood had afforded her. And so, last night, Amnar had entrusted her with yet another thing, just before passing into slumber--if she could send a message for him to the house of Pannanus, to have its owner meet him at the mortuary the next day. She did as asked, delivering it herself at the first hint of dawn. Now, knocking was heard. Ariela received Pannanus, and soon he took a seat atop a coffin too. He laid a rucksack on the floor beside him. "How are you holding up, sir?" he asked.
 
-“Far better than I expected to, brother,” Amnar replied, and he looked at the rucksack.
+"Far better than I expected to, brother," Amnar replied, and he looked at the rucksack.
 
-“Your belongings, the ones you left at my house,” Pannanus answered. “Your message said you intended on leaving Helyopol as soon as possible. Might I ask why, sir?”
+"Your belongings, the ones you left at my house," Pannanus answered. "Your message said you intended on leaving Helyopol as soon as possible. Might I ask why, sir?"
 
-“Because there are two possibilities--either Aledonus Macander has died and I have no business in this cesspit of a city, or he is not dead, and I should like to gather the men of the Brotherhood to aid him here. Speaking of Alé, what news have you heard today?”
+"Because there are two possibilities--either Aledonus Macander has died and I have no business in this cesspit of a city, or he is not dead, and I should like to gather the men of the Brotherhood to aid him here. Speaking of Alé, what news have you heard today?"
 
-Pannanus scratched at his beard. “Lucius is at the orphanage, protecting it along with a handful of the high-priestess’ guards. As for Titus and Aledonus, all I can say is that we have not found them, and neither has anyone else. Neither corpse was found anywhere near last night’s battle.”
+Pannanus scratched at his beard. "Lucius is at the orphanage, protecting it along with a handful of the high-priestess' guards. As for Titus and Aledonus, all I can say is that we have not found them, and neither has anyone else. Neither corpse was found anywhere near last night's battle."
 
-Ariela interjected, “I’ve received no corpse of Alé’s, and if anybody dies in Old Helyopol, I quickly come to know about it...Amnar, you really shouldn't travel yet,” she turned to face him. "If you should become infected, I should like to be able to try and treat that, and even if not, you will likely suffer confusion, numbness, and perpetual pain in the coming days."
+Ariela interjected, "I've received no corpse of Alé's, and if anybody dies in Old Helyopol, I quickly come to know about it...Amnar, you really shouldn't travel yet," she turned to face him. "If you should become infected, I should like to be able to try and treat that, and even if not, you will likely suffer confusion, numbness, and perpetual pain in the coming days."
 
 "Be that as it may," Amnar replied, "I haven't the time to wait."
 
-They all heard another rapping on the mortuary’s door. No announcement accompanied it.
+They all heard another rapping on the mortuary's door. No announcement accompanied it.
 
-After a pause, Ariela asked, “Who is it?”
+After a pause, Ariela asked, "Who is it?"
 
-A loud whisper replied. “It’s me, Zandrilos, I need to have an urgent word with Pannanus and Amnar.” Ariela let him in, and he rushed to the men just as soon as he spotted them; he remained standing as he spoke. “I have news of Aledonus,” he said. “He has been arrested by the City Watch and taken to the Dungeon of Naliarus the Justiciar to await trial.” There, the jailer-priests would keep him caged until either his death or his acquittal.
+A loud whisper replied. "It's me, Zandrilos, I bring good news." Ariela opened her door, and there stood Zandrilos and at his side, Aledonus Macander. Amnar's smile transformed into a bellowing laugh. Ariela threw her arms around Aledonus until she could recompose herself, and then she quickly ushered the two men inside.
 
-“Presumably for the murder of Mudi…” Amnar said.
+Aledonus beheld the red-haired girl-scribe a moment, recalling the days he spent at the University of Gora, bemused yet glad of the sight before him now. "Ariela," he said. They had not seen each other in nearly two years.
 
-Zandrilos nodded. “Just so.”
+"I'm happy that you're not dead, Alé," she replied. At once, she began to examine Aledonus' wounds.
 
-“So then, what’s our plan?” Pannanus asked.
+"You survived," said Amnar.
 
-Amnar closed his eyes and leaned his back against the cool, stony wall behind him. “I will still leave for Aestia, and I will gather the Brotherhood of the Forgotten Heart, and return with them at my back. I need you all to do whatever you can to free him, or at least buy time.” He returned his gaze to Pannanus. “Do you think you can break Alé out?”
+"The gods are good, Amnar," Aledonus replied.
 
-“I’ll certaintly try, sir,” he replied.
+"Indeed they are," said Pannanus. Then, his countenance saddened, ever so slightly. "And Titus? I assume he..."
 
-“And you, Zandrilos--”
+"No, Pannanus," Aledonus answered, "he too survived. Not one of us died amid our fight with the House of Delight men. The physician who treated me continues to treat him. He will rejoin us soon."
 
-“I will help Pannanus however I can,” the apprentice said.
+"No doubt both of you are worth a heavy bag of silver to Mezkyos," Amnar said, "whoever this healer might be...can we trust him?"
 
-“Good.” Amnar continued, “Ariela, I need your help in contacting Reverend-Mother Vorena on my behalf, that she might prepare some legal defense for Aledonus.”
+"I chose him last night, after the battle, not only for his proximity, but because I had met him at Bopor's party some days earlier, and I judged him to be a man of good will."
 
-She nodded. “I will see to it.”
+Amnar nodded at that.
 
-At that, Amnar motioned for his rucksack, and Zandrilos handed it to him. After rummaging through it, he pulled a wooden case forth. In it was ink, pen, and papyrus. With these, he began to write-out his message for the high-priestess.
+Zandrilos spoke. "Earlier today, while I lunched at some eatery, I overheard a group of watchmen speaking as they ate. The word on the street is Procurator Vares will issue a warrant for Aledonus' arrest."
 
-⁂
+"Presumably for the murder of Mudi…" Amnar said.
 
-The House of the Justiciar--the Dungeon of Naliarus. In both the Pounosian and Aestaic traditions, the duty of guarding those who awaited trial was a sacred one; the dungeon was the antechamber to the Hall of Judges, from which the gods could be heard. For in the dungeon’s silence, truth resounded, and so no common soldier was welcome here. Only three kinds of men were--the accused, their advocates, and the torturers. 
+Zandrilos nodded. "Just so."
 
-Here, in this holy pit of darkness and muck, Aledonus now anticipated the throne of Draconus. Just a little more time, a little more pain, and then he would stand for judgment before gods and demons, ancestors and enemies, and the crowds in the Square of Zophye. Beyond this threshold, into the Arcadian Fields, he could not yet enter, but he felt its pull. 
+"So then, what's our plan?" Pannanus asked.
 
-As hot gold is poured into a mold, so did approaching torchlight fill the jail’s hallway. A man in a tin mask, cloaked in red, and a hooded woman, approached. She was his aunt, the Kleoba underboss, Ilicia.
+Amnar closed his eyes and leaned his back against the cool, stony wall behind him. "I must still leave for Aestia, and I will gather the Brotherhood of the Forgotten Heart, and return with them at my back. We will need their aid if we are to wage war on the Kleoba." He returned his gaze to Aledonus. "And I will bring you news of Aleanna too."
 
-“I’ve never liked you,” she said when she stopped before his cell, and when Aledonus did not respond and the silence grew awkward to her, she continued. “There are things I need to know from you, and whether you like it or not, you *will* tell me.” Again, no reply. Instead, he sat, cross-legged, and did not so much as glance at her. “Do you truly have nothing to say?”
+"Free her," Aledonus said. "Bring my sister to Holtarna in Gora."
 
-“I have sent word that the Diamond be moved to a new location, one which neither I, nor any of my companions in this city, know,” Aledonus said.
+"Yes, Alé, I will," he replied.
 
-The tin-masked jailer spoke. “He lies, miadoma. It is but a ploy to spare him and his friends, when we inevitably capture them, from torment.”
+"Once Titus arrives," Aledonus said, "We will head to the orphanage. Zandrilos, please bring the cart here; it is less safe than ever to walk the streets. Lucius and I will remain to protect the rescued children."
 
-Ilicia giggled at that thought. The giggle grew into a hearty laugh, and when she regained her breath such that she could speak again, she said, “Alé, even if it were true, I simply must have you tortured. It would not do for the crowd to see you at trial, defiant and proud. You must be broken.” She turned to the jailer. “Pecunio, do as you’ve been told.” And before she could hear either Aledonus’ rebut or his silence, she hurried back the way she came. The jailer she left behind. He took a keyring from his belt, found the key he needed, and as he touched it to the cell door’s lock, Aledonus said, “Pecunio, if you enter right now, I will kill you.” 
+Ariela's eyes lit up when she heard Lucius' name again. "I should like to join you there," she said, "From what Amnar told me, this *Curator* monstrosity likely poisoned the children with his ichor. I should like to make sure they are okay."
 
-Pecunio rescinded the key. A pause, and then he too laughed. “That would doubtless help you at trial.” He put the keyring back on his belt. “Very well, Macander, I will return later with more men, and we will hold you down, and we will see how long this stoic, brave, act of yours lasts. For now, though, we will just chat. Do you know what awaits you?”
+"And see Lucius," Amnar said, smiling. "I'm not sure Nereus would approve..."
 
-But Aledonus turned his back.
+Ariela blushed. 
 
-Pecunio snarled. “Look at me! Do you think you are the first defiant man who has been locked in these cells? I break men like you, men who think they have dignity and strength. But in here, they have nothing. Nothing, but me. In time, Macander, I will be your entire world. When you awake, I will be there with my instruments, and when you sleep, I will be there in your nightmares. You are mine. So turn the fuck around, and look at me!”
+"But," Amnar continued, "you raise valid concerns about the children. Be on your best behavior, young ones." 
 
-He did not.
+Quickly changing the subject, she said, "Alé, when we arrive at the orphanage, you need to take some time to rest; your wounds could easily reopen."
 
-“Know this, hero. I will be back soon, and I will wipe that smirk from you.” Then Pecunio left, and Alé dreamed of the Villa Viti, of his brother, and mother, and father. He yearned to return home--to the home her had known before Sister Selena, before the massacre, before the war in Thur, before his family had moved to the capital.
+Aledonus nodded. "I will rest, but I cannot take refuge for long at the orphanage. I am a target. I will not invite the Kleoba to assault the orphanage."
 
-He had played his part as best he could, and secured his father’s red diamond, and done what he could for the innocents of Helyopol. Draconus had heard his prayer--the one he made on the morning he slew Selena. He had done his duty to the Lion-Dragon, and now, only a short time in this dungeon-purgatory remained before the peace of death. Indeed, when he closed his eyes, he could see Arcadia from his jail cell; he could see the Villa Viti.
+Pannanus said, "My house is always open to you."
 
-He could see the mist-shrouded mountaintops from the gardens around his childhood home. The tallest peak, in whose shadow he had lived, was that of Mount Pax Nuvu. Near its peak, ice-wraiths, like flying serpents formed of frost, swirled about. Geneverus, the freedman who tended the fig trees for his mother, had once said that the wraiths guard the mountain, so that none too curious for their own good should visit the peak, where an unknown god lives in a palace built of compacted snow. 
+"Pannanus, I thank you for your hospitality, and for your aid in this war I've started. You had every reason to refuse us help, but--"
 
-To that shrouded mountain peak, Aledonus, from his dungeon cell, said to the hidden king of Mount Pax Nuvu, “Soon shall we meet.”
+"Say no more," Pannanus said, raising a hand. "What does it profit me to live a long and cowering life? The Kleoba have done evil things; I will remain your ally in this fight to the end."
 
-Not long thereafter, did a new tin-masked jailer come to shake Aledonus from his daydreams. “Miodomo?”
+"Me too," said Zandrilos.
 
-Upon hearing this voice, Aledonus could not but gently smile. “Pannanus.”
+"I am honored beyond words," Aledonus replied, "but nonetheless, I should not remain at any one place for too long."
 
-“Yes, Miodomo. I am in disguise, doing reconnaissance for your rescue. Have they harmed you?”
+"There are apartments above this mortuary," Amnar said. "They are cheap, but serviceable. One of them is pseudonymously rented by Nereus as a safe house and a storage place."
 
-“Not yet, but they will," Aledonus replied, "Pannanus, listen to me. This dungeon is too heavily guarded. The outside is patrolled by watchmen, and the inside by the jailers. A tin mask, forged papers, and a lock-pick will get you in, but you are not getting out with their most-prized prisoner.”
+"I have a key to it," Ariela said.
 
-“No, but what’s the harm in trying?”
+"Very well, I will stay there then."
 
-“Tell me, what news do you have of Amnar?”
-
-“The old centurion is pulling through, Miodomo. It will take more than a dozen armed men to stop him.” 
-
-The gentle smile grew past any restraint that Aledonus could muster. The gods surprised him yet.
-
-Pannanus continued, “He is resting and recovering at a secret location within the city, though he plans on leaving to gather the Brotherhood to your cause. It is not I and Zandrilos alone, but they, who will free you.”
-
-“It is unlikely that they should arrive before the day of my execution, but I suppose it is a sliver of hope, and so I do not begrudge you it. Know this, though--I am at peace with death, Pannanus, and I thank you for aiding us in the work we have done in this city.”
-
-“I am honored to have done so, Miodomo.”
-
-“Go, and lend your aid to Amnar. If I should not survive, relay this as my last will to the men of the Brotherhood of the Forgotten Heart--avenge the innocent blood spilt in Helyopol. Seize the city, and protect it.”
-
-“You must survive. If you are dead, seizing this city unlikely to succeed,” Pannanus said.
-
-“But what’s the harm in trying?” Alé beamed.
-
-“Gods, you’re happier down here than you were up there. Maybe you are at peace indeed. Naliarus protect you, Aledonus Macander.” Then, he handed Aledonus, a loaf of bread wrapped in linen, and a skin of wine.
+At that, Amnar motioned for his rucksack, and Zandrilos handed it to him. "It delights my heart to see that we yet live, and that bloodshed has strengthened our resolve and not broken us. Yet, be warned, much remains to be done, and the dangers we face have only just begun. I will make sure to offer sacrifices at the temples in the Urbecora, for all of our sakes." He fastened his cloak, and Ariela provided him with an oaken walking stick, capped in bronze--the head of a snarling hound. He used it to pull himself to his feet, and began to prepare for his departure from Helyopol.
 
 \
 \
 **Chapter XXIII**\
 20 Early Spring IA129 
 
-He rested upon a crimson bed in the *House of White Roses*, surrounded by brazen pillars, each the likeness of a different nymph--some demurely smiling, averting their gazes, and others looking boldly upon those who might come together in their midst. Pressed against the wall, a fountain flowed at the foot of the marble platform upon which the bed was raised, as though this brothel chamber were a hidden grotto, the secret place of two forbidden lovers.
+He rested upon a crimson bed in the *House of White Roses*, surrounded by brazen pillars, each the likeness of a different nymph--some demurely smiling, averting their gaze, and others looking boldly upon those who might come together in their midst. Pressed against the wall, a fountain flowed at the foot of the marble platform upon which the bed was raised, as though this brothel chamber were a hidden grotto, the secret place of two forbidden lovers. Four candelabra provided warm light, and the chamber seemed as an island amid an endless dark sea.
 
-Three adolescent prostitutes were strewn across the velveteen sheets, sleeping, as Bopor lie spent, but awake. Emptied carafes and goblets of hippocras, crumbles of cheese and flakes of bread, dotted the chamber’s floor, and a bottle floated gently about in the fountain’s pool. 
+Three adolescent prostitutes--two girls and a boy--were strewn across the velveteen sheets, sleeping, as Bopor lie spent, but still awake. Emptied carafes and goblets of hippocras, crumbles of cheese and flakes of bread, dotted the chamber's floor, and a bottle floated gently about in the fountain's pool. 
 
-In a sense, he felt nothing at all, though if he could, he knew that he would be frustrated. All that the gold coin, for which he had sold his dignity to that mad princeling, had bought him was numbness. In the past, such numbness might at least follow a night of anticipation and pleasure, but this night had been not even that. 
+In a sense, he felt nothing at all, though if he could, he knew that he would be frustrated. He had spent a fortune to purchase a night here, yet all it had bought him was numbness. In the past, such numbness might at least follow a night of anticipation and pleasure, but this night had been not even that. 
 
-Perhaps many counted such numbness as a gift, but Bopor had a restless heart, and the lack of movement within it horrified him--no exultation nor disgust nor excited angst nor inner warmth. Nothing. Yet, in the clarity that follows climax, he knew that this was precisely the fate which both heaven and hell had ordained for him. So, in a whisper, he cursed both gods and devils, but afterward, continued to feel only an inner stillness, which was like a thousand ropes tied about his spirit. He needed more amber, much more amber; the silence was intolerable.
+Perhaps many counted such numbness as a gift, but Bopor had a restless heart, and the lack of movement within it horrified him--no exultation nor disgust nor excited angst nor inner warmth. Nothing. Yet, in the clarity that follows climax, he knew that this was precisely the fate which both heaven and hell had ordained for him. So, in a whisper, he cursed both gods and devils, but afterward, continued to feel only an inner stillness, which was like a thousand ropes tied about his spirit. He needed more amber-of-euphoria, much more amber; the silence was intolerable.
 
-A woman in a lewd gown of black and rose-pink, and skin like ivory, appeared before him--Ikra, the madame of the House of White Roses and one of its co-owners, the other being Ilicia Argentus. Further, she was a witch and priestess of the mystery cult, Kurbo Kôzor, and she had initiated both Bopor and Ilicia into its lurid rites years ago. 
+A woman in a lewd gown of black and rose-pink, and skin like ivory, appeared before him. She was Ikra, madame of the House of White Roses. Further, she was a witch and priestess of the mystery cult, the *Kurbo Kôzor*, and she had initiated Bopor into its lurid rites years ago. 
 
-Just as was now happening for Bopor, all the darkness of human excess had become routine for Ikra. She had confided as much to him in the remote past, though at the time, he could not imagine how such a thing might be possible. She had explained to him then, seeing his incredulity, that she was *Ratul*--someone somewhere between humanity and vampirism--who had been alive for over a century and a half. Though she had need for blood as one needs food, she had always been kind to Bopor; she was always kind to everybody. For this, and so much more, she had always attracted Bopor, a mystery to be unraveled, and a bridge between the mundane and the preternatural.
+Just as was now happening for Bopor, all the darkness of human excess had become routine for Ikra. She had confided as much to him in the remote past, though at the time, he could not imagine how such a thing might be possible. She had explained to him then, seeing his incredulity, that she was *Ratul*--someone somewhere between humanity and vampirism--who had been alive for over a century and a half. Though she had need for blood more-or-less as one needs food, she had always been kind to Bopor; she was always kind to everybody. For this, and so much more, she had always attracted Bopor, a mystery to be unraveled, and a bridge between the mundane and the preternatural.
 
-“A pity I could not catch you before you partook of my house’s gifts, I should have enjoyed drinking from you while excitement still flowed in your veins,” Ikra said to him.
+"A pity I could not catch you before you partook of my house's gifts, I should have enjoyed drinking from you while excitement still flowed in your veins," Ikra said to him.
 
-“My darling,” Bopor replied with a forced, cheeky grin, “if you want to drink, I am here now, and at your sight, a new excitement pulses through me.”
+"My darling," Bopor replied with a forced, cheeky grin, "if you want to drink, I am here now, and at your sight, a new excitement pulses through me."
 
-She walked through the pillars, and up the litter-strewn stairs. She beckoned him, and he arose from the bed. She spoke. “After, you must come with me.  You have visitors, Bopor. Important visitors.” 
+She walked through the pillars, and up the litter-strewn stairs. She beckoned him, and he arose from the bed. She spoke. "After, you must come with me.  You have visitors, Bopor. Important visitors." 
 
-He nodded, and then came into her embrace. She numbed the skin of his exposed neck with her tongue, and then sank her teeth in, enough to let the blood trickle into her mouth. Bopor surrendered to her, and in his submission, something broke through his numbness, and time stopped--ectasy, at long last. He could not but smile, genuinely this time, as his eyes closed, lost in the sea of her embrace. “I love you,” he whispered so gently that it was perhaps not even a whisper. 
+He nodded, and then came into her embrace. She numbed the skin of his exposed neck with her tongue, and then sank her teeth in, enough to let the blood trickle into her mouth. Bopor surrendered to her, and in his submission, something broke through his numbness, and time stopped--ectasy, at long last. He could not but smile, genuinely this time, as his eyes closed, lost in the sea of her embrace. "I love you," he whispered so gently that it was perhaps not even a whisper. 
 
 If only she would drain him dead. He yearned for that. Not for death, but for death for *her*. Would that he could be pierced in his heart for her, that his blood might gush forth, as a mighty font, for her, that she might drink deeply and totally of him, until he was nothing and the two of them were one, forever. 
 
 And then she pulled her fangs from his neck, and laid his dazed form back upon the bed. Her face was still; she was numb, and unsatisfied.
 
-“Kill me,” Bopor whispered to her, his eyes wet with fresh tears.
+"Kill me," Bopor whispered to her, his eyes wet with fresh tears.
 
-“No,” she said. “Get up. Come with me.” Her back turned to him, she left through the circle of pillars by which she had entered. The two brazen nymphs on either side of her path wore empty expressions.
+"No," she said. "Get up. Come with me." Her back turned to him, she left through the circle of pillars by which she had entered. The two brazen nymphs on either side of her path wore empty expressions.
 
 After a moment, Bopor arose, groaning, and followed Ikra. She took him through dark hallways, only dimly lit by ensconced red candles. One would invariably become lost in these corridors if not guided; doors seemed to open to different rooms at different times, going up stairs might lead one to a lower floor or vice-versa, and the interior of the brothel seemed too large for what its exterior suggested.
 
-The two of them climbed a flight of stairs, and she opened the door to a new room. The lantern-light within was like daylight in comparison to the halls. The decoration within was far more sober than in the rest of the bordello-complex; it was elegant, but plain. A large ebony desk sat behind an arrangement of white couches, and on a short table in their center, porcelain cups filled with exotic coffee sat before three guests--Ilicia Argentus, Coscades of Mudi’s Outfit, and Lira Serva Nedui.
+The two of them climbed a flight of stairs, and she opened the door to a new room. The lantern-light within was like daylight in comparison to the halls. The decoration within was far more sober than in the rest of the bordello-complex; it was elegant, but plain. A large ebony desk sat behind an arrangement of white couches, and on a short table in their center, silver cups filled with exotic coffee sat before four guests--Ilicia Argentus, an agent of hers named Pecunio, Coscades of Mudi's Outfit, and Lira Serva Nedui.
 
-“Sit,” said Ikra, and Bopor silently obeyed.
+"Sit," said Ikra, and Bopor silently obeyed.
 
-“Bopor, dear, I hope my establishment is to your liking,” said Ilicia, sipping her coffee.
+"Bopor, dear, I hope your evening was pleasant," said Ilicia, sipping her coffee, thick with boiled cane sugar.
 
-“It’s *perfect*, Miadoma. You know that I love it here.”
+"It was *wonderful*, Miadoma. You know that I love it here."
 
-“I do,” she replied. “Do you know what I appreciate most about you Bopor?”
+"I do," she replied. "Do you know what I appreciate most about you Bopor?"
 
-“My charm? My physique?”
+"My charm? My physique?"
 
-She offered a polite smile. “It is that, when it comes right down to it, you know your place. And do you know who doesn’t know their place?”
+She offered a polite smile. "It is that, when it comes right down to it, you know your place. And do you know who doesn't know their place?"
 
-He was taken aback by the back-handed insult. “Who, Miadoma?”
+He was taken aback by the back-handed insult. "Who, Miadoma?"
 
-“Mezkyos. Mezkyos doesn’t know his place. Your employer, Mezkyos.”
+"Mezkyos. Mezkyos doesn't know his place. Your employer, Mezkyos."
 
-Coscades interjected. “He lost the diamond, and he’s gone soft--fallen overmuch in love, you see.” He glanced at Lira before continuing. “Mezkyos has been humiliated by the Macander Boy and his entourage. He’s going to get us all killed. So we got to talking, and we’re thinking, that maybe sending Nemon his head will keep him and his bandits the hell out of Helyopol.”
+Coscades interjected. "He lost the diamond, and he's gone soft--fallen overmuch in love, you see." He glanced at Lira before continuing. "Mezkyos has been humiliated by the Macander Boy and his entourage. He's going to get us all killed. So we got to talking, and we're thinking, that maybe sending Nemon Mezkyos' head will keep him and his bandits the hell out of Helyopol."
 
-“Indeed,” said Ilicia. “Today, your moniker, Bopor, is well-chosen, *Yonos*.”
+"Indeed," said Ilicia. "Today, this moniker of yours, Bopor, is well-chosen, *Yonos*."
 
-It had been a long while since anyone had said his real name. His moniker meant *puppet*, though he had chosen it, as an artistic pseudonym, to signify his submission to the devils. It would later catch on among friends and acquaintances. It seemed poetic and transgressive at the time, but Bopor was beginning to think it had been a silly choice.
+It had been a long while since anyone had said his real name. His moniker meant *puppet*, though he had chosen it, as an artistic pseudonym, to signify his submission to the devils. It would later catch on among friends and acquaintances. It seemed poetic and transgressive at the time, but Bopor was now beginning to think it had been a silly choice.
 
-Ilicia continued, “We need you to be our puppet. Lira here is going to kill Mezkyos, quietly, and then you will replace him as head of the House of Delight. Don’t worry, the paperwork is all in order, and the remaining of Mezkyos’ lieutenants have agreed to the plot while you were here, enjoying the night.”
+Ilicia continued, "We need you to be our puppet. Lira here is going to kill Mezkyos, quietly, and then you will replace him as head of the House of Delight. Don't worry, the paperwork is all in order, and the remaining of Mezkyos' lieutenants have agreed to the plot while you were here, enjoying the night."
 
-Lira spoke. “Make no mistake, Bopor, you’re not respected as anything more than their mouthpiece, so just relay their orders and then do whatever degenerate shit you normally do.”
+Lira spoke. "Make no mistake, Bopor, you're not respected as anything more than their mouthpiece, so just relay their orders and then do whatever degenerate shit you normally do in your offtime."
 
-*How dare they*, Bopor thought. *Have I not been loyal? *He looked over to Ikra, who seemed amused by his humiliation, though she put a token effort into hiding it. And then he looked at Coscades, and he understood; he was utterly replaceable to them. He spoke softly. “Of course. I will do as you wish.” He paused, realizing he was exhausted. “I am very tired, and wish to return home to rest. Is there anything else?”
+*How dare they*, Bopor thought. *Have I not been loyal?* He looked over to Ikra, who seemed amused by his humiliation, though she put a token effort into hiding it. And then he looked at Coscades, and he understood; he was utterly replaceable to them. He spoke softly. "Of course. I will do as you wish." 
+
+"There is news you ought to know of," answered Pecunio. He regarded Bopor with disgust as he spoke. "At Ilicia's request, Procurator Vares has issued an arrest warrant for Aledonus Macander."
+
+A pulse of anger flared within Bopor. "I can take care of him."
+
+"Mezkyos sent nearly two dozen men," said Coscades. "They failed. Most died. What makes you think *you* would do any better?"
+
+"Even the strongest warrior is useless against a poisoned blade in the dark," Bopor replied, half-heartedly smiling.
+
+Lira rolled her eyes.
+
+"I don't want him to become some icon for the disgruntled population of the city," Ilicia said. "I need him captured, broken and humiliated, and dealt with publicly, according to the law. What my nephew has done has undermined our authority. You are to cooperate with Pecunio here in the investigation and capture of Aledonus. He has been officially contracted, as an investigator, by the governor for this express purpose. *If* your men happen across Aledonus, you are to capture him, if tactically feasible, and turn him in alive. You will be paid a bounty. Understood?"
+
+Bopor nodded.
+
+Ilicia continued, "Any worthwhile information leading to Aledonus' capture will also be rewarded with coin. It was foolish to be so dismissive of my nephew. We will treat him as the dire threat that he is." She turned to Ikra. "Will you lend the aid of your kind to this hunt?"
+
+The Ratul shook her head. "We will not wage war against the blood of Draconus. On behalf of Nemon, I eagerly await news of your success, and I shall help you deliver Mezkyos' head to my master."
+
+Bopor realized he was exhausted. "I am very tired, and wish to return home to rest. Is there anything else?"
 
 Coscades shook his head.
 
-“No, dear,” Ilicia said. “Go home, and rest.”
+"No, dear," Ilicia said. "Go home, and rest."
 
 \
 \
 **Chapter XXIV**\
-20-27 Early Spring IA129 
+20 Early Spring IA129
 
-Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol’s two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus’ most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica* crossed the water of the Nereorum Sea, only narrowly avoiding tempest. For much of the short trip, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
+<!--Phyebe chapter-->
 
-His cloak heavy and wet, he thanked the captain and the crew, bought bread and cheese for the road, and made his way to the stables at Pescagladia’s gates. He briefly considered, as he would have in the past, showing the seal of the House of Macander at the office of the Republic’s Courier Service, that he might make use of their horse relay system, but he thought better of it; he would proceed assuming that the whole of the Aestian Peninsula was as hostile territory. Instead, he bought a seat on one of the public horse-drawn carriages, and, for five long hours, endured sitting shoulder-to-shoulder and face-to-face with his countrymen, under a thin canvas canopy. The sound of iron-shod wheels rolling against stone all but deafened him to any other noises. The carriage stopped for about half-an-hour at a large tavern which sat halfway on the road to Macandria Urbecora. There he both relished the opportunity to stretch his legs, and wished that there were no such break, for every minute mattered.
+\
+\
+**Chapter XXV**\
+21 Early Spring IA129
 
-When he arrived in the Republic’s sprawling capital, it was nearing dusk. He sought the inn owned by his friend and brother-in-arms, Carolus Aquavita. Amnar entered the building after Carolus opened the door to him, but only to escape the rain; he wasted no time on the normal pleasantries. “Aledonus’ life is in grave danger, my old friend. We must proceed to the Daebariae Macandrorum, to the Brotherhood Temple-Academy there, and gather our brothers to go to the aid of Macander.”
+<!--Aledonus chapter-->
 
-Carolus made a show of walking over to and grabbing his cloak, replying, “I have much news to share with you on the road, Amnar, both of Aleanna and of other things.” He swung the leather cloak onto his back, and secured it with a broche, a stag adorning its bronze. “But first, tell me more of what we must do, for I will not abandon Miadoma Aleanna in this city for long.”
+\
+\
+**Chapter XXVI**\
+20-22 Early Spring IA129 
 
-“I ask you accompany me, Carolus, only because you are a master in our Brotherhood, and I am not. We have retrieved *the diamond* from Helyopol, and it is under the guard of Masters Nereus and Holtarna on the island of Gora. Aledonus insisted, however, on returning to Helyopol to rescue the innocents therein from the Kleoba. I will not hide that he also intends, ultimately, to take the city for himself, and that he has taken great risks in the pursuit of these ends--risks which almost killed us only two nights ago, and which have landed Alé in jail. There, he awaits show trial and execution.”
+Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol's two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus' most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica* crossed the water of the Nereorum Sea, only narrowly avoiding tempest. For much of the short trip, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
 
-“For what crime?” Carolus asked.
+His cloak heavy and wet, he thanked the captain and the crew, bought bread and cheese for the road, and made his way to the stables at Pescagladia's gates. He briefly considered, as he would have in the past, showing the seal of the House of Macander at the office of the Republic's Courier Service, that he might make use of their horse relay system, but he thought better of it; he would proceed assuming that the whole of the Aestian Peninsula was as hostile territory. Instead, he bought a seat on one of the public horse-drawn carriages, and, for five long hours, endured sitting shoulder-to-shoulder and face-to-face with his countrymen, under a thin canvas canopy. The sound of iron-shod wheels rolling against stone all but deafened him to any other noises. The carriage stopped for about half-an-hour at a large tavern which sat halfway on the road to Macandria Urbecora. There he both relished the opportunity to stretch his legs, and wished that there were no such break, for every minute mattered.
 
-“For murdering the Kleoba underboss named Mudi.”
+When he arrived in the Republic's sprawling capital, it was nearing dusk. He sought the inn owned by his friend and brother-in-arms, Carolus Aquavita. Amnar entered the building after Carolus opened the door to him, but only to escape the rain; he wasted no time on the normal pleasantries. "Aledonus' life is in grave danger, my old friend. We must proceed to the Daebariae Macandrorum, to the Brotherhood Temple-Academy there, and gather our brothers to go to the aid of Macander."
 
-Carolus smiled. “Then we musn’t waste anymore time here. I will grab money and my travel pack, and I will leave my inn in the hands of my servants.” He motioned toward an empty couch. “I will be right back.”
+Carolus made a show of walking over to and grabbing his cloak, replying, "I have much news to share with you on the road, Amnar, both of Aleanna and of other things." He swung the leather cloak onto his back, and secured it with a broche, a stag adorning its bronze. "But first, tell me more of what we must do, for I will not abandon Miadoma Aleanna in this city for long."
 
-The inn’s ambience was calm; the place was not crowded, and its patrons enjoyed light wine and a few small desserts. No musicians played here tonight; no dancers danced, only the muffled patter of rain outside. Amnar all but collapsed onto the couch. Every joint pulsed, and every muscle ached; he was so tired. He knew he needed rest, and he coveted it, but it would have to wait, and it would have to wait a long while. Indeed, he thought to himself, it would have to wait until the victory of the Boy Macander, or until his own death.
+"I ask you accompany me, Carolus, only because you are a master in our Brotherhood, and I am not. We have retrieved *the diamond* from Helyopol, and it is under the guard of Masters Nereus and Holtarna on the island of Gora. Aledonus insisted, however, on returning to Helyopol to rescue the innocents therein from the Kleoba. I will not hide that he also intends, ultimately, to take the city for himself, and that he has taken great risks in the pursuit of these ends--risks which almost killed us only two nights ago, and which have landed Alé in jail. There, he awaits show trial and execution."
 
-A hand on his shoulder awakened him from a sleep he did not even notice he had entered. Carolus spoke. “Come, sentinel, it is time to proceed.”
+"For what crime?" Carolus asked.
 
-Amnar arose to his feet amid a storm of pain. He could not but groan in misery, and his first few steps toward the inn’s door, he limped.
+"For murdering the Kleoba underboss named Mudi."
 
-“Only a little further,” Carolus said as he put Amnar’s hood up for him.
+Carolus smiled. "Then we musn't waste anymore time here. I will grab money and my travel pack, and I will leave my inn in the hands of my servants." He motioned toward an empty couch. "I will be right back."
 
-The following minutes--Amnar did not know how many--passed as in a blur. Dazed, he could see only rain, and proceeded blindly, guided by his old friend through the capital’s winding streets. Slowly, he noted that brick tenements gave way to great marble structures--temples and mansions and luxury markets. Carolus sat him upon a bench under an alcove. Through the downpour, which was like a waterfall, he saw a few wandering citizens and slaves about their business, and figured that he must be on the edges of one of Macandria's fora. And then, he slipped again into a dreamless sleep, the back of his head resting against cold marble.
+The inn's ambience was calm; the place was not crowded, and its patrons enjoyed light wine and a few small desserts. No musicians played here tonight; no dancers danced, only the muffled patter of rain outside. Amnar all but collapsed onto the couch. Every joint pulsed, and every muscle ached; he was so tired. He knew he needed rest, and he coveted it, but it would have to wait, and it would have to wait a long while. Indeed, he thought to himself, it would have to wait until the victory of the Boy Macander, or until his own death.
+
+A hand on his shoulder awakened him from a sleep he did not even notice he had entered. Carolus spoke. "Come, sentinel, it is time to proceed."
+
+Amnar arose to his feet amid a storm of pain. He could not but groan in misery, and his first few steps toward the inn's door, he limped.
+
+"Only a little further," Carolus said as he put Amnar's hood up for him.
+
+The following minutes--Amnar did not know how many--passed as in a blur. Dazed, he could see only rain, and proceeded blindly, guided by his old friend through the capital's winding streets. Slowly, he noted that brick tenements gave way to great marble structures--temples and mansions and luxury markets. Carolus sat him upon a bench under an alcove. Through the downpour, which was like a waterfall, he saw a few wandering citizens and slaves about their business, and figured that he must be on the edges of one of Macandria's fora. And then, he slipped again into a dreamless sleep, the back of his head resting against cold marble.
 
 A hug awoke him this time, and, for a moment only, he felt an unexpected lack of pain. When the embrace released, he opened his weary eyes. Within the alcove stood Carolus, and at his side, a girl dressed in finery, a blue cloak about her back, its hood down. She gazed at him with joyful and warm eyes, which struggled to hold back tears, and which carried in them all the good memories of summer days on the Villa Viti.
 
-“Miadoma,” said Amnar, almost whispering. “I am happy to see you alive.”
+"Miadoma," said Amnar, almost whispering. "I am happy to see you alive."
 
-“Amnar,” said Aleanna Macander, all but whispering, forgoing the rest of her greeting. 
+"Amnar," said Aleanna Macander, all but whispering, forgoing the rest of her greeting. 
 
-Still sitting, Amnar said, “I wish we had more time to talk. I’m sure the past month has been the most difficult of your life. I wish none of this--”
+Still sitting, Amnar said, "I wish we had more time to talk. I'm sure the past month has been the most difficult of your life. I wish none of this--"
 
-“Quiet. None of it is your fault,” she said. “Please, waste no breath on apologies. That you are here, wounded and worn, yet still fighting for us, speaks for itself. I am simply happy to see you. Though I am worried for Alé. Please, I beg you, tell me of my brother. How does he fare?”
+"Quiet. None of it is your fault," she said. "Please, waste no breath on apologies. That you are here, wounded and worn, yet still fighting for us, speaks for itself. I am simply happy to see you. Though I am worried for Alé. Please, I beg you, tell me of my brother. How does he fare?"
 
-“He is imprisoned in the jail of Helyopol, charged with murder. He killed an evil man to save Lucius, and also to save that which your family is sworn to protect,” he replied.
+"He is imprisoned in the jail of Helyopol, charged with murder. He killed an evil man to save Lucius, and also to save that which your family is sworn to protect," he replied.
 
-She stared silently into the alcove long enough almost to worry the two Brotherhood men with her, but she eventually spoke again. “What will you do to protect him, Amnar?”
+She stared silently into the alcove long enough almost to worry the two Brotherhood men with her, but she eventually spoke again. "What will you do to protect him, Amnar?"
 
-“Gather the men of the Brotherhood in haste, sail them to Helyopol, and free him.”
+"Gather the men of the Brotherhood in haste, sail them to Helyopol, and free him."
 
-“What of a legal defense?”
+"What of a legal defense?"
 
-“Lucius and several trusted friends of mine remain in the city with him, and he has an ally in the High-Priestess of Agapa there; they will see to his advocacy, but in truth, Miadoma, the trial will not be fair. He has upset the civic and criminal powers of Helyopol, and they wish to make a public example out of him. It is in force of arms I place my hope, and not in the law.”
+"Lucius and several trusted friends of mine remain in the city with him, and he has an ally in the High-Priestess of Agapa there; they will see to his advocacy, but in truth, Miadoma, the trial will not be fair. He has upset the civic and criminal powers of Helyopol, and they wish to make a public example out of him. It is in force of arms I place my hope, and not in the law."
 
-“I see…” Again she paused, pensive. “Amnar, does Alé want to live?”
+"I see…" Again she paused, pensive. "Amnar, does Alé want to live?"
 
-“Miadoma...of course he does. I understand that he has suffered a great tragedy, but...he has not fought this hard in the dark places of Helyopol simply to die.”
+"Miadoma...of course he does. I understand that he has suffered a great tragedy, but...he has not fought this hard in the dark places of Helyopol simply to die."
 
-“If my brother wants to live, then he will live, and he will avenge mother and father and Arcturus. We cannot allow them to get away with their murders. I fight for Macander; he must too. Amnar, go to him and tell him he cannot die until he avenges us. And don’t you dare let him die, neither in jail nor by the headman’s axe!”
+"If my brother wants to live, then he will live, and he will avenge mother and father and Arcturus. We cannot allow them to get away with their murders. I fight for Macander; he must too. Amnar, go to him and tell him he cannot die until he avenges us. And don't you dare let him die, neither in jail nor by the headman's axe!"
 
-“Never, miadoma,” replied Amnar. “Gods-willing--”
+"Never, miadoma," replied Amnar. "Gods-willing--"
 
-“The gods do will it,” she said. Then, she reached into a pocket in the inside of her cloak. She produced a ring of gold, a flawless white pearl atop it. “The jewelry of my horrible mother-in-law-to-be. It shall pay for your journey to the Daebariae. I insist that you travel there in the utmost comfort and rest. Not only do you more than deserve it, Amnar, but I suspect you need it. Please, hire a luxury carriage, and press its driver to make haste.”
+"The gods do will it," she said. Then, she reached into a pocket in the inside of her cloak. She produced a ring of gold, a flawless white pearl atop it. "The jewelry of my horrible mother-in-law-to-be. It shall pay for your journey to the Daebariae. I insist that you travel there in the utmost comfort and rest. Not only do you more than deserve it, Amnar, but I suspect you need it. Please, hire a luxury carriage, and press its driver to make haste."
 
-Amnar received the ring and bowed, in honor of her request. “Thank you, Miadoma.”
+Amnar received the ring and bowed, in honor of her request. "Thank you, Miadoma."
 
-“Alas,” Aleanna said, “I have sneaked out from the Maximus Manor, and I dare not risk anymore time missing. My husband-to-be and his mother are cruel people. Know that I have the utmost confidence in you, Amnar and Carolus. I hope that we may meet again, when this nightmare passes.” She hugged both of the men, and then said goodbye and left, her hooded figure disappearing into the rain.
+"Alas," Aleanna said, "I have sneaked out from the Maximus Manor, and I dare not risk anymore time missing. My husband-to-be and his mother are cruel people. Know that I have the utmost confidence in you, Amnar and Carolus. I hope that we may meet again, when this nightmare passes." She hugged both of the men, and then said goodbye and left, her hooded figure disappearing into the rain.
 
-At another alcove, in the same forum, the two found a vendor--an herbalist--and purchased tincture of valerian root. They then made haste to the city gates, and near them hired a carriage for themselves. “A ring from my dead mother-in-law,” Carolus had told the driver. “Good riddance.”
+At another alcove, in the same forum, the two found a vendor--an herbalist--and purchased tincture of valerian root. They then made haste to the city gates, and near them hired a carriage for themselves. "A ring from my dead mother-in-law," Carolus had told the driver. "Good riddance."
 
 When Amnar climbed into the carriage, he found it warm and clean and spacious. Maroon upholstery lined its interior, and pillows stuffed with gosling down flanked him as took his seat. The window was small, and its hardwood walls were thick. Carolus sat across from him, and handed Amnar the tincture they had earlier bought. He drank it, and, in a short time, it eased the constant pulsing pain, and amid the muffled turning of wheels against stone, he allowed himself to sleep.
 
 ⁂
 
-Over six hours later, the carriage had covered twenty-four of the sixty-five miles between Macandria Urbecora and the Daebariae. He had slept enough that a softly-spoken *“Amnar” *from Carolus sufficed to pull him from his sleep. The carriage had ceased moving. “We’ve just arrived at Oestriina,” Carolus said. It was a sizeable town of some two or three thousand souls--the first settlement larger than a hamlet on the northwest road out of the capital. When the driver opened the door to the night-shrouded outside, the cold air which flooded gently in finished waking Amnar. The two stepped out.
+Over six hours later, the carriage had covered twenty-four of the sixty-five miles between Macandria Urbecora and the Daebariae. He had slept enough that a softly-spoken *"Amnar" *from Carolus sufficed to pull him from his sleep. The carriage had ceased moving. "We've just arrived at Oestriina," Carolus said. It was a sizeable town of some two or three thousand souls--the first settlement larger than a hamlet on the northwest road out of the capital. When the driver opened the door to the night-shrouded outside, the cold air which flooded gently in finished waking Amnar. The two stepped out.
 
-Despite its proximity to the Urbecora, Oestriina had little of its busy cosmopolitan air--especially once one left the row of inns and shops which lined the highway. It also lacked the pungent sewage-scent which always struck one when entering a city like Macandria or Helyopol, and forced one to simply grow used enough to it not to notice it anymore. Instead, Oestriina’s air carried the comparatively pleasant hints of livestock manure. Indeed, all but feral pigs could often be seen scurrying down the town’s streets, especially in the alleys near the highway, where countless travelers left countless scraps of discarded food.
+Despite its proximity to the Urbecora, Oestriina had little of its busy cosmopolitan air--especially once one left the row of inns and shops which lined the highway. It also lacked the pungent sewage-scent which always struck one when entering a city like Macandria or Helyopol, and forced one to simply grow used enough to it not to notice it anymore. Instead, Oestriina's air carried the comparatively pleasant hints of livestock manure. Indeed, all but feral pigs could often be seen scurrying down the town's streets, especially in the alleys near the highway, where countless travelers left countless scraps of discarded food.
 
-Door-side lanterns and bottom-floor windows left the highway illuminated even at midnight, and for Amnar and Carolus, that very hour approached, an almost-half-moon hovering almost directly above their heads. However, tonight, the sight of hearthfire and the promise of a hot meal would have to be ignored. The two Brotherhood men would have to sustain themselves on biscuits, old goat’s cheese, and watered-down wine from skins on their belts. They proceeded to the stables.
+Door-side lanterns and bottom-floor windows left the highway illuminated even at midnight, and for Amnar and Carolus, that very hour approached, an almost-half-moon hovering almost directly above their heads. However, tonight, the sight of hearthfire and the promise of a hot meal would have to be ignored. The two Brotherhood men would have to sustain themselves on biscuits, old goat's cheese, and watered-down wine from skins on their belts. They proceeded to the stables.
 
-Though Amnar’s seal of the House of Macander would be risky to use, Carolus possessed a high magistrate’s seal--that of an *Integridor*, who enjoyed the supreme privilege of inspecting the Republic’s roads and aqueducts. The stablehands and their supervisor did not dare ask for payment. Two horses were given to Amnar and Carolus, in exchange only for an unenforceable promise that they would be returned.
+Though Amnar's seal of the House of Macander would be risky to use, Carolus possessed a high magistrate's seal--that of an *Integridor*, who enjoyed the supreme privilege of inspecting the Republic's roads and aqueducts. The stablehands and their supervisor did not dare ask for payment. Two horses were given to Amnar and Carolus, in exchange only for an unenforceable promise that they would be returned.
 
-Through the rest of the night, they rode hard. The stars became like comets and the wind like icy needles against their cheeks. At the plentiful relay stations, they traded tired horses for fresh horses, and when the first hints of the dawn crept over the Central Aestian Mountains, they crossed the bridge from the highway and arrived in Tré Arbi--a village in the south of the Daebariae Macandrorum. On high, its back against a wall of mountain granite, the Temple-Academy of the Brotherhood of the Forgotten Heart overlooked the village. Its sight allowed the two to relax some; they greeted those citizens and slaves who had already gone about their day, and then they slowly trotted up the winding road to the Academy’s gates.
+Through the rest of the night, they rode hard. The stars became like comets and the wind like icy needles against their cheeks. At the plentiful relay stations, they traded tired horses for fresh horses, and when the first hints of the dawn crept over the Central Aestian Mountains, they crossed the bridge from the highway and arrived in Tré Arbi--a village in the south of the Daebariae Macandrorum. On high, its back against a wall of mountain granite, the Temple-Academy of the Brotherhood of the Forgotten Heart overlooked the village. Its sight allowed the two to relax some; they greeted those citizens and slaves who had already gone about their day, and then they slowly trotted up the winding road to the Academy's gates.
 
-They could see the terracotta-tile roof of the grand barracks peaking-out from behind the facade of stone walls, which left and right curled into the mountainside, as though a mere extension of it. The gatehouse stood tall in its center. Amnar recalled what lay past its iron-reinforced oaken gates--a dark but wide corridor followed, its ceiling arched and its floor a gradual stairway. At its end, one emerged into a great domed chamber, illumined by a circle of hanging lanterns, and at one’s feet laid a mosaic-map of the whole known world. 
+They could see the terracotta-tile roof of the grand barracks peaking-out from behind the facade of stone walls, which left and right curled into the mountainside, as though a mere extension of it. The gatehouse stood tall in its center. Amnar recalled what lay past its iron-reinforced oaken gates--a dark but wide corridor followed, its ceiling arched and its floor a gradual stairway. At its end, one emerged into a great domed chamber, illumined by a circle of hanging lanterns, and at one's feet laid a mosaic-map of the whole known world. 
 
 After an enthusiastic greeting by the novice-brothers on sentry duty, and it had not been so long that Amnar did not recognize them, he entered and recollection became reality. A handful of novices, clad in their gray cloaks, passed through the chamber--no doubt the last stragglers on their way to the training yard from lauds at the pantheon shrine. Carolus caught one and tasked him with finding and fetching Vicemaster Vitu Tizho, the rector of this academy. After a moment of nervous surprise, the young man rushed off to do so. 
 
-Amnar watched the half-circle of stairs which led to the gatehouse’s upper floors; it pressed against the wall opposite the entrance. After some minutes, a long-bearded man, old and familiar, wearing a hooded onyx-black chasuble marked with the red-and-white masters’ sigils--evocative of fire and of the World-Tree--descended those stairs. And Amnar knelt upon one knee, but the old man lowered his hood and bid his old student stand.
+Amnar watched the half-circle of stairs which led to the gatehouse's upper floors; it pressed against the wall opposite the entrance. After some minutes, a long-bearded man, old and familiar, wearing a hooded onyx-black chasuble marked with the red-and-white masters' sigils--evocative of fire and of the World-Tree--descended those stairs. And Amnar knelt upon one knee, but the old man lowered his hood and bid his old student stand.
 
-“Vicemaster Vitu,” Amnar said as he obeyed.
+"Vicemaster Vitu," Amnar said as he obeyed.
 
-“It is good to see you again,” Vitu replied, and he turned to Carolus. “And you too, Brother Carolus. I wish circumstances were not so dire, but come, let us go to my quarters; I have pressing news to share, as you no doubt also have.”
+"It is good to see you again," Vitu replied, and he turned to Carolus. "And you too, Brother Carolus. I wish circumstances were not so dire, but come, let us go to my quarters; I have pressing news to share, as you no doubt also have."
 
-The three of them proceeded up the half-circle stairs and exited the gatehouse into a raised and roofed colonnade walkway. It followed the curve of the outer walls, and from here one could see the the training yard, bisected by a rushing stream. The dummies and arrow targets and race tracks summoned forth memories not unpleasant for Amnar, as did the mausolea where yesterday’s masters were laid to rest. In the distance, Amnar could make out the narrow opening in the mountain-rock which led, via a steep and long and perilous path, up to the peak. 
+The three of them proceeded up the half-circle stairs and exited the gatehouse into a raised and roofed colonnade walkway. It followed the curve of the outer walls, and from here one could see the the training yard, bisected by a rushing stream. The dummies and arrow targets and race tracks summoned forth memories not unpleasant for Amnar, as did the mausolea where yesterday's masters were laid to rest. In the distance, Amnar could make out the narrow opening in the mountain-rock which led, via a steep and long and perilous path, up to the peak. 
 
-At last, the three came to a halt. The shaded walkway ended at a heavy door on the second floor of a two-story house--the rector’s quarters. Vitu unlocked it, and the three entered his parlor.
+At last, the three came to a halt. The shaded walkway ended at a heavy door on the second floor of a two-story house--the rector's quarters. Vitu unlocked it, and the three entered his parlor.
 
-“Nereus is dead,” said Vitu. “Grandmaster Sericles is dead. Our ally, Governor Pharegyus of Taurom is dead. Master Holtarna alone survived an attack by a Ratulic assassin; he struck as the four men met in Holtarna’s villa on Gora to discuss the aftermath of the Macander Manor Massacre. None of saw it coming. This assassin posed as the governor’s bodyslave; he must have skill in the occult arts to have used such a disguise successfully. 
+"Nereus is dead," said Vitu. "Grandmaster Sericles is dead. Our ally, Governor Pharegyus of Taurom is dead. Master Holtarna alone survived an attack by a Ratulic assassin; he struck as the four men met in Holtarna's villa on Gora to discuss the aftermath of the Macander Manor Massacre. None of saw it coming. This assassin posed as the governor's bodyslave; he must have skill in the occult arts to have used such a disguise successfully. 
 
-“When he entered their private meeting room on pretext of bringing refreshment, he struck. You all know how swift the Ratul can be, especially when possessed by their bloodlust. Holtarna survived because he spoke words of protection before he could be felled, and the assassin fled. Agents of ours tracked him a while, but lost him in the port of Aythô.”
+"When he entered their private meeting room on pretext of bringing refreshment, he struck. You all know how swift the Ratul can be, especially when possessed by their bloodlust. Holtarna survived because he spoke words of protection before he could be felled, and the assassin fled. Agents of ours tracked him a while, but lost him in the port of Aythô."
 
-No one uttered a word for a long while after Vitu had spoken. Death was too familiar within the Brotherhood for its news to be delivered with sorrowful embellishment. It was for hearts to mourn, and poets to give mourning words. To Amnar, at that moment, a poet would have nothing to write of. Vitu’s report seemed as though the recounting of some fable. It was something remote, distant, and not real. He would never see his dear friend Nereus again. Their enemies had again penetrated deeply into their brotherhood and shed the blood of its leaders. Yet, little more than a month prior, their walls had seemed strong, and life so ordinary that if it should change at all, it could only do so very gradually. 
+No one uttered a word for a long while after Vitu had spoken. Death was too familiar within the Brotherhood for its news to be delivered with sorrowful embellishment. It was for hearts to mourn, and poets to give mourning words. To Amnar, at that moment, a poet would have nothing to write of. Vitu's report seemed as though the recounting of some fable. It was something remote, distant, and not real. He would never see his dear friend Nereus again. Their enemies had again penetrated deeply into their brotherhood and shed the blood of its leaders. Yet, little more than a month prior, their walls had seemed strong, and life so ordinary that if it should change at all, it could only do so very gradually. 
 
-“What of the Red Diamond?” asked Amnar.
+"What of the Red Diamond?" asked Amnar.
 
-“Holtarna reports that he had it transported to a secret safehouse on Gora prior to the assassin’s arrival,” Vitu answered. 
+"Holtarna reports that he had it transported to a secret safehouse on Gora prior to the assassin's arrival," Vitu answered. 
 
-“Our enemies are hunting us down; they would see us exterminated,” said Carolus.
+"Our enemies are hunting us down; they would see us exterminated," said Carolus.
 
-Vitu agreed. “The traitor Naevius was the beginning of these attacks, and they very well might be our final undoing, brothers. In retrospect there were warnings, but none of us foresaw...none of us wished to foresee that a master of our order would share our secrets with our most vile enemies. I was naïve to not even consider it. Draconus help us.” He paced about before continuing, “And I have yet more unfortunate news. My ears among the Legion fort at Casto Istmi have informed me that the First Legion, on the new doxe’s own orders, is marching here.”
+Vitu agreed. "The traitor Naevius was the beginning of these attacks, and they very well might be our final undoing, brothers. In retrospect there were warnings, but none of us foresaw...none of us wished to foresee that a master of our order would share our secrets with our most vile enemies. I was naïve to not even consider it. Draconus help us." He paced about before continuing, "And I have yet more unfortunate news. My ears among the Legion fort at Casto Istmi have informed me that the First Legion, on the new doxe's own orders, is marching here."
 
-“They would send a legion to the very home of Vitus Macander himself?” said Amnar, incredulous. “Have they no fear of the people? Have we not yet allies among the senatorial and aristocratic classes that they would do something so brazen?”
+"They would send a legion to the very home of Vitus Macander himself?" said Amnar, incredulous. "Have they no fear of the people? Have we not yet allies among the senatorial and aristocratic classes that they would do something so brazen?"
 
-Carolus replied, “They massacred the Macandri. For years, as its prefect, Naevius filled the ranks of the Mirmidon Guard with enemy conspirators, and soon the House of Macander was full enough of traitors to do what we never imagined they could do. The Legion is no different; many of them are not the sort of men we fought with in Vusimica and in Lyhevica. 
+Carolus replied, "They massacred the Macandri. For years, as its prefect, Naevius filled the ranks of the Mirmidon Guard with enemy conspirators, and soon the House of Macander was full enough of traitors to do what we never imagined they could do. The Legion is no different; many of them are not the sort of men we fought with in Vusimica and in Lyhevica. 
 
-“Furthermore, an informant of mine within the new doxe’s household has shared with me something relevant. Doxe Lancus’ mother, Hadria, is preparing a speech for her son to read in the Senatorial Temple. We, the Brotherhood, are to be publicly blamed for the Massacre of the Macandri, and are to be officially branded traitors and enemies of the Republic.”
+"Furthermore, an informant of mine within the new doxe's household has shared with me something relevant. Doxe Lancus' mother, Hadria, is preparing a speech for her son to read in the Senatorial Temple. We, the Brotherhood, are to be publicly blamed for the Massacre of the Macandri, and are to be officially branded traitors and enemies of the Republic."
 
-“This should be no surprise. We have underestimated the audacity of our enemies, but we shall do so no more. The legate of Legio I and his paymasters will not permit us to plead our innocence before the senate and the people, to gather evidence and drum up popular support. Our enemies know that in a court of law, this calumny will not stand. No, Legio I does not intend for any of us to live,” said Vitu.
+"This should be no surprise. We have underestimated the audacity of our enemies, but we shall do so no more. The legate of Legio I and his paymasters will not permit us to plead our innocence before the senate and the people, to gather evidence and drum up popular support. Our enemies know that in a court of law, this calumny will not stand. No, Legio I does not intend for any of us to live," said Vitu.
 
-Amnar heard the dripping and clinking of a water clock. Rays of morning light touched the chairs, the unlit fire lamps, the table full of scattered scrolls and stacked codeces. He saw the two other men, sullen, but breathing and alive, their bodies strangely at ease. Everything at this moment seemed to him so calm, and he wondered why it was so. It was far from happy, but he felt no storm--neither inner nor outer--even as he knew that death was encircling them. Even his pride, as a warrior, remained unstirred as he came to understand that his enemies had fatally outmaneuvered them. “What might we do?” asked Amnar, almost without first thinking it.
+Amnar heard the dripping and clinking of a water clock. Rays of morning light touched the chairs, the unlit fire lamps, the table full of scattered scrolls and stacked codeces. He saw the two other men, sullen, but breathing and alive, their bodies strangely at ease. Everything at this moment seemed to him so calm, and he wondered why it was so. It was far from happy, but he felt no storm--neither inner nor outer--even as he knew that death was encircling them. Even his pride, as a warrior, remained unstirred as he came to understand that his enemies had fatally outmaneuvered them. "What might we do?" asked Amnar, almost without first thinking it.
 
-Carolus answered, “If we stay and try to fight, we will starve. They know the ferocity of our brothers, and they have plenty of time. Their soldiers are soft, men chosen not for loyalty but rather for how easily they can be bribed by food, coin, and easy duties; they patrol long-peaceful lands and await their pensions. Legio I will not risk their lives when they can simply build two camps, one at each end of this valley. Perhaps we could retreat into the cities and woodlands and mountains of Aestia, and strike at them as we might.”
+Carolus answered, "If we stay and try to fight, we will starve. They know the ferocity of our brothers, and they have plenty of time. Their soldiers are soft, men chosen not for loyalty but rather for how easily they can be bribed by food, coin, and easy duties; they patrol long-peaceful lands and await their pensions. Legio I will not risk their lives when they can simply build two camps, one at each end of this valley. Perhaps we could retreat into the cities and woodlands and mountains of Aestia, and strike at them as we might."
 
-“If we did such a thing,” Vitu said, “it would take many years before we either win or lose. I am sure the memory of the Macandri would win us the cooperation of many of our countrymen, but it could be countered with brutality, and then we would be reduced to banditry. I prefer it to starvation, but only slightly. Perhaps we could escape to someplace, but where?”
+"If we did such a thing," Vitu said, "it would take many years before we either win or lose. I am sure the memory of the Macandri would win us the cooperation of many of our countrymen, but it could be countered with brutality, and then we would be reduced to banditry. I prefer it to starvation, but only slightly. Perhaps we could escape to someplace, but where?"
 
-Amnar spoke. “Our enemies within the Republic have shattered the rules by which we used to play, and they act and we react. This must change; a new praxis is needed. As they have done to us, doing what we did not think they would, we must do to them. And remember, the House of Macander is not extinguished,” said Amnar. “There is Aledonus; there is Aleanna.”
+Amnar spoke. "Our enemies within the Republic have shattered the rules by which we used to play, and they act and we react. This must change; a new praxis is needed. As they have done to us, doing what we did not think they would, we must do to them. And remember, the House of Macander is not extinguished," said Amnar. "There is Aledonus; there is Aleanna."
 
-“Tell me, my friend, what praxis have you in mind,” said Vitu.
+"Tell me, my friend, what praxis have you in mind," said Vitu.
 
-“We escape the Daebariae, indeed, and we do it before the next sunrise. Every brother here, every novice, we march and sail to Helyopol. There, we free Alé, and we seize the city for him. Then, from there, we wage war on the United Republics of Aestia.”
+"We escape the Daebariae, indeed, and we do it before the next sunrise. Every brother here, every novice, we march and sail to Helyopol. There, we free Alé, and we seize the city for him. Then, from there, we wage war on the United Republics of Aestia."
 
-“Three options--desperate and dangerous--from which to choose,” said Vitu. “Starvation, nigh-hopeless insurgency, or nigh-hopeless civil war.”
+"Three options--desperate and dangerous--from which to choose," said Vitu. "Starvation, nigh-hopeless insurgency, or nigh-hopeless civil war."
 
-“And what would become of our brothers posted to the various cities across the Republic?” Carolus asked, as though to distract himself from even graver thoughts.
+"And what would become of our brothers posted to the various cities across the Republic?" Carolus asked, as though to distract himself from even graver thoughts.
 
-“We would send out enciphered messages, that they lay low, and that they have a home in Helyopol if they should need it,” replied Amnar.
+"We would send out enciphered messages, that they lay low, and that they have a home in Helyopol if they should need it," replied Amnar.
 
-“If indeed we can even take Helyopol,” said Vitu. “Amnarillaeus, do you understand the implications of what you propose, and this assuming we do not fail in executing the initial coup?”
+"If indeed we can even take Helyopol," said Vitu. "Amnarillaeus, do you understand the implications of what you propose, and this assuming we do not fail in executing the initial coup?"
 
-“Yes, Vicemaster,” he replied. “Many would see us as the aggressors of the bloodiest war since at least the Second Heremyoic. Millions would die, including some if not most of our brotherhood. Countless children would be orphaned, women enslaved, and men butchered. I have seen war. I do not propose such a thing lightly.”
+"Yes, Vicemaster," he replied. "Many would see us as the aggressors of the bloodiest war since at least the Second Heremyoic. Millions would die, including some if not most of our brotherhood. Countless children would be orphaned, women enslaved, and men butchered. I have seen war. I do not propose such a thing lightly."
 
-“When you put it that way,” Carolus interjected, “I do not wonder if it might not be better for the people of Macandria if we simply disappeared.” When Vitu did not reply to either man, and instead made his way to one of the parlor’s couches, and sat, Carolus asked, “And what if we surrender?”
+"When you put it that way," Carolus interjected, "I do not wonder if it might not be better for the people of Macandria if we simply disappeared." When Vitu did not reply to either man, and instead made his way to one of the parlor's couches, and sat, Carolus asked, "And what if we surrender?"
 
-“If we surrender,” replied Vitu, “they will have us throw aside our arms, and they will march us to a remote place--I think a certain quarry not too far off of the road to Macandria. There the legionaries will strip us, surround us, and they will slaughter us.”
+"If we surrender," replied Vitu, "they will have us throw aside our arms, and they will march us to a remote place--I think a certain quarry not too far off of the road to Macandria. There the legionaries will strip us, surround us, and they will slaughter us."
 
-“You speak with such certainty,” Carolus said.
+"You speak with such certainty," Carolus said.
 
-“You and I both, Carolus, know the minds of evil men. Naevius, who we counted as a brother, as a fellow master of our order, slit the Lady Helena’s throat as she sat. He swore to protect her; she did not resist; and yet he murdered her. Why?” Vitu’s wrinkled face curled into a scowl. “He did it because he could bear neither shame nor guilt. 
+"You and I both, Carolus, know the minds of evil men. Naevius, who we counted as a brother, as a fellow master of our order, slit the Lady Helena's throat as she sat. He swore to protect her; she did not resist; and yet he murdered her. Why?" Vitu's wrinkled face curled into a scowl. "He did it because he could bear neither shame nor guilt. 
 
-“In addition to whatever strategic threat our mere survival poses to our enemies, we are a reminder that they are usurpers, murderers, and liars. They cannot bear the sight of us. That they now resort to such rash action...they are desperate to have us gone.” Vitu then smiled, and Amnar could see that it was not bitter, but heartfelt. The Vicemaster turned to his old student. “Amnar, I shall call the brothers and novices to the pantheon shrine. We will mourn Nereus and Sericles. Then, I will inform them of our situation, and offer each the choice to follow us to Helyopol, or to leave peacibly and amicably for their homes--with severance pay of course.
+"In addition to whatever strategic threat our mere survival poses to our enemies, we are a reminder that they are usurpers, murderers, and liars. They cannot bear the sight of us. That they now resort to such rash action...they are desperate to have us gone." Vitu then smiled, and Amnar could see that it was not bitter, but heartfelt. The Vicemaster turned to his old student. "Amnar, I shall call the brothers and novices to the pantheon shrine. We will mourn Nereus and Sericles. Then, I will inform them of our situation, and offer each the choice to follow us to Helyopol, or to leave peacibly and amicably for their homes--with severance pay of course.
 
-“We have a duty to the House of Macander, to the Red Diamond, and to the protection of the people of the Republic from unnatural evils. This alone is our mandate. The way I see it, the best hope we have of fulfilling it is to bring war to Macandria. 
+"We have a duty to the House of Macander, to the Red Diamond, and to the protection of the people of the Republic from unnatural evils. This alone is our mandate. The way I see it, the best hope we have of fulfilling it is to bring war to Macandria. 
 
-“Our enemies have sought blood. We will make sacrifice to the gods today, and consult the oracles. If Heaven favors us, they will have blood until it is coming out of their nostrils. And if the portents do not favor us, and the gods are quiet, and our sacrifices displeasing to them, then at least we will die honorably...and then have peace.”
+"Our enemies have sought blood. We will make sacrifice to the gods today, and consult the oracles. If Heaven favors us, they will have blood until it is coming out of their nostrils. And if the portents do not favor us, and the gods are quiet, and our sacrifices displeasing to them, then at least we will die honorably...and then have peace."
 
 ⁂
 
-Carolus had Amnar fetch the other masters in the academy, and they concurred with Vitu after some discussion. Then, by the vicemaster’s order, classes and drills abruptly ended. Half-an-hour after the three left the parlor, the sentinels and novices all gathered in the pantheon shrine. In haste, Vitu consulted with those brothers who held the appropriate priesthoods, and then they held a funeral for Sericles and Nereus, though their bodies were not present and no eulogies were recited. Incense burned for Filicia’s favor, and four coins sat offered on the altar for Severius the Wanderer’s payment, that he may guide the two masters to Arcadia. Then the brothers sang psalms, and became bemused when the priests brought in a ram and several encaged turtledoves, and slaughtered them. They burned the sacrifices in holocaust, offerring their aroma to Ludonia and Quassus, asking for safe travels.
+Carolus had Amnar fetch the other masters in the academy, and they concurred with Vitu after some discussion. Then, by the vicemaster's order, classes and drills abruptly ended. Half-an-hour after the three left the parlor, the sentinels and novices all gathered in the pantheon shrine. In haste, Vitu consulted with those brothers who held the appropriate priesthoods, and then they held a funeral for Sericles and Nereus, though their bodies were not present and no eulogies were recited. Incense burned for Filicia's favor, and four coins sat offered on the altar for Severius the Wanderer's payment, that he may guide the two masters to Arcadia. Then the brothers sang psalms, and became bemused when the priests brought in a ram and several encaged turtledoves, and slaughtered them. They burned the sacrifices in holocaust, offerring their aroma to Ludonia and Quassus, asking for safe travels.
 
 After the ceremonies, Vitu addressed the brothers. He spoke to them plainly--the government of their republic had branded them criminals and traitors, and an army now marched against them. He announced their plan to flee, no later than nightfall, to the port city of Vuus in the north of Aestia, where a Brotherhood agent maintained a shipyard and a handful of vessels. Vitu announced that he intended to sail them to Helyopol, to rescue and reunite with the heir of the House of Macander. When he offered to release any unwilling brother from service, amicably and without penalty of any sort, none took his offer--not then, nor at any point throughout the rest of that day.
 
-With one final communal prayer, the meeting adjourned, and each brother rushed to his dormitory to pack what he might. With the help of the Temple-Academy’s servants, some brothers prepared the carts and pack animals for the journey of one hundred and fifty miles. Vitu, Carolus, and Amnarillaeus directed the packing of the most important documents and relics, and when they deemed that no more could be taken without slowing down the caravan-to-be too much, they directed the destruction of anything that could not be left to the enemy. Just before the Brotherhood’s final departure at dusk, the academy library was put to the torch.
+With one final communal prayer, the meeting adjourned, and each brother rushed to his dormitory to pack what he might. With the help of the Temple-Academy's servants, some brothers prepared the carts and pack animals for the journey of one hundred and fifty miles. Vitu, Carolus, and Amnarillaeus directed the packing of the most important documents and relics, and when they deemed that no more could be taken without slowing down the caravan-to-be too much, they directed the destruction of anything that could not be left to the enemy. Just before the Brotherhood's final departure at dusk, the academy library was put to the torch.
 
 In the mid-afternoon, Vitu ventured to the Villa Viti and briefed Raquilus Primus, the superintendent left there by Almius Macander, as to the goings-on. He advised him to offer only cooperation to the legionaries, and he did not tell him where the Brotherhood planned to travel.
 
-At sunset, Carolus took a horse and returned for the Urbecora. “I will stay near and aid the Lady Aleanna,” he had said.
+At sunset, Carolus took a horse and returned for the Urbecora. "I will stay near and aid the Lady Aleanna," he had said.
 
 Just as twilight faded to night, the villagers of Tré Arbi saw a procession of horses, wagons, and marching men, torches scattered about them, passing through. Seventy-eight novices, one hundred and thirty-four sentinels, and five masters--in total two hundred and seventeen men--marched. Before they had reached the village, its residents had gathered to watch them depart, and few spoke though many had gathered. Only when they had crossed the bridge to the opposite side of the River Sever, and had turned northward, marching until they appeared as a distant cluster of stars--among the countless reflected perfectly in the adjacent Lagu Asteriana--did the crowd begin to disperse.
 
-The Brotherhood caravan marched throughout the night, and made camp at dawn near the highway. When they broke camp four hours later, they continued through the next day and slept only well into the night, having covered over twenty miles since their last rest. It  continued this way, uneventful, for two more days. Other travelers--mostly small merchant parties--gave them wide berth as they let them pass. Inkeepers provisioned them as they might, happy to take coin, but seemed eager to send them on their way. Amnar began to wonder if the calumnous rumor of their treason had already spread this far. It seemed that each day, the fellow citizens they encountered seemed more unhappy with their presence. The brothers’ determination and zeal had long-disappeared, at least from any outward expression. When the fourth day began, it was, again, a day of exhausted marching, under the oppressive sun. 
+The Brotherhood caravan marched throughout the night, and made camp at dawn near the highway. When they broke camp four hours later, they continued through the next day and slept only well into the night, having covered over twenty miles since their last rest. It  continued this way, uneventful, for two more days. Other travelers--mostly small merchant parties--gave them wide berth as they let them pass. Inkeepers provisioned them as they might, happy to take coin, but seemed eager to send them on their way. Amnar began to wonder if the calumnous rumor of their treason had already spread this far. It seemed that each day, the fellow citizens they encountered seemed more unhappy with their presence. The brothers' determination and zeal had long-disappeared, at least from any outward expression. When the fourth day began, it was, again, a day of exhausted marching, under the oppressive sun. 
 
 When the caravan stopped for a brief respite--no more than a few minutes--a novice and a nurse-servant tended to Amnar. For the second time since their departure from the Daebariae, they cleaned his wounds with boiled water, and applied an herbal salve to his wounds as they changed his bandages. Vitu had forced Amnar to spend the bulk of the trek in a wagon, sitting or lying on a woolen blanket alongside a chest of papyri and amphorae of fish sauce. 
 
-As the travelling recommenced, as he had so often taken to doing, Amnar spent a stretch of time staring beyond the caravan’s rear, at the ever disappearing highway, at the dense forest at either side of it, at the occasional hunting lodge or logging village. Around noon on this fourth day of the journey, he spotted something new, cresting a hill some distance behind the last of the brothers. A Brother on horseback, clad in the tunic and cloak of a courier of the Republic, sped toward the caravan. Upon reaching its tail, he did not stop to say so much as a greeting to his brothers, but galloped urgently aside the marching column, eyes fixed only on the front, where Vitu and the other masters were.
+As the travelling recommenced, as he had so often taken to doing, Amnar spent a stretch of time staring beyond the caravan's rear, at the ever disappearing highway, at the dense forest at either side of it, at the occasional hunting lodge or logging village. Around noon on this fourth day of the journey, he spotted something new, cresting a hill some distance behind the last of the brothers. A Brother on horseback, clad in the tunic and cloak of a courier of the Republic, sped toward the caravan. Upon reaching its tail, he did not stop to say so much as a greeting to his brothers, but galloped urgently aside the marching column, eyes fixed only on the front, where Vitu and the other masters were.
 
-A moment later, Carolus rode by Amnar's cart. He slowed his horse to a trot and spoke. “Legio I is here."
+A moment later, Carolus rode by Amnar's cart. He slowed his horse to a trot and spoke. "Legio I is here."
 
-“Impossible,” Amnar said. “How could they have caught up to us?”
+"Impossible," Amnar said. "How could they have caught up to us?"
 
 "One of our rear scouts came across a legionary scout at an inn," Carolus replied, "In his courier's guise, he bought their scout a cup of wine, thanked him for his service, and inquired as to the Legion's business in the area. The legionary boasted that the cavalry of Legio I rode some hours behind him, and that they had no intention of allowing us to escape Aestia.
 
@@ -668,81 +678,22 @@ As Amnar prepared to lower himself from the cart, Carolus put a hand up to stop 
 
 \
 \
-**Chapter XXV**\
-23 Early Spring IA129 
+**Chapter XXVII**\
+24 Early Spring IA129
 
-Already, Purbakos and his friends had found a fence for the high priest’s demonic idol. He held the gold--yes gold--from that in the coin-pouch at his belt, and he held the pouch tight with his sword hand as he made his way through the Helyopolitan streets toward the Sorrowful Satyr. 
-
-As he could not help but do every now and again, he recalled his beginnings, in some vain hope that in understanding the path he had taken, he might find some way to find a better one. For he reckoned that Valiska, having died on account of his blind lust and his criminality, would not have died if he had taken a nobler path some time past. He recalled the omnipresent stink of the Tannery Hill district years ago, when he--and Amos--had called it home. 
-
-The tenament buildings of Old Helyopol ended abruptly about half-way up Tannery Hill, giving way to an expanse of unregulated land surrounding the city’s tannery. In that land, the people who could not or would not rent an apartment down below built thousands of makeshift shacks, shoddily constructed of straw, branches, mudbrick, and mismatched pieces of discarded lumber. It bordered the aristocratic Golden Hills District, demarcated by a wall of vine-and-shrub-adorned stone. The southwestern-most slope of the Golden Hills was Tannery Hill itself, though the piece of it on the opposite side of the wall, was known by the wealthy by another name--the *Imperial Garden Heights*. None had ever built a house there, for instead there resided a small evergreen forest and fields of wildflowers, to hide the mansions beyond them from both the tannery’s smell and the eyes of the district’s denizens.
-
-But Purbakos and Amos had known a certain spot, atop a particularly tall hovel, itself adjacent to the tannery atop the hill, where one could see through the cypress pines and see into the courtyards of a handful of Golden Hills’ houses. Once, they had actually seen a noblewoman bathing in her courtyard. Though a fond memory of that high spot, Purbakos dwelled now on another.
-
-“Someday,” Amos had said to him, “We’re gonna live on the other side of this wall. We’re gonna wear silk, and eat pomegranites that cost half a gold piece a fruit, and our mistresses will wear perfume to hide the stink of this city. We’re not like the rest of these losers on this side. We’re not just gonna give up.”
-
-“People will know our names,” Purbakos had said. “Rude types will suddenly get all polite and deferrent, and start paying us compliments, when we show up, and then scold others for their ill manners when we leave. The governor will visit our parties, but we won’t bother noticing.”
-
-“And some prince from Karumpei will send us a dancing monkey each, as a gift, thanking us for our business,” said Amos.
-
-Not too long after they had shared that daydream, did they venture to the House of Delight, and volunteer to box before Mezkyos’ patrons. Both of them took beatings, but they also delivered some. Enough so that, when Mezkyos sought to hire more enforcers, Bopor offerred Purbakos a job.
-
-“Only if my best friend can come too,” Purbakos had said.
-
-Bopor had rolled his eyes, sighed, and replied, “Sure, whatever.”
-
-With that, the two had begun their journey toward the realization of their daydreaming. Along the way, though, they had hurt people. A lot those people no doubt deserved what they got, or had at least known the danger of living the life they had chosen, but there were good people too whom Amos and he had bullied, or robbed, or even killed. If it had been up to him, he would never have hurt one of them, but orders were orders, and if he had not, another would have.
-
-“Perhaps,” Purbakos now said to himself as he neared the Sorrowful Satyr, “my sin was in offerring my loyalty to unworthy and dastardly sorts, but what can I do to correct that wrong now?”
-
-Upon crossing the threshold into the tavern, the air became suddenly tense. Bopor and eight enforcers whom he knew only as acquaintences stood awaiting him. Amos and Megalye both sat, flanked by standing thugs, and no one else--servant or patron--was anywhere to be seen. His friends said nothing upon his entry, nor did the enforcers, but Bopor smirked. 
-
-He said, “Welcome, Purbakos, welcome. Please, take a seat.” He pulled a chair out for him.
-
-“What’s this about, Bopor,” Purbakos asked.
-
-“I think you know damned well what,” he replied. “Where’s the high priest’s idol?” 
-
-“No idea what you’re talking about.”
-
-Bopor’s smirk disappeared instantly. 
-
-“We sold it to a fence,” Amos interjected. “We’ll buy it back for you right now, and make our apologies to the high priest.”
-
-“Shut the fuck up!” Bopor shot Amos a bloodshot glare. “Did I not just tell you to keep your gods-damned mouth shut you arrogant shit.” Amos cast his eyes down, but Bopor continued, “It’s as though you are too stupid to obey even the most basic of fucking instructions, and yet you carry yourself like you know better than everyone else, and I am so gods-damned *sick *of it.”
-
-“Calm down, Bopor,” Purbakos said, still standing.
-
-Bopor turned to him, silenced by his anger, incredulous at the command issued him. Eventually, he did speak, “It would seem that I have allowed some of my men too loose a leash, that they presume to speak out of turn or dare to tell me what to do.” He walked over to Amos, dragging Purbakos’ chair with him. He placed it and sat next to Amos. “The name of the fence,” he said, almost whispering.
-
-“Dyegos,” Amos replied.
-
-Then Bopor plunged a dagger into Amos’s chest. When he tried to resist, the other enforcers held back his limbs. Another grabbed Megalye by her hair as she arose to escape, and by it threw her to the ground. Two more tackled and detained Purbakos. After Bopor stabbed Amos several times, and then dragged the blade against his throat, he addressed Megalye loudly, that Purbakos and the dying Amos would hear it. “You, for a copper a piece, I will have every man in Old Helyopol fuck until you die exhausted and bloody and broken. No doubt it will require all the manpower I can muster, slut, but I want your dying lover to know I *will* accomplish it before he passes into hell.”
-
-He walked over to Purbakos, and ordered him lifted to his feet. “It wasn’t Dyegos,” Purbakos said, gasping. “We lied to lead you in circles so we could escape the city with our coin before you were any wiser.”
-
-Bopor’s smirk now returned. “Clever, this lie you have improvised. I almost admire it. But, alas, I don’t believe a word of it.” He displayed his bloodied dagger to Purabkos, relishing the fear in his eyes as he stared at it.
-
-“You always were smarter than me, Bopor,” Purbakos lamented. “But I’m stronger.” He lept then, each arm held tight by an enforcer, and with both feet delivered a rib-cracking kick to Bopor’s chest, knocking him back and onto the floor. He too, along with the two thugs at his side, fell. In the shock of their impact with the tiles, he slipped free of one. With a palm hand to the nose of the second, he slipped free of both, and darted into the streets.
-
-Some of Bopor’s men rushed out to follow him, but lost him in the crowds and alleys, running out of breath long before he ever did.
-
-⁂
-
-Later that day, it rained in Helyopol. Purbakos had, through speed and endurance, and then later by disguising himself as a vagrant, using a stolen rag as a head-cover and hunching over, made his way to the Tannery Hill district. Now, he almost enjoyed the nostalgaic smell of urine and rainy mud. He found a small yard behind a shack, built against the stone wall which separated districts. Next to a pile of discarded chicken bones and apple cores and wet moldy bread, he sat, beneath an overhanging woven-grass roof. The downpour surrounded him like a waterfall, blurring him from any Kleoba who might bother to be looking for him here.
-
-He checked his side; he still had the gold from the high priest’s idol. “I need to rescue Megalye before she becomes a sex slave; she wouldn’t like that life,” he said to himself. “And then I need to see Valiska and her father get a proper Vintyric funeral...but how now? I need some help, but Amos is dead and I don’t think Vulpus and Nelos are gonna side with me. Hmm…”
-
-Then he remembered a story that had been circulating about the city of late, of a certain Aestian man, prone to the comission of heroic acts. He had heard this man had his own small crew of men, and had publicly avowed himself an enemy of the Kleoba.
-
-“I guess the Kleoba are also my enemy now…”
-
-And so, Purbakos decided he would seek-out the Hero of Helyopol.
+<!--Pecunio chapter-->
 
 \
 \
-**Chapter XXVI**\
-27 Early Spring IA129 
+**Chapter XXVIII**\
+25 Early Spring IA129
+
+<!--Aledonus chapter-->
+
+\
+\
+**Chapter XXIX**\
+27 Early Spring IA129
 
 At the place where the aqueduct’s water fell into a complex network of canals and pipes which carried it down the terraces of the great Zigguart-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn’s rising light, rose petals floated about the High-Priestess Khara XCI--Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
 
@@ -864,8 +815,190 @@ She, the ninety-first Khara, would become what her ninety predecessors only pret
 
 \
 \
-**Chapter XXVII**\
-24 Early Spring IA129 
+**Chapter XXX**\
+27 Early Spring IA129 
+
+Already, Purbakos and his friends had found a fence for the high priest's demonic idol. He held the gold--yes gold--from that in the coin-pouch at his belt, and he held the pouch tight with his sword hand as he made his way through the Helyopolitan streets toward the Sorrowful Satyr. 
+
+As he could not help but do every now and again, he recalled his beginnings, in some vain hope that in understanding the path he had taken, he might find some way to find a better one. For he reckoned that Valiska, having died on account of his blind lust and his criminality, would not have died if he had taken a nobler path some time past. He recalled the omnipresent stink of the Tannery Hill district years ago, when he--and Amos--had called it home. 
+
+The tenament buildings of Old Helyopol ended abruptly about half-way up Tannery Hill, giving way to an expanse of unregulated land surrounding the city's tannery. In that land, the people who could not or would not rent an apartment down below built thousands of makeshift shacks, shoddily constructed of straw, branches, mudbrick, and mismatched pieces of discarded lumber. It bordered the aristocratic Golden Hills District, demarcated by a wall of vine-and-shrub-adorned stone. The southwestern-most slope of the Golden Hills was Tannery Hill itself, though the piece of it on the opposite side of the wall, was known by the wealthy by another name--the *Imperial Garden Heights*. None had ever built a house there, for instead there resided a small evergreen forest and fields of wildflowers, to hide the mansions beyond them from both the tannery's smell and the eyes of the district's denizens.
+
+But Purbakos and Amos had known a certain spot, atop a particularly tall hovel, itself adjacent to the tannery atop the hill, where one could see through the cypress pines and see into the courtyards of a handful of Golden Hills' houses. Once, they had actually seen a noblewoman bathing in her courtyard. Though a fond memory of that high spot, Purbakos dwelled now on another.
+
+"Someday," Amos had said to him, "We're gonna live on the other side of this wall. We're gonna wear silk, and eat pomegranites that cost half a gold piece a fruit, and our mistresses will wear perfume to hide the stink of this city. We're not like the rest of these losers on this side. We're not just gonna give up."
+
+"People will know our names," Purbakos had said. "Rude types will suddenly get all polite and deferrent, and start paying us compliments, when we show up, and then scold others for their ill manners when we leave. The governor will visit our parties, but we won't bother noticing."
+
+"And some prince from Karumpei will send us a dancing monkey each, as a gift, thanking us for our business," said Amos.
+
+Not too long after they had shared that daydream, did they venture to the House of Delight, and volunteer to box before Mezkyos' patrons. Both of them took beatings, but they also delivered some. Enough so that, when Mezkyos sought to hire more enforcers, Bopor offerred Purbakos a job.
+
+"Only if my best friend can come too," Purbakos had said.
+
+Bopor had rolled his eyes, sighed, and replied, "Sure, whatever."
+
+With that, the two had begun their journey toward the realization of their daydreaming. Along the way, though, they had hurt people. A lot those people no doubt deserved what they got, or had at least known the danger of living the life they had chosen, but there were good people too whom Amos and he had bullied, or robbed, or even killed. If it had been up to him, he would never have hurt one of them, but orders were orders, and if he had not, another would have.
+
+"Perhaps," Purbakos now said to himself as he neared the Sorrowful Satyr, "my sin was in offerring my loyalty to unworthy and dastardly sorts, but what can I do to correct that wrong now?"
+
+Upon crossing the threshold into the tavern, the air became suddenly tense. Bopor and eight enforcers whom he knew only as acquaintences stood awaiting him. Amos and Megalye both sat, flanked by standing thugs, and no one else--servant or patron--was anywhere to be seen. His friends said nothing upon his entry, nor did the enforcers, but Bopor smirked. 
+
+He said, "Welcome, Purbakos, welcome. Please, take a seat." He pulled a chair out for him.
+
+"What's this about, Bopor," Purbakos asked.
+
+"I think you know damned well what," he replied. "Where's the high priest's idol?" 
+
+"No idea what you're talking about."
+
+Bopor's smirk disappeared instantly. 
+
+"We sold it to a fence," Amos interjected. "We'll buy it back for you right now, and make our apologies to the high priest."
+
+"Shut the fuck up!" Bopor shot Amos a bloodshot glare. "Did I not just tell you to keep your gods-damned mouth shut you arrogant shit." Amos cast his eyes down, but Bopor continued, "It's as though you are too stupid to obey even the most basic of fucking instructions, and yet you carry yourself like you know better than everyone else, and I am so gods-damned *sick *of it."
+
+"Calm down, Bopor," Purbakos said, still standing.
+
+Bopor turned to him, silenced by his anger, incredulous at the command issued him. Eventually, he did speak, "It would seem that I have allowed some of my men too loose a leash, that they presume to speak out of turn or dare to tell me what to do." He walked over to Amos, dragging Purbakos' chair with him. He placed it and sat next to Amos. "The name of the fence," he said, almost whispering.
+
+"Dyegos," Amos replied.
+
+Then Bopor plunged a dagger into Amos's chest. When he tried to resist, the other enforcers held back his limbs. Another grabbed Megalye by her hair as she arose to escape, and by it threw her to the ground. Two more tackled and detained Purbakos. After Bopor stabbed Amos several times, and then dragged the blade against his throat, he addressed Megalye loudly, that Purbakos and the dying Amos would hear it. "You, for a copper a piece, I will have every man in Old Helyopol fuck until you die exhausted and bloody and broken. No doubt it will require all the manpower I can muster, slut, but I want your dying lover to know I *will* accomplish it before he passes into hell."
+
+He walked over to Purbakos, and ordered him lifted to his feet. "It wasn't Dyegos," Purbakos said, gasping. "We lied to lead you in circles so we could escape the city with our coin before you were any wiser."
+
+Bopor's smirk now returned. "Clever, this lie you have improvised. I almost admire it. But, alas, I don't believe a word of it." He displayed his bloodied dagger to Purabkos, relishing the fear in his eyes as he stared at it.
+
+"You always were smarter than me, Bopor," Purbakos lamented. "But I'm stronger." He lept then, each arm held tight by an enforcer, and with both feet delivered a rib-cracking kick to Bopor's chest, knocking him back and onto the floor. He too, along with the two thugs at his side, fell. In the shock of their impact with the tiles, he slipped free of one. With a palm hand to the nose of the second, he slipped free of both, and darted into the streets.
+
+Some of Bopor's men rushed out to follow him, but lost him in the crowds and alleys, running out of breath long before he ever did.
+
+⁂
+
+Later that day, it rained in Helyopol. Purbakos had, through speed and endurance, and then later by disguising himself as a vagrant, using a stolen rag as a head-cover and hunching over, made his way to the Tannery Hill district. Now, he almost enjoyed the nostalgaic smell of urine and rainy mud. He found a small yard behind a shack, built against the stone wall which separated districts. Next to a pile of discarded chicken bones and apple cores and wet moldy bread, he sat, beneath an overhanging woven-grass roof. The downpour surrounded him like a waterfall, blurring him from any Kleoba who might bother to be looking for him here.
+
+He checked his side; he still had the gold from the high priest's idol. "I need to rescue Megalye before she becomes a sex slave; she wouldn't like that life," he said to himself. "And then I need to see Valiska and her father get a proper Vintyric funeral...but how now? I need some help, but Amos is dead and I don't think Vulpus and Nelos are gonna side with me. Hmm…"
+
+Then he remembered a story that had been circulating about the city of late, of a certain Aestian man, prone to the comission of heroic acts. He had heard this man had his own small crew of men, and had publicly avowed himself an enemy of the Kleoba.
+
+"I guess the Kleoba are also my enemy now…"
+
+And so, Purbakos decided he would seek-out the Hero of Helyopol.
+
+\
+\
+**Chapter XXXI**\
+27 Early Spring IA129
+
+Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her eyes shined bluish-white in the night, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
+
+Shortly before her arrival, this dingy alley in the slums of Old Helyopol had been the hangout for a small gang of adolescent boys--Bopor's thugs. They had been drinking and singing bawdy rhymes around a small fire when Lira arrived. This group had been known to, occaisionally, gang rape and rob, but tonight dice and good company had sufficed for them. Nonetheless, when they saw Lira enter the alley, they wolf-whistled until realizing that it was Mezkyos' girl. Then they offered a quick apology and returned to their dice, playing more quietly than before.
+
+When Ikra had arrived, however, and they saw her glowing eyes, they fled at once. Beneath her maroon cloak, the vampiress wore an alien outfit of black leather. She did not intend to hide what she was tonight. In some cities, Ratul tried to keep their existence a secret, but it was only ever a matter of time before their hunger betrayed them, and the authorities or angry mobs would drive them away. The Brotherhood earned renown in their earlier years for their ruthless extermination of vampires in the Aestian Peninsula. However, here in Helyopol, the authorities protected the handful that lived within its walls. Ikra was foremost among them, and like the hideous mutant Laurus, she spoke for Nemon.
+
+Though most did not notice it, Lira had smelled the stench of death on Ikra as she had approached. It always accompanied the vampiress, and tonight was no different. Part of Lira wished that the Brotherhood would drive a bolt through Ikra's heart, here and now.
+
+"Before I do this," said Lira, "I need you to guarantee that this is what Nemon wants. It was he who had me sharing Mezkyos' bed in the first place, and now, suddenly, he's okay with Ilicia and Coscades murdering him? I thought Mezkyos was Nemon's top man in the city?"
+
+Ikra shrugged, smiling in her unnerving manner. She was beginning to hunger. "Perhaps Nemon is punishing Mezkyos for losing the Red Diamond. Perhaps he just finds his betrayal amusing. I cannot speak for our master's motives; I can only relay his messages. He is okay with Mezkyos dying tonight. You're not having second thoughts, are you dear?"
+
+"Of course not. You have no idea how much I loathe him. I'm glad for the opportunity."
+
+Ikra displayed her razor-teeth as she grinned in response. "I know you are, my sweet. That is why you did not ask me for a potion of moon-milk and wolfsbane, gently lulling him into unending sleep. No, you, asked for the particular paralytic extract which, when properly dosed--and I know you are an expert in such things--ensures the victim is at once lucid and immobile, and which does not bring death in itself. You would torment your lover before killing him."
+
+"He deserves it," said Lira. "He's not a good man. But then, none of us really are." She looked up to see Ikra's hungry eyes again. "Drink someone else. I have work to do tonight."
+
+Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
+
+⁂
+
+Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his Papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again.
+
+How he had screamed in fury, blaming every one of his lieutenants and underlings for their failure, how he cursed the gods he did not believe real, and the stars above in that night sky, and all the miserable people of Helyopol, when he had received news that the Boy Macander and his companions had killed twenty of his men. It had been the largest force he could muster without pulling guards off of key interests, without disrupting business, without exposing himself to a hundred new foes--a city drowning in avarice, desperation, and petty ambition to match his own. 
+
+Perhaps, he had thought on that disastrous night, he might work together with Ilicia and Coscades to bring all the gangs of Helyopol together against Aledonus, but that curious relic Naevius had brought him had them all afraid. Already they were delayed in delivering Nemon his tribute of child-sacrifices, and the red diamond's continued loss he would not tolerate.
+
+About a month ago, some hideous thing in scarlet robes--a denizen of the new Huporpol under Nemon--had delivered him a message from its master. As this abomination spoke, he could hear Nemon's voice in his head. He could all but see Nemon's grinning face, as though they occupied the same room, in his mind's eye. Ilicia and Mudi had been there with him. It was no hallucination.
+
+"I entrust the delivery of the *Heart of Chaos* to Mezkyos Ekganta, my viceregent in the City of the Sun," the abomination had said. "My pawn, Naevius, will arrive at your tavern and deliver the relic to you. You will secure it until a courier of mine arrives from Huporpol to take it to me. Know that it is precious to me, like a brother. Know that any failure on your part will be met with the most...severe...of punishments."
+
+Once Mezkyos' anger, following Aledonus' rescue of the children, had exhausted itself, he found that he had no hope left in him. He understood that he could not retrieve the red diamond. Fate had already decreed his doom, and now, as he remembered so again, he allowed himself a slight smile, and picked up the reed pen on his desk. He wetted its tip with ink, and upon the papyrus before him, he signed the promissory note, leaving Lira a fortune, that she might leave the city, and find a better life somewhere else.
+
+When Lira brought the jasmine tea, he rolled-up the papyrus and tied a bit of twine around it; then he took the unadorned white cup from her hands into his, and he drank. He saw then a flash of genuine joy alight in her eyes, and he was happy for her. Come morning, he would hand her the promissory note, and tell her to leave him and Helyopol behind forever.
+
+Then, someday very soon, he would face death. He wondered if when the moment came, he would try to run or hide or beg, or if he would accept it with a bravery he had never truly possessed. He wondered if anything other than oblivion awaited on the other side, and, should the tales the priests and commoners believed be true, how he might fare in the gray wastes of the Nedermundus. However, it was a tale his mother Yadri had told him as a child that most captured his imagination concerning the afterlife.
+
+He had asked her what happens to the dead after they die, for he had been very young then. She had laughed and assured him that the dead merely sleep and do not wake, and she encouraged her little boy to enjoy life while he could, but then, she told him another story, "Our people say that there is a desert in the next life, not unlike the one they live in, but far more vast. They say that in this ghastly desert, there is but one oasis, where a tribe of dog-men live, and the gods have there a grand tent where they judge all men. Thirst inevitably drives the dead to this oasis, and there, the dog-men share water and dates aplenty with any who visit, but they require all to go into the tent. 
+
+"Therein, one at a time, before the gods, the dog-men reach into the soul of the dead one, and extract his heart. Nalyos the Justiciar has in that tent a scale of gold. One platter is empty and upon the other is a single heron's feather. The dog-men place the dead one's heart upon Nalyos' scale, and only if the feather is found as heavy or heavier, will the dead one be permitted to stay in the oasis and share the gods' company. All others will be cast out, forever."
+
+Now that Mezkyos knew death to be so immanent, he saw no value in his long-hardened and heavy heart, even if his mother's tale were just a tale. Perhaps such a heart had earned him piles of gold, and the respect of thousands, and mansions and women and men to fill those mansions, but none of that would be weighed against his heart.
+
+He had used many people, hurt many people, killed many people. Perhaps if he died, that would suffice as payment to them, for all he had taken.
+
+His head ached, and a weakness suddenly overcame him. Mezkyos stood from his chair, and stumbled his way to the office's couch, and there he laid his head in Lira's lap. She wore her black stola tonight, trimmed in gold. She massaged his head and neck as his mother had long ago.
+
+"We never wanted any of this," he said. "I am sorry." And for a long while, he remembered his many sins, and spoke them aloud as Lira listened silently. 
+
+When the convulsions began to seize him, Lira held him tight, as best she could. Then his muscles locked in place, so that he could move only his eyes and his breath--and those just barely. He had ordered this upon other men, and so he knew what was happening, and he knew why.
+
+Lira spoke to him gently. "I have never loved you," she said, though she did not look at him, keeping her eyes fixed upon the candle on his desk. She sat in silence, as he stared up at her, his head still in her lap. She thought of what words might cut him deepest, but for all the rehearsals which had raced through her mind since Ilicia approached her with the idea, nothing seemed as though it would satisfy her. "I am sorry," she whispered without realizing.
+
+Then, she pushed Mezkyos to the floor and stood, drawing a dagger from her side. She rolled him onto his back, and sat by his side. He could only stare at her as she rose the blade above her head.
+
+"This is for Dareon," she said, and then plunged the dagger into his heart, and withdrew it. As his life gushed forth from him, he did not cease to look upon her blood-spattered face. She always had a strange sadness about her whenever she killed, and tonight was no different.
+
+Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast desert, and he would meet bygone friends and foes alike; Mezkyos would meet his mother Yadri, and Pharon, who was like an uncle to him. He would see Maxos Pikô, who had, more than any other, corrupted him. He would meet Mudi, the rival of his later years, and one-by-one they would enter the grand tent.
+
+A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
+
+⁂
+
+In Mezkyos' office, she had stashed a fresh dress. She removed her bloody garments, washed in Mezkyos' water basin, and put on the clean clothing. In a linen sack, she stored her stained black dress, along with what gold and silver coin and trinkets she could find in the office. Then, she departed the House of Delight.
+
+In heavy silence she sat at the window of a street eatery, not touching the hot food sitting on the counter before her, rain pounding the canvas canopy sheltering her. Lanterns in the kitchen, and two more hanging aside the window, made this place seem an island of warmth amid the half-moon night.
+
+Donning a large-hooded cloak, Ilicia took her seat next to Lira. She spoke softly, "Is it done?"
+
+Lira nodded, and Ilicia handed her a pouch of coin. She noticed the sudden presence of several bronze-helmed watchmen guarding them from the shadows. The cook offered Ilicia wine, or a meal, on the house, but she declined.
+
+"One last task, and you are forever free, Lira," Ilicia said.
+
+"Spit it out, and let's be done with all of this," Lira replied.
+
+"Our Ratulic friend sent an assassin to Gora on...unrelated...business, and there is very good reason to believe that a certain red gem is being kept on the island--a certain gem which would keep our city safe, which would keep us alive, Lira."
+
+"Where on the island is it?"
+
+"The Brotherhood are keeping it at the estate of one of their masters, an elder named Holtarna, according to Ikra's agent. At the very least, this estate will serve as a place to start."
+
+"You want me to retrieve it then?" Lira picked idly at her food with her fork.
+
+"I want you to retrieve it," Ilicia answered.
+
+"What makes you so sure it's there?"
+
+"Ikra's agent could feel the presence of something powerful, some artifact of immense preternatural energy. Frankly, I don't know what to make of that, but one of his victims was none other than Nereus Balbus. Who else would have taken the diamond, and where else could he have gone in the time since the robbery of Mezkyos' house? It is, admittedly, an estimate, but it is a good one, and we do not have the luxury of time."
+
+"What makes you think I can get it? Why not have one of Ikra's lackeys try? I'm just some girl."
+
+"Such modesty," said Ilicia, almost smiling, "the Ratul refuse; they do not fear Nemon's bandit army. They will likely join it should it arrive. No, Lira, you are the most talented thief and spy I know, and one of the few I trust."
+
+"You shouldn't trust me," Lira said.
+
+"Well, perhaps I should rephrase. It is not you that I trust; I trust no one. It is your motives. You want to survive; you want to be free; you like money. I can give you all of that...I just need one more little favor."
+
+For a while, Lira sat in silence, not responding. She didn't want to do this, not now especially. She just wanted to be left alone for a while. She wanted a little peace. "When's the ship for Gora leaving?" she asked.
+
+Ilicia could no longer contain her grin. "Oh Lira, what relief I feel already. There's a lembus waiting for you, already paid for, in the Kholenye Gabor Harbor; it will depart tonight, just as soon you arrive at it."
+
+Saying nothing more, Lira stood from her stool, and left her plate to grow cold. Then, she went home to pack her things for the trip.
+
+\
+\
+**Chapter XXXII**\
+28 Early Spring IA129
 
 For the price of a copper asarius, not one, but three beggars, living in their tents and loitering at their spots right on the road to the tannery, had assured Purbakos that the Hero of Helyopol had been arrested by the Watch. The elderly one-eyed, one-armed, vagrant had told Purbakos that he had seen Anax Heremyos enter the city as a boy over six decades before, and that that was the last time Helyopol had ever hosted a heroic sort.
 
@@ -1191,117 +1324,112 @@ Aledonus sat in his cell, wondering at how food and drink, and the company of th
 
 \
 \
-**Chapter XXVIII**\
-25 Early Spring IA129
+**Chapter XXXIII**\
+28-29 Early Spring IA129
 
-Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her eyes shined bluish-white in the night, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
-
-Shortly before her arrival, this dingy alley in the slums of Old Helyopol had been the hangout for a small gang of adolescent boys--Bopor's thugs. They had been drinking and singing bawdy rhymes around a small fire when Lira arrived. This group had been known to, occaisionally, gang rape and rob, but tonight dice and good company had sufficed for them. Nonetheless, when they saw Lira enter the alley, they wolf-whistled until realizing that it was Mezkyos' girl. Then they offered a quick apology and returned to their dice, playing more quietly than before.
-
-When Ikra had arrived, however, and they saw her glowing eyes, they fled at once. Beneath her maroon cloak, the vampiress wore an alien outfit of black leather. She did not intend to hide what she was tonight. In some cities, Ratul tried to keep their existence a secret, but it was only ever a matter of time before their hunger betrayed them, and the authorities or angry mobs would drive them away. The Brotherhood earned renown in their earlier years for their ruthless extermination of vampires in the Aestian Peninsula. However, here in Helyopol, the authorities protected the handful that lived within its walls. Ikra was foremost among them, and like the hideous mutant Laurus, she spoke for Nemon.
-
-Though most did not notice it, Lira had smelled the stench of death on Ikra as she had approached. It always accompanied the vampiress, and tonight was no different. Part of Lira wished that the Brotherhood would drive a bolt through Ikra's heart, here and now.
-
-"Before I do this," said Lira, "I need you to guarantee that this is what Nemon wants. It was he who had me sharing Mezkyos' bed in the first place, and now, suddenly, he's okay with Ilicia and Coscades murdering him? I thought Mezkyos was Nemon's top man in the city?"
-
-Ikra shrugged, smiling in her unnerving manner. She was beginning to hunger. "Perhaps Nemon is punishing Mezkyos for losing the Red Diamond. Perhaps he just finds his betrayal amusing. I cannot speak for our master's motives; I can only relay his messages. He is okay with Mezkyos dying tonight. You're not having second thoughts, are you dear?"
-
-"Of course not. You have no idea how much I loathe him. I'm glad for the opportunity."
-
-Ikra displayed her razor-teeth as she grinned in response. "I know you are, my sweet. That is why you did not ask me for a potion of moon-milk and wolfsbane, gently lulling him into unending sleep. No, you, asked for the particular paralytic extract which, when properly dosed--and I know you are an expert in such things--ensures the victim is at once lucid and immobile, and which does not bring death in itself. You would torment your lover before killing him."
-
-"He deserves it," said Lira. "He's not a good man. But then, none of us really are." She looked up to see Ikra's hungry eyes again. "Drink someone else. I have work to do tonight."
-
-Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in surprise. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
-
-⁂
-
-Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his Papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again.
-
-How he had screamed in fury, blaming every one of his lieutenants and underlings for their failure, how he cursed the gods he did not believe real, and the stars above in that night sky, and all the miserable people of Helyopol, when he had received news that the Boy Macander and his companions had killed twenty of his men. It had been the largest force he could muster without pulling guards off of key interests, without disrupting business, without exposing himself to a hundred new foes--a city drowning in avarice, desperation, and petty ambition to match his own. 
-
-Perhaps, he had thought on that disastrous night, he might work together with Ilicia and Coscades to bring all the gangs of Helyopol together against Aledonus, but that curious relic Naevius had brought him had them all afraid. Already they were delayed in delivering Nemon his tribute of child-sacrifices, and the red diamond's continued loss he would not tolerate.
-
-About a month ago, some hideous thing in scarlet robes--a denizen of the new Huporpol under Nemon--had delivered him a message from its master. As this abomination spoke, he could hear Nemon's voice in his head. He could all but see Nemon's grinning face, as though they occupied the same room, in his mind's eye. Ilicia and Mudi had been there with him. It was no hallucination.
-
-"I entrust the delivery of the *Heart of Chaos* to Mezkyos Ekganta, my viceregent in the City of the Sun," the abomination had said. "My pawn, Naevius, will arrive at your tavern and deliver the relic to you. You will secure it until a courier of mine arrives from Huporpol to take it to me. Know that it is precious to me, like a brother. Know that any failure on your part will be met with the most...severe...of punishments."
-
-Once Mezkyos' anger, following Aledonus' rescue of the children, had exhausted itself, he found that he had no hope left in him. He understood that he could not retrieve the red diamond. Fate had already decreed his doom, and now, as he remembered so again, he allowed himself a slight smile, and picked up the reed pen on his desk. He wetted its tip with ink, and upon the papyrus before him, he signed the promissory note, leaving Lira a fortune, that she might leave the city, and find a better life somewhere else.
-
-When Lira brought the jasmine tea, he rolled-up the papyrus and tied a bit of twine around it; then he took the unadorned white cup from her hands into his, and he drank. He saw then a flash of genuine joy alight in her eyes, and he was happy for her. Come morning, he would hand her the promissory note, and tell her to leave him and Helyopol behind forever.
-
-Then, someday very soon, he would face death. He wondered if when the moment came, he would try to run or hide or beg, or if he would accept it with a bravery he had never truly possessed. He wondered if anything other than oblivion awaited on the other side, and, should the tales the priests and commoners believed be true, how he might fare in the gray wastes of the Nedermundus. However, it was a tale his mother Yadri had told him as a child that most captured his imagination concerning the afterlife.
-
-He had asked her what happens to the dead after they die, for he had been very young then. She had laughed and assured him that the dead merely sleep and do not wake, and she encouraged her little boy to enjoy life while he could, but then, she told him another story, "Our people say that there is a desert in the next life, not unlike the one they live in, but far more vast. They say that in this ghastly desert, there is but one oasis, where a tribe of dog-men live, and the gods have there a grand tent where they judge all men. Thirst inevitably drives the dead to this oasis, and there, the dog-men share water and dates aplenty with any who visit, but they require all to go into the tent. 
-
-"Therein, one at a time, before the gods, the dog-men reach into the soul of the dead one, and extract his heart. Nalyos the Justiciar has in that tent a scale of gold. One platter is empty and upon the other is a single heron's feather. The dog-men place the dead one's heart upon Nalyos' scale, and only if the feather is found as heavy or heavier, will the dead one be permitted to stay in the oasis and share the gods' company. All others will be cast out, forever."
-
-Now that Mezkyos knew death to be so immanent, he saw no value in his long-hardened and heavy heart, even if his mother's tale were just a tale. Perhaps such a heart had earned him piles of gold, and the respect of thousands, and mansions and women and men to fill those mansions, but none of that would be weighed against his heart.
-
-He had used many people, hurt many people, killed many people. Perhaps if he died, that would suffice as payment to them, for all he had taken.
-
-His head ached, and a weakness suddenly overcame him. Mezkyos stood from his chair, and stumbled his way to the office's couch, and there he laid his head in Lira's lap. She wore her black stola tonight, trimmed in gold. She massaged his head and neck as his mother had long ago.
-
-"We never wanted any of this," he said. "I am sorry." And for a long while, he remembered his many sins, and spoke them aloud as Lira listened silently. 
-
-When the convulsions began to seize him, Lira held him tight, as best she could. Then his muscles locked in place, so that he could move only his eyes and his breath--and those just barely. He had ordered this upon other men, and so he knew what was happening, and he knew why.
-
-Lira spoke to him gently. "I have never loved you," she said, though she did not look at him, keeping her eyes fixed upon the candle on his desk. She sat in silence, as he stared up at her, his head still in her lap. She thought of what words might cut him deepest, but for all the rehearsals which had raced through her mind since Ilicia approached her with the idea, nothing seemed as though it would satisfy her. "I am sorry," she whispered without realizing.
-
-Then, she pushed Mezkyos to the floor and stood, drawing a dagger from her side. She rolled him onto his back, and sat by his side. He could only stare at her as she rose the blade above her head.
-
-"This is for Dareon," she said, and then plunged the dagger into his heart, and withdrew it. As his life gushed forth from him, he did not cease to look upon her blood-spattered face. She always had a strange sadness about her whenever she killed, and tonight was no different.
-
-Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast desert, and he would meet bygone friends and foes alike; Mezkyos would meet his mother Yadri, and Pharon, who was like an uncle to him. He would see Maxos Pikô, who had, more than any other, corrupted him. He would meet Mudi, the rival of his later years, and one-by-one they would enter the grand tent.
-
-A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
-
-⁂
-
-In Mezkyos' office, she had stashed a fresh dress. She removed her bloody garments, washed in Mezkyos' water basin, and put on the clean clothing. In a linen sack, she stored her stained black dress, along with what gold and silver coin and trinkets she could find in the office. Then, she departed the House of Delight.
-
-In heavy silence she sat at the window of a street eatery, not touching the hot food sitting on the counter before her, rain pounding the canvas canopy sheltering her. Lanterns in the kitchen, and two more hanging aside the window, made this place seem an island of warmth amid the half-moon night.
-
-Donning a large-hooded cloak, Ilicia took her seat next to Lira. She spoke softly, "Is it done?"
-
-Lira nodded, and Ilicia handed her a pouch of coin. She noticed the sudden presence of several bronze-helmed watchmen guarding them from the shadows. The cook offered Ilicia wine, or a meal, on the house, but she declined.
-
-"One last task, and you are forever free, Lira," Ilicia said.
-
-"Spit it out, and let's be done with all of this," Lira replied.
-
-"Our Ratulic friend sent an assassin to Gora on...unrelated...business, and there is very good reason to believe that a certain red gem is being kept on the island--a certain gem which would keep our city safe, which would keep us alive, Lira."
-
-"Where on the island is it?"
-
-"The Brotherhood are keeping it at the estate of one of their masters, an elder named Holtarna, according to Ikra's agent. At the very least, this estate will serve as a place to start."
-
-"You want me to retrieve it then?" Lira picked idly at her food with her fork.
-
-"I want you to retrieve it," Ilicia answered.
-
-"What makes you so sure it's there?"
-
-"Ikra's agent could feel the presence of something powerful, some artifact of immense preternatural energy. Frankly, I don't know what to make of that, but one of his victims was none other than Nereus Balbus. Who else would have taken the diamond, and where else could he have gone in the time since the robbery of Mezkyos' house? It is, admittedly, an estimate, but it is a good one, and we do not have the luxury of time."
-
-"What makes you think I can get it? Why not have one of Ikra's lackeys try? I'm just some girl."
-
-"Such modesty," said Ilicia, almost smiling, "the Ratul refuse; they do not fear Nemon's bandit army. They will likely join it should it arrive. No, Lira, you are the most talented thief and spy I know, and one of the few I trust."
-
-"You shouldn't trust me," Lira said.
-
-"Well, perhaps I should rephrase. It is not you that I trust; I trust no one. It is your motives. You want to survive; you want to be free; you like money. I can give you all of that...I just need one more little favor."
-
-For a while, Lira sat in silence, not responding. She didn't want to do this, not now especially. She just wanted to be left alone for a while. She wanted a little peace. "When's the ship for Gora leaving?" she asked.
-
-Ilicia could no longer contain her grin. "Oh Lira, what relief I feel already. There's a lembus waiting for you, already paid for, in the Kholenye Gabor Harbor; it will depart tonight, just as soon you arrive at it."
-
-Saying nothing more, Lira stood from her stool, and left her plate to grow cold. Then, she went home to pack her things for the trip.
+<!--Lucius chapter-->
 
 \
 \
-**Chapter XXIX**\
-26 Early Spring IA129
+**Chapter XXXIV**\
+01-02 Mid-Spring IA129
+
+Where the grasses ended, and pine trees began to sprout, in the hills beneath the Doro-Lyhevic Mountains, six prospectors came across hot springs in their search for gold over one hundred years ago. There, they established a hamlet, for the water was not too hot, and the climate not too cold, and it was a beautiful place. Other prospectors, miners, trappers, and lumbermen would stop by to bathe in the springs. When word spread of this spot, merchants and women began to arrive, and then after them, artisans and clerks. In time, the hamlet became a town of over two thousand, and it is to this day called Sela.
+
+After four days in the prairie, Phyebe, Naevius, Yokasteya, and Shemyr arrived at Sela, and passed through its palisade gates. Inside, sat buildings of brick and plaster, with tiled roofs--a town built in the Pounosian fashion. Its main avenue was broad, and lined with vendors and storefronts, all leading to the great bathhouse at the very center of everything.
+
+The party's first stop was one of the inns next to the bathhouse, but there they only purchased lodgings, and dropped-off their rucksacks and other belongings in their rooms, behind lock and key. Then, they proceeded to the bathhouse.
+
+It was a colonnaded square structure surrounding an open courtyard in which the hot springs lay. The party placed their clothing upon a long wall of wooden shelves; theirs sat side-by-side with those of other patrons, nothing to separate them save for numerals carved into the shelves. The bathhouse's staff promised to keep watch. 
+
+Then, they entered the courtyard, wrapped in large towels like robes, for the air was cold, and disrobed only at the very last moment, before entering the hot water. Though both men and women bathed in the springs, the Mirmic Monolatrists of Dora considered the Pounosian custom of social nudity immodest. Here in Sela, the wearing of bathing attire was mandatory, as per municipal law. The party had not come prepared for this, but instead had had to purchase briefs and breast wraps.
+
+Gardens, young pine trees and mountain flowers, adorned the courtyard, but most of it had been paved with stone tiles. Benches and tables lined the pools, where patrons might drink, eat, or read. On one such bench, situated next to a brazier, Naevius spotted a man receiving a massage from a young attendant.
+
+Naevius was smitten by the youth, and found him beautiful, and, at the same time, the youth reminded him of a student of his--a novice he had brought into the Brotherhood of the Forgotten Heart years ago named Xanthos. He had been the first of several; he had been the best. It had been Phyebe's idea. Once Master Carolus Aquavita had vouched for him, as a friend and mentor, the Brotherhood had entrusted Naevius with recruitment. He had shared with Phyebe during one of their many trysts, before she became a priestess, and he had thought little of it, but she had recognized an opportunity. And so, beginning with young Xanthos, Naevius began to groom a clique of his own within the Brotherhood.
+
+Yokasteya caught Naevius, lost in recollection, staring at the attendant, and teased him. She knew that his tastes were not exclusive to women, and had attended several symposia with him, where such desires were indulged, often introducing him to young men. "You know, Naeve," Yokasteya said, "even among the Monolatrists, it is not unheard of--not at all--that the company of bath attendants can be purchased for the right price."
+
+"Perhaps later, Yoa," Naevius replied. "The boy is handsome, but I did not mean to gawk. I became lost in memories. He reminds me of Xanthos, do you see the resemblance?"
+
+She squinted, and then smiled. "Ah, I think I see it now, yes. He was a lovely boy, kind-hearted, and always so considerate. He was so shy when you first brought him to the Kukô Nokhyom; it was adorable."
+
+"He was the first," Naevius said, idly allowing himself to slip back into memory. "The first of our infection of the Brotherhood, and, for now, the only one remaining among their ranks. The rest of our little coterie were with me when I...did what had to be done to the Macandri. He though, I did not want to risk his life that night; I couldn't bring myself to do it."
+
+She took hold of his arm, seeing the sorrow and confusion upon his face as he gazed skyward. "Do not think of such things. A hard journey awaits us tomorrow; tonight is for respite, for joy and beauty on the eve of trial."
+
+He willed himself to smile for her, to show her the confident fighter she knew him to be. "The Brotherhood teaches that leisure is as important as labor, even more-so, in a sense. For leisure is to remind the soul why it labors. It is wherein we affirm to the soul that life is worth living."
+
+"There are some things that they got right," Yokasteya said.
+
+"And so much that they got wrong," Naevius replied. "Their way of life is impossible. They think they can just bottle up desires, and meditate them or exercise them or pray them away. But it was so easy to shape traitors from that bottled-up desire. This error has now cost them everything."
+
+"The world will be better without them," Yokasteya said. "I've heard that they have beautiful chanting though, like what the priestesses in Dogor sing every dawn and dusk. I've heard that the wind would carry their voices through field and village, and fill the valley with their music."
+
+Naevius looked at her now. "That's hyperbole, but it's somewhat true." He remembered lauds with the other brothers, when ancient songs would break open their lips, and they would, together, greet the sun rising over the Daebariae. He recalled how their voices would become like strands of silk conjoining to form a single, elegant, chord, and how both he and his voice would melt away into the choir, and the brothers would become as one angelic singer. "I miss that much," he confessed.
+
+Seeing the pain return to his face, she said, "In time, in the Paradise-Dream, we will sing our own song."
+
+"I apologize, Yoa," Naevius said. "Today and tonight should not be about painful memories. They are a celebration. We are alive, and we are free. I intend to seize the night, and..." He started caressing her. "I hope you intend to join the fun."
+
+She nodded, biting her lip, but then Naevius withdrew from her. "But, for now," he said, "I need a hot bath, some wine, and a decent meal."
+
+And, with a giggle, Yokasteya left him to unwind.
+
+Later, the four companions sat at a table in the courtyard, their towels again donned. They shared a meal and a pitcher of wine. As they ate, an the others chatted, Phyebe considered the journey ahead. Before their departure, and more than once as they traversed the prairie, the party had considered its options. 
+
+The more well-traveled roads out of Dora, lines with inns and towns aplenty, would be expecting her, and they would be expecting her to be in disguise. She considered the risk of the authorities seeing through any deception she might conjure as too high. Alternatively, a long trek across the grasslands would avoid any checkpoints, but nomadic herdsmen and horse-borne bounty hunters would be looking for her. Across the Doro-Lyhevic Mountains, however, she had an ally--all but another student of Rahuq, and a fellow visionary. He had traveled the world, staying a year in Dorepol, before returning home to ascend his family's throne. This young man had recently succeeded his father as the turnish of Azor--the ruler of a city and a lake.
+
+The journey to the shores of Lake Azor was not without its risks. They would have to hike for thirteen or fourteen days through obscure mountain paths. And in the mountains, winter had not yet ended; this served as both blessing and curse. Lastly, the Doran Zealots made camp in these mountains, from which they raided both herdsmen on the Doran side and farmers on the Lyhevic. 
+
+Naevius, who had traveled these mountains in the course of his work for the Brotherhood, however, knew a path by which they could avoid the Zealots, who preferred to stay in the more resource-rich valleys. They were unlikely to search higher paths. Having brought abundant money, Phyebe was sure that they could buy the food and supplies needed for the journey.
+
+"Aren't the Zealots still led by Rozô Nepos?" Yokasteya inquired, shaking Phyebe from her thoughts. "I thought him your ally, Phyebe; why should we be so worried about them?"
+
+"An ally of convenience, love," Phyebe replied. "There's no telling what he will do once he realizes I'm the Doran government seeks my arrest."
+
+"Make no mistake," Shemyr said, "Rozô's Zealots, for all their religious and nationalistic pretense, are just common bandits, as opportunistic and cruel as any other."
+
+"Cruel indeed," said Naevius. "They've tortured children, just to demoralize their opponents. They're particularly fond of rape. I've had run ins, and...it would be best if we did not."
+
+"Yikes. Okay, okay, just asking," chuckled Yokasteya. "He just seemed, so...normal...back at the Kukô Nokhyom. But then, I never took him on as a client..."
+
+"Of course, I know it was just a question," Phyebe said, "And I was just clarifying. Sorry to scare you, love. It should be trivial to avoid them; Naevius knows the mountain paths."
+
+⁂
+
+Deep into the night, Naevius awoke suddenly. A terrible cold seized his heart, and burned its flesh. He had slept almost dreamlessly after the evening of excess, but just before awakening, he saw a glimpse of the late Helena Macander, her skin as ivory, her countenance still and passionless, and yet he could feel...no, he knew, the otherworldly depth of her hatred for him. Even now, as he sat up in his bed, that bath attendant sleeping at his side, he believed in earnest that she had not yet departed. And in both his mind and heart he understood, in the same way that one understands that he is himself, that he was damned.
+
+How he hated her; how he hated that family. "You are dead, witch," Naevius said under his breath, hissing more than whispering. He felt the pit in his gut; he needed something in him, anything--food, wine, amber. He looked about the spacious room that they had rented, illuminated by moonlight and the embers in the fireplace.
+
+Yokasteya slept peacefully, in the arms of some young man she had met at the bathhouse, whose name Naevius had not bothered to remember. Shemyr had joined them for a while, but preferred quiet evenings, and Naevius recalled his leaving early for a room of his own. Phyebe, however, who had very much partaken of their revelries, was also absent.
+
+Naevius stood, and made his way across a floor strewn with their rucksacks and their clothes to a corner table where some scraps of cheese and fruit, and his goblet, remained. Silently, he fed himself, and then drank the dregs of what wine remained. Nonetheless, they comforted him--a reminder that he yet lived.
+
+However, he hungered for more. So, he dressed and departed the room, careful not to wake the others as opened and closed the door. He would find some tavern, and forget, all over again, that flash of a nightmare and the lady Helena. In the inn's hallway, he secured his cloak's broche, and in the near-empty lobby, he spotted Phyebe, sitting upright on a couch, reading from a scroll. He went to her, and sat across from her.
+
+"Still up?" Naevius asked as a sort of greeting.
+
+"I slept enough." Phyebe rolled closed the scroll, and smiled at Naevius. "You know I have never needed much sleep."
+
+"I guess I woke up too then," he said. 
+
+She could see the pain, poorly hidden, upon his face. "What's wrong?" she asked.
+
+"Just growing pains," he said. "Ghosts of the past, prodding me. Nagging doubts in the back of my mind."
+
+"It seems that no matter what path we choose, we doubt. You doubted as a Brother of the Forgotten Heart. Now, you doubt as their enemy. Certainty is a rare gift, but Naevius, dear, this pain will pass. In time, you will heal."
+
+"I believe that, I do, Phyebe," Naevius said. "Don't worry about me. I'm...peckish...thinking of finding a tavern. Would you care to join me on a nighttime walk about the town?"
+
+"Naeve," Phyebe said, locking eyes with him, "Your role, in the great things we have yet to do, is vital. I need you, and I love you more than anything. Don't doubt any of that." She could see the tension in his shoulders ease, the worry in his eyes still, as she spoke. "Let us walk under the stars, and if you truly are hungry, we will eat."
+
+She interlocked her arm with his as they left the inn. The streets of Sela were empty, save only for the occasional cart, and the splendor of the heavens shone above them. The Nube Diorum, the Cloud of the Gods, flowed across the night sky, like a river of light. And the thousand thousand sparkling homes of the Paradise-Dream seemed as though they looked upon Mundus, upon Naevius and Phyebe, serene. And for the rest of that night, Naevius was happy enough.
+
+\
+\
+**Chapter XXXV**\
+01 Mid-Spring IA129
 
 Blood, old and dry, like rust, stained every surface of the foul room. He could feel it against his bare feet. The air held a sour, rancid taste. His hands bound by iron, four men--including Pecunio--led Aledonus into the chamber's center. They hung the chain between his cuffs on a heavy chain, descending from the cieling, and when their hands released him, he fell to his knees. By means of a mechanism behind him, which he could not see for he had been blindfolded, they raised the chain until he could only just barely touch the floor if he extended his toes downward.
 
@@ -1433,8 +1561,8 @@ Lucius told him, and for the next half-hour, the jailer detailed what had happen
 
 \
 \
-**Chapter XXX**\
-30 Early Spring IA129
+**Chapter XXXVI**\
+01 Mid-Spring IA129
 
 "All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, matriarch of all Macandria, followed him into the Consilium Chamber.
 
@@ -1574,163 +1702,8 @@ Then, Lancus napped.
 
 \
 \
-**Chapter XXXI**\
-01-02 Mid-Spring IA129
-
-Where the grasses ended, and pine trees began to sprout, in the hills beneath the Doro-Lyhevic Mountains, six prospectors came across hot springs in their search for gold over one hundred years ago. There, they established a hamlet, for the water was not too hot, and the climate not too cold, and it was a beautiful place. Other prospectors, miners, trappers, and lumbermen would stop by to bathe in the springs. When word spread of this spot, merchants and women began to arrive, and then after them, artisans and clerks. In time, the hamlet became a town of over two thousand, and it is to this day called Sela.
-
-After four days in the prairie, Phyebe, Naevius, Yokasteya, and Shemyr arrived at Sela, and passed through its palisade gates. Inside, sat buildings of brick and plaster, with tiled roofs--a town built in the Pounosian fashion. Its main avenue was broad, and lined with vendors and storefronts, all leading to the great bathhouse at the very center of everything.
-
-The party's first stop was one of the inns next to the bathhouse, but there they only purchased lodgings, and dropped-off their rucksacks and other belongings in their rooms, behind lock and key. Then, they proceeded to the bathhouse.
-
-It was a colonnaded square structure surrounding an open courtyard in which the hot springs lay. The party placed their clothing upon a long wall of wooden shelves; theirs sat side-by-side with those of other patrons, nothing to separate them save for numerals carved into the shelves. The bathhouse's staff promised to keep watch. 
-
-Then, they entered the courtyard, wrapped in large towels like robes, for the air was cold, and disrobed only at the very last moment, before entering the hot water. Though both men and women bathed in the springs, the Mirmic Monolatrists of Dora considered the Pounosian custom of social nudity immodest. Here in Sela, the wearing of bathing attire was mandatory, as per municipal law. The party had not come prepared for this, but instead had had to purchase briefs and breast wraps.
-
-Gardens, young pine trees and mountain flowers, adorned the courtyard, but most of it had been paved with stone tiles. Benches and tables lined the pools, where patrons might drink, eat, or read. On one such bench, situated next to a brazier, Naevius spotted a man receiving a massage from a young attendant.
-
-Naevius was smitten by the youth, and found him beautiful, and, at the same time, the youth reminded him of a student of his--a novice he had brought into the Brotherhood of the Forgotten Heart years ago named Xanthos. He had been the first of several; he had been the best. It had been Phyebe's idea. Once Master Carolus Aquavita had vouched for him, as a friend and mentor, the Brotherhood had entrusted Naevius with recruitment. He had shared with Phyebe during one of their many trysts, before she became a priestess, and he had thought little of it, but she had recognized an opportunity. And so, beginning with young Xanthos, Naevius began to groom a clique of his own within the Brotherhood.
-
-Yokasteya caught Naevius, lost in recollection, staring at the attendant, and teased him. She knew that his tastes were not exclusive to women, and had attended several symposia with him, where such desires were indulged, often introducing him to young men. "You know, Naeve," Yokasteya said, "even among the Monolatrists, it is not unheard of--not at all--that the company of bath attendants can be purchased for the right price."
-
-"Perhaps later, Yoa," Naevius replied. "The boy is handsome, but I did not mean to gawk. I became lost in memories. He reminds me of Xanthos, do you see the resemblance?"
-
-She squinted, and then smiled. "Ah, I think I see it now, yes. He was a lovely boy, kind-hearted, and always so considerate. He was so shy when you first brought him to the Kukô Nokhyom; it was adorable."
-
-"He was the first," Naevius said, idly allowing himself to slip back into memory. "The first of our infection of the Brotherhood, and, for now, the only one remaining among their ranks. The rest of our little coterie were with me when I...did what had to be done to the Macandri. He though, I did not want to risk his life that night; I couldn't bring myself to do it."
-
-She took hold of his arm, seeing the sorrow and confusion upon his face as he gazed skyward. "Do not think of such things. A hard journey awaits us tomorrow; tonight is for respite, for joy and beauty on the eve of trial."
-
-He willed himself to smile for her, to show her the confident fighter she knew him to be. "The Brotherhood teaches that leisure is as important as labor, even more-so, in a sense. For leisure is to remind the soul why it labors. It is wherein we affirm to the soul that life is worth living."
-
-"There are some things that they got right," Yokasteya said.
-
-"And so much that they got wrong," Naevius replied. "Their way of life is impossible. They think they can just bottle up desires, and meditate them or exercise them or pray them away. But it was so easy to shape traitors from that bottled-up desire. This error has now cost them everything."
-
-"The world will be better without them," Yokasteya said. "I've heard that they have beautiful chanting though, like what the priestesses in Dogor sing every dawn and dusk. I've heard that the wind would carry their voices through field and village, and fill the valley with their music."
-
-Naevius looked at her now. "That's hyperbole, but it's somewhat true." He remembered lauds with the other brothers, when ancient songs would break open their lips, and they would, together, greet the sun rising over the Daebariae. He recalled how their voices would become like strands of silk conjoining to form a single, elegant, chord, and how both he and his voice would melt away into the choir, and the brothers would become as one angelic singer. "I miss that much," he confessed.
-
-Seeing the pain return to his face, she said, "In time, in the Paradise-Dream, we will sing our own song."
-
-"I apologize, Yoa," Naevius said. "Today and tonight should not be about painful memories. They are a celebration. We are alive, and we are free. I intend to seize the night, and..." He started caressing her. "I hope you intend to join the fun."
-
-She nodded, biting her lip, but then Naevius withdrew from her. "But, for now," he said, "I need a hot bath, some wine, and a decent meal."
-
-And, with a giggle, Yokasteya left him to unwind.
-
-Later, the four companions sat at a table in the courtyard, their towels again donned. They shared a meal and a pitcher of wine. As they ate, an the others chatted, Phyebe considered the journey ahead. Before their departure, and more than once as they traversed the prairie, the party had considered its options. 
-
-The more well-traveled roads out of Dora, lines with inns and towns aplenty, would be expecting her, and they would be expecting her to be in disguise. She considered the risk of the authorities seeing through any deception she might conjure as too high. Alternatively, a long trek across the grasslands would avoid any checkpoints, but nomadic herdsmen and horse-borne bounty hunters would be looking for her. Across the Doro-Lyhevic Mountains, however, she had an ally--all but another student of Rahuq, and a fellow visionary. He had traveled the world, staying a year in Dorepol, before returning home to ascend his family's throne. This young man had recently succeeded his father as the turnish of Azor--the ruler of a city and a lake.
-
-The journey to the shores of Lake Azor was not without its risks. They would have to hike for thirteen or fourteen days through obscure mountain paths. And in the mountains, winter had not yet ended; this served as both blessing and curse. Lastly, the Doran Zealots made camp in these mountains, from which they raided both herdsmen on the Doran side and farmers on the Lyhevic. 
-
-Naevius, who had traveled these mountains in the course of his work for the Brotherhood, however, knew a path by which they could avoid the Zealots, who preferred to stay in the more resource-rich valleys. They were unlikely to search higher paths. Having brought abundant money, Phyebe was sure that they could buy the food and supplies needed for the journey.
-
-"Aren't the Zealots still led by Rozô Nepos?" Yokasteya inquired, shaking Phyebe from her thoughts. "I thought him your ally, Phyebe; why should we be so worried about them?"
-
-"An ally of convenience, love," Phyebe replied. "There's no telling what he will do once he realizes I'm the Doran government seeks my arrest."
-
-"Make no mistake," Shemyr said, "Rozô's Zealots, for all their religious and nationalistic pretense, are just common bandits, as opportunistic and cruel as any other."
-
-"Cruel indeed," said Naevius. "They've tortured children, just to demoralize their opponents. They're particularly fond of rape. I've had run ins, and...it would be best if we did not."
-
-"Yikes. Okay, okay, just asking," chuckled Yokasteya. "He just seemed, so...normal...back at the Kukô Nokhyom. But then, I never took him on as a client..."
-
-"Of course, I know it was just a question," Phyebe said, "And I was just clarifying. Sorry to scare you, love. It should be trivial to avoid them; Naevius knows the mountain paths."
-
-⁂
-
-Deep into the night, Naevius awoke suddenly. A terrible cold seized his heart, and burned its flesh. He had slept almost dreamlessly after the evening of excess, but just before awakening, he saw a glimpse of the late Helena Macander, her skin as ivory, her countenance still and passionless, and yet he could feel...no, he knew, the otherworldly depth of her hatred for him. Even now, as he sat up in his bed, that bath attendant sleeping at his side, he believed in earnest that she had not yet departed. And in both his mind and heart he understood, in the same way that one understands that he is himself, that he was damned.
-
-How he hated her; how he hated that family. "You are dead, witch," Naevius said under his breath, hissing more than whispering. He felt the pit in his gut; he needed something in him, anything--food, wine, amber. He looked about the spacious room that they had rented, illuminated by moonlight and the embers in the fireplace.
-
-Yokasteya slept peacefully, in the arms of some young man she had met at the bathhouse, whose name Naevius had not bothered to remember. Shemyr had joined them for a while, but preferred quiet evenings, and Naevius recalled his leaving early for a room of his own. Phyebe, however, who had very much partaken of their revelries, was also absent.
-
-Naevius stood, and made his way across a floor strewn with their rucksacks and their clothes to a corner table where some scraps of cheese and fruit, and his goblet, remained. Silently, he fed himself, and then drank the dregs of what wine remained. Nonetheless, they comforted him--a reminder that he yet lived.
-
-However, he hungered for more. So, he dressed and departed the room, careful not to wake the others as opened and closed the door. He would find some tavern, and forget, all over again, that flash of a nightmare and the lady Helena. In the inn's hallway, he secured his cloak's broche, and in the near-empty lobby, he spotted Phyebe, sitting upright on a couch, reading from a scroll. He went to her, and sat across from her.
-
-"Still up?" Naevius asked as a sort of greeting.
-
-"I slept enough." Phyebe rolled closed the scroll, and smiled at Naevius. "You know I have never needed much sleep."
-
-"I guess I woke up too then," he said. 
-
-She could see the pain, poorly hidden, upon his face. "What's wrong?" she asked.
-
-"Just growing pains," he said. "Ghosts of the past, prodding me. Nagging doubts in the back of my mind."
-
-"It seems that no matter what path we choose, we doubt. You doubted as a Brother of the Forgotten Heart. Now, you doubt as their enemy. Certainty is a rare gift, but Naevius, dear, this pain will pass. In time, you will heal."
-
-"I believe that, I do, Phyebe," Naevius said. "Don't worry about me. I'm...peckish...thinking of finding a tavern. Would you care to join me on a nighttime walk about the town?"
-
-"Naeve," Phyebe said, locking eyes with him, "Your role, in the great things we have yet to do, is vital. I need you, and I love you more than anything. Don't doubt any of that." She could see the tension in his shoulders ease, the worry in his eyes still, as she spoke. "Let us walk under the stars, and if you truly are hungry, we will eat."
-
-She interlocked her arm with his as they left the inn. The streets of Sela were empty, save only for the occasional cart, and the splendor of the heavens shone above them. The Nube Diorum, the Cloud of the Gods, flowed across the night sky, like a river of light. And the thousand thousand sparkling homes of the Paradise-Dream seemed as though they looked upon Mundus, upon Naevius and Phyebe, serene. And for the rest of that night, Naevius was happy enough.
-
-⁂
-
-The party spent much of their second day in Sela--until mid-afternoon--purchasing supplies and otherwise preparing for their trek. They purchased a mule and loaded it with enough smoked meat, cheese, flour, dried fruits and vegetables, nuts, and lard to comfortably feed them for the next two weeks. They also purchased tents, blankets, weapons, rope, plenty of warm clothing, and a myriad of other small items. And none of it was cheap, nonetheless, Phyebe had spent not even a fifth of the money she carried.
-
-She had awaken on a strange rooftop, on a makeshift bed, formed of a Lyhevic cotton rug and a few sacks of flour serving as pillows, in her paramour's arms. After their stroll about the town, they had passed through some tavern--where Naevius did not eat--and up winding stairs to the roof of a four-story apartment building. There, they smoked hashish, and then fell asleep, stargazing, idly chatting and telling little jokes. 
-
-When the sun first pulled her from sleep, she cringed, and threw her cloak over her eyes, and slept some more. And when she awoke again, she gently freed herself from Naevius' arm, gathered her things, and left for the agora. There, she first visited a money changer's stall. Flanked by two heavy-set and muscular guards, the money changed himself sat quietly and attentively. He had the wiry gray hair and sagging eyes of an elderly moktoyos, and he wore the flat-topped hats that faithful Monolatrist men wore. When Phyebe placed before him a bar of blood-red orichalcum, he gazed upon it in surprise and awe. Then, he looked at Phyebe.
-
-"High-Priestess Khara," he said with a bow of his head. "You honor our town."
-
-Phyebe worried that, somehow, news of her disavowal by the Moktoyoy Assembly or of her pending arrest had reached this old money changer's ears. She forced herself to respond, as naturally as possible; there was no could know yet. "The honor is mine," she said.
-
-With the hint of a smile, he placed the bar on a scale, and then, after taking note of its weight, tested the material for authenticity. Afer a while, he asked, "Would you prefer gold coins or promissory notes?" He made sure to show her a stamp bearing the seal of the Eksyebu Merchants' Association, to assure her that his notes would not be mere scraps of parchment.
-
-"Gold, please," she replied. While he wrote something in his ledger, he said, "Unusual seeing you away from Dogor without much of a retinue. If it is none of my business, Holiness, please just say so, but I must confess my curiosity. What brings you to Sela?"
-
-Phyebe did not like the question, and feared he would send immediate word to the Doran authorities of her visit to this town. "A short get-away with some dear friends, nothing more," she said.
-
-Once again, the money changer offered only that hint of a smile before disappearing into the building behind his stall. When he eventually emerged, he did so with a third guard. Larger than the others, this guard gave her a blank stare as he approached. Phyebe panicked for a moment, her body twitched, readying her to run, but then she saw the pouch of coin in his hand and calmed.
-
-"Be careful," the money changer said, "it's heavier than it might look." The guard placed it on the stall's counter and then returned to the building, saying not one word.
-
-Phyebe took the gold, put it in her rucksack, and then politely bid the money changer farewell. She returned to the inn, where her companions--including Naevius--ate breakfast.
-
-⁂
-
-They departed Sela by its eastern gate. A road of brick soon gave way to a winding dirt path, still wide enough and smooth enough for an oxcart to pass over it. In a logging hamlet this dirt road terminated, and the party, following Naevius, walked into the forest, trodding upon an endless bed of wet leaves, behind a lumberman's hut and his wife's chicken pen.
-
-The further they walked, the thicker the forest grew, and not just the trees, but the coiling underbrush and lichen-stained rocks and gnarled, exposed roots, all of which interrupted their path. As slowly as a crawling babe, the party hiked ever uphill, until the sun's light faded nearly to pitch black. On the flat of a large boulder which jutted outward from the mountain slope, Naevius and Phyebe set-up one tent, and Shemyr and Yokasteya set-up the other. They tied their mule to a sturdy tree.
-
-Instead of driving tent pegs into the ground, they weighed down their supporting ropes with heavy rocks. They ate a simple but gratifying meal around a short-lived fire, and then they slept until the dawn. Thus ended the first day of their trek, and the second was not so different, though it was much longer. 
-
-On the second night, they camped at the edge of a small meadow, where a goatherd grazed his animals. They made no effort to hide themselves, and the goatherd made no effort to speak to them, though the two stared at one another a while under the twilight sky. 
-
-Yokasteya massaged and warmed her feet by the campfire. Nicks covered her hands and arm, from when they had to squeeze by a thorny shrub, and her toes were red and a little swollen; she had not walked so much in a long time. Phyebe and Shemyr were in similar condition. All of them ached everywhere, from the neck on down. Such trials, annoying though they were, enhanced the comfort of their evenings and even the savoring of their food. And so, none complained.
-
-As the third night approached, the party selected a relatively flat spot, not far from a stream, to set-up camp. The sun had only just set, and plenty of dusklight yet remained. Yokasteya and Shemyr took the mule to the stream. As the animal drank and rested, the two idly chatted, and then they smelled a rancid scent and heard a piercing and bestial scream.
-
-On the other side of the narrow, shallow creek, a *kobalos* faced them, swinging a wooden club wildly about the air as he screeched. It vaguely resembled a short and stout man, more hairless than most beasts, but its skin had a grayish-pink and sickening hue. It shined slightly, smeared, as was their way, in the raw fat of some dead creature. Its bulging muscles signified a might which exceeded that of most men, and were it not wielding a club, it might walk on its knuckles. 
-
-For a moment, only a moment, Shemyr and Yokasteya watched it, paralyzed. Shemyr let go of the mule's reins and backed away. Then, Yokasteya did likewise. When the beast saw the terror in their eyes, he paused his screaming only to smile cruelly at them; they saw an almost man-like joy flash in its black eyes.
-
-When the kobalos began to charge them, water splashing as it crossed the stream, Shemyr scrambled for his crossbow. Yokasteya ran away, drew her khopesh, and wished that she had her buckler and stronger armor. She had faced a kobalos before, in the arena, years ago, but that one had been younger and smaller, and she had had all of her armaments, and had not been surprised by it.
-
-The mule tried to run too, but the kobalos had chosen it as its target. With powerful legs, it pounced upon the mule, clubbing its head. Soon thereafter, the mule fell, dragged to the ground by its hunter. It began to rummage through the party's saddlebags, forcing them open by pulling and biting at the leather straps. 
-
-From behind a tree, Shemyr loosed a bolt, striking the kobalos' chest. It shrieked again, reeling in sudden pain, and then it set its eyes upon Shemyr, enraged. It put down the haunch of smoked meat it had been ravenously feeding on, and proceeded to charge the eunuch.
-
-Shemyr ran again, immediatelty abandoning all hope of reloading in time. However, as he ran, he could not resist the urge to look back, to know how close the beast was, and in doing so, he stumbled. The kobalos climbed atop him and bared its large, yellow teeth. As it raised the club to kill Shemyr, however, Yokasteya sliced open its arm with her khopesh. It dropped the club, and turned to face his new foe.
-
-Yokasteya swung again, creating another gash in the kobalos' arm, which it had raised to defend itself. Though it screamed in pain, the beast did not relent, but became determined to fight for its life. It charged her, diving low, and grabbed her leg. It threw her thusly to the ground, and then gripped her sword arm so tightly, that she cried out, and released her khopesh; it had fractured her forearm. Then the kobalos began to yank at her arm, intent on ripping it from its socket, and that it accomplished.
-
-She began to plead with the kobalos, knowing it would not care; yet still, she begged it for mercy. And then, much to her surprise, it darted off, back across the creek and into the brush, leaving a trail of blood behind it.
-
-Yokasteya cried, relief mixed with mind-shatterring pain. She heard Shemyr say something about fetching the others, and she hated him then for leaving her alone on the forest floor. In time, however, he returned with Phyebe and Naevius, who reset her arm, and then bound it to a stick, bandaging it tightly. He held her, and, by the campfire, helped her bring some herbal brew to her lips, to deaden the pain. When she had sufficiently regained her strength, he cooked for her griddle cakes, sweetened by butter and honey.
-
-As Yokasteya ate, she saw Phyebe, sitting across from her, on the other side of the fire. Her blue eyes stared anxiously into the darkening night, and she responded to everything Yoa said to her tersely, though she tried to remain polite and pleasant. Earlier, she and Naevius had fought over the corpse of the mule, and though she had eventually relented, and apologized to him for her temper, for the rest of the evening, nothing he said could ease her worry. She did not eat that night.
-
-\
-\
-**Chapter XXXII**\
-27 Early Spring IA129
+**Chapter XXXVII**\
+02 Mid-Spring IA129
 
 Atop the limestone steps which led up to the Citadel-Palace's grand entrance, at the edge of the now-crowded Square of Zophye, in the shadow of gargantuan columns of black marble, arcane guardian-warriors carved at its capital, the judgement seat of the governor sat empty. The Lyhevic spearmen--provincial auxiliaries and palatial guards--stood at its side, and so did Procurator Vares. In two rows of chairs to the governor's right, sat the twelve aristocratic jurors, each hand-picked by Ilicia, though the magistrate entrusted with selecting juries claimed that they had been drawn by lot.
 
@@ -1852,77 +1825,15 @@ And then she left him. He tried to reach out, and hold on, but she had gone alre
 
 \
 \
-**Chapter XXXIII**\
-27 Early Spring IA129
+**Chapter XXXVIII**\
+02 Mid-Spring IA129
 
-Before dawn broke on the day of Aledonus' trial, Lucius, dressed in tunic, trousers, and boots of dark blue wool, secured a mask to his face, and pulled a hood over his head. With the help of a ladder, he surmounted the wall, and the shards of glass spread atop it, which surrounded Pecunio's house in Helyopol's Stadium District. He had come to learn that Pecunio worked late, and slept by day; so he had chosen this hour to break in. Lucius dropped gently into the courtyard, upon a bed of daisies, and though the sound made was slight, a drover's mastiff curiously followed it, and spotted the dark outline of Lucius. He growled lowly.
-
-Lucius pulled a vial from his pouch and uncorked it, and poured its contents upon a nearby shrub. The mastiff became at once fascinated with the plant, and Lucius slid by ignored. Once inside, he closed the door to the house, trapping the dog outside, and proceeded to look around. 
-
-The house consisted of four rooms surrounding a central atrium, which, beyond the pool in its center and the shrine to Naliarus in a corner, sat unadorned. In place of frescoes, simple rectangular geometries decorated the walls, painted maroon and dark green. The floor was checkered granite, black and white. The house, illuminated by a pair of hanging, tricorn, lamps, was clean and orderly. The single couch in the atrium, by the pool, showed no signs of use. No family portraits hung on the walls. No melted wax sat upon the shrine, the candles were fresh and never-burnt.
-
-Lucius peeked into a room, making his way across the atrium silently. This was Pecunio's study. He searched it. Along with ink and quill, scattered papyri and parchments laid on his desk, and yet more in its drawers. Much of it was correspondence related to his work. Other letters were those a once-betrothed had written him while he had campaigned in Thur. Pecunio had served in Legio IV; Lucius and Aledonus had served in Legio XVIII. All three of them had served in the noble cavalry. 
-
-Among the scrolls and codeces Lucius spotted in the study, he found classic works of literature and collections of poetry. There was, of course, a fine edition of the *Redemption of Heror*, as well as an account of the Great Nereorum War by an Amorian horseman, and a copy of the mystical poems of Saint Theraye, Archoness of Trapol. He had many books of myth and history, and of the military sciences, as well as plays both old and new. His tastes in reading material overlapped not a little with Alé's.
-
-What Lucius did not find anywhere in the study was the primary object of his search. So, he proceeded to the bedroom. There were two bedrooms in the house, but only one had been furnished; the other, Pecunio used as a storeroom. Within the bedroom, upon a pillar in the corner, stood a statuette of marble--a woman attired in loosely draped cloth, a breast exposed, the flower-crown of the goddess Nimfe upon her head, but the statuette's detailed likeness bore a striking resemblance to the lady Ilicia.
-
-In the drawer of the small table by the bed, Lucius found what he sought. The vial of moonmilk. Aside it, he saw the silver figurine of Draconus Miles--the Soldier Draconus--which legionaries who had demonstrated exceptional courage in battle were awarded. Lucius sighed, and lamented that he now counted this man as his enemy. He pulled a small leather bag, tightly-bound shut, from his pouch. He carefully emptied the white powder within into the moonmilk. Pecunio would not taste a thing, and then, he would not feel a thing.
-
-Then, Lucius heard the house's front door unlock and open. He slid under the bed to hide. He heard footsteps in the atrium, and then, for a while, he heard nothing at all. Moving as quietly as Lucius had, Pecunio suddenly entered his bedroom. He held a gladius in his hand. Lucius, steadily, very slowly, drew his own dagger from his belt. He wondered if he had left a drawer open in the study, or had forgotten to put back a scroll. Perhaps some neighbor had seen him climb into the courtyard and warned Pecunio as he approached his home.
-
-From the yard, the mastiff barked, and Pecunio left the bedroom. This would be Lucius' only change, as soon as Pecunio exited the room, he crawled out from under the bed. He rushed out to the atrium. He saw Pecunio's back, as he approached the courtyard door and began to open it. Lucius darted to the front door. He unlatched its lock.
-
-"Stop!" he heard Pecunio yell.
-
-Lucius turned the handle of the door; he heard splashing into the atrium pool behind him. He leaned back as he opened the door, dawn's first light poured in, and as he prepared to run out, a hand grabbed his hood and, by it, threw him back into the house. The door closed hard. Lucius fell into the pool, and dropped his dagger somewhere in its water. Pecunio stood over him, sword in hand.
-
-"Who are you?" Pecunio demanded. At the same, moment, Lucius sprung to his feet, clothing drenched, and curled his hands into fists. Pecunio smirked then. "You're one of Macander's friends. Here to kill me?"
-
-"Do you plan on torturing Aledonus?" Lucius asked.
-
-Pecunio nodded. "Such are my orders."
-
-"Then, yes, I have come to kill you." Lucius kicked water at Pecunio as he lunged forward and, avoiding the gladius, tackled his foe to the ground. Lucius immediately stuck his thumbs into Pecunio's eyes, and although Pecunio thrust his blade into Lucius' side, it could not penetrate the padded armor vest he wore under his clothes.
-
-Pecunio screamed as he felt the pressure and pain quickly amassing on his eyes. He dropped the gladius, and tried in vain to wrap his hands around Lucius' throat, or grab his ears, or claw blindly at his face. At last, he grasped Lucius' wrists and, with all the will and strength he could muster, he began to pry them off of him. Everything he had, adrenaline pulsing throughout his body, augmenting him, and he felt the slight relief of pressure from his eyes. Then, Lucius' strength gave away and released his face.
-
-He then felt a sudden crushing pain in his groin. Pecunio could barely see--a blurry sliver of vision. He a gleam of sharp light, and the vague outline of his gladius, poised above him. As Lucius thrust down, Pecunio threw up his arms to block, but this only slow the blade as his inched toward his heart. Again, he put all his power into pushing Lucius back, but the earlier effort had drained him some. He panicked as he felt his strength slowly failing him.
-
-As his vision returned just a little more, Pecunio saw Lucius lift himself to pump the gladius downward into one, final, killing thrust. It was at this precise moment that Pecunio knocked the sword aside and, with his leg, forcibly rolled Lucius onto his back, and began to half-blindly punch and grab at him.
-
-Lucius tried to buck Pecunio off of him, but to no avail. Pecunio at last took hold of his enemy's hair and slammed the back of his head repeatedly into the granite floor, until Lucius stopped moving.
-
-When he caught his breath, Pecunio stood. He leaned against one of the pillars that cornered the atrium pool, and saw that Lucius still drew breath, though unconscious. He might awake in minutes, and so Pecunio went into his storeroom to grab rope. He hog-tied Lucius, and then dragged him into the study, and locked him in there. Pecunio left his house and paid a couple of boys to find and fetch for him Gaius the Thinker.
-
-In the thirty minutes it took for Gaius to arrive, Pecunio did not hear a single sound coming from his study.
-
-When Gaius did arrive, a strong-slave in tow, Pecunio led them into the study. Lucius remained breathing but unconscious. Gaius examined him. He said to Pecunio, "He is comatose. You won't be getting anything out of him, ever. In a few days, he will die."
-
-"Who is he? Is he one of Aledonus' companions?" Pecunio asked.
-
-Gaius nodded. "Yes. Lucius Raquilus; the one Mudi kidnapped on the day of his death."
-
-"Are you certain there's no chance he will come to? Ilicia would likely appreciate the opportunity to interrogate him."
-
-"I am positive. As a matter of fact, I know certain...students of anatomy...that would be very interested in a body like this one, still living yet effectively dead. They would pay for such a body, and I would happily split the proceeds with you fifty-fifty. What do you say, Pecunio?"
-
-Pecunio agreed with a nod. He trusted Gaius to follow through with his word, and beyond that, didn't care that much. Gaius' strong-slave slung Lucius over his shoulder and left with his master.
-
-Exhausted, Pecunio let his mastiff back inside, cleaned himself up, cleared the ladder from his courtyard's back wall, and double-checked the lock on his front door before retreating to his bedroom. By dusk, he would have to return to the House of the Justiciar and, if Aledonus had, by some miracle, opted not to obey Ilicia's demands, continue and instenify the torment he had inflicted on him the day before.
-
-He laid in his bed, and though he yearned for sleep, his body proved restless. Hazy memories of cutting flesh, of mutilating genitalia, of seering skin, and prying nails from digits, accosted him. He imagined, or perhaps saw, in his mind's half-asleep eye, a vision of the goddess Nimfe. Of Ilicia. She was engulfed in a heavenly aura and possessed an angelic beauty, and yet her countenance, while stunning to behold, stood cold and unmoving. At her side, Naliarus, the god whom he had sworn to serve as priest, stood with a celestial host at his back. The thought occurred to him, like a voice, that every cruelty he had inflicted upon another, he would have to endure in the Nedermundus. He bolted up, fully awake, then.
-
-Clarity returning to his mind, he understood such visions as nothing more than the arbitray motions of his imagination as he slipped into slumber. He did not relish his dark work, but Helyopol had treated him well. He had worked hard to earn his place here, and he would do *anything* to keep it safe. This Aledonus, these Macandri, led ever by delusions and powerlust, threatened everything. 
-
-Pecunio had served in Thur, and had heard, on occaision, of the exploits of Aledonus and Arcturus, and of the Brotherhood legionaries. Weeks ago, the crowds in the Square of Zophye had laughed at the promises of the *Hero of Helyopol*. The Kleoba underbosses had laughed too, and now two of them had died. Pecunio had heard Aledonus' speech. He had not laughed. He understood exactly what the mad princeling could do. Pecunio would kill him and kill his legend, swiftly.
-
-By noontide tomorrow, whether by the headsman's axe or under Pecunio's scalpel, Aledonus Macander would die. For now, Pecunio needed rest. He opened his drawer and uncorked the vial therein. He paused to look upon the moonmilk. One last time, a voice within warned him to turn around, to stop his wicked ways. He could not, Helyopol could not, afford to listen. He drank, and, as tingling warmth embraced him everywhere, he slipped into a deep sleep. 
+<!--Purbakos chapter-->
 
 \
 \
-**Chapter XXXIV**\
-27-28 Early Spring IA129
+**Chapter XXXIX**\
+02-03 Mid-Spring IA129
 
 Alé had no tears left to cry. He had no anger left to struggle. He had no will left to angst, as his armored and windowless carriage approached the House of the Justiciar. All that remained, as he faced a nightmare beyond imagining, in the pit-chamber at the bottom of this house, was the quiet and final appeal to the invisible powers of Heaven. It was no theatrical affair--no grovelling gestures and no poetic words--only a simple prayer, repeated until it became as breath, in and out. 
 
