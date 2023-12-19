@@ -666,23 +666,15 @@ A man put a hand on his shoulder, evoking a shudder. He accepted his fate, come 
 
 Vorena had accompanied Pecunio into the orphanage when one of the watchmen had brought him news that the door to the overseeress' quarters had been forced open. She had kept quiet as they walked, her mind racing to conjure some explanation, some lie that might preserve the appearance of her innocence.
 
-Pecunio regarded the door, splintered wood surrounding its slide. He entered the room. He glanced at the open window, a breeze blowing into the room through it. A blanket draped around his shoulders, Mouros stood in the room accompanied by several red-cloaked watchmen. He spoke to Vorena, but did not face her. "Where are they hiding?" He slid a pair of leather gloves on.
+Pecunio regarded the door, splintered wood surrounding its slide. He entered the room. He glanced at the open window, a breeze blowing into the room through it. A blanket draped around his shoulders, Mouros stood in the room accompanied by several red-cloaked watchmen. He spoke to Vorena, but did not face her. "Where is he hiding?" 
 
-"I do not know," she replied.
+"I do not know," she replied. "He delivered the rescued children--"
 
-With the back of his hand, Pecunio struck her. Shock and indignation flooded into her as she held her stinging cheek.
+"Stolen," Pecunio said. "The children were stolen. High-Priest Stefanus had taken them in. They were Temple property, for all intents and purposes."
 
-"How dare you!" she screamed. "I am a virgin-priestess of Agapa!"
+Vorena looked at him, dumbfounded. "He delivered the children, and then he left. That's all I know. I won't let you return them to Stefanus."
 
-He struck her again, and then grabbed her cheeks and squeezed them together with one hand. "You are a criminal. Where are they?"
-
-Terror replaced indignation as she looked into his eyes, unable to do more than mumble as he painfully held her face. He rolled his eyes as he realized that he had not let go, and released her. She replied, "I swear, I don't know. He delievered the rescued--"
-
-"Stolen," Pecunio said. "The children were stolen. High-Priest Stefanus had taken them in; they were under his care. Do you understand?"
-
-Vorena nodded as she continued. "He delivered the children, and then he left. I swear that's all I know."
-
-He studied her eyes, scrutinizing them for any hint of deception. He knew she was lying, but he also knew she would keep denying it. "Who the children belong to is a question for the magistrates. I'm not here for them. I want Macander. He is a murderer. He will be brought to justice."
+He studied her eyes, scrutinizing them for any hint of deception. He knew she was lying, but he also knew she would keep denying it. "Who the children belong to is a question for the magistrates; it does not interest me, at least not yet. I'm not here for them. I want Macander. He is a murderer. He will be brought to justice."
 
 "As I had said," Vorena said, "he brought the children here. He asked me to care for them. He left. Why would he tell me where he is staying?"
 
@@ -690,29 +682,17 @@ He studied her eyes, scrutinizing them for any hint of deception. He knew she wa
 
 She began to answer, but Pecunio pressed a hand against her mouth.
 
-"Don't bother lying. Don't say another word. If I find out you know more, that you've helped this Aledonus, I will see you enslaved or beheaded."
+"Don't bother lying. Don't say another word," he said. He removed his hand.
 
-Mouros looked on in horror as he saw the complete lack of regard with which Pecunio treated the high-priestess of Agapa. "Have you no fear of the gods?" he said.
+Her face flushed with indignation. "How dare you touch me! I am a virgin-priestess of Agapa!" 
 
-"Beat this slave for speaking out of turn," Pecunio ordered.
+Pecunio ignored her pleas. "If I find out you know more, that you've helped this Aledonus, I will see you enslaved, or beheaded, right alongside him."
 
-"Don't!" shouted Vorena. 
+Mouros looked on in horror as witnessed the scene before him.
 
-The watchmen stood, confused. One said, "Sir, is that necessary? He's been cooperative."
+"You do whatever you have to do," she said, beholding him with disgust. 
 
-Pecunio clenched his fists, the leather of his gloves audibly stretching. "What's your name, watchman?" 
-
-The watchman looked about, bemused. "Zenyogon, sir."
-
-"Surname?"
-
-"No surname, sir. My father is Dobrokles."
-
-"Never question me in public, Zenyogon son of Dobrokles. Need I remind you that I am here on the governor's authority...*and by Ilicia's request*?" Mouros' eyes darted from Vorena to Pecunio, who turned to the reverend-mother. "Slaves have no right to speak down to citizens, especially guests. I expect you to punish him for insulting your guest. Or do I have to?"
-
-"Yes, I will, I promise, I'm sorry; he spoke out of turn," Vorena said.
-
-"Good," Pecunio said. "I'll be back soon. In the mean time, I will leave a detail of watchmen to keep the orphanage safe. Have a good day, Your Excellency." 
+"I shall," Pecunio said. "I'll be back soon. In the mean time, I will leave a detail of watchmen, to keep the orphanage safe. Have a good day, Your Excellency."
 
 \
 \
