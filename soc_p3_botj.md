@@ -332,7 +332,7 @@ Aledonus beheld the red-haired girl-scribe a moment, recalling the days he spent
 
 Amnar nodded at that.
 
-Zandrilos spoke. "Earlier today, while I lunched at some eatery, I overheard a group of watchmen speaking as they ate. The word on the street is Procurator Vares will issue a warrant for Aledonus' arrest."
+Zandrilos spoke. "Earlier today, while I lunched, I overheard a group of watchmen speaking as they ate. The word on the street is Procurator Vares will issue a warrant for Aledonus' arrest."
 
 "Presumably for the murder of Mudi…" Amnar said.
 
@@ -346,7 +346,7 @@ Amnar closed his eyes and leaned his back against the cool, stony wall behind hi
 
 "Yes, Alé, I will," he replied.
 
-"Once Titus arrives," Aledonus said, "We will head to the orphanage. Zandrilos, please bring the cart here; it is less safe than ever to walk the streets. Lucius and I will remain to protect the rescued children."
+"Once Titus arrives," Aledonus said, "We will head to the orphanage. Zandrilos, please bring the cart here; it is less safe than ever to walk the streets."
 
 Ariela's eyes lit up when she heard Lucius' name again. "I should like to join you there," she said, "From what Amnar told me, this *Curator* monstrosity likely poisoned the children with his ichor. I should like to make sure they are okay."
 
@@ -472,14 +472,247 @@ Coscades shook his head.
 **Chapter XXIV**\
 20 Early Spring IA129
 
-<!--Phyebe chapter-->
+Scattered candles and jars of water of Tswangal illuminated the windowless black marble chamber, buried within the bowels of the Great Ziggurat-Temple of Dogor. When Phyebe had found this forgotten mausoleum, its only feature had been the heavy coffin in the room's center, wherein a high-priestess who had died a century and a half before, Khara LXXXV, rested. Now, Phyebe, the ninety-first Khara, had placed wooden tables and chairs throughout it. Upon them alembics and flasks, and a copper retort, books and scrolls, vials of various substances, and several strange curios sat. Phyebe now focused on one such curio, a cube of unknown alloy, the Puzzlebox of Aster.
+
+Years she had spent solving it, ever since she had acquired it in the desolation of the Lophic desert. The witches of the Heluist coven of Zelenos had wanted it, its secrets to bring about a new political revolution. The Doran zealots under Rozô Nepos had sought it, to free their homeland from 
+Macandrian influence. The Brotherhood of the Forgotten Heart had sought it, to destroy it, fearing what knowledge it contained. Phyebe had duped them all, and now at last, she had figured the box out. She would use its contents for the good of all mankind.
+
+Her fingers pushed in a series of buttons, a slide opened, and quicksilver filled into the now open chasm. This much she had discovered in the first days after finding the cube. Alien symbols then surfaced in the liquid, and she had no clue as to what they meant, or how to manipulate them. Now, though, she touched a particular symbol. This quicksilver acted abnormally. It clung, ever so gently, to the tip of her finger, releasing only when she pulled her hand away with intent. A tone, like an pipe's, sounded from the cube. Phyebe touched a sequence of quicksilver symbols. Each tone played, and it became a sort of song. Over the years she had tried countless combinations, but more possibilities existed than a lifetime of attempts could exhaust. Last night, the answer came to her in a dream.
+
+Her finger lifted from the last symbol, and the last tone was deep, and the chamber vibrated. The candles dimmed and the light of Tswangal went dark, and then the illumination returned. She felt hot breath on her nape. A chill, at once terrified and excited, paralyzed her. Slowly, she turned, like a child awakening to an unfamiliar presence.
+
+It was obscene. It was beautiful. Two jet black eyes, like two opals, contained the stars and galaxies, and not statically, but wandering about the void. Its atrophied, naked body was like that of an elderly man, but hairless and gray. It lacked genitals. And though it had two vestigial legs, it floated in the air.
+
+"Aster," she said.
+
+It regarded her with a cruel smile and reached out a long finger to touch her forehead. 
+
+"*Baud-Zharatmoi*," Phyebe said.
+
+Aster seized and opened his tiny mouth to scream, its body violently trembling, but no sound poured forth. Its starry eyes regarded Phyebe like those of a beaten dog, an abandoned child. Wordlessly, it begged her to release *him*. Some invisible force began to twist his body, but with another word, she released him. "I am your mother," she said, speaking in Derhokmoi, the Ancient Tauromite tongue.
+
+"Mother," Aster gasped. "Yes, mother."
+
+"I am your queen."
+
+"Queen," it repeated. "Yes." It motioned its head downward, as if to bow. "Mother and queen. How can Aster serve his mother and queen?"
+
+Phyebe cupped Aster's cheek with tenderness and smiled. She had done it. At long last, she had contacted the Paradise-Dream.
 
 \
 \
 **Chapter XXV**\
 21 Early Spring IA129
 
-<!--Aledonus chapter-->
+As Mouros directed them, the deliverymen unloaded the barrels off from the ox cart and into the orphanage's kitchens. Strong slaves moved them into the larder. He bowed his head in defference when Reverend-Mother Vorena entered the kitchens. She directed the strong slaves to one particular barrel, which, as far as Mouros could tell, were indistinguishable from the rest. With a lever, one slave opened the barrel, and all color drained from Mouros'face in an instant. He spoke incoherently as he excused himself from the vecinity. With a hand from the slave, Aledonus climbed out from the barrel, and then straightened his tunic and adjusted his belt. He thanked the slave with a couple of copper asarii.
+
+He had hidden in Zandrilos' cart from Ariela's mortuary to a warehouse in the Docks District. Then, he had himself hidden in a barrel, and accompanied a delivery of various culinary goods to the orphanage. The Kleoba, and now the City Watch, prowled the streets, their informant network expanded to potentially anyone in need or want of coin. Despite all the danger, and the discomfort, and the difficulty of travel throught the city, Aledonus needed to assure Lucius of his survival, and he needed to follow-up on the fate of those he had rescued.
+
+Reverend-Mother Vorena led him to the courtyard garden. He breathed deeply as the sunlight warmed his face; the smells of the city, somehow, did not penetrate into this place. Butterflies fluttered about the greenery and flowers, and flowing water, fed by aqueduct, cooled the garden. Children, scattered about, played under the calm sky. Alé chuckled as he watched Lucius and Ariela speaking, exchanging frequent glances, their eyes yearning, their lips curled into little smiles. 
+
+"Lucius," Aledonus said.
+
+Lucius turned around. He stood still as he grinned wide, he opened his mouth to say something, but closed it anew as words failed him. The two friends embraced, grasping forearms and exchanging hearty pats. "You did it, Alé. You won. You survived."
+
+"We won," Aledonus replied. "Barely."
+
+Lucius nodded. "Aye, but those children aren't going to Huporpol, whatever happens next."
+
+Ariela stood back, and beamed at the two men. "I'll go and see how those same children are doing."
+
+Aledonus nodded at her. "Right, we should come too. Lucius, has she told you about the potential for disease among the rescued?"
+
+"She did...briefly. It makes sense in retrospect, with the ichor. I know that Nereus, on behalf of the Brotherhood, had Ariela study the various occultic anomalies accompanying the rise of Nemon."
+
+The three of them began to walk. "That's right," Ariela said, "ever since his bandits entered the city last year. Nereus brought me a sample of some ichor. The Curator wasn't the only one producing that substance. Many of the abominations accompanying Nemon did. I experimented with the sample in my lab, and I checked my own occult collection of books for any information. The Brotherhood has run into this stuff before."
+
+"Tell me more about the ichor," Aledonus said. He stopped and sat on a bench in the shade of the orphanage's roof.
+
+"Philoters seem to be associated with it," Ariela replied. She spoke of the ancient, perverse monstrosities which lived deep within some Ancient Tauromite ruins. "According to Grandmaster Vitu, the sorceror-scholar Damulos drank some of the ichor in IA76 or thereabouts, when he visited the monolith of Egdiljalu."
+
+"What happened to him?"
+
+"Purportedly, it gave him strength and intelligence beyond that of men, and it opened his mind to forbidden knowledge. Not all ingesters enjoyed such benefits though. The ichor seems to have a will of its own."
+
+"What do you think will happen to the children?" Lucius asked. "They ingested it as their only food for weeks."
+
+Ariela frowned. She cast her eyes to the ground. Insects crawled about the dark soil. "The truth is," she said, "I don't think they will survive, and it won't be a quick death. They will suffer. A lot. The Curator was a sadistic being."
+
+"Why? Why do you think that?" Aledonus asked.
+
+"The ichor seems to be of a sort of prime matter, or at least something analogous to it, composed of the four elements, stripped by violence of all form, made perfectly receptive to whatever will is impressed into it. In a sense, the Curator lives on within the children, though not as a conscious being exactly. What exactly it will do to them, I..."
+
+"I still have its flute. Perhaps the ichor can be commanded to leave the host?"
+
+Ariela shook her head, almost apologizing with her eyes as she spoke. "It *might* serve to 'self-destruct' the ichor, but also the host. I do not believe the flute is capable of total mastery over the ichor. The Curator composed certain tunes such that they would have particular powers over the ichor. We know he used it to hypnotize the children into compliance, and that, somehow, you used it to force the Curator to suicide. Perhaps it is worth trying, but only as a last resort. Regardless, I should like to study the flute. I promise, Alé, I will dedicate all of my time to finding some cure. I just...I'm sorry, I don't know how to cure them right now."
+
+Lucius held Ariela close as he felt sorrow overcome her. Aledonus hid his face in his palms. "I'm sorry too." He looked at Lucius and Ariela. "Have either of you seen the rescued children yet? Are they showing any symptoms."
+
+"I have," Lucius said. "I've been here without pause since last night. Neither I, nor the priestesses, nor the servants here, have noted any sign of illness, at least not beyond what one would expect given their living conditions."
+
+"It is not like a normal disease," Ariela said, "it can manifest whenever it so chooses, so to speak."
+
+"I'm going to speak with Mother Vorena," Aledonus said. "I'll let her know what could happen. I'll ask her to spread the word. I want the city to know. And who knows, maybe someone who knows how to fix this will show up.
+
+"I can slow the ichor down, whatever it chooses to do, with certain aromatics," Ariela said. "I'll go and make sure the priestesses and servants know."
+
+Nodding, Aledonus said, "Good. Lucius, accompany her and make sure she's taken seriously." He stood. "I'll come and see you after I speak with the high-priestess. I should like to check on the rescued children myself, before I have to disappear again."
+
+⁂
+
+<!--next: Aledonus meets with Vorena in the orphanage's shrine to Agapa. Pecunio then arrives at the orphanage, Aledonus hides. They overhear him talk with Vorena, and then successfully evade his agents who are looking for Aledonus.-->
+
+A novice priestess had led Aledonus to the small rotunda, tucked behind a circle of shrubs behind the olive tree in the garden. The noble matron-goddess, her arms open, marble robe flowing, stood before him and the reverend-mother. The sun entered through a circular hole in the shrine's dome cieling. A garden-within-the-garden sat beneath.
+
+Aledonus felt slightly embarassed that he stood here now in neither breastplate nor toga. He had waited for the high-priestess to finish her prayers and then whispered a greeting, and she had simply nodded in response. Then, he told her his account of the night before, and of the danger that still faced the rescued from the ichor.
+
+The lines of her face had deepened since he had last seen her in the public gardens of the Golden Hills of Helyopol. She had aged years in days, and she did not know what to make of Aledonus Macander. She did not congratulate him on his success. "What happens next?" she asked, her eyes still fixed on the statue of Agapa.
+
+"Ariela will know more about what the ichor can do. Keep them quarantined. Set her up with someplace to work. She will devote herself to finding some cure. I want you to get the word out about this disease, bring it to more physicians, priests, diviners, and studied men..."
+
+Vorena nodded. "And for the Kleoba? For you? What does the future hold?"
+
+"I will disappear. I know I am hunted, and I know I cannot hide here. I understand that."
+
+"Good." She spoke bitterly and then forced herself to soften. "I am sorry, but, the children are in enough danger as it is." At last, she turned to face Aledonus. "Mezkyos, Ilicia, the rest of them...they will want to recover their...lost *tribute* to Nemon."
+
+"That's also why you need to get word out about the ichor. They won't use naked force if the public's eye is on this place."
+
+"No, they'll just step up their efforts among the rest of the city's children."
+
+"I am not done with Helyopol, Your Excellency."
+
+She sighed. "I hate this situation, Aledonus Macander, with all my heart. You are a curse upon this city..." She walked, each step heavy upon the lapis lazuli floor, to one of the semicircular seats which lined the shrine's wall. 
+
+"What would you have me do? Would you like me to leave the city?" He raised an eyebrow.
+
+"No," she replied. "You must win. You must go all the way, Miodmo."
+
+"I know, Excellency." He sat beside her. For a while they shared a silent prayer.
+
+"I fought tooth and nail for this orphanage. I pulled every string I knew of. When landlords would not sell, I used my favors in the governor's court to force them too. I blackmailed magistrates, subtly, never directly of course...but I risked the wrath of powerful men. 
+
+"You have seen the gardens, never overgrown, fed with water from the hills beyond the city walls. I fought so that this place, a place for the forgotten little ones, would be a refuge from the stink that abounds here. I wanted children who had lost everything to grow knowing beauty, and comfort, and love. 
+
+"Aledonus, I am terrified of what may come. But I love what you love. Do not forget that as the weight of what is to come eats away at me."
+
+Aledonus looked at her, and, for a moment, to his eyes, she resembled the wise crone whom she had pledged her life to. "Thank you."
+
+The same novice that had brought him here again entered the shrine. "Reverend-Mother," she said. "The governor's investigator is at the front gate. He says his name is Pecunio. He wants to ask some questions."
+
+The high-priestess' eyes grew wide. "Is he alone?"
+
+The novice shook her head. "Some watchmen are with him."
+
+"Thank you, Sister Camilia, please let him in." As soon as the novice left, Vorena spoke to Aledonus in a strained whisper. "You must leave. Now. Remain hidden. Go."
+
+At once, he darted out of the shrine, and dipped into the foilage. From the shade, ducking behind a lavendar bush, he spotted the investigator and the watchmen through the opening gate. The latter would not be leaving anytime soon. He glanced at the nearest door to the interior. It was impossible to slip in without their notice. He stayed low and waited, and held a firm grip on the hilt of his belt's dagger. 
+
+He practiced the breathing technique which Amnar had taught him many times over the years, and slowed his heart. Calm washed over his body, and he stood as still as a sculpture. No ache, no itch, no breath of his compelled him to any sound or motion. The novice guided them toward the orphanage's front door, and they neared Aledonus.
+
+Pecunio paused, and the watchmen with him. He stared at the foilage a moment, and Aledonus, through twigs and leaves, saw a cleverness about this investigator.
+
+"Investigator!" Vorena announced aloud. All turned to her. The very instant the first sound had escaped her lips, Aledonus arose and, in a single, fluid motion, walked two paces, pulled open the wooden door, and entered. He did not close the door, for he knew he did not have the time.
+
+"Your Excellency." Aledonus heard Pecunio's muffled voice as he sought some place to hide. "On behalf of the governor, I have questions. Where can we talk?"
+
+"Here is fine," Vorena replied.
+
+"Very well." Pecunio then spoke to his men. "Search the grounds. Start with the inside. Check every room, every cupboard, under every table and couch and chair. Go, now."
+
+The last thing Aledonus heard as he moved about, avoiding the light of any window, was Vorena's protests, but they were to no avail. He passed a couple of orphans, playing a game of knucklebones on the stairway as he ascended them. The first watchmen entered. One asked the same orphans if they had seen a blond man, young, recently. 
+
+"No, sir," they both answered.
+
+Aledonus made his way even higher, to Selena's old room, forcing its locked door open with two sturdy kicks. It had been cleaned thoroughlly, but emptied of most of its furniture. He unlatched a window, and put himself through it. He eased himself down and dropped into the narrow band of open-air space between the orphanage and its walls--a shaded stone path lined with green. He dropped onto ferns. He stifled a groan and forced himself back to his feet. Then, he spotted a gardener's shed nearby, and snuck toward it.
+
+Mouros emerged from the shed, a watering can in hand, and a sunhat upon his head. The servant beheld Aledonus with shock at first, but as he took stock of the situation, his face twisted into a spiteful sneer. He had heard Pecunio and the watch in the distance.
+
+"Don't do it," Aledonus said. 
+
+"You killed sweet Selena. Go to hell." He drew in deep breath, and as he tightened his vocal cords to shout, a hard fist drove into his center. As the hat flew from his head, all the breath rushed from his mouth like vomit, but making no noise. He began to fall, clutching his core, but Aledonus caught him and placed him into a choke hold. Mouros lost consciousness in seconds. 
+
+Aledonus pulled him into the shed, and closed the door. With haste, he slipped off his own tunic and blade, and rolled them up, hiding them behind a pot of earthy-smelling fertilizer. He stripped Mouros to his loincloth and donned the servant's tunic; it fit him but was very baggy and loose. He smeared some of the fertilizer--manure and minerals--about his face and clothes. He stepped outside, took the sunhat and wore it, and picked-up the copper watering can.
+
+He took only a second to steady himself again, to slow his breathing and heartbeat, and then he walked along the stone path, limping, around the orphanage, and to the front gate. A watchman passed him without incident and as he crossed the courtyard, he kept his distance from all. 
+
+"Hey, you," another watchman said, stopping him under the shade of the olive tree.
+
+"Aye, sir, how can I help you?" Aledonus said in rustic Pounosian.
+
+"We're looking for a young blond man, might have come around here. You might've seen him a couple weeks back talking at the Square of Zophye?"
+
+Aledonus thought a while. "Handsome sort? High-and-mighty type? Talked about how we're a bunch of sinners and what have you?"
+
+"That sounds right, yes."
+
+"I saw a noble boy with blond hair like mine, but a distinctly Aestian sort of look. He came by not that long ago, but I only caught a glance. He went inside to talk to the high-priestess I think."
+
+The watchman looked down at Aledonus' leg, it began bleeding fresh, staining the dirty tunic red. "Looks like you cut yourself, my man. Go tend to that. Thanks for the help."
+
+"Damn it!" Aledonus said. "The stitches opened again. Aye, glad to do so, sir. Good hunting." 
+
+The watchman turned toward the orphanage as Aledonus continued toward the front gate. It had been left open. The novice stood by it and regarded him knowingly, she smiled and bowed her head as he passed her. Aledonus handed her the watering can and thanked her with a whisper.
+
+As he walked the streets, the limp became worse. Pedestrians noticed the blood, and it seemed as though every gaze were a needle digging into the wound. He forced himself to put more distance between himself and the orphanage. The breached third-story door had doubtless been found, and the open window too. The watchman he had spoken two would quickly put it together. Mouros would be coming to. 
+
+Aledonus propped himself against the wall, right next to some shop's entryway. Blood stained the brick, and he found himself fading. He shouldn't have visisted the orphanage. He begged the gods for strength and then pushed himself anew, a fresh outpouring of blood came forth from his leg. He grunted in pain.
+
+A man put a hand on his shoulder, evoking a shudder. He accepted his fate, come what may. Aledonus' face began to pale. He turned around, and saw the potter, from the night he confronted Selena, and his wife standing just behind him.
+
+"Aledonus," the potter said, "come inside at once." He and his wife each took an arm, and they walked Alé into their shop's backroom.
+
+⁂
+
+Vorena had accompanied Pecunio into the orphanage when one of the watchmen had brought him news that the door to the overseeress' quarters had been forced open. She had kept quiet as they walked, her mind racing to conjure some explanation, some lie that might preserve the appearance of her innocence.
+
+Pecunio regarded the door, splintered wood surrounding its slide. He entered the room. He glanced at the open window, a breeze blowing into the room through it. A blanket draped around his shoulders, Mouros stood in the room accompanied by several red-cloaked watchmen. He spoke to Vorena, but did not face her. "Where are they hiding?" He slid a pair of leather gloves on.
+
+"I do not know," she replied.
+
+With the back of his hand, Pecunio struck her. Shock and indignation flooded into her as she held her stinging cheek.
+
+"How dare you!" she screamed. "I am a virgin-priestess of Agapa!"
+
+He struck her again, and then grabbed her cheeks and squeezed them together with one hand. "You are a criminal. Where are they?"
+
+Terror replaced indignation as she looked into his eyes, unable to do more than mumble as he painfully held her face. He rolled his eyes as he realized that he had not let go, and released her. She replied, "I swear, I don't know. He delievered the rescued--"
+
+"Stolen," Pecunio said. "The children were stolen. High-Priest Stefanus had taken them in; they were under his care. Do you understand?"
+
+Vorena nodded as she continued. "He delivered the children, and then he left. I swear that's all I know."
+
+He studied her eyes, scrutinizing them for any hint of deception. He knew she was lying, but he also knew she would keep denying it. "Who the children belong to is a question for the magistrates. I'm not here for them. I want Macander. He is a murderer. He will be brought to justice."
+
+"As I had said," Vorena said, "he brought the children here. He asked me to care for them. He left. Why would he tell me where he is staying?"
+
+"It would make sense if you're collaborators. Why was he here just now?"
+
+She began to answer, but Pecunio pressed a hand against her mouth.
+
+"Don't bother lying. Don't say another word. If I find out you know more, that you've helped this Aledonus, I will see you enslaved or beheaded."
+
+Mouros looked on in horror as he saw the complete lack of regard with which Pecunio treated the high-priestess of Agapa. "Have you no fear of the gods?" he said.
+
+"Beat this slave for speaking out of turn," Pecunio ordered.
+
+"Don't!" shouted Vorena. 
+
+The watchmen stood, confused. One said, "Sir, is that necessary? He's been cooperative."
+
+Pecunio clenched his fists, the leather of his gloves audibly stretching. "What's your name, watchman?" 
+
+The watchman looked about, bemused. "Zenyogon, sir."
+
+"Surname?"
+
+"No surname, sir. My father is Dobrokles."
+
+"Never question me in public, Zenyogon son of Dobrokles. Need I remind you that I am here on the governor's authority...*and by Ilicia's request*?" Mouros' eyes darted from Vorena to Pecunio, who turned to the reverend-mother. "Slaves have no right to speak down to citizens, especially guests. I expect you to punish him for insulting your guest. Or do I have to?"
+
+"Yes, I will, I promise, I'm sorry; he spoke out of turn," Vorena said.
+
+"Good," Pecunio said. "I'll be back soon. In the mean time, I will leave a detail of watchmen to keep the orphanage safe. Have a good day, Your Excellency." 
 
 \
 \
@@ -695,7 +928,7 @@ As Amnar prepared to lower himself from the cart, Carolus put a hand up to stop 
 **Chapter XXIX**\
 27 Early Spring IA129
 
-At the place where the aqueduct’s water fell into a complex network of canals and pipes which carried it down the terraces of the great Zigguart-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn’s rising light, rose petals floated about the High-Priestess Khara XCI--Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
+At the place where the aqueduct’s water fell into a complex network of canals and pipes which carried it down the terraces of the great Ziggurat-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn’s rising light, rose petals floated about the High-Priestess Khara XCI--Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
 
 From here, Phyebe could see the whole of Dogor, which this grand temple--her temple--all but dwarfed. As in Aestia, here too it was Market Day. The people below, her subjects, began to gather in the city’s agora, and as they walked there, they became as lines of ants to her. Neyond Dogor’s walls, to the East, blurred through the aqueduct’s waterfall, the tall mountains which separated Dora from the Lyhevland loomed above. To the West, there was an expanse of green grass to the horizon. And in this expanse, upon its only paved road, another line of ants could be seen, approaching the city. One of them was Naevius. 
 
