@@ -560,8 +560,6 @@ Nodding, Aledonus said, "Good. Lucius, accompany her and make sure she's taken s
 
 ⁂
 
-<!--next: Aledonus meets with Vorena in the orphanage's shrine to Agapa. Pecunio then arrives at the orphanage, Aledonus hides. They overhear him talk with Vorena, and then successfully evade his agents who are looking for Aledonus.-->
-
 A novice priestess had led Aledonus to the small rotunda, tucked behind a circle of shrubs behind the olive tree in the garden. The noble matron-goddess, her arms open, marble robe flowing, stood before him and the reverend-mother. The sun entered through a circular hole in the shrine's dome cieling. A garden-within-the-garden sat beneath.
 
 Aledonus felt slightly embarassed that he stood here now in neither breastplate nor toga. He had waited for the high-priestess to finish her prayers and then whispered a greeting, and she had simply nodded in response. Then, he told her his account of the night before, and of the danger that still faced the rescued from the ichor.
@@ -699,7 +697,7 @@ Mouros looked on in horror as witnessed the scene before him.
 **Chapter XXVI**\
 20-22 Early Spring IA129 
 
-Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol's two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus' most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica* crossed the water of the Nereorum Sea, only narrowly avoiding tempest. For much of the short trip, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
+Amnarillaeus had wasted no time in hiring a swift lembus in the greater of Helyopol's two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients in need of rushed travel; they were costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus' most skilled sailors. Through day and night, and then day again, Amnar and the small crew of the *Ludonica* crossed the water of the Nereorum Sea, only narrowly avoiding tempest. He spent almost every waking moment in meditation, willing his body to heal itself faster. When he did venture onto the deck, Amnar looked anxiously upon the great pillars of gray-black that loomed ever on the oceanic horizon, and when he did at last arrive in the port of Pescagladia in Aestia, it rained.
 
 His cloak heavy and wet, he thanked the captain and the crew, bought bread and cheese for the road, and made his way to the stables at Pescagladia's gates. He briefly considered, as he would have in the past, showing the seal of the House of Macander at the office of the Republic's Courier Service, that he might make use of their horse relay system, but he thought better of it; he would proceed assuming that the whole of the Aestian Peninsula was as hostile territory. Instead, he bought a seat on one of the public horse-drawn carriages, and, for five long hours, endured sitting shoulder-to-shoulder and face-to-face with his countrymen, under a thin canvas canopy. The sound of iron-shod wheels rolling against stone all but deafened him to any other noises. The carriage stopped for about half-an-hour at a large tavern which sat halfway on the road to Macandria Urbecora. There he both relished the opportunity to stretch his legs, and wished that there were no such break, for every minute mattered.
 
@@ -735,15 +733,15 @@ Still sitting, Amnar said, "I wish we had more time to talk. I'm sure the past m
 
 "Quiet. None of it is your fault," she said. "Please, waste no breath on apologies. That you are here, wounded and worn, yet still fighting for us, speaks for itself. I am simply happy to see you. Though I am worried for Alé. Please, I beg you, tell me of my brother. How does he fare?"
 
-"He is imprisoned in the jail of Helyopol, charged with murder. He killed an evil man to save Lucius, and also to save that which your family is sworn to protect," he replied.
+"He is hunted in Helyopol, charged with murder. He killed an evil man to save Lucius, and also to save that which your family is sworn to protect," he replied.
 
 She stared silently into the alcove long enough almost to worry the two Brotherhood men with her, but she eventually spoke again. "What will you do to protect him, Amnar?"
 
-"Gather the men of the Brotherhood in haste, sail them to Helyopol, and free him."
+"Gather the men of the Brotherhood in haste, sail them to Helyopol, and protect him."
 
 "What of a legal defense?"
 
-"Lucius and several trusted friends of mine remain in the city with him, and he has an ally in the High-Priestess of Agapa there; they will see to his advocacy, but in truth, Miadoma, the trial will not be fair. He has upset the civic and criminal powers of Helyopol, and they wish to make a public example out of him. It is in force of arms I place my hope, and not in the law."
+"Lucius and several trusted friends of mine remain in the city with him, and he has an ally in the High-Priestess of Agapa there; they will see to his advocacy if it comes to that, but in truth, Miadoma, the trial would not be fair. He has upset the civic and criminal powers of Helyopol, and they wish to make a public example out of him. It is in force of arms I place my hope, and not in the law."
 
 "I see…" Again she paused, pensive. "Amnar, does Alé want to live?"
 
@@ -755,139 +753,21 @@ She stared silently into the alcove long enough almost to worry the two Brotherh
 
 "The gods do will it," she said. Then, she reached into a pocket in the inside of her cloak. She produced a ring of gold, a flawless white pearl atop it. "The jewelry of my horrible mother-in-law-to-be. It shall pay for your journey to the Daebariae. I insist that you travel there in the utmost comfort and rest. Not only do you more than deserve it, Amnar, but I suspect you need it. Please, hire a luxury carriage, and press its driver to make haste."
 
-Amnar received the ring and bowed, in honor of her request. "Thank you, Miadoma."
+Amnar received the ring and bowed, in honor of her request. "Thank you, Miadoma. Will you not return with Carolus, and take refuge in Gora?"
+
+Smiling, she shook her head, "I have eyes and ears in the new doxe's household. I will be your eyes and ears therein, through Carolus. What good would it do to spend the rest of my life in exile? The House of Macander yet stands."
+
+"It would comfort your brother to know you are safe."
+
+"They will not harm me until I have borne the new doxe a son. When I have learned enough here, I will sneak away and reappear with Carolus in Helyopol itself, and aid my brother in whatever ambitions he may harbor."
+
+Amnar could see that she was determined to stay on her course, and though he remained skeptical of the wisdom of that course, he bowed his head deferentially; she was a noble lady of the Macandri, now no longer a mere daughter of Almius.
 
 "Alas," Aleanna said, "I have sneaked out from the Maximus Manor, and I dare not risk anymore time missing. My husband-to-be and his mother are cruel people. Know that I have the utmost confidence in you, Amnar and Carolus. I hope that we may meet again, when this nightmare passes." She hugged both of the men, and then said goodbye and left, her hooded figure disappearing into the rain.
 
 At another alcove, in the same forum, the two found a vendor--an herbalist--and purchased tincture of valerian root. They then made haste to the city gates, and near them hired a carriage for themselves. "A ring from my dead mother-in-law," Carolus had told the driver. "Good riddance."
 
 When Amnar climbed into the carriage, he found it warm and clean and spacious. Maroon upholstery lined its interior, and pillows stuffed with gosling down flanked him as took his seat. The window was small, and its hardwood walls were thick. Carolus sat across from him, and handed Amnar the tincture they had earlier bought. He drank it, and, in a short time, it eased the constant pulsing pain, and amid the muffled turning of wheels against stone, he allowed himself to sleep.
-
-⁂
-
-Over six hours later, the carriage had covered twenty-four of the sixty-five miles between Macandria Urbecora and the Daebariae. He had slept enough that a softly-spoken *"Amnar" *from Carolus sufficed to pull him from his sleep. The carriage had ceased moving. "We've just arrived at Oestriina," Carolus said. It was a sizeable town of some two or three thousand souls--the first settlement larger than a hamlet on the northwest road out of the capital. When the driver opened the door to the night-shrouded outside, the cold air which flooded gently in finished waking Amnar. The two stepped out.
-
-Despite its proximity to the Urbecora, Oestriina had little of its busy cosmopolitan air--especially once one left the row of inns and shops which lined the highway. It also lacked the pungent sewage-scent which always struck one when entering a city like Macandria or Helyopol, and forced one to simply grow used enough to it not to notice it anymore. Instead, Oestriina's air carried the comparatively pleasant hints of livestock manure. Indeed, all but feral pigs could often be seen scurrying down the town's streets, especially in the alleys near the highway, where countless travelers left countless scraps of discarded food.
-
-Door-side lanterns and bottom-floor windows left the highway illuminated even at midnight, and for Amnar and Carolus, that very hour approached, an almost-half-moon hovering almost directly above their heads. However, tonight, the sight of hearthfire and the promise of a hot meal would have to be ignored. The two Brotherhood men would have to sustain themselves on biscuits, old goat's cheese, and watered-down wine from skins on their belts. They proceeded to the stables.
-
-Though Amnar's seal of the House of Macander would be risky to use, Carolus possessed a high magistrate's seal--that of an *Integridor*, who enjoyed the supreme privilege of inspecting the Republic's roads and aqueducts. The stablehands and their supervisor did not dare ask for payment. Two horses were given to Amnar and Carolus, in exchange only for an unenforceable promise that they would be returned.
-
-Through the rest of the night, they rode hard. The stars became like comets and the wind like icy needles against their cheeks. At the plentiful relay stations, they traded tired horses for fresh horses, and when the first hints of the dawn crept over the Central Aestian Mountains, they crossed the bridge from the highway and arrived in Tré Arbi--a village in the south of the Daebariae Macandrorum. On high, its back against a wall of mountain granite, the Temple-Academy of the Brotherhood of the Forgotten Heart overlooked the village. Its sight allowed the two to relax some; they greeted those citizens and slaves who had already gone about their day, and then they slowly trotted up the winding road to the Academy's gates.
-
-They could see the terracotta-tile roof of the grand barracks peaking-out from behind the facade of stone walls, which left and right curled into the mountainside, as though a mere extension of it. The gatehouse stood tall in its center. Amnar recalled what lay past its iron-reinforced oaken gates--a dark but wide corridor followed, its ceiling arched and its floor a gradual stairway. At its end, one emerged into a great domed chamber, illumined by a circle of hanging lanterns, and at one's feet laid a mosaic-map of the whole known world. 
-
-After an enthusiastic greeting by the novice-brothers on sentry duty, and it had not been so long that Amnar did not recognize them, he entered and recollection became reality. A handful of novices, clad in their gray cloaks, passed through the chamber--no doubt the last stragglers on their way to the training yard from lauds at the pantheon shrine. Carolus caught one and tasked him with finding and fetching Vicemaster Vitu Tizho, the rector of this academy. After a moment of nervous surprise, the young man rushed off to do so. 
-
-Amnar watched the half-circle of stairs which led to the gatehouse's upper floors; it pressed against the wall opposite the entrance. After some minutes, a long-bearded man, old and familiar, wearing a hooded onyx-black chasuble marked with the red-and-white masters' sigils--evocative of fire and of the World-Tree--descended those stairs. And Amnar knelt upon one knee, but the old man lowered his hood and bid his old student stand.
-
-"Vicemaster Vitu," Amnar said as he obeyed.
-
-"It is good to see you again," Vitu replied, and he turned to Carolus. "And you too, Brother Carolus. I wish circumstances were not so dire, but come, let us go to my quarters; I have pressing news to share, as you no doubt also have."
-
-The three of them proceeded up the half-circle stairs and exited the gatehouse into a raised and roofed colonnade walkway. It followed the curve of the outer walls, and from here one could see the the training yard, bisected by a rushing stream. The dummies and arrow targets and race tracks summoned forth memories not unpleasant for Amnar, as did the mausolea where yesterday's masters were laid to rest. In the distance, Amnar could make out the narrow opening in the mountain-rock which led, via a steep and long and perilous path, up to the peak. 
-
-At last, the three came to a halt. The shaded walkway ended at a heavy door on the second floor of a two-story house--the rector's quarters. Vitu unlocked it, and the three entered his parlor.
-
-"Nereus is dead," said Vitu. "Grandmaster Sericles is dead. Our ally, Governor Pharegyus of Taurom is dead. Master Holtarna alone survived an attack by a Ratulic assassin; he struck as the four men met in Holtarna's villa on Gora to discuss the aftermath of the Macander Manor Massacre. None of saw it coming. This assassin posed as the governor's bodyslave; he must have skill in the occult arts to have used such a disguise successfully. 
-
-"When he entered their private meeting room on pretext of bringing refreshment, he struck. You all know how swift the Ratul can be, especially when possessed by their bloodlust. Holtarna survived because he spoke words of protection before he could be felled, and the assassin fled. Agents of ours tracked him a while, but lost him in the port of Aythô."
-
-No one uttered a word for a long while after Vitu had spoken. Death was too familiar within the Brotherhood for its news to be delivered with sorrowful embellishment. It was for hearts to mourn, and poets to give mourning words. To Amnar, at that moment, a poet would have nothing to write of. Vitu's report seemed as though the recounting of some fable. It was something remote, distant, and not real. He would never see his dear friend Nereus again. Their enemies had again penetrated deeply into their brotherhood and shed the blood of its leaders. Yet, little more than a month prior, their walls had seemed strong, and life so ordinary that if it should change at all, it could only do so very gradually. 
-
-"What of the Red Diamond?" asked Amnar.
-
-"Holtarna reports that he had it transported to a secret safehouse on Gora prior to the assassin's arrival," Vitu answered. 
-
-"Our enemies are hunting us down; they would see us exterminated," said Carolus.
-
-Vitu agreed. "The traitor Naevius was the beginning of these attacks, and they very well might be our final undoing, brothers. In retrospect there were warnings, but none of us foresaw...none of us wished to foresee that a master of our order would share our secrets with our most vile enemies. I was naïve to not even consider it. Draconus help us." He paced about before continuing, "And I have yet more unfortunate news. My ears among the Legion fort at Casto Istmi have informed me that the First Legion, on the new doxe's own orders, is marching here."
-
-"They would send a legion to the very home of Vitus Macander himself?" said Amnar, incredulous. "Have they no fear of the people? Have we not yet allies among the senatorial and aristocratic classes that they would do something so brazen?"
-
-Carolus replied, "They massacred the Macandri. For years, as its prefect, Naevius filled the ranks of the Mirmidon Guard with enemy conspirators, and soon the House of Macander was full enough of traitors to do what we never imagined they could do. The Legion is no different; many of them are not the sort of men we fought with in Vusimica and in Lyhevica. 
-
-"Furthermore, an informant of mine within the new doxe's household has shared with me something relevant. Doxe Lancus' mother, Hadria, is preparing a speech for her son to read in the Senatorial Temple. We, the Brotherhood, are to be publicly blamed for the Massacre of the Macandri, and are to be officially branded traitors and enemies of the Republic."
-
-"This should be no surprise. We have underestimated the audacity of our enemies, but we shall do so no more. The legate of Legio I and his paymasters will not permit us to plead our innocence before the senate and the people, to gather evidence and drum up popular support. Our enemies know that in a court of law, this calumny will not stand. No, Legio I does not intend for any of us to live," said Vitu.
-
-Amnar heard the dripping and clinking of a water clock. Rays of morning light touched the chairs, the unlit fire lamps, the table full of scattered scrolls and stacked codeces. He saw the two other men, sullen, but breathing and alive, their bodies strangely at ease. Everything at this moment seemed to him so calm, and he wondered why it was so. It was far from happy, but he felt no storm--neither inner nor outer--even as he knew that death was encircling them. Even his pride, as a warrior, remained unstirred as he came to understand that his enemies had fatally outmaneuvered them. "What might we do?" asked Amnar, almost without first thinking it.
-
-Carolus answered, "If we stay and try to fight, we will starve. They know the ferocity of our brothers, and they have plenty of time. Their soldiers are soft, men chosen not for loyalty but rather for how easily they can be bribed by food, coin, and easy duties; they patrol long-peaceful lands and await their pensions. Legio I will not risk their lives when they can simply build two camps, one at each end of this valley. Perhaps we could retreat into the cities and woodlands and mountains of Aestia, and strike at them as we might."
-
-"If we did such a thing," Vitu said, "it would take many years before we either win or lose. I am sure the memory of the Macandri would win us the cooperation of many of our countrymen, but it could be countered with brutality, and then we would be reduced to banditry. I prefer it to starvation, but only slightly. Perhaps we could escape to someplace, but where?"
-
-Amnar spoke. "Our enemies within the Republic have shattered the rules by which we used to play, and they act and we react. This must change; a new praxis is needed. As they have done to us, doing what we did not think they would, we must do to them. And remember, the House of Macander is not extinguished," said Amnar. "There is Aledonus; there is Aleanna."
-
-"Tell me, my friend, what praxis have you in mind," said Vitu.
-
-"We escape the Daebariae, indeed, and we do it before the next sunrise. Every brother here, every novice, we march and sail to Helyopol. There, we free Alé, and we seize the city for him. Then, from there, we wage war on the United Republics of Aestia."
-
-"Three options--desperate and dangerous--from which to choose," said Vitu. "Starvation, nigh-hopeless insurgency, or nigh-hopeless civil war."
-
-"And what would become of our brothers posted to the various cities across the Republic?" Carolus asked, as though to distract himself from even graver thoughts.
-
-"We would send out enciphered messages, that they lay low, and that they have a home in Helyopol if they should need it," replied Amnar.
-
-"If indeed we can even take Helyopol," said Vitu. "Amnarillaeus, do you understand the implications of what you propose, and this assuming we do not fail in executing the initial coup?"
-
-"Yes, Vicemaster," he replied. "Many would see us as the aggressors of the bloodiest war since at least the Second Heremyoic. Millions would die, including some if not most of our brotherhood. Countless children would be orphaned, women enslaved, and men butchered. I have seen war. I do not propose such a thing lightly."
-
-"When you put it that way," Carolus interjected, "I do not wonder if it might not be better for the people of Macandria if we simply disappeared." When Vitu did not reply to either man, and instead made his way to one of the parlor's couches, and sat, Carolus asked, "And what if we surrender?"
-
-"If we surrender," replied Vitu, "they will have us throw aside our arms, and they will march us to a remote place--I think a certain quarry not too far off of the road to Macandria. There the legionaries will strip us, surround us, and they will slaughter us."
-
-"You speak with such certainty," Carolus said.
-
-"You and I both, Carolus, know the minds of evil men. Naevius, who we counted as a brother, as a fellow master of our order, slit the Lady Helena's throat as she sat. He swore to protect her; she did not resist; and yet he murdered her. Why?" Vitu's wrinkled face curled into a scowl. "He did it because he could bear neither shame nor guilt. 
-
-"In addition to whatever strategic threat our mere survival poses to our enemies, we are a reminder that they are usurpers, murderers, and liars. They cannot bear the sight of us. That they now resort to such rash action...they are desperate to have us gone." Vitu then smiled, and Amnar could see that it was not bitter, but heartfelt. The Vicemaster turned to his old student. "Amnar, I shall call the brothers and novices to the pantheon shrine. We will mourn Nereus and Sericles. Then, I will inform them of our situation, and offer each the choice to follow us to Helyopol, or to leave peacibly and amicably for their homes--with severance pay of course.
-
-"We have a duty to the House of Macander, to the Red Diamond, and to the protection of the people of the Republic from unnatural evils. This alone is our mandate. The way I see it, the best hope we have of fulfilling it is to bring war to Macandria. 
-
-"Our enemies have sought blood. We will make sacrifice to the gods today, and consult the oracles. If Heaven favors us, they will have blood until it is coming out of their nostrils. And if the portents do not favor us, and the gods are quiet, and our sacrifices displeasing to them, then at least we will die honorably...and then have peace."
-
-⁂
-
-Carolus had Amnar fetch the other masters in the academy, and they concurred with Vitu after some discussion. Then, by the vicemaster's order, classes and drills abruptly ended. Half-an-hour after the three left the parlor, the sentinels and novices all gathered in the pantheon shrine. In haste, Vitu consulted with those brothers who held the appropriate priesthoods, and then they held a funeral for Sericles and Nereus, though their bodies were not present and no eulogies were recited. Incense burned for Filicia's favor, and four coins sat offered on the altar for Severius the Wanderer's payment, that he may guide the two masters to Arcadia. Then the brothers sang psalms, and became bemused when the priests brought in a ram and several encaged turtledoves, and slaughtered them. They burned the sacrifices in holocaust, offerring their aroma to Ludonia and Quassus, asking for safe travels.
-
-After the ceremonies, Vitu addressed the brothers. He spoke to them plainly--the government of their republic had branded them criminals and traitors, and an army now marched against them. He announced their plan to flee, no later than nightfall, to the port city of Vuus in the north of Aestia, where a Brotherhood agent maintained a shipyard and a handful of vessels. Vitu announced that he intended to sail them to Helyopol, to rescue and reunite with the heir of the House of Macander. When he offered to release any unwilling brother from service, amicably and without penalty of any sort, none took his offer--not then, nor at any point throughout the rest of that day.
-
-With one final communal prayer, the meeting adjourned, and each brother rushed to his dormitory to pack what he might. With the help of the Temple-Academy's servants, some brothers prepared the carts and pack animals for the journey of one hundred and fifty miles. Vitu, Carolus, and Amnarillaeus directed the packing of the most important documents and relics, and when they deemed that no more could be taken without slowing down the caravan-to-be too much, they directed the destruction of anything that could not be left to the enemy. Just before the Brotherhood's final departure at dusk, the academy library was put to the torch.
-
-In the mid-afternoon, Vitu ventured to the Villa Viti and briefed Raquilus Primus, the superintendent left there by Almius Macander, as to the goings-on. He advised him to offer only cooperation to the legionaries, and he did not tell him where the Brotherhood planned to travel.
-
-At sunset, Carolus took a horse and returned for the Urbecora. "I will stay near and aid the Lady Aleanna," he had said.
-
-Just as twilight faded to night, the villagers of Tré Arbi saw a procession of horses, wagons, and marching men, torches scattered about them, passing through. Seventy-eight novices, one hundred and thirty-four sentinels, and five masters--in total two hundred and seventeen men--marched. Before they had reached the village, its residents had gathered to watch them depart, and few spoke though many had gathered. Only when they had crossed the bridge to the opposite side of the River Sever, and had turned northward, marching until they appeared as a distant cluster of stars--among the countless reflected perfectly in the adjacent Lagu Asteriana--did the crowd begin to disperse.
-
-The Brotherhood caravan marched throughout the night, and made camp at dawn near the highway. When they broke camp four hours later, they continued through the next day and slept only well into the night, having covered over twenty miles since their last rest. It  continued this way, uneventful, for two more days. Other travelers--mostly small merchant parties--gave them wide berth as they let them pass. Inkeepers provisioned them as they might, happy to take coin, but seemed eager to send them on their way. Amnar began to wonder if the calumnous rumor of their treason had already spread this far. It seemed that each day, the fellow citizens they encountered seemed more unhappy with their presence. The brothers' determination and zeal had long-disappeared, at least from any outward expression. When the fourth day began, it was, again, a day of exhausted marching, under the oppressive sun. 
-
-When the caravan stopped for a brief respite--no more than a few minutes--a novice and a nurse-servant tended to Amnar. For the second time since their departure from the Daebariae, they cleaned his wounds with boiled water, and applied an herbal salve to his wounds as they changed his bandages. Vitu had forced Amnar to spend the bulk of the trek in a wagon, sitting or lying on a woolen blanket alongside a chest of papyri and amphorae of fish sauce. 
-
-As the travelling recommenced, as he had so often taken to doing, Amnar spent a stretch of time staring beyond the caravan's rear, at the ever disappearing highway, at the dense forest at either side of it, at the occasional hunting lodge or logging village. Around noon on this fourth day of the journey, he spotted something new, cresting a hill some distance behind the last of the brothers. A Brother on horseback, clad in the tunic and cloak of a courier of the Republic, sped toward the caravan. Upon reaching its tail, he did not stop to say so much as a greeting to his brothers, but galloped urgently aside the marching column, eyes fixed only on the front, where Vitu and the other masters were.
-
-A moment later, Carolus rode by Amnar's cart. He slowed his horse to a trot and spoke. "Legio I is here."
-
-"Impossible," Amnar said. "How could they have caught up to us?"
-
-"One of our rear scouts came across a legionary scout at an inn," Carolus replied, "In his courier's guise, he bought their scout a cup of wine, thanked him for his service, and inquired as to the Legion's business in the area. The legionary boasted that the cavalry of Legio I rode some hours behind him, and that they had no intention of allowing us to escape Aestia.
-
-"The legate detached his entire cavalry--about six hundred and forty men--and led them ahead to intercept us."
-
-Amnar understood what this news meant. It meant death. In retrospect, he should have seen it coming. Legio I did not march through some war zone; there was no reason not to rush their horses ahead of the rest. Just their cavalry outnumbered the Brotherhood three-to-one. Despite their superiority as fighters, in open battle, the enemy's numerical advantage would overwhelm them, and if they were to take up some strong defensive position, so as to weaken that numerical advantage, then the cavalry of Legio I could simply besiege them. And there was no outrunning them; the Brotherhood lacked the horses.
-
-"A wise decision on their part," Amnar said.
-
-"Their legate is an ambitious man," Carolus replied, "destroying the Brotherhood would propel him into legend."
-
-Amnar nodded. "What are we going to do then?"
-
-"I've come to fetch you, so that you can join us--Vitu, the masters, other senior sentinels--in discussing just that."
-
-As Amnar prepared to lower himself from the cart, Carolus put a hand up to stop him.
-
-"No, Brother," Carolus said, "you need to keep resting. There is battle ahead." Then he ordered the cart's driver to make for the front of the caravan.
 
 \
 \
