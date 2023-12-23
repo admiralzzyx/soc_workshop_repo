@@ -154,7 +154,7 @@ So he closed his, and pushed. He heard her gasp, felt the spray of blood upon hi
 <br>
 
 ## Part III: Book of the Justiciar ##
-"For my father was terrible and mighty. Words could not sway him, and he took no bribes. On behalf of the orphan and widow, he executed his justice. And he loved the sojourner, feeding and clothing him."
+"For my father was terrible and mighty. Words could not sway him, and he took no bribes upon his altar. On behalf of the orphan and widow, he executed his justice. And he loved the sojourner, feeding and clothing him."
 
 -- The Oracles of Nalyos, *Sayings of the Divine Justiciar*
 
@@ -630,23 +630,23 @@ Mouros emerged from the shed, a watering can in hand, and a sunhat upon his head
 
 "You killed sweet Selena. Go to hell." He drew in deep breath, and as he tightened his vocal cords to shout, a hard fist drove into his center. As the hat flew from his head, all the breath rushed from his mouth like vomit, but making no noise. He began to fall, clutching his core, but Aledonus caught him and placed him into a choke hold. Mouros lost consciousness in seconds. 
 
-Aledonus pulled him into the shed, and closed the door. With haste, he slipped off his own tunic and blade, and rolled them up, hiding them behind a pot of earthy-smelling fertilizer. He stripped Mouros to his loincloth and donned the servant's tunic; it fit him but was very baggy and loose. He smeared some of the fertilizer--manure and minerals--about his face and clothes. He stepped outside, took the sunhat and wore it, and picked-up the copper watering can.
+Aledonus pulled him into the shed, and closed the door. With haste, he grabbed a handful of soil from a pot in the shed, and smeared it about his face and tunic. He stepped outside, picked-up the sunhat and wore it, and he took the copper watering can too.
 
-He took only a second to steady himself again, to slow his breathing and heartbeat, and then he walked along the stone path, limping, around the orphanage, and to the front gate. A watchman passed him without incident and as he crossed the courtyard, he kept his distance from all. 
+In only a second, he steadied himself again, to slow his breathing and heartbeat, and then he walked along the stone path, limping, around the orphanage, and to the front gate. A watchman passed him without incident and as he crossed the courtyard, he kept his distance from all. 
 
 "Hey, you," another watchman said, stopping him under the shade of the olive tree.
 
-"Aye, sir, how can I help you?" Aledonus said in rustic Pounosian.
+"Aye, sir, how can I help you?" Aledonus spoke in rustic Pounosian, in the manner of some of the slaves he grew up around.
 
-"We're looking for a young blond man, might have come around here. You might've seen him a couple weeks back talking at the Square of Zophye?"
+"We're looking for a young blond man, might have come around here. You might've seen him a couple weeks back talking at the Square of Zophye, or heard about him?"
 
 Aledonus thought a while. "Handsome sort? High-and-mighty type? Talked about how we're a bunch of sinners and what have you?"
 
 "That sounds right, yes."
 
-"I saw a noble boy with blond hair like mine, but a distinctly Aestian sort of look. He came by not that long ago, but I only caught a glance. He went inside to talk to the high-priestess I think."
+"I saw a noble boy with blond hair like mine, but a distinctly Aestian sort of look. He came by not that long ago, but I only caught a glance. Went inside to talk to the high-priestess I think."
 
-The watchman looked down at Aledonus' leg, it began bleeding fresh, staining the dirty tunic red. "Looks like you cut yourself, my man. Go tend to that. Thanks for the help."
+The watchman looked down at Aledonus' leg; it began bleeding fresh, staining the dirty tunic red. "Looks like you cut yourself, my man. Go tend to that. Thanks for the help."
 
 "Damn it!" Aledonus said. "The stitches opened again. Aye, glad to do so, sir. Good hunting." 
 
@@ -774,7 +774,178 @@ When Amnar climbed into the carriage, he found it warm and clean and spacious. M
 **Chapter XXVII**\
 24 Early Spring IA129
 
-<!--Pecunio chapter-->
+Pannanus put the hammer down; with a woolen handkerchief tucked into his vambrace, he wipred the sweat from his brow. He took the curved blade, its steel still red with heat, and quenched it in the barrel of water at his side. It hissed and a cloud of steam joined the humidity of the dark room. The forge, its bellows worked by his apprentice, Zandrilos, glowed against Pannanus' back. A handful of cheap waxed wicks ensconced on the stone walls added to the basement's light and also to its unwelcoming warmth.
+
+Pecunio had left his accompanying watchmen upstairs. The sweat soaked his tunic and toga, and his skin glistened in the orange light.
+
+"I don't know a thing about this Aledonus; just heard something about him making some speech at the governor's palace. It's really not the sort of thing I care about," Pannanus said, answering Pecunio's question.
+
+"So you don't have much of an opinion on the Populist versus Optimate question? Nor regarding the Macandri?" Pecunio asked.
+
+"These days, the aristocrats are a bunch of hypocrites and crooks as far as I'm concerned, regardless of which side of the senatorial they sit. I work metal and wood. That's all I bother myself with."
+
+Pecunio chuckled. "You served under Centurion Amnarillaeus Antonnus, a known associate of Aledonus Macander."
+
+"And?"
+
+"Well, one might theorize that you'd be something of an asset for the young man. Amnarillaeus is a close companion and teacher of his, and well...you served in Vusimica with him."
+
+"Theorize all you want. You ever serve under a legion drake?" 
+
+"I did. Legio IX. Infantry. I fought in Thur." He remembered cold so cold that it bit his bones, even as he broiled in this smithy. Vusimica had been a visit to the baths in comparison.
+
+"And what did you think of your centurion?"
+
+Pecunio smiled at the question. He already knew Pannanus' guilt; he could feel it in his gut. "I hated him. We all did. He was a bastard. But not all centurions are hated. Some are beloved."
+
+"Some are. Regardless, most I've seen of Amnar was sharing beer with him at some tavern over three weeks ago. We caught up, revisited a couple amusing memories from Vusimica, and went home more sober than not."
+
+"And what I said I don't believe you?" Pecunio asked.
+
+Pannanus took his hammer back into his hand. "I'd say it's rude to call a man a liar in his own house. I'd like to get back to work. I'm filling an order for your boss. I got a lot of sicae, spears, and axes to make."
+
+"My boss? The governor?"
+
+"Ilicia," Pannanus replied. "These are for the protection of the Aestian Collegia." Zandrilos handed him another glowing-hot rod and Pannanus began to work it with his hammer.
+
+Pecunio realized he wouldn't get anywhere with him today. He'd come back in force, when he had more evidence, and then the quality of his steel wouldn't save him anymore.
+
+⁂
+
+During low tide, the vagrants huddled in the afternoon shade of the insulae of the Coral Strip. It was a dirty beach, an ugly beach. Discarded pottery and food refuse littered its dingy sands. And it was thin, only a couple dozen paces between the raised street and Helyopol Bay. The vagrants liked to chat and eat and nap here, often after a morning of begging or pickpocketing. Though they kept to their own corner, a gang of urchin boys and girls also loitered here. Recreational use of pharmacy also abound. The priestesses of Agapa would sometimes come by and distribute bread or barley among them, and some would, in-turn, entrust them with their own humble religious offerings--a copper pencus, a shard of colored glass found amid the sands, a flower plucked from a public garden. 
+
+That disgusted Pecunio the most about the bulk of them. They would squander their lives in the most pitiful of vices, and then bow their heads in reverence at any sign of the gods. Many, from time to time, were moved to genuine tears at the crude street shrines erected in forgotten alleys and alcoves, where they prayed. Most would simply make their pious gestures as they rushed toward the cheapest of brothels. These were the most slavish free men of Helyopol, and its most ignoble. They lived only because it was cheaper, at least in the short-term, to feed them than it was to starve them.
+
+At the sight of him, and his retinue of red-cloaks, they edged away, and many dashed to escape him as he marched down the beach, the crunch of shells and ceramic beneath his boots. He caught one of them, an amputee who could not do more than crawl as his friend ran at Pecunio's approach. 
+
+"Yozos," Pecunio said, and held a single denarius before his eyes. "Tell me useful things, and this shiny coin is all yours. Today, I want to hear about your buddy Philô."
+
+Truthfully, he was less than an ideal informant. Pecunio hated the vagrants of the city and they hated him, and any who spoke to him would find themselves ostracized by others. But Yozos was lonely anyway. Before infection cost him his leg, he had a penchant for rape and he was a violent drunk. Only a couple ever spoke to him, but he had good ears, and every now and again might overhear a useful rumor. 
+
+Pecunio's contacts within the House of Delight had passed on information that Aledonus had ventured into the Izmosenka about a week ago. He had spoken with its beggar-king, Anthon. It would be no easy thing to convince or coerce Anthon to aid in Pecunio's hunt. However, there was another vagrant whom Aledonus had, according to Lira Serva Nedui, spoken with--an energetic reprobate named Philô. Pecunio needed to find this Philô.
+
+Yozos' face twitched as he thought of how to reply. He eyes the denarius hungrily. Pecunio knew that Philô was one of the few who spoke kindly to Yozos; Philô spoke kindly to everyone. "I saw him at breakfast yesterday, in the parts of the agora the Watch let us stay at. I heard him complaining about how amber's getting pricier. He actually talked a lot about the state of the market in general actually. Uhm...he learned some new drinking song from some poet who's going around the city's taverns..."
+
+"None of that interest me, Yozos," Pecunio reminded him.
+
+"Right, right. I uhm...he mentioned something about meeting the Hero of Helyopol while he was staying at Anthon's palace last week?"
+
+"I already know that," Pecunio said. "Where is he staying now?"
+
+Yozos' whole body twitched now. His face scrunched, and then he answered, scratching at his whispy moustache. "Uhm...he mentioned he set-up in some alley among the West Insulae."
+
+"Can you be more specific?"
+
+"Uhm...well...I'm really sorry, but I don't know more about that. He didn't say more."
+
+"So I'm going to have to ask around over there, and look for Philô myself? Is that what you're telling me?"
+
+"I'm really sorry, Pecunio. Uhm..."
+
+Pecunio stood, pocketing the denarius. 
+
+"Hey...you--"
+
+"Excuse me?"
+
+"No, sir, I'm sorry." Yozos cast his eyes down, and grunted as he twitched. 
+
+"Your information was useful, but not a whole denarius useful. I'll give you a few asarii." He reached into a pouch hanging at his belt and offered Yozos the coins. 
+
+The vagrant held his hands out as the copper poured into his palms. "Thank...thank you, Pecunio."
+It was ten coins. One tenth of the original bribe. Yozos sighed.
+
+"You should work harder at making more friends. Then you can be more useful to me."
+
+Yozos grunted again as his shoulders seized for a moment. "Piss and shit," he spat out. "Sorry...thank you, Pecunio. I'll try."
+
+Pecunio smiled and nodded, and then he turned around, dropping the smile as soon as he faced the empty beach now before him. Again, his boots crunched against the litter, and he made his way toward the other side of the district of Old Helyopol. He heard his named cursed in a whisper, far louder than intended, and then a silent pause, heavy with fear, right after. Again, Pecunio smiled. 
+
+As he walked, his watchmen chatted among themselves, but he remained silent. He stepped off of the beach and onto the raised stone street, and he followed the streets until the reached the central road, the Palatial Way, towering insulae or packed hovels flanking him as he traveled. A few more vagrants lined these narrower streets, and, despite the sewage and latrine system, and municipal regulation, many still dumped their chamber pots onto them. It was like a breath of fresh air to finally merge onto the crowded main road. 
+
+He passed by the orphanage, and quickly checked in with the men he had posted there, and with the high-priestess again, to remind her that she was under observation. Then, he continued on his way, through the Lower Agora, with its temples and markets. To avoid the tall wall which separated the wealthy Golden Hills--including Ilicia's mansion--from Tannery Hill, Pecunio passed through the winding packed dirt paths and mudbrick hovels of Numphidol. Kleoba men with tattooed faces and bloodshot eyes stared at him and his men as he passed. They were part of Mudi's outfit, now Coscades', and they knew not to get in his way.
+
+At last, he exited Numphidol and crossed a narrow street into the courtyard of an insula complex. He took a moment to rest, and his ordered his men to do likewise. They passed around a skin of cheap wine, and offered Pecunio some. He politely declined. 
+
+A young woman carrying a large wicker basket came out of a door and walked by him, she attempted to return inside, pretending to have forgotten something when she spotted the watchmen. "Stop!" Pecunio ordered, his tone solemn but severe. She obeyed. "Come here."
+
+She did so. "Miodomo?"
+
+"I am not a noble. You can call me sir," Pecunio said.
+
+"Okay. Sir." She nodded, and tried to smile. "I was just going to go pick some things up so my husband--"
+
+"I'm looking for a tramp named Philô. Do you know where he is staying?"
+
+She did not. Pecunio searched her face, and as he did so, she did not dare move, nor speak. At last, he found he believed her, and with a sigh, motioned for her to leave. Pecunio asked several more people as they went about their business. He asked street vendors. He asked barmaids and drunkards in the small hole-in-the-wall taverns. He asked some of Coscades' enforcers--these without facial tattoos--but nobody seemed to know. He was beginning to suspect that Yozos had lied to him, to tell him what he wanted to hear. He would beat that fool if so.
+
+Ultimately, as the sunlight began to wane, Pecunio found Philô by chance, juggling and singing that new song for tips on a corner at the neighborhood's edge, just before the hillside shacks of the Benezô Heights. Pecunio found his singing voice grating.
+
+"Do you have a license from either of the musicians' collegia to be performing in public?" Pecunio asked, putting an immediate end to Philô's song.
+
+"I need a license to perform?" he replied, nervous at the sight of the watchmen and at Pecunio's agitation. "I didn't know."
+
+"You do," Pecunio answered. "Anax Yonos prohibited unlicensed street music as part of his aesthetic reforms in Helyopol. The first Macandrian governor confirmed the edict later, clarifying that the Aestian Musician's collegium, in addition to the Pounosian guild, had the right to issue licenses."
+
+"What about the current governor?"
+
+Pecunio gave him a stern stare.
+
+"Oh...I didn't know. Sorry. I won't do it again."
+
+"You already offended, Philô."
+
+"I'm sorry."
+
+"You keep saying you're sorry. I didn't ask you to apologize. I informed you that you violated the law." People had cleared out, and it seemed as if Pecunio, the red-cloaks, and Philô were the only persons outdoors.
+
+"Sorry. Shit--"
+
+Pecunio took the bent pewter bowl full of copper coinage and silver shavings on the ground. He poured it into his own pouch. "This will go toward paying off the fine."
+
+Philô tightened his fists and swallowed hard, keeping to himself what he wished to say.
+
+Pointing at a rucksack at Philô's feet, Pecunio said, "Is that yours?" A copper urn and a walking stick lay next to it. 
+
+"It's everything I have in the world." Philô showed his foreknowledge of what was about to come in his face, in the queasiness in his belly. In the anger had to swallow.
+
+Pecunio kneeled and drew his dagger, he sliced the straps open and began to search it.
+
+"Why are you doing this to me?" he asked the investigator.
+
+"I'm searching you for contraband." Pecunio produced a quarked bottle of thick glass, a white liquid inside. "Moonmilk."
+
+"That's not illegal to have."
+
+"It is if it's stolen, and I doubt you could afford it, given the quaestorial tax on it. I'm going to have to confiscate it on suspicion of theft."
+
+"Fuck you," muttered Philô. He covered his mouth at once, realizing what he'd said aloud. "Sorry, sorry--"
+
+Philô grabbed his throat and threw him to the ground. He motioned at the watchmen with him, and they began to beat the vagrant with their clubs. He screamed, but Pecunio could not make out what he meant to say. He finished searching the rucksack, pocketing the moonmilk. Everything else, he emptied onto the ground. He opened the urn and scattered its ashes amid the muck on the far side of the street, and then tossed the urn itself into the gutter.
+
+He motioned for the red-cloaks to stop. Philô moaned and started crying, his eyes fixed on the urn. "Why?" He gurgled as blood poured from his nose and his tongue was painted red. 
+
+"Who was that?" Pecunio asked.
+
+Philô looked at him, confused, terrified. "My ma."
+
+"I'm sorry about that. I got carried away." He produced the bottle of moonmilk. "I bet you'd like some of this to ease your pain, no?"
+
+The vagrant sighed, his face swelling. He was disgusted with himself. He considered defiance, but no. He nodded, still laying on the street. "Yes, please, sir."
+
+"I need you to do something for me."
+
+Philô stared at him, his open eye full of yearning. He would do anything for Pecunio.
+
+"You spoke with the Hero of Helyopol some days ago?"
+
+"Yes."
+
+"Good. If you do what I ask, I'll give you this bottle back and another after the job's done, and I'll even give you a warm bed to sleep in tonight. If you fail me, I'll find you, and I'll cut your throat open. No one will care. Do you understand?"
+
+Philô nodded.
+
+"Very good. Now listen carefully." He explained what he needed from the tramp, and when that was done he had him taken to the House of the Justiciar, the city jail, where he made sure Philô got his own cell. He spent the night awash in moonmilk's warmth, and the next day, Philô did his duty.
 
 \
 \
