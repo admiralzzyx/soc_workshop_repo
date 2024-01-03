@@ -552,7 +552,7 @@ Lucius held Ariela close as he felt sorrow overcome her. Aledonus hid his face i
 
 "It is not like a normal disease," Ariela said, "it can manifest whenever it so chooses, so to speak."
 
-"I'm going to speak with Mother Vorena," Aledonus said. "I'll let her know what could happen. I'll ask her to spread the word. I want the city to know. And who knows, maybe someone who knows how to fix this will show up.
+"I'm going to speak with Mother Vorena," Aledonus said. "I'll let her know what could happen, and ask her to spread the word. I want the city to know. Maybe someone who knows how to fix this will show up."
 
 "I can slow the ichor down, whatever it chooses to do, with certain aromatics," Ariela said. "I'll go and make sure the priestesses and servants know."
 
@@ -952,7 +952,61 @@ Philô nodded.
 **Chapter XXVIII**\
 25 Early Spring IA129
 
-<!--Aledonus chapter-->
+As he sat in the cramped and dimly-lit fifth-story apartment, amid the crates and cobwebs, Aledonus focused on the flow of starved blood through his veins, into his heart, rich blood flowing through his arteries, nourishing his flesh. He drew breath; he exhaled. He willed, with patience and not force, the regrowth of severed tissue beneath stitch and scab. So long as his mind could retain its focus, his will could direct the minutiae of his healing, accelerating it. For the past four days, he had done this, concentrating to the point of sweating, for hours on end. His leg would be made strong anew, but the scar-flesh would always throb with a dull pain, and when excitement did not override it, and he did not specifically will otherwise, he would walk with a limp for the remainder of his life.
+
+The potter's wife had re-stitched the wound. The potter himself had tossed his own furniture about, and shattered his own pottery, so that when the Watch, following the trail of Aledonus' blood, asked him for the fugitive's location, the potter and his wife, hysteric, testified that Aledonus had entered their apartment and accosted them, forcing them at dagger's point to tourniquet and bandage his leg. Then, they said, he had left the way he had entered. The watchman had believed it. 
+
+When night fell on that day, and some more hours still had passed, Aledonus promised to pay the potter for his trouble, and thanked him, before he snuck out into the streets. Even at midnight, the Watch had been out in force. Every hooded tramp and traveler they examined. A few, simply for sharing Aledonus' height and blond hair, had been hauled off to jail. Once more, Aledonus had to travel by sewer. With a lantern in hand, he waded through the filth, enduring its stinging stench, until he reached an exit nearest to Ariela's mortuary. There, Zandrilos ushered him inside. In the dark, he bathed with a sponge and soap, and applied a paste of comfrey and myrtle to his leg before bandaging it again.
+
+Then, he waited in Nereus' secret apartment above the mortuary. These past four days had seemed never-ending--meditation until the brain exhausted, cold food, and uncertainty. Ariela's slave-girl, Khimeya, brought him fountain water and emptied his chamber pot in the afternoon. Late at night, Ariela herself would briefly visit, change Aledonus' bandages, and share with him what little news there was to share. Pecunio had come by on the second day, and searched the mortuary, but found nothing. He learned of the gubernatorial bounty on his head. He learned that the rescued children were beginning to show symptoms of illness--coughing, aches, fevers. Ariela also brought him some reading material, but for the most part, he sat alone with his thoughts.
+
+As the sun set, he draped heavy felt over the shuttered windows, and placed another at the bottom of the door, to block the thin gap. He tried to sleep through the night, but uneasiness kept him awake, and when at last he did succumb to tiredness, each sound--from the footsteps of his neighbors to the fluttering of pigeons' wings on the roof above--awoke him. He spent his days tired and his nights restless, anxious. Memories started to become more vivid, those of the Thuric War, of his family, of his journey thus far on Mundus. He did not fear death, nor capture. He feared memory. And in the morning, as he unhung the felt, his anger returned and he meditated.
+
+Someone tapped on the door. It was mid-afternoon, but the whisper that accompanied the tapping was not the slave-girl's, but Ariela's. He let her in.
+
+"Hey, Alé," she said, pulling down her hood. "How are you holding up?"
+
+"You've come earlier than expected," he replied, sounding harsher than he meant to.
+
+"I have. I'm sorry. I made sure no one was watching or following me. There's urgent news. It's about the children."
+
+"Have they worsened since yesterday?"
+
+She shook her head. "It's more hopeful news. A vagrant visited the orphanage, but before Mouros could shoo him away, Lucius recognized the man. Apparently he knows you. He was among those you and Lucius encountered as you entered the Izmosenka, a friend of the beggar-king."
+
+Aledonus rose an eyebrow.
+
+"He told Lucius that the troglodytes under the city have a way to slow down the ichor disease. Rumors about it have been circulating, and Anthon shared it with the troglodytes during one of his visits into the caverns. They remember you from your own journey down there, and, apparently, they know you killed the Curator. This vagrant who visited us said that Anthon would be willing to arrange a meeting between you and the troglodytes, and that he would translate."
+
+"Did this vagrant give his name?" Aledonus asked.
+
+"He did, but I don't recall it. I'm sorry."
+
+"Philô?"
+
+"That sounds about right," she said. "Yes, that was it actually."
+
+Aledonus smiled for but a moment.
+
+"So you remember him too I take it?"
+
+"I do. He complimented my speech at the Square of Zophye--my first fan in Helyopol."
+
+"That is awfully vain of you, Aledonus Macander." Ariela smiled too. 
+
+Aledonus shrugged. "When and where would this meeting happen?"
+
+Instead of an answer, she simply beamed at him. He did not like that.
+
+"The sewers."
+
+"The sewers," she repeated. "Anthon and Lucius will meet you by the hole to the Izmosenka caverns in six hours. If I were you, I'd get used to the sewers; with the whole city hunting you, it's going to be your way around it."
+
+"Those troglodytes had better have something for the children," Aledonus said. "Can you or Khimeya bring me everything I'll need for a visit to the under-city? And we've got to find a way to get me into the baths without getting arrested, may the gods help me."
+
+⁂
+
+<!--In the sewers, Aledonus encounters a couple of sewer workers without incident, pretending to be a scavenger. He meets with Lucius and Philô at the hole. Aledonus realizes it is an ambush from Philô's face/behavior. He and Lucius try to escape but they the watchmen catch-up & surround them. Outnumbered, they submit to capture.-->
 
 \
 \
