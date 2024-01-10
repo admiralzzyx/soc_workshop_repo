@@ -968,7 +968,7 @@ Someone tapped on the door. It was mid-afternoon, but the whisper that accompani
 
 "You've come earlier than expected," he replied, sounding harsher than he meant to.
 
-"I have. I'm sorry. I made sure no one was watching or following me. There's urgent news. It's about the children."
+"I have. I'm sorry. I made sure no one was watching or following me. There's urgent news, about the children."
 
 "Have they worsened since yesterday?"
 
@@ -976,7 +976,7 @@ She shook her head. "It's more hopeful news. A vagrant visited the orphanage, bu
 
 Aledonus rose an eyebrow.
 
-"He told Lucius that the troglodytes under the city have a way to slow down the ichor disease. Rumors about it have been circulating, and Anthon shared it with the troglodytes during one of his visits into the caverns. They remember you from your own journey down there, and, apparently, they know you killed the Curator. This vagrant who visited us said that Anthon would be willing to arrange a meeting between you and the troglodytes, and that he would translate."
+"He told Lucius that the troglodytes under the city have a way to slow down the ichor disease. Rumors about it have been circulating, and Anthon shared it with the troglodytes during one of his visits into the caverns. They remember you from your own journey down there, and, apparently, they know you killed the Curator. This vagrant who visited us said that Anthon would be willing to arrange a meeting between you and the troglodytes; he would translate."
 
 "Did this vagrant give his name?" Aledonus asked.
 
@@ -984,35 +984,83 @@ Aledonus rose an eyebrow.
 
 "Philô?"
 
-"That sounds about right," she said. "Yes, that was it actually."
+She repeated the name under her breath and searched her memory. "That sounds about right," she said. "No, yes, yes that was it actually."
 
 Aledonus smiled for but a moment.
 
-"So you remember him too I take it?"
+"So you remember him too I take it?" she asked.
 
-"I do. He complimented my speech at the Square of Zophye--my first fan in Helyopol."
+"I do. He complimented my speech at the Square of Zophye: my first fan in Helyopol."
 
 "That is awfully vain of you, Aledonus Macander." Ariela smiled too. 
 
-Aledonus shrugged. "When and where would this meeting happen?"
+"First time someone has tried to flatter me in this city." Aledonus shrugged. "When and where would this meeting happen?"
 
-Instead of an answer, she simply beamed at him. He did not like that.
+Instead of an answer, she offered a pained, apologetic expression.
 
-"The sewers."
+"The sewers." He still stunk from his previous visit, not to mention the risk of disease, and the toxic miasmata.
 
-"The sewers," she repeated. "Anthon and Lucius will meet you by the hole to the Izmosenka caverns in six hours. If I were you, I'd get used to the sewers; with the whole city hunting you, it's going to be your way around it."
+"The sewers," she repeated. "Anthon and Lucius will meet you by the hole to the Izmosenka caverns in six hours."
 
-"Those troglodytes had better have something for the children," Aledonus said. "Can you or Khimeya bring me everything I'll need for a visit to the under-city? And we've got to find a way to get me into the baths without getting arrested, may the gods help me."
+He considered how we would even access the sewers. Pecunio doubtless had men watching this insula, as well as Pannanus' house and the orphanage. He would have to move quietly and remain in the shadows. Each venture outside, he gambled with fate. "Those troglodytes had better have a cure," Aledonus said. "I need you or Khimeya bring me everything I'll need for a visit to the under-city? Tall leather boots, an herbal mask, a lantern, and so on."
+
+She nodded. "Yes, of course." 
+
+"And Ariela," he said, "please get a bathtub in here. Of all the ways I might die in Helyopol, I will not accept plague."
+
+She laughed, and promised to fulfill his request. "What if this is a trap, Alé?"
+
+He considered her question, suddenly solemn, for a long moment. He stood at last, and stretched his arms and legs. "Then the children are less likely to survive." He considered advising her to flee the city if he did not return, but figured she would do no such thing. "Pray, Ariela, that this is not but what it seems."
 
 ⁂
 
-<!--In the sewers, Aledonus encounters a couple of sewer workers without incident, pretending to be a scavenger. He meets with Lucius and Philô at the hole. Aledonus realizes it is an ambush from Philô's face/behavior. He and Lucius try to escape but they the watchmen catch-up & surround them. Outnumbered, they submit to capture.-->
+He had not yet adapted to the stench of the sewers, blunted only a little by the peppermint in his mask, and to the swishing of the viscous sludge water as he walked. A lantern clipped to his body armor did not help the near-suffocating warmth of the tunnels. During his previous three journeys through them, he had not encountered a soul, and it made sense that few would ever venture here, but this time, he found two vagrants wading in the filth, scavenging in it for discarded trinkets. They froze when they saw Aledonus, his face hidden behind leather, and they rushed to stay clear of his path. He said nothing as he passed them by.
+
+Eventually, he found Lucius, who was similarly outfitted, standing by the grafitti-covered wall wherein hid the way into the caverns. They greeted each other, happy to reunite for a moment, but they conversed little as they waited; each mouthful of miasmatic air nauseated them. Fortunately, Philô did not keep them waiting long.
+
+In the distance, they saw him approaching by the light of his own lantern, but he did not come alone, nor did he come accompanied by Anthon. The splashing of several footsteps revealed the ambush. Men in chainmail and bronze helms, wielding spear and shield, and wearing herbal masks of their own, appeared behind Philô. Lucius and Aledonus fled in the opposite direction at once, but there too, a party of armored watchmen approached. 
+
+Aledonus returned to the hole. "Into the caverns," he said to Lucius, but when his lantern-light within the narrow tunnel, he found that someone had plugged it with a sack of gravel. Lucius had drawn his gladius. Aledonus evaluated the distance of the approaching men on both the left and right--four watchmen each. "Sheathe your blade," he said. Escape would not be possible.
+
+The two parties stopped when they had neared Aledonus and Lucius. Philô hung his head in shame, utterly unwilling to look upon those he had been forced to deceive. One of the armoed men spoke, and his voice revealed him to be that investigator, Pecunio. "Aledonus Macander," he said, "and Lucius Raquilus, by order of the Governor of Poenica, you are to be arrested for the murder of Mudi Primus and for accessory to that murder. Will you come peacefully?"
+
+In all those days, hiding above the mortuary, he had expected that, should he be caught, he would feel bitter disappointment, or the sting of despair. He knew what awaited him in his enemies' custody. He knew he almost certainly would not survive. He thought that he would go down fighting, and he knew that his closest friends would do so if he asked it of them. Indeed, he saw that Lucius had his hand still gripping the hilt of his sheathed sword. What he felt now, that all of that imagining and hypothesizing had become real, was calm. 
+
+"We will," Aledonus replied.
+
+⁂
+
+The House of the Justiciar--the Dungeon of Naliarus. In both the Pounosian and Aestaic traditions, the duty of guarding those who awaited trial was a sacred one; the dungeon was the antechamber to the Hall of Judges, from which the gods could be heard. For in the dungeon’s silence, truth resounded, and so no common soldier was welcome here. Only three kinds of men were--the accused, their advocates, and the torturers. 
+
+Here, in this holy pit of darkness and muck, Aledonus now anticipated the throne of Draconus. Just a little more time, a little more pain, and then he would stand for judgment before gods and demons, ancestors and enemies, and the crowds in the Square of Zophye. Beyond this threshold, into the Arcadian Fields, he could not yet enter, but he felt its pull. 
+
+As hot gold is poured into a mold, so did approaching torchlight fill the jail’s hallway. Pecunio, cloaked in fresh red wool, and a hooded woman, approached. She was his aunt, the Kleoba underboss, Ilicia. 
+
+“I’ve never liked you,” she said when she stopped before his cell, and when Aledonus did not respond and the silence grew awkward to her, she continued. “There are things I need to know from you, and whether you like it or not, you *will* tell me.” Again, no reply. Instead, he sat, cross-legged upon the floor, and did not so much as glance at her. “Do you truly have nothing to say?”
+
+“I have sent word that the Diamond be moved to a new location, one which neither I, nor any of my companions in this city, know,” he replied.
+
+Pecunio spoke. “He lies, miadoma. It is but a ploy to spare him and his friends, when we inevitably capture them, from torment.” He turned to face Aledonus. "We already have Lucius, in a cell on the other side of this dungeon."
+
+Ilicia giggled at that thought. The giggle grew into a strained laugh, and she lost control pf herself. Pecunio bowed his head and cast his eyes downward. She regained her breath such that she could speak again. She said, “Alé, even if it were true, I simply must have you tortured. It would not do for the crowd to see you at trial, defiant and proud. You must be broken.Surely, astute boy that you are, you understand, no?” She turned to Pecunio. “Do as you’ve been told.” And before she could hear either Aledonus’ rebut or silence, she hurried back the way she came.
+
+Pecunio remained. His gaze lingered on Ilicia, a hint of concern, even tenderness, in it. He took a keyring from his belt, found the key he needed, and as he touched it to the cell door’s lock, Aledonus said, “Investigator, if you enter right now, I will kill you.” 
+
+Pecunio rescinded the key. A pause, and then he too laughed. “That would doubtless help you at trial.” He put the keyring back on his belt. “Very well, Macander, I will return later with more men, and we will hold you down, and we will see how long this stoic, brave, act of yours lasts.”
+
+Aledonus turned his back.
+
+Pecunio shrugged, and then he left, and Alé dreamed of the Villa Viti, of his brother, and mother, and father. He yearned to return home--to the home her had known before Sister Selena, before the massacre, before the war in Thur, before his family had moved to the capital.
+
+He had played his part as best he could, and secured his father’s red diamond, and done what he could for the innocents of Helyopol. Draconus had heard his prayer--the one he made on the morning he slew Selena. He had done his duty to the Lion-Dragon, and now, only a short time in this dungeon-purgatory remained before the peace of death. Indeed, when he closed his eyes, he could see Arcadia from his jail cell; he could see the Villa Viti.
+
+He could see the mist-shrouded mountaintops from the gardens around his childhood home. The tallest peak, in whose shadow he had lived, was that of Mount Pax Nuvu. Near its peak, ice-wraiths, like flying serpents formed of frost, swirled about. Geneverus, the freedman who tended the fig trees for his mother, had once said that the wraiths guard the mountain, so that none too curious for their own good should visit the peak, where an unknown god lives in a palace built of compacted snow. 
 
 \
 \
 **Chapter XXIX**\
 27 Early Spring IA129
-
+<!--aqui-->
 At the place where the aqueduct’s water fell into a complex network of canals and pipes which carried it down the terraces of the great Ziggurat-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn’s rising light, rose petals floated about the High-Priestess Khara XCI--Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
 
 From here, Phyebe could see the whole of Dogor, which this grand temple--her temple--all but dwarfed. As in Aestia, here too it was Market Day. The people below, her subjects, began to gather in the city’s agora, and as they walked there, they became as lines of ants to her. Neyond Dogor’s walls, to the East, blurred through the aqueduct’s waterfall, the tall mountains which separated Dora from the Lyhevland loomed above. To the West, there was an expanse of green grass to the horizon. And in this expanse, upon its only paved road, another line of ants could be seen, approaching the city. One of them was Naevius. 
