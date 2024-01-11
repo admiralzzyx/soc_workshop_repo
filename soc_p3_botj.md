@@ -497,7 +497,7 @@ Aster seized and opened his tiny mouth to scream, its body violently trembling, 
 
 "Queen," it repeated. "Yes." It motioned its head downward, as if to bow. "Mother and queen. How can Aster serve his mother and queen?"
 
-Phyebe cupped Aster's cheek with tenderness and smiled. She had done it. At long last, she had contacted the Paradise-Dream.
+Phyebe cupped Aster's cheek with tenderness. She had done it. At long last, she had contacted the Paradise-Dream.
 
 \
 \
@@ -1060,14 +1060,16 @@ He could see the mist-shrouded mountaintops from the gardens around his childhoo
 \
 **Chapter XXIX**\
 27 Early Spring IA129
-<!--aqui-->
+
 At the place where the aqueduct’s water fell into a complex network of canals and pipes which carried it down the terraces of the great Ziggurat-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn’s rising light, rose petals floated about the High-Priestess Khara XCI--Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
 
-From here, Phyebe could see the whole of Dogor, which this grand temple--her temple--all but dwarfed. As in Aestia, here too it was Market Day. The people below, her subjects, began to gather in the city’s agora, and as they walked there, they became as lines of ants to her. Neyond Dogor’s walls, to the East, blurred through the aqueduct’s waterfall, the tall mountains which separated Dora from the Lyhevland loomed above. To the West, there was an expanse of green grass to the horizon. And in this expanse, upon its only paved road, another line of ants could be seen, approaching the city. One of them was Naevius. 
+From here, Phyebe could see the whole of Dogor, which this grand temple--her temple--all but dwarfed. As in Aestia, here too it was Market Day. The people below, her subjects, began to gather in the city’s agora, and as they walked there, they became as lines of ants to her. Beyond Dogor’s walls, to the East, blurred through the aqueduct’s waterfall, the tall mountains which separated Dora from the Lyhevland loomed above. To the West, there was an expanse of green grass to the horizon. And in this expanse, upon its only paved road, another line of ants could be seen, approaching the city. One of them was Naevius. 
 
 She would put on her finest jewels, and dress her hair just the way he liked it, and she would greet him with a feast, and kiss him, and she would tell him how much she loved him. He had shed innocent blood for her, and she would reward him for his obedience. She would quiet his fragile conscience as she always did, and then, he would help her again. She had already made arrangements to postpone their long-promised wedding, for a new crisis had arisen. 
 
-Earlier in the day, before the dawn, she had been awakened by one of her attendant-priestesses along with a trusted spy--one of the courtesans from the *Kukô Nokhyom*, where she had lived and served in the years prior to her ordination, and where she still maintained a number of friends. This courtesan, skilled in riding, had rushed to Dogor with two horses, bringing urgent news. An assembly of the Moktoyoy Elders had quietly gathered in the Doran capital of Dorepol, and had censured Phyebe--for witchcraft, heresy, and blasphemy against Mirmus. Furthermore, the Doran first magistrate had issued a warrant for her arrest, and troops from Dorepol--including Macandrian legionaries--now approached Dogor. 
+Earlier in the day, before the dawn, she had been awakened by one of her attendant-priestesses along with a trusted spy--one of the courtesans from the *Kukô Nokhyom*, where she had lived and served in the years prior to her ordination, and where she still maintained a number of friends. Indeed, to all of Dora and beyond, she was the whore-priestess, the harlot who had become most holy, an intolerable blasphemy to many. 
+
+This courtesan, skilled in riding, had rushed to Dogor with two horses, bringing urgent news. An assembly of the Moktoyoy Elders had quietly gathered in the Doran capital of Dorepol, and had censured Phyebe--for witchcraft, heresy, and blasphemy against Mirmus. Furthermore, the Doran first magistrate had issued a warrant for her arrest, and troops from Dorepol--including Macandrian legionaries--now approached Dogor. 
 
 As she recalled this, still in her bath, Phyebe worried for only a moment, but she would escape. Naevius would protect her, and she would escape. She closed her eyes and surrendered to the touch of her handmaidens, and recalled instead happier times. Less than a year before she had taken her first client at the Kukô Nokhyom, she spent her days as a student in the suite of rooms which her grandmother, the bordello’s madame, Lady Mirye, called her home. 
 
@@ -1131,9 +1133,9 @@ He smiled at her, and took her hand into his. “I am a nobleman now, the *Sain 
 
 Gently, she withdrew her hand and turned her back to him. “After all you’ve been through, oh how I hate to disappoint you again. If you must hate me, I understand.” She could feel the air grow cold and still behind her, as though a beating heart had suddenly stopped.
 
-“What do you mean…” Naevius stuttered.
+“What do you mean…” 
 
-She turned back to him; his color had fled, and a pale and hollow face pleadingly looked back at her. His knees subtly shook. His breath could not be heard. His heart pounded so that even Phyebe could hear it. She said, “They’re coming for me. The Doran First Magistrate has signed a warrant condemning me for blasphemy, witchcraft, and whatever else the moktoyoy could conjure up. Both Doran and Macandrian troops will arrive here soon to depose and imprison me.”
+She turned back to him; his color had fled, and a pale and hollow face looked back at her, pleading. His knees subtly shook. His breath could not be heard. His heart pounded so that even Phyebe could hear it. She said, “They’re coming for me. The Doran First Magistrate has signed a warrant condemning me for blasphemy, witchcraft, and whatever else the moktoyoy could conjure up. Both Doran and Macandrian troops will arrive here soon to depose and imprison me.”
 
 He gripped tight the hilt of his sheathed sword; some of his resolve and steadiness returned. “I will not let them take you.”
 
@@ -1183,7 +1185,7 @@ She, the ninety-first Khara, would become what her ninety predecessors only pret
 \
 **Chapter XXX**\
 27 Early Spring IA129 
-
+<!--aqui-->
 Already, Purbakos and his friends had found a fence for the high priest's demonic idol. He held the gold--yes gold--from that in the coin-pouch at his belt, and he held the pouch tight with his sword hand as he made his way through the Helyopolitan streets toward the Sorrowful Satyr. 
 
 As he could not help but do every now and again, he recalled his beginnings, in some vain hope that in understanding the path he had taken, he might find some way to find a better one. For he reckoned that Valiska, having died on account of his blind lust and his criminality, would not have died if he had taken a nobler path some time past. He recalled the omnipresent stink of the Tannery Hill district years ago, when he--and Amos--had called it home. 
