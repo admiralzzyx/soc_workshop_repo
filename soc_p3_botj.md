@@ -1185,7 +1185,7 @@ She, the ninety-first Khara, would become what her ninety predecessors only pret
 \
 **Chapter XXX**\
 27 Early Spring IA129 
-<!--aqui-->
+
 Already, Purbakos and his friends had found a fence for the high priest's demonic idol. He held the gold--yes gold--from that in the coin-pouch at his belt, and he held the pouch tight with his sword hand as he made his way through the Helyopolitan streets toward the Sorrowful Satyr. 
 
 As he could not help but do every now and again, he recalled his beginnings, in some vain hope that in understanding the path he had taken, he might find some way to find a better one. For he reckoned that Valiska, having died on account of his blind lust and his criminality, would not have died if he had taken a nobler path some time past. He recalled the omnipresent stink of the Tannery Hill district years ago, when he--and Amos--had called it home. 
@@ -1259,7 +1259,7 @@ And so, Purbakos decided he would seek-out the Hero of Helyopol.
 **Chapter XXXI**\
 27 Early Spring IA129
 
-Ikra handed Lira a small onyx-black vial. "The toxin of the blue-ringed octopod, as requested." Her eyes shined bluish-white in the night, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
+Ikra handed Lira a small, onyx-black vial. "The toxin of the blue-ringed octopus, as requested." Her eyes shined bluish-white in the night, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
 
 Shortly before her arrival, this dingy alley in the slums of Old Helyopol had been the hangout for a small gang of adolescent boys--Bopor's thugs. They had been drinking and singing bawdy rhymes around a small fire when Lira arrived. This group had been known to, occaisionally, gang rape and rob, but tonight dice and good company had sufficed for them. Nonetheless, when they saw Lira enter the alley, they wolf-whistled until realizing that it was Mezkyos' girl. Then they offered a quick apology and returned to their dice, playing more quietly than before.
 
@@ -1281,7 +1281,7 @@ Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial in 
 
 ⁂
 
-Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his Papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again.
+Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again.
 
 How he had screamed in fury, blaming every one of his lieutenants and underlings for their failure, how he cursed the gods he did not believe real, and the stars above in that night sky, and all the miserable people of Helyopol, when he had received news that the Boy Macander and his companions had killed twenty of his men. It had been the largest force he could muster without pulling guards off of key interests, without disrupting business, without exposing himself to a hundred new foes--a city drowning in avarice, desperation, and petty ambition to match his own. 
 
@@ -1319,7 +1319,7 @@ Then, she pushed Mezkyos to the floor and stood, drawing a dagger from her side.
 
 Then, Mezkyos let her go, and closed his eyes. He would wake up in the vast desert, and he would meet bygone friends and foes alike; Mezkyos would meet his mother Yadri, and Pharon, who was like an uncle to him. He would see Maxos Pikô, who had, more than any other, corrupted him. He would meet Mudi, the rival of his later years, and one-by-one they would enter the grand tent.
 
-A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching.
+A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching. A kind warmth enveloped him as all else ceased to be.
 
 ⁂
 
@@ -1367,6 +1367,7 @@ Saying nothing more, Lira stood from her stool, and left her plate to grow cold.
 \
 **Chapter XXXII**\
 28 Early Spring IA129
+<!--aqui-->
 
 For the price of a copper asarius, not one, but three beggars, living in their tents and loitering at their spots right on the road to the tannery, had assured Purbakos that the Hero of Helyopol had been arrested by the Watch. The elderly one-eyed, one-armed, vagrant had told Purbakos that he had seen Anax Heremyos enter the city as a boy over six decades before, and that that was the last time Helyopol had ever hosted a heroic sort.
 
