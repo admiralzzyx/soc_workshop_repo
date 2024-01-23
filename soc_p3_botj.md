@@ -1711,8 +1711,25 @@ Aledonus sat in his cell, wondering at how food and drink, and the company of th
 **Chapter XXXIII**\
 28-29 Early Spring IA129
 
-<!--Lucius chapter-->
-<!--aqui-->
+The room Lucius came to in was clean, a double bed with fine linens and down-stuffed pillows. Unremarkable but pleasant lilac-colored geometries adorned the walls. The floor was tiled marble. It was all wrong. He recalled the ivory-skinned woman, and then he blinked, and here he awoke. He had no sense within that time had passed, but knew that it must have. But that wasn't what made this place *wrong*. Spirits inhabit homes, and workshops, and inns; people pray to local sprites or ancestors, and history gives a place an actuality, and if not history, then the hopes for a future. This place had none of that. No spirits, no past, no future. It seemed as though a room in a dream, but Lucius knew he did not dream. He also knew who the ivory-skinned woman was; Nereus had kept a record of her--Ikra the Ratul vicereine of Helyopol.
+
+He arose from the bed, and drew open the curtains, only light existed beyond the frosted glass panes, and this light carried no warmth. When he squinted, and his eyes adjusted, he could make out the glowing quartz that was its source. In the precursor ruins of Taurom, one often found such crystals, which perpetually exuded light which was from neither sun nor flame. Veiled in a white sheet, something sat in the room's corner. Lucius reached for it, but then he paused. Though whatever sat behind this veil did not move, it exuded presence, and Lucius understood he was not alone. With willpower, he proceeded regardless. The sheet fell, and abomination was revealed.
+
+"No..." The situation dawned on him. In his education he had known of those things worse than death which the bravest of the Brotherhood over the decades had witnessed. Horrors that did not, by nature, belong to this world. What he now saw should not have been possible. Before him, now uncovered, sat a chair. Its arms and legs were bone, but not dry and carved, but living, fed blood by pulsing veins. The cushion was fat veneered in over-taut flesh, such that he could see through it. And upon the chair's back, stringy bands of muscle held in place a beating heart. And from the apex of the chair's frontside, where the head would be if one were to sit, a long black needle-thin thorn jutted forth. Upon this thing there was no mouth, and yet, it soundlessly screamed and screamed and screamed.
+
+This place was the threshold of the Abyss. He vomitted, and as shock began subsiding, a great sorrow overcame him, as he gazed upon the living chair. "This man was once a criminal, and a sadistic one at that," Ikra said as she entered the room. 
+
+"Am I in Huporpol?" Lucius asked. She was beautiful to look upon, but her beauty brought him no comfort, and little pleasure. She seemed as a porcelain doll. She was not human. 
+
+She shook her head. "No, you are in the House of White Roses, in the basement, beneath the place where my girls do their work." She motioned toward the chair. "Flesh-shaping techne is not Nemon's invention. He learned that art from my kind, and then he perfected it. This chair was...crafted...three centuries ago, and not by me. It was a gift from the Grand Prince of Uampiradonya." She spoke of the confederation of vampiric societies on Taurom. "This chair is not decorative. It is a tool. Rest assured, unlike it, I do not relish suffering, not even that of my cattle." Lucius knew that last declaration to be a lie, even if she believed it.
+
+"Am I to be cattle then?"
+
+"That would be a waste. No. The petty criminals who fancy themselves Helyopol's rulers do not appreciate your strength, your loyalty, your compassion. I do, Lucius. I admire it. I will not hide my intent from you, for I do not wish to cause you undue anxiety. I wish you no ill whatsoever." She moved herself between Lucius and the chair. "I will make you my thrall, and then I will make you Ratul, and you will serve me with the same loyalty you served Aledonus Macander.
+
+"I know that it sounds impossible, but understand that to me, your kind are like animals. You are just flesh, and even your most treasured thoughts and loves are but the arrangement of flesh." She brushed her black and manicured fingernails across his forehead. "In time, it will be as I have said, and you will be happy to serve me."
+
+Lucius did believe her, alas. He knew of the sorcerous power of flesh-craft. He had no retort, no questions, no remarks for her. He understood, a pit in his stomach, that he would endure great suffering, and that only heaven could save him. He considered those children who he and Amnar and Aledonus had not been able to rescue, those who entered into the bowels of Huporpol upon the hill. He would sample what they had suffered. All he could think to do, for now, was pray.
 
 \
 \
