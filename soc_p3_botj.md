@@ -1788,7 +1788,7 @@ Naevius, who had traveled these mountains in the course of his work for the Brot
 
 "Aren't the Zealots still led by Rozô Nepos?" Yokasteya inquired, shaking Phyebe from her thoughts. "I thought him your ally, Phyebe; why should we be so worried about them?"
 
-"An ally of convenience, love," Phyebe replied. "There's no telling what he will do once he realizes I'm the Doran government seeks my arrest."
+"An ally of convenience, love," Phyebe replied. "There's no telling what he will do once he realizes Doran government seeks my arrest."
 
 "Make no mistake," Shemyr said, "Rozô's Zealots, for all their religious and nationalistic pretense, are just common bandits, as opportunistic and cruel as any other."
 
@@ -1812,7 +1812,7 @@ However, he hungered for more. So, he dressed and departed the room, careful not
 
 "Still up?" Naevius asked as a sort of greeting.
 
-"I slept enough." Phyebe rolled closed the scroll, and smiled at Naevius. "You know I have never needed much sleep."
+"I slept enough." Phyebe rolled-up the scroll, and smiled at Naevius. "You know I have never needed much sleep."
 
 "I guess I woke up too then," he said. 
 
@@ -1824,24 +1824,46 @@ She could see the pain, poorly hidden, upon his face. "What's wrong?" she asked.
 
 "I believe that, I do, Phyebe," Naevius said. "Don't worry about me. I'm...peckish...thinking of finding a tavern. Would you care to join me on a nighttime walk about the town?"
 
-"Naeve," Phyebe said, locking eyes with him, "Your role, in the great things we have yet to do, is vital. I need you, and I love you more than anything. Don't doubt any of that." She could see the tension in his shoulders ease, the worry in his eyes still, as she spoke. "Let us walk under the stars, and if you truly are hungry, we will eat."
+"Naeve," Phyebe said, cocking an eyebrow, "You need to relax. Your role, in the great things we have yet to do, is vital. I need you." She took his hand, and he hers. "I love you. Don't doubt that." She could see the tension in his shoulders ease, the worry in his eyes still, as she spoke. "Let us walk under the stars, and if you truly are hungry, we will eat."
 
-She interlocked her arm with his as they left the inn. The streets of Sela were empty, save only for the occasional cart, and the splendor of the heavens shone above them. The Nube Diorum, the Cloud of the Gods, flowed across the night sky, like a river of light. And the thousand thousand sparkling homes of the Paradise-Dream seemed as though they looked upon Mundus, upon Naevius and Phyebe, serene. And for the rest of that night, Naevius was happy enough.
+She interlocked her arm with his as they left the inn. The streets of Sela were empty, save only for the occasional cart or passerby, and the splendor of the heavens shone above them. The Nube Diorum, the Cloud of the Gods, flowed across the night sky, like a river of light. And the thousand thousand sparkling homes of the Paradise-Dream seemed as though they looked upon Mundus, upon Naevius and Phyebe, serene. 
+
+"You and I are not like these people," Phyebe said as she swept her arm across the buildings flanking them. "We've seen. We know."
+
+"I keep forgetting that. Half my heart still belongs to Mundus." 
+
+With a caress, she invited him to recall. And he did recall that day, when, at last, he shed all vestiges of what he had believed before. The unmoving pool of black water in the Ancient Tauromite tomb, sitting in its obsidian frame. It drank light through etched crystals and glass tubes. From where this light, so deep beneath the Earth, had come, Naevius had never known. Images manifested upon the water, and these not only fed their senses, but their intellects too. With each new vision, came an accompanying understanding.
+
+Towering pylons of glittering light extended as far in every direction as they could see. Countless souls inhabited them, each one as mighty, as majestic as a god; each one, immersed in his own ecstasy. They communed with one another, to share their delights. One such denizen of this endless city, spotted Naevius, somehow, through the scrying pool. She...or he or it...flew to him, and shared herself with him, and he tasted of it. This was how they lived their every moment, in perpetuity. 
+
+The warmth of a mother's hug. The heart-racing high of an orgasm. The inspiration of a new discovery. The mystic joy of beholding the divine. The thrill of perverse transgression. All of these things, wrapped into a moment which defied time, and extended toward eternity. He looked into Phyebe's eyes then, and they shared this revelation. They came together more deeply than ever they had when they made love. The denizen knew her little toys could not forever bear it, but took an almost sadistic delight in bringing them to the point of bursting, and then she withdrew. The vision of the starry city faded, and the pool became just water again.
+
+His awareness returned to Sela, and Phyebe pressed against him, holding tight his arm, as they continued their walk. The Brotherhood, always dour, always severe, always judging him, they knew nothing of that which was above--love without bloodshed, without suffering.
+
+"You're already saved," Phyebe said, "and in Egdiljalu, you will see again, and yet more."
+
+A levity washed over Naevius. He had been a fool to panic, to struggle, to doubt. Phyebe always reminded him of that. "Thank you, my love."
+
+Dark clouds began to roll in, and rumbling thunder within them. And the starlight faded away. "We should head back inside," Phyebe said. "Unless, of course, you should still like to grab something to eat?"
+
+He shook his head. "I am sated."
+
+The two of them returned to the inn, and Phyebe slept in Naevius' bed, her head resting upon his breast. For the rest of that night, Naevius was happy enough. Tomorrow, they would begin their journey across the mountains.
 
 \
 \
 **Chapter XXXV**\
 01 Mid-Spring IA129
 
-Blood, old and dry, like rust, stained every surface of the foul room. He could feel it against his bare feet. The air held a sour, rancid taste. His hands bound by iron, four men--including Pecunio--led Aledonus into the chamber's center. They hung the chain between his cuffs on a heavy chain, descending from the cieling, and when their hands released him, he fell to his knees. By means of a mechanism behind him, which he could not see for he had been blindfolded, they raised the chain until he could only just barely touch the floor if he extended his toes downward.
+Blood, old and dry, like rust, stained every surface of the foul room. He could feel it against his bare feet. The air held a sour, rancid taste. His hands bound by iron, four men--including Pecunio--led Aledonus into the chamber's center. They hung the chain linking his cuffs upon a heavy chain, descending from the cieling, and when their hands released him, he fell to his knees. By means of a mechanism behind him, which he could not see, for he had been blindfolded, they raised the chain until he could only just barely touch the floor if he extended his toes downward.
 
-Pecunio removed his blindfold. He saw the tin-masks before him--Pecunio wore no such mask--and a table upon which several surgical instruments laid. Another jailer removed his trousers, and he hung naked. From a drawer beneath the table, Pecunio withdrew a glass bottle and uncorked it. A white liquid swashed about within the glass, and Pecunio drank of it.
+Pecunio removed his blindfold. He saw the tin-masks before him--Pecunio wore no such mask--and a table upon which several surgical instruments laid. Another jailer unfastened and slid off trousers, and he hung naked. From a drawer beneath the table, Pecunio withdrew a glass bottle and uncorked it. A white liquid swashed about within the glass, and Pecunio drank of it.
 
-"I know that you don't know where the diamond is," Pecunio said as he returned his elixir to its drawer. "I don't need that information from you. Ilicia figured it out; we know where you Brotherhood men are keeping it. I don't need any information from you, actually. This isn't an interrogation as a matter-of-fact."
+"I know that you don't know where the diamond is," Pecunio said as he returned his elixir to its drawer. "I don't need that information from you. Ilicia figured it out; we know where you Brotherhood men are keeping it. Gora. I don't need any information from you, actually. This isn't even an interrogation."
 
 He examined Aledonus' face for any hint of fear, or unease, but saw only exhaustion. When he stared directly into his eyes, it seemed as though no one was there.
 
-Pecunio continued, "It is a request. Ilicia only needs you to do one thing for her. She needs you to apologize for what you have done in this city since your arrival--for killing Mudi and accusing her and her associates' organizations of devilry. And she needs you to beg for your life, all publicly, of course."
+Pecunio continued, "This is a request. Ilicia only needs you to do one thing for her. She needs you to apologize for what you have done in this city since your arrival--for killing Mudi, and for accusing her and her associates' organizations of devilry and evil. And she needs you to beg for your life, all publicly, of course."
 
 For a while it seemed as though Aledonus had not so much as heard him.
 
@@ -1851,43 +1873,67 @@ For a while it seemed as though Aledonus had not so much as heard him.
 
 "You will," Pecunio replied. "I'm going to hurt you today, Aledonus Macander. I'm going to hurt you really bad. Then, at trial, you're going to do what Ilicia asks, because if you don't, after you're back in here with me, I'm going to hurt you really *really* bad."
 
-"You drink moonmilk," Aledonus said, "Do you need to calm your nerves before your hurt me?"
+"You drink moonmilk," Aledonus said, "Do you need to calm your nerves before you torture?"
 
-Pecunio smiled wryly; a flash of hatred came forth from his eyes. "Ilicia spoke to me at length about you--just another self-righteous hypocrite, nothing more. I do what is necessary, and, yes, that takes its toll." He began to wrap his wrists and hands with a roll of linen cloth.
+Pecunio smiled wryly, but a flash of hatred came forth from his eyes. "I've been asking around about you, collecting information for my report. You're just another self-righteous hypocrite, nothing more. I do what is necessary, and, yes, that takes its toll." He began to wrap his wrists and hands with a roll of linen cloth.
 
 "Everybody breaks, Macander," Pecunio continued. "Even if your spirit holds, your body will betray you. The memory of pain in your flesh will render you obedient. All this pride will not serve you." He finished the wrapping, and then struck Alé hard in the ribs, then kneed his groin, and uppercut into his core. Then he covered Aledonus' mouth and pinched and nose, and held him firm as he squirmed for air.
 
-At last, Pecunio let his victim breath, and Aledonus gasped desperately for air, nauseated, but thankful for the momentary reprieve.
+At last, Pecunio let his victim breath, and Aledonus gasped desperately for air, nauseated, grateful against his will for the momentary reprieve.
 
-"Do you feel heroic?" Pecunio asked. "Do you feel stoic? Look at how quickly a proud composure vanishes. I assure you, no matter what romantic tales might be told by poets or commoners, your family spent their last moments begging for the pain to stop. In the end, the pain's all that matters--not the Republic, not their dictatorial ambitions, and not you. We cannot help it."
+"Do you feel heroic?" Pecunio asked. "Do you feel stoic? Look at how quickly a proud composure vanishes. You and I are but flesh, and I assure you, no matter what romantic tales might be told by poets, your family spent their last moments begging for the pain to stop. In the end, the pain's all that matters--not the Republic, not their dictatorial ambitions, and not you. Not even love. We cannot help it."
 
 "Spare me your adolescent rambling," said Aledonus.
 
-"Ah, no brave silence? You're beginning to crack," laughed Pecunio.
+"Ah, no brave silence? You're beginning to crack." 
 
 Aledonus lifted his head and gazed directly into Pecunio's eyes. He was no longer absent. "Get on with it!" he roared.
 
-For no more than a second, Pecunio stood paralyzed with surprise, but then he resumed his beatings. In between blows, he would tease Aledonus with asphyxiation, as he had before. When at last, Pecunio grew tired and relented, Aledonus convulsed and vomitted.
+For no more than a second, Pecunio stood paralyzed, but then he resumed his beatings. In between blows, he would tease Aledonus with asphyxiation, as he had before. And when at last Pecunio grew tired and relented, Aledonus convulsed and vomitted.
 
 After catching his breath, resting himself by sitting against the edge of the table, Pecunio spoke more. "Why are you in Helyopol?"
 
 "I came for the red diamond, and I stayed to save the children," Aledonus replied once he could do so.
 
-"The first, I can make sense of, but I don't believe the second," Pecunio said. "You knew it would never work. Once you decided not to leave with Nereus...you came here to die, didn't you?"
+"The first, I can make sense of, but I don't believe the second," Pecunio said. "You knew it would never work. Once you decided not to leave with Nereus...confess it, you came here to die, didn't you?"
 
 Aledonus didn't respond.
 
-"You wanted to die, and you want others to die too. You want this city to burn, you spiteful shit. 'Saving the children.' Don't use them as an excuse. You want *bad guys* like me and Mudi to pay for what we do, no matter who gets hurt. But the world doesn't work that way."
+"Come, don't hide from me now." With a bark and a snap of his fingers, he ordered the jailers to leave him and Aledonus alone in the chamber. "It is just you and me." When he heard the scraping of the closing door end, and the click of its latch, he continued. "I could call you my brother, Aledonus Macander. I served in the Eighteenth, a legionary, of the rank *Immuner*. We fought together in Thur."
 
-"You will pay," Aledonus said.
+Aledonus looked upon Pecunio, his unswollen eye open wide.
+
+"Yes, I did. If you don't believe me, ask me anything you'd like, and you will see I speak the truth."
+
+"An Immuner?" Aledonus said. "Were you a smith? An engineer? No, you served the legion as a torturer, didn't you."
+
+Pecunio nodded with vigor. "I did. I fought in formation too, of course, but I was prized for my ability to extract information from the unwilling. I was there in the prelude to *Svortheið*." He pronounced the Vintyric village's name flawlessly, as though a native speaker. What I learned from the captured partisan led your brother to order what happened at Svortheið."
+
+"I've no wish to revisit that."
+
+"Why not? Are you ashamed? Guilty? I shared that village's name, knowing full well what would happen, because I served my Republic dutifully, but more than that, because the blood of my countrymen is worth the price of innocent blood. I do what I do now for the same reasons."
+
+"What we did was evil," Aledonus grunted.
+
+"I know, brother, I know. And what I do now is evil too. It weighs on us. It grinds us down." He produced again the vial of moonmilk. "This is the death I seek, Filicia's sweetest kiss. Do not deny that you too seek death. For the guilt, for the losses you have suffered..."
+
+Aledonus shook his head, and swallowed a mix of drool and blood. "Justice."
+
+"Justice? You saw in white snow of Thur what Justice truly is, come now. The only justice is death. Don't you agree? You want the wicked to die, yourself included."
+
+Amid ragged gasps, Aledonus replied, "Justice belongs to Heaven."
+
+Pecunio rolled his eyes. "You want this city to burn, you spiteful shit. Don't try to ennoble that. 'Saving the children. Justice. Heaven.' You use them as excuses. You want *bad guys* like me and Mudi to pay for what we do, no matter who gets hurt. But the world doesn't work that way."
+
+"But you will pay."
 
 "Surely, I will suffer, but I will not pay. There is no such thing as justice," Pecunio replied. "You think I like what happens to those children? But if we didn't do it, do you know how many more would die? Even you must have done that arithmetic.
 
-"And don't give me any of that shit about ideals. Morality is calculated; you Brotherhood types call it discernment. I'm not a villain just because I put real human lives above ideals...Isn't that exactly what you did in Thur?"
+"And don't give me any of that shit about ideals. Morality is calculated; you Brotherhood types call it discernment. I'm not a villain just because I put real human lives above ideals...Isn't that exactly what you and I both did at Svortheið?"
 
-Aledonus sighed. 
+Aledonus sighed in sorrow. "I too will pay." 
 
-Pecunio turned away, and examined the instruments arranged on the table--forceps, a vial and dropper of oil of vitriol, a scalpel, a hand-drill, a long and thin copper rod, and others. "As you suffer," he said, "I want you to know that you deserve every moment of it."
+Pecunio turned away, and examined the instruments arranged on the table--forceps, a vial and dropper of oil of vitriol, a scalpel, a hand-drill, a long and thin copper rod, and others. "No, you will suffer. And as you do, I want you to know this..." He knelt to meet Aledonus' eyes with his own. "I do this to save lives. I do this for Helyopol."
 
 He then tortured Aledonus, for hours. He ensured that he did not prematurely lose consciousness, and that he could at least passively sit at trial the next day, and that he did not die. However, beyond these three restraints, there was no limit to Pecunio's cruelty. Whenever he could, Alé prayed to Filicia the Clement. 
 
@@ -1901,7 +1947,7 @@ Aledonus smiled in that darkness. He would go home soon. He would awake in his b
 
 Outside, he would hear old Vermidian Cosca and his men tending to the flower beds, olive orchards, and vegetable gardens which immediately surrounded the villa house. Mengus would pass by with his aging, thick-necked mastiff, as he went about his morning patrol. Soon, after breakfast, Amnar and Tsane, or perhaps Holtarna, would stop by and they would teach him something new about the world, and he would listen, hungering for wisdom.
 
-He would not yet have moved to Macandria Urbecora with its ever-present urban stench, its stiff social protocols, its endless two-faced intriguing. He would not yet have enlisted in the cavalry of the Macandrian Legion, and spilt blood for reasons he did not understand, in the cold north, far from home and peace. His body--whatever that meant in Arcadia--would be able to relax without his willing it so, as though it were a natural state and not a habit needing constant re-learning. There would be no more shaking hands whenever the silence might invite unpleasant memories.
+He would not yet have moved to Macandria Urbecora with its ever-present urban stench, its stiff social protocols, its endless two-faced intriguing. He would not yet have enlisted in the cavalry of the Macandrian Legion, and spilt blood for reasons he did not understand, in the cold north, far from home and peace. His body--whatever that meant in Arcadia--would be able to relax without his willing it so, as though it were a natural state and not a habit needing constant re-learning. There would be no more uneasy hands whenever the silence might invite unpleasant memories.
 
 Alé remember Mount Pax Nuvu, always overlooking that old villa house, its ever-cloudy peak the home of that unknown mountain god, and he wondered if it had been the isle upon which, in eons past, Heregon had made landfall and received the Hidden Fire from Caber the Crab. He resolved to climb it first thing upon reaching Arcadia, once he had rejoiced at rejoining his family again.
 
@@ -1911,55 +1957,13 @@ Some unpleasant air, disturbed his dreams of anticipation, like some annoying sq
 
 "Justice is neither yours to give, nor yours to deny; I reject your offer. Begone, Liar," replied Aledonus. Nemon said nothing more, and then a pulse of purest hatred shook the cell for but a moment, before his presence dissipated, and it did not return.
 
-Justice was no longer his concern. He would not live in the world much longer, and he had done what he could. He had retrieved the diamond. He had exposed Helyopol's villainy, and he had done everything he could for its innocents. On the first day of the month, he had offered Draconus a bargain--the fulfillment on one last duty, and, in exchange, a good death. He had done more than that duty, and now the King of the Gods prepared to do his part.
+Justice was no longer his concern. He would not live in the world much longer, and he had done what he could. He had retrieved the diamond. He had exposed Helyopol's villainy, and he had done everything he could for its innocents. On the first day of the previous month, he had offered Draconus a bargain--the fulfillment on one last duty, and, in exchange, vengeance. He had done more than that duty, and now the King of the Gods would, one way or another, do his part.
 
 His mind wandered to what had transpired hours earlier, and only just briefly touched the edges of that fresh memory. His body recoiled, and, for a flash, recollection became reliving; he almost cried-out in agony, but he withdrew his mind's eye immediately. He could not think about what he would do at trial, before the people of Helyopol. He knew what he ought to do, but to think of that became to remember, and that became reliving. If he thought about it too much, he feared that he would not do as he ought, and so he decided to think on it no more. Whatever might happen come the next day, he would soon be home.
 
 ⁂
 
-As midnight approached, the small tavern glowed like a candle amid the relative dark and quiet of Helyopol's Artisans' District. It was little more than an alcove built into the side of a large house, lacking even a door. Two elderly, drunken men played a board game on a table all but set-up on the street. A handful of patrons chatted; one slept at the bar counter, drained cup in hand. The tavernkeep was absent, somewhere on the other side of the door behind the counter, and had to be actively summoned at this hour.
-
-Lucius sat at a table in the tavern's innermost and darkest corner. Shortly after Purbakos' visit to the orphanage, Lucius began perusing Nereus' records and dossiers. As dusk fell, Pannanus and Zandrilos closed their shop, and they joined Lucius in questioning Nereus' various informants, and then questioning people those informants pointed to. All of this they did in search of the handful of men who served as the tin-masked jailer-priests at the House of the Justiciar.
-
-In previous days they had scouted the jail, and found its exterior under heavy guard by the City Watch. What Lucius now needed was information about the interior. To that end, he now awaited the arrival of one of the jailers--Bladomor. Through a friend of this Bladomor's, Lucius had, at the cost of a bribe, arranged to meet at this tavern at this hour.
-
-When Bladomor arrived, he wasted no time in asking Lucius to buy him a drink, and with no hesitation, Lucius did so, waking up the sleeping patron as he knocked hard on the bar to get summon the tavernkeep. Only once the cup and carafe of strong wine arrived did Bladomor speak.
-
-"So, what are you, some kind of investigator? Who for?" he asked. Then, he poured and drank.
-
-Lucius noticed the milky color of his left eye; he had been told that Bladomor was half-blind, the consequence of a childhood infection. Lucius replied, "Yes, I'm an investigator, in the employ of the Temple of Agapa, at the moment. Your friend told me you were a jailer-priest at the House of--"
-
-"I am that, yes. Why did you want to meet?"
-
-"I want to know about the star prisoner, the Hero of Helyopol; the Temple is taking up his advocacy and I'm inquiring as to the prisoner's conditions. What are they like?" Lucius asked.
-
-Bladomor smirked as he drained his first cup. "They're lovely," he said. "He sleeps on silken pillows stuffed with gosling down, and we bring him whores from  the House of White Roses to suck his prick every morning."
-
-Lucius smiled politely. "I'm prepared to offer you considerable compensation for any valuable information. Is he being fed? Is he sleeping? Is he being tortured?"
-
-"How much compensation?"
-
-"You like silver, yes?"
-
-"Water is wet, yes?" Bladomor replied with a chuckle.
-
-"Don't they pay you tin-masks well?"
-
-"Well enough, I suppose, but I've got expensive tastes."
-
-Lucius nodded. "I know Ilicia paid you to buy children for her, from desperate or greedy parents."
-
-Bladomor pulled the refilled cup from his lips, and all but slammed it onto the table. "Bullshit. How would you know?"
-
-"My companions and I know a lot of things. There's witnesses, including some of the children you bought, who are now safe at the orphanage, as well as guilt-ridden parents. You have distinctive features."
-
-Bladomor did not reply. He sat in silence.
-
-"You live two lives, Bladomor. To your mother, your wife, and your boss Pecunio, you're the servant of the Justiciar, a hard-working, moral man. But, deep into the night, you like to have fun. You like to be crass, and cruel, and indulge your every sinful whim. And you'll do anything to pay for that. Tell me what I want to know, and those two lives will remain separate, at least for a while longer."
-
-Bladomor took the carafe and topped-off his cup. He smelled the strong wine and drank deeply. His hands shook, but as he downed the last dregs, they steadied. "What is it you want to know again?"
-
-Lucius told him, and for the next half-hour, the jailer detailed what had happened to Aledonus, including his part in the torture earlier that very day. He said that forty jailer-priests worked the House of the Justiciar in three shifts. In time, informing became confessing. Bladomor told Lucius of the regular abuse of prisoners, the casual taking of bribes, and of the weaknesses of his co-jailers, including Pecunio's moonmilk habit.
+<!--Back at the orphanage, Rokô and Parakeet are suffering from the ichor-illness. Ariela's attempts to cure them, or even just slow down the disease, have yielded little fruit. The children fear turning into demons. Some despair because it seems as though the promised hero rescued them only for them to die like this.-->
 
 \
 \
