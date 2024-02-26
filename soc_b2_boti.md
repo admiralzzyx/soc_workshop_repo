@@ -49,7 +49,7 @@ Almius nodded, and closed the door.
 
 <br>
 
-## Part II: Book of the Innocents ##
+## Book II: Book of the Innocents ##
 "Innocence is the tool of the oppressor. Is it not the guilt of the Protopatricide which first opened man's eyes to his own free will? In the shedding of innocence, no longer does a man turn his heart upward, as a beggar, longing for manna. He takes up his hoe and grows his own wheat. He does not rely on any but himself. Innocence's end is enlightenment; it is awakening, the realization of one's own divinity. Therefore, the chief work of the liberator is in the undoing of innocence."
 
 -- Ayaxos Khamnon, *Fundaments of Revolution*

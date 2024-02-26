@@ -72,7 +72,7 @@ The servant brought the children water, and they sat in silent thought for some 
 
 <br>
 
-## Part I: The Book of the Red Diamond ##
+## Book I: The Book of the Red Diamond ##
 "In all the history of the cosmos, across all of its countless days, there are but three suns. The first, the Sun Past, was Icnionus now named Mentax, also called the Black Sun. This sun was made for immortality, but instead, authored death. The second, the Present Sun, is the Sublime-Emperor Heregon, the One Who Withholds. From the moment of his conception, as all men are, this sun was doomed to die. Last, there is the Sun to Come. It is the destroying sun."
 
 -- Gato Pensarius, *The Shadows of Order*
