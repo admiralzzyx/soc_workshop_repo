@@ -33,7 +33,7 @@ The huskarl stepped forth as Aledonus neared. His hand rested, quite relaxed, on
 
 Astrid put a hand on his pommel hand, as though it needed lowering. "It's quite alright, Ljefr. I shall allow this exception." She had her gaze on Aledonus as she spoke. With a hand she brushed a lock of her long hair from her face. "What would you ask of me, noble son of Aestia?"
 
-He could see the tension in her posture; she loved this little game she played. Aledonus normally loathed this game, either to nervous or too bored to play, but he felt drawn to her, this Northron princess. He might just--today only--enjoy this little game too. "Just to make your acquaintence, lady of the Vintyrland."
+He could see the tension in her posture; she loved this little game she played. Aledonus normally loathed this game, either too nervous or too bored to play, but he felt drawn to her, this Northron princess. He might just--today only--enjoy this little game too. "Just to make your acquaintence, lady of the Vintyrland."
 
 She suppressed a squeal. His eyes returned fire to her ice. "I am just a humble disciple of the Vusaazhuhaash, the princess Astrid, of the House of Konrad." She extended forth her delicate hand, a sapphire ring on her middle finger. Aledonus regarded it bemusedly. Huskarl Ljefr made a quick and quiet smooching motion with his lips, and then glanced at the princess' hand. Aledonus vaguely recalled hearing of this gesture of the Vintyrmen in some class or another. He knelt and took Astrid's hand with him own, and placed a gentle kiss on her pale fingers. She actually betrayed a little smile, before remembering herself. Aledonus rose again to his feet.
 

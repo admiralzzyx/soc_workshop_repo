@@ -1849,7 +1849,7 @@ Rokô and Parakeet refused to eat from the bowl. A few of the children had not h
 **Chapter XVII**\
 17 Early Spring IA129 
 
-Under the House of Pannanus, through an archway and corridor, opposite the cellar, there stood an almost empty room. Within, a single large woven reed mat sat upon its floor, and a handful of training dummies, formed of wood and rolled hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. Here Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
+Under the House of Pannanus, through an archway and corridor, opposite the cellar, there stood an almost empty room. Within, a single, large reed mat sat upon its floor, and a handful of training dummies, formed of wood and rolled hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. It was hot and humid down here, always. In this room, Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
 
 A spring shower had suddenly come upon Helyopol, and both its sound and smell penetrated into the room. Both men wore linothoraxes, and wielded round shields and oaken rudés, each twice the weight of a normal gladius. Sweat drenched Aledonus, his face reddened, and his breathing had become heavy, though his eyes remained focused, determined. Amnarillaeus, on the other hand, had retained his composure, and had not exhausted at all. 
 
@@ -1857,11 +1857,11 @@ A spring shower had suddenly come upon Helyopol, and both its sound and smell pe
 
 "I can see that you have maintained your body since your return from Thur," Amnar said, "but you have neglected your mind. Many a Brother has, with time, withered for that reason. If you wish to avenge your family, to rescue the innocent, to seize Helyopol, you must not falter in this."
 
-He always had spoken harshly during training; he had always demanded perfection of his students. Even so, Aledonus agreed with his prognosis. "You are correct, teacher," he said, "On most days, I have avoided the meditation. I was not at peace with my thoughts, and dreaded the silence." He rose again to his feet.
+He always had spoken harshly during training; he had always demanded perfection of his students. Even so, Aledonus agreed with his diagnosis. "You are correct, teacher," he said, "On most days, I have avoided the meditation. I was not at peace with my thoughts, and dreaded the silence." He rose again to his feet.
 
 "And you sought to substitute our meditation with exertion of the will in technical and physical training alone, no?" Amnar asked.
 
-"Yes," Aledonus replied.
+"Yes," Aledonus confessed.
 
 Amnar's demeanor softened. "I made the same error many times in my own youth," he said. "Recall what I, and Old Holtarna for that matter, have taught you as concerns this error, of the hierarchy of human powers."
 
@@ -1871,7 +1871,7 @@ Amnar's demeanor softened. "I made the same error many times in my own youth," h
 
 "I will try my best," Aledonus replied.
 
-"The pain you feel in the silence, when you sit still, and try to clear your mind...it does pass, sooner or later, and even in enduring that unquiet there is great value."
+"The pain you feel in the silence, when you sit still, and try to clear your mind...it does pass, sooner or later, and even in enduring that unquiet, there is great value."
 
 Aledonus nodded. "Shall we continue?" He tapped his rudis against his shield.
 
@@ -1879,7 +1879,7 @@ Aledonus nodded. "Shall we continue?" He tapped his rudis against his shield.
 
 During training, Aledonus deferred to Amnar as his teacher. Afterward, Amnar deferred to Aledonus as the *Protector* of his Brotherhood, a mostly-ceremonial title which the heads of the Macandri had held, hereditarily, since the time of Vitus.
 
-Aledonus undid the leather straps holding together his sweat-stained linothorax and removed it, placing it neatly against the wall of the training room. Amnar did likewise. The shower outside had already passed, and the two of them proceeded out of the humid and over-warm basement room, through the even worse forge where Pannanus was working, and up two flights of stairs to the cool of the courtyard, where Zandrilos had just set out a pitcher of mint-infused ice water and cups.
+Aledonus undid the leather straps holding together his sweat-stained linothorax and removed it, placing it against the wall of the training room. Amnar did likewise. The shower outside had already passed, and the two of them proceeded out of the stuffy basement room, through the even worse forge where Pannanus was working, and up two flights of stairs to the cool of the courtyard, where Zandrilos had just set out a pitcher of ice water and cups.
 
 Zandrilos excused himself, and returned to the forge, where he would help Pannanus finish the day's work and prepare baths for their guests. Lucius sat on a bench in the shade, though easily within earshot of the others. He continued to write something into a wax tablet, an open codex laying at his side, stopping only to greet his friends as they sat to drink. He had earlier spent hours in a healing meditation which Amnar had long ago taught them, and the swelling and bruises on his face had already visibly reduced.
 
@@ -1889,41 +1889,47 @@ With the funds Nereus had left behind, they had been able to rent wagons and oxe
 
 Such thoughts brought Amnarillaeus' mind to questions of what lay in the future beyond the rescue. "Alé, after the children are safe," Amnar said, pouring the both of them a cup, "What shall we do next?" 
 
-"As Protector, I will call the Brotherhood to Helyopol," he replied. "The children, and the rest of the city for that matter, will not be safe until freed from Nemon's threats. We need to take control of Helyopol. We will need the Brotherhood's help for that."
+"As Protector, I will call the Brotherhood to Helyopol," he replied. "The children, and the rest of the city for that matter, will not be safe until freed from Nemon's threats. We need to take control of Helyopol, and for that, we need the Brotherhood."
 
-"Ultimately, we will obey the head of Macander, to the best of our ability, if he demands it of us. However, a few hundred able and loyal fighting men might win you the city, but it won't keep it in your hands."
+"I see. Ultimately, we will obey the head of the Macandri, to the best of our ability, if he demands it of us. However, a few hundred able and loyal fighting men might win you the city, but it won't keep it in your hands. You cannot simply rely on the Brotherhood if you wish to rule."
 
-"I have no desire to take either Helyopol, nor the loyalty of the Brotherhood, by force. I understand I must prove myself worthy of my name. What we shall do the night after tomorrow night is part of that. What I need from the Brotherhood is a bodyguard, and men of virtue to advise me. For I will meet with, and broker agreements with, various key people in the city: magistrates, high-priests, guild leaders, neighborhood elders, and so on. 
+"I don't intend to take either Helyopol, nor the loyalty of the Brotherhood, by force. I understand I must prove myself worthy of my name. What we shall do the night after tomorrow night is part of that. What I need from the Brotherhood is a bodyguard, and men of virtue to advise me. I will meet with, and broker agreements with, various key people in the city: magistrates, high-priests, guild leaders, neighborhood elders."
 
-"Once Helyopol is ours, we will face Nemon and the Republic. The enemies of the House of Macander will come for me. I intend to avenge my family, and wrest this republic from their hands."
+Amnar scratched at his stubble. "If we do succeed, and Helyopol falls under your rule, we will immediately have to face Nemon, and the Republic. All the enemies of the House of Macander will come for you. What is your plan for this eventuality?"
 
-Amnar nodded, and drank a little from his cup. "I shall stand by your side, without question, to the end, be it bitter or sweet. However, you understand, that, even in success, what you intend will bring death to hundreds of thousands, if not millions? Many among them will be innocent--women, children, old men."
+"I intend to avenge my family, and wrest this republic from their hands." Aledonus paused, as he realized the scope of his ambition, the uncertainty that accompanied them. "In order to stand any chance at victory, I will need to amass an army, and build a nation. I will have to restore my family's ancient crown."
 
-"Yes," Alé replied. He remembered Thur; he remembered war: starvation and blood and pestilence. War opened the gates of the abyss upon the Earth. He had witnessed as much, and worse yet, had partaken of it. He had blood and sin, unwashable, upon his hands already. "There is only one alternative to the coming war."
+Amnar nodded, and drank a little from his cup. Were it not for the prophecies of the Promised Prince, Aledonus would have sounded insane to Amnar. "It has been a long time since the Aestians have accepted a monarch."
+
+"Republican or monarchical, over the Aestians or the Pounosians, my rule will thrive or fail according to whether or not I win. Look at how readily Aestians here, in the province of Poenica, have accepted Nemon as their defacto king. If I can defeat Nemon, they will accept me as anax." Aledonus recalled Thur as he considered the prospect of war; starvation and blood and pestilence. War opened the gates of the abyss upon the Earth. He had partaken of that cup before. His hands remained stained red. 
+
+"Many will die," Amnar said.
+
+"Yes," Aledonus said, almost whispering. "But there is only one alternative to the coming war."
 
 "And it is not peace," said Amnarillaeus.
 
-"There can be no peace when injustice reigns," Lucius chimed in. He closed his tablet, sliding the stylus into its hempen spine. "The spirit of man will not forever bear it. If he does not rebel against his abuser, he will wage war upon another, or, if that is not possible, upon himself and against Heaven."
+"I will not call a thousand innocents a year, from Helyopol alone, peace."
 
-"Helyopol is like the Urbecora, and dozens of other cities in the Republic," said Aledonus. "And most of the villa plantations, which dominate the countryside, are little better. Free men are as slaves, and slaves are as beasts. The optimates neither remember nor care; they ignore their duty to their subjects--both free and slave. Most pertinently, in the sacred Senate Hall, they prevented my father from sending the Republic's legions against Nemon two years ago. Now, tens of thousands of brigands terrorize Poenica and its neighbors, especially in the countryside, and only those who offer children upon the altar of sacrifice are permitted any reprieve. And when my father dared to defy them, they betrayed their doxe, slew his family, and called their crime tyrannicide."
+"There can be no peace when injustice reigns," Lucius chimed in. He closed his tablet, sliding the stylus into its hempen spine. "The spirit of man will not bear it long. If he does not rebel against his abuser, he will wage war upon another, or, if that is not possible, upon himself and against Heaven."
 
-"The optimates own many millions of acres, but they do not till their own soil, nor do they know those who do so on their behalf," said Lucius. "It is easy to forget that men are not mere tools when you live like that, and that politics is not a mere game. What I still do not understand is why they prevented Doxe Almius from suppressing the Kleoba."
+"Helyopol is like the Urbecora, and dozens of other cities in the Republic, not to mention most of the villa plantations," said Aledonus. His nostrils flared, and his eyes stared into the distance, into the city through the trellises. His voice became sharp, and his words bitter. "Free men are as slaves, and slaves are as beasts. The optimates neither remember nor care; they ignore their duty to their subjects--both free and slave. 
 
-"Through love of money, or dark bonds formed in perverse occult orgies, Nemon controls them because he knows their appetites and their secrets," replied Aledonus.
+"In the sacred Senate Hall, two years ago, they prevented my father from sending the legions against Nemon. Now, tens of thousands of brigands terrorize Poenica and its neighbors, especially in the countryside, and only those who offer children upon the altar of sacrifice are permitted any reprieve. And when my father dared to defy them, to resist their transgressions, they betrayed their doxe, slew his family, and called their crime tyrannicide. They are vile revolutionaries, a gaggle of cowards, and I will die before I see them go unpunished for their wickedness." Aledonus realized that his spite had overtaken his mouth, and so he shut it, to regain his composure.
 
-"The man who slithered into the office of spymaster, Zarekos, is Nemon's eyes, ears, and tongue in Aestia," said Amnar. "By means unknown to us, Nemon always has just the right bribe or temptation ready to capture the majority of senators, even those who aligned themselves with the Macandri and the populist faction. Zarekos did not even bother to keep this corruption secret after a while. As soon as Almius learned Zarekos' true loyalty, he fired him as director of the Manus Ascondito, but though official documents no longer named him spymaster, the spies themselves followed him all the same." 
+"What I still do not understand," said Lucius, "is why they prevented Doxe Almius from suppressing the Kleoba."
 
-"From slaves they steal the years of their life in harsh treatment and too much toil; from free men, they steal land and purpose, and what have they become that they have earned the right to do so? Gods? No, the furthest thing from it," Aledonus said. He recalled his father, his family, and the great game of the Urbecora, and the night of their deaths, which had not ceased haunting his dreams since. "These aristocrats are degenerate and cruel, unworthy to be named aristocrats. As is my bloodline's ancient right and duty, as heirs of the anaxes of old, the time will come when I abolish the senate and line the road to Macandria Urbecora with their crucified bodies.
+"Through love of money, or dark bonds formed in perverse occult orgies, Nemon controls them because he knows their appetites and their secrets," replied Amnar. "The man who slithered into the office of spymaster, Zarekos, is Nemon's eyes, ears, and tongue in Aestia. By means unknown to us, Nemon always has just the right bribe or temptation ready to capture the majority of senators, even those who aligned themselves with the Macandri and the populist faction. Zarekos did not even bother to keep this corruption secret after a while. As soon as Almius learned Zarekos' true loyalty, he fired him as director of the Manus Ascondito, but though official documents no longer named him spymaster, the spies themselves followed him all the same." 
 
-"I justify myself thus, Amnar. If I do not act, or if I should fail, then another, far worse, will ascend in my place."
+Aledonus recalled his father, his family, and the great game of the Urbecora, and the night of their deaths, which had not ceased haunting his dreams since. "These aristocrats are degenerate and cruel, unworthy to be named aristocrats. As is my bloodline's ancient right and duty, as heirs of the anaxes of old, the time will come when I abolish the senate and line the road to Macandria Urbecora with their crucified bodies." He spoke this words calmly, and then he turned his gaze back to his friends. "I justify myself thus, Amnar. If I do not act, or if I should fail, then another, far worse, will ascend in my place."
 
-"Indeed," Amnar said, "such chaos is already upon Helyopol and the whole republic. Offering *him* tribute is neither righteous nor efficacious." He drank deeply, and then wiped his mouth on his forearm. "But for now, let us collect ourselves, and focus on what lies just ahead."
+"You need to justify yourself to me, Miodomo," Amnar said. "Steel your resolve, for there can be no hesitation in the time ahead." Then Amnar drank deeply, and wiped his mouth on his forearm. "But for now, let us collect ourselves, and focus on the night after next."
 
-Lucius nodded in agreement.
+Lucius and Aledonus both nodded in agreement.
 
-"Amnar," Aledonus asked, looking at his teacher, "Why did Naevius betray the Brotherhood? On the night he killed my family, you mentioned some woman, a lover of his."
+Then, Aledonus asked, looking at his teacher, his mind continuing its wandering through the past, "Why did Naevius betray the Brotherhood? On the night he killed my family, you mentioned some woman, a lover of his."
 
-"Phyebe Trehupores," replied Amnar, "better known as Khara XCI, head of the Great Temple of Dogor, and ceremonial megarchoness of Dora. She is the whore become high-priestess--the Harlot-Saint. About ten years ago, well before any religious career, she seduced Naevius when he worked on our behalf in Dora. I am embarassed to admit that it remained their secret for years; we trusted him. When we found out, and she abandoned the brothel for the Temple, he pretended to repent. We accepted him back as a Brother, and I as a friend. The Masters kepts watch over him, and his correspondence. He did not contact her, and so, we believed him, and in time, we trusted him again. So much so that we recommended him for the prefecture of the Mirmidon Guard.
+"Phyebe Trehupores," replied Amnar, and now it was his countenance which soured and darkened, "better known as Khara XCI, head of the Great Temple of Dogor, and ceremonial megarchoness of the Republic of Dora." He offered a sardonic chuckle. "She is the whore become high-priestess--the Harlot-Saint. About ten years ago, well before any religious career, she seduced Naevius when he worked on our behalf in Dora. I am embarassed to admit that it remained their secret for years; we trusted him. When we found out, and she abandoned the brothel for the Temple, he pretended to repent. We accepted him back as a Brother, and I as a friend. The Masters kepts watch over him, and his correspondence. He did not contact her, and so, we believed him, and in time, we trusted him again. So much so that we recommended him for the prefecture of the Mirmidon Guard.
 
 "We also kept eyes on Phyebe. Not so long ago, she met with none other than Nemon, and underwent some demonic sacrament with him. We do not know its precise nature, nor what they spoke of, but we do know Phyebe has always lusted for forbidden knowledge. She hates all things holy, and disdains humility. When I learned that Naevius stole the Forgotten Heart, I surmised that Naevius enacted her will, and she, Nemon's.
 
@@ -2299,29 +2305,15 @@ After descending to the second level, as Aledonus and Titus limped down its hall
 
 Through an archway, and into another staircase he went. At its bottom was an empty door-frame, leading to the street. He took a careful first step, but the pain in his leg worsened, the dull pulsing became a sharp burst, and on the second step she pushed him. His arms and sides struck the steps as he fell. "You will always be alone," she whispered into his ear when, at last, he stopped, his head slamming against the bottom step.
 
-Aledonus laid on his back a while, staring at the unadorned ceiling above him. Large, pale, claws grabbed his ankles, and dragged him into the open street. Aledonus moaned in pain, his leg afire, its meat being pulled from the bone. The pain passed and Alé did not want to move anymore. Hovering above him he now saw the Curator's featureless face staring down at him, frantic writhing within it. A claw rested upon his jugular again.
+Aledonus laid on his back a while, staring at the unadorned ceiling above him. Titus began to offer his hand to help, but then he withdrew it. He stared at something to his right--wide eyes reflecting the moonlight as the clouds above cleared. His jaw wrapped tight in bandages, he moaned a nasally moan. Aledonus saw them too. More armed men of the Kleoba, perhaps a half-dozen. 
 
-It said no words, but he could feel a thousand laughing voices in his mind. Its mouth-sphincter pulsed. Rancid, black ichor dribbled onto his forehead, nose, and lips. It tasted sweet despite its awful smell; Aledonus spit it out. 
+"Run," Aledonus said. And with another moan, unable even to apologize for his impotence, Titus ran. The enforcers recognized their quarry, and so they did not give chase.
 
-The Curator shivered with excitement. It moved its claw from Aledonus' neck to his arm, and slowly sliced down the bicep. Aledonus groaned and then screamed. It chortled. Then it heard footsteps approaching from the stairs.
+"Should we kill him?" one of them asked the others.
 
-It lifted itself from Alé, and looked. When it spotted Titus, wounded yet blade ready, it turned invisible. It would make quick work of him, and then return to its favored prey. As it approached, unseen, it saw the fear in Titus' eyes, facing the wrong way, and savored it. How confident they had been in its chamber beneath the Temple; how helpless they were here, unprepared. Then, it heard the music.
+"No. Not yet. We'll take him to Ilicia, she being his aunt and all. I bet she'll reward us better than Mezkyos."
 
-Aledonus lay bleeding upon the street, but he played the bone flute, slimy and rancid-smelling though it was. His fingers danced along its holes. He played an ancient tune, which Old Holtarna had taught him long ago: a song of vengeance, a song of judgement, a song of the end of all things.
-
-The Curator rematerialized, against its will. Audibly, it begged Aledonus stop. Its claws crawled up to its own throat, arms shaking. It tried to force them down, but it could not resist the desire for long. The things writhing within him danced violently, threatening to burst through its flesh.
-
-"I will leave the city. I will never hurt another soul. I swear it! Please!"
-
-Aledonus did not listen. He continued to play.
-
-Damnation awaited the Curator. It spoke aloud, now desperately trying to persuade itself not to, but its words could not convince it. Then, its gnarled, pale muscle mass relaxed. And it tore open its face. Ichor began spilling everywhere. The Curator kept cutting open new gashes in its flesh, alight with the joy of a sinner no longer resisting. Chunks of pale flesh fell to the floor along with the ichor, and nematodes wriggled within the growing black pool. Titus helped Aledonus back up, and they backed away from the abomination. After a while, the Curator collapsed into the ichor. 
-
-Its remains twitched and jerked, but it then began to dissolve, as though it had been held together not by nature, but only by some, now absent, force-of-will.
-
-Aledonus grabbed a torch from a sconce mounted on a nearby wall, and put the ichor and the rotting remains to flame. Aledonus saw the rat-woman fleeing in the periphery of his vision as Titus bandaged his arm.
-
-As the two men walked and limped away, Aledonus glanced back. The fire reminded him of the burning tree he witnessed, deep in dream, after the night of Selena's death. They then made their way to the clinic of Theyomnon the Physician.
+One of them approached closely. He noticed Aledonus' leg wound, and pushed the butt of his spear into it, and it was excruciating. Aledonus screamed amid their jeers, and, with that, spent the last of his strength. He passed from consciousness and into captivity, having accomplished what he, on this night, had set out to do. 
 
 \
 \
