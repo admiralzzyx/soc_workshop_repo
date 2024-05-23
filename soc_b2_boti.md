@@ -1395,6 +1395,11 @@ She could not wait to be out of this room, and so skipped all formalities or ple
 
 "Of course, my child," replied the high priest, and he placed the confection back in his mouth. He said, with his mouth full, "It is our God's will." Just as soon as she turned around, Stefanus spoke again. "Halt!" She froze in place, almost entirely against her will. "Ensure you know what Nemon bid you know before Macander enters my Temple's underground. I have no intention of allowing him to leave." Then, he dismissed her without another word.
 
+⁂
+
+<!--new Mezkyos section here-->
+<!--OR Ikra (not properly introduced, but appearing enigmatically) visits Mezkyos, shortly after he has received word of Mudi's death. Ikra tells Mezkyos that he will die soon; he was marked for death as soon as he lost the Red Diamond. Mezkyos resists the news, but ponders, and starts to make peace with the idea.-->
+
 \
 \
 **Chapter XIV**\
