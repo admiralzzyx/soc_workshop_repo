@@ -7,7 +7,7 @@
 
 <br>
 
-**Prologue: Cosmogony and Patricide**\
+### Prologue: Cosmogony and Patricide
 01 Early Spring IA116
 
 After the day's lessons, Lucius played in the villa's gardens with his friends. Winter had ended, the sun warmed his face, and it smelled of spring. A white sparrow flew onto the branch of the tree in the middle of the garden. There, it sang to its far-off beloved.
@@ -72,14 +72,14 @@ The servant brought the children water, and they sat in silent thought for some 
 
 <br>
 
-## Book I: The Book of the Red Diamond ##
+# Book I: The Book of the Red Diamond
 "In all the history of the cosmos, across all of its countless days, there are but three suns. The first, the Sun Past, was Icnionus now named Mentax, also called the Black Sun. This sun was made for immortality, but instead, authored death. The second, the Present Sun, is the Sublime-Emperor Heregon, the One Who Withholds. From the moment of his conception, as all men are, this sun was doomed to die. Last, there is the Sun to Come. It is the destroying sun."
 
 -- Gato Pensarius, *The Shadows of Order*
 
 <br>
 
-**Chapter I**\
+### Chapter I
 01-02 Early Spring IA129
 
 She stepped into the filth of Helyopol, wood-smoke hiding the stars above, tenements towering on either side of her. At this hour, sometime after midnight, most of the city slept. The streets were dangerous, but the hearts of men are restless. Houses of pleasure, red lanterns glowing by their open doors, lined this avenue. It was amid these, in these, that Lira had grown from a girl into a woman. 
@@ -498,7 +498,7 @@ Aledonus fell asleep, at peace for the first time since he left the Villa Viti.
 
 <br>
 
-**Chapter II**\
+### Chapter II
 01-02 Early Spring IA129
 
 The House of Delight: where the sensuous pleasures of the world--music, alcohol, food, flesh, and spectacle, normally enjoyed only by the wealthy--were shared generously by Mezkyos Ekganta with the common man. A fresco painted on the wall above its main entrance displayed a nude woman holding an overflowing goblet of red wine, and inside everything excited the senses. The air was a complex and relaxing haze, lavender and spice, and a hint of perspiration. In it, the sounds of exotic instrumental music, lyres and skin drums, carried itself to the ears of the tavern's patrons. The eyes were drawn to women dancing about in thin but colorful fabrics, and the light of candles and lanterns within bounced off of their brass jewelry. Beer and wine flowed without hesitation, and no belly wanted for food.
@@ -789,7 +789,7 @@ She found her way out of the cellar, locked it behind her with her own keys, and
 
 <br>
 
-**Chapter III**\
+### Chapter III
 02-03 Early Spring 
 
 As he had last night, and the night before that too, Aymilyos stood watch outside of the Kholenye Gabor warehouse. It was shortly before midnight, and two things kept him awake--first, the fact that if he was caught sleeping on duty, Mudi would likely have him killed or at the very least beaten severely, and second, the amber-of-euphoria. He had smoked only a little, of course; the resin kept a man awake and alert in small doses, but anymore than that and mania followed, which was great fun but a bad idea on the job. And ever since Mudi hired him, Aymilyos considered himself something of a professional. Naturally, he still knew how to have a good time, but he was better than the lowlives who lived off of the public dole, trading whatever grain they didn't eat for a little sour wine or just enough amber for one good high. Aymilyos was a salaried man now, and when he was on the job, he had to put aside his whims, and endure the boredom to help keep the burglars from touching Mudi's cargoes.
@@ -916,7 +916,7 @@ Lalus rolled his eyes again. "Given your surname, I thought you'd be more fond o
 
 <br>
 
-**Chapter IV**\
+### Chapter IV
 04 Early Spring IA129 
 
 Colorful canopy tents dotted the Palatial Agora for the festival of the goddess Gema. With the permission of the agora magistrate, and the blessing of various priests, the wealthiest families of Helyopol had erected them to host banquets--sun or rain--in the open air, the home of the lesser goddess of sun and grain. One such family was the Izkyandobenyi, a long line of stonemasons whose ancestor had ruled Helyopol as a beloved tyrant two centuries prior. 
@@ -997,7 +997,7 @@ The woman took her brother's hand, and they ascended the stairs of the odeon, to
 
 <br>
 
-**Chapter V**\
+### Chapter V
 05 Early Spring IA129 
 
 Before sunrise, Nereus had left the city for the coastal village of Luretyes some fourteen miles away by road, to the west. He had taken his wife and two children, and Uli and Ramye, with him. They would stay at the inn there, and wait for Aledonus, Lucius, and Amnarillaeus. Then, all would depart for the island-city of Gora, where Old Holtarna would welcome them, his house a rare safe haven--an old seaside spire-keep. First, though, Aledonus had to retrieve it--what he had come to Helyopol for; he had to take the red diamond from the house of Mezkyos.
@@ -1074,7 +1074,7 @@ With the diamond in his satchel, Aledonus climbed out of the window. He hung ont
 
 <br>
 
-**Chapter VI**\
+### Chapter VI
 05 Early Spring 
 
 "On the highway north of Helyopol, where the road touched the coast, there was an inn built many centuries ago by a fisherman and his wife. In those early days, it was just a house, but many passed by it, and they were hungry and tired. This fisherman had himself once been a traveler, and he knew what it was to be weary. And he and his wife feared the gods. So, this fisherman and his wife refused no one. He shared his catch until it was no more. She shared the bread she baked until she had no flour left. They shared their beds, and then the spaces on their floor, until none remained.
@@ -1205,7 +1205,7 @@ Amnar laughed. "Thank you for the warning, but I think we shall go by another wa
 
 <br>
 
-**Chapter VII**\
+### Chapter VII
 06 Early Spring IA129
 
 The storm had cleared. Brightly-colored butterflies fluttered about the palatial gardens, and the song-birds sang from its trees. The seagulls circled around the great Citadel-Palace of Heror, built one thousand years ago. The sun shined against its Great Dome of Theraos, which had been added many centuries later, atop the flat and rectangular roof, to mark the dawn of a new era--a new era which did not long last. The crowds were gathered in the Square of Zophye, its stony ground dotted with puddles. Before them, on a grand balcony, Governor Flavius Valerius and his wife, and a handful of ceremonial guards stood silent.

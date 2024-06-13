@@ -1,4 +1,4 @@
-**Mesologue: Return to the Urbecora**\
+### Mesologue: Return to the Urbecora
 17-25 Late Winter IA129
 
 Duty had called him home. Aledonus stood, accompanied by a handful of slaves and purple-cloaked Mirmidon guardsmen. He hesitated to knock on the iron gate which led into the courtyard of the great manor of the Macandri, in the inner city of Macandria Urbecora. He had not seen his family since the end of the war, and then only briefly, and it had not ended well. He had kept, minimally, in-touch with his sister, brother, and mother through correspondence. He had not exchanged a single word with his father in over three years.
@@ -49,14 +49,14 @@ Almius nodded, and closed the door.
 
 <br>
 
-## Book II: Book of the Innocents ##
+# Book II: Book of the Innocents
 "Innocence is the tool of the oppressor. Is it not the guilt of the Protopatricide which first opened man's eyes to his own free will? In the shedding of innocence, no longer does a man turn his heart upward, as a beggar, longing for manna. He takes up his hoe and grows his own wheat. He does not rely on any but himself. Innocence's end is enlightenment; it is awakening, the realization of one's own divinity. Therefore, the chief work of the liberator is in the undoing of innocence."
 
 -- Ayaxos Khamnon, *Fundaments of Revolution*
 
 <br>
 
-**Chapter VIII**\
+### Chapter VIII
 07-08 Early Spring IA129
 
 Four stories in height, hundreds of luxury suites catering to the comfort of wealthy merchants, of every color and from across the known world--from the fair-haired Vintyrmen of the north, to black-skinned Orumites of Southern Taurom, and from the oiled mustaches of the Lyhevland in the east, to the eye-folds of the Jade Landers on the other side of the Great Sea--the *Anax Krastor Inn* served as an island of splendor amid the warehouses, tenements, shacks, and foundries of Helyopol's Port District. Rotations of city watchmen were responsible for its security, but, like the inn itself, they too were under Kleoba ownership.
@@ -217,9 +217,9 @@ Lira nodded desperately. "Whatever he wishes," she shot out.
 
 And Laurus left without another word, disappearing into the dark hallway. Lira closed the door behind him, and gasped for clean air. As she thought of Nemon, she felt an unwelcome warmth penetrate her, caressing her; it teased the entrance to her soul. She would do anything to be filled by it, she thought, staring at her prayer altar, shrouded in shadow, bitter tears flowing from her eyes.
 
-\
-\
-**Chapter IX**\
+<br>
+
+### Chapter IX
 09-10 Early Spring IA129 
 
 Full moon and brilliant stars, heaven watched the earth intently. Neat rows of blue-domed manses and white-walled luxury townhouses--two or three stories, with courtyards housing lavish gardens--formed the neighborhood of the West Vineyard in the Stadium District, where long ago grapes were grown. Trimmed and well-tended greenery lined the streets instead of vendors or beggars, even during the day. Here, wealthy merchants, renowned artists, and accomplished athletes from across the Pounosian world maintained homes.
@@ -230,13 +230,17 @@ Amnar and Lucius, posing as street-cleaners, kept an eye and ear on that house a
 
 The doorman searched a few of the guests, chosen at random, for weapons. Aledonus wore a simple tunic of fine wool and a light toga over; Lira had suggested he don silk and color to blend in, but he opted instead not to, to better play the part expected of him. She, on the other hand, had dressed as extravagantly as the other woman-guests. She wore the *shari* of the Lyhevic people, draped over one shoulder and wrapped around the back of her legs, over a silken breast cloth and a long skirt. Her hair was oiled and perfumed, and she had painted her eyes and lips with exotic cosmetics. These hid behind a mask adorned with the feathers of tropical birds and embedded with pearls. Indeed, all entering the house, save Aledonus, wore masks. And upon the whole of Lira's left arm, in henna, which appeared as cut flesh beneath the red papyrus lanterns hanging above Bopor's front door, was written in calligraphy the scene of an ancient Lyhevic romance.
 
-	Poison Water-Lily,
-	Show thy naked beauty to him,
-	The ravenous tiger.
+<br>
 
-	He hungers for you.
-	And you long to be devoured.
-	Sate yourselves, forever.
+> Poison Water-Lily, \
+> Show thy naked beauty to him, \
+> The ravenous tiger.
+>
+> He hungers for you. \
+> And you long to be devoured. \
+> Sate yourselves, forever.
+
+<br>
 
 The doorman looked Lira up and down dispassionately, and, nodding with approval, let her enter. Within, like the other guests, she removed her mask after showing it off a while. Aledonus, however, the doorman greeted with excitement in his voice. "The Hero of Helyopol," he said, "my master welcomes you eagerly."
 
@@ -416,9 +420,9 @@ Then, she remembered herself, and knew that she still had to play her part. She 
 
 Lira rested her chin on his shoulder. "Kill Mudi," she said, "by the hand of the Hero of Helyopol."
 
-\
-\
-**Chapter X**\
+<br>
+
+### Chapter X
 10-11 Early Spring 
 
 He sat on the floor, back rested against the wall, shaded by vine-filled trellises which roofed the courtyard of the house of Pannanus the Smith. Below, the smith's forge sat dormant, its chimney across from him; above, the near-cloudless late afternoon sky hovered. Aledonus broke open the seal of the scroll.
@@ -585,9 +589,9 @@ She began to shake. She stammered, "Mezkyos will kill--"
 
 She stared at him a moment, then breathed a shaky sigh of relief. She nodded as she wiped the tears from her face. Lucius offered her a handkerchief. "Thank you," she said, looking at Aledonus.
 
-\
-\
-**Chapter XI**\
+<br>
+
+### Chapter XI
 12-13 Early Spring IA129 
 
 Purbakos awoke but did not open his eyes. He could see the slivers of light, entering through the closed shutters, through his eyelids. He wished to sleep longer, but the light would not let him rest. Half-asleep and half-awake, he wrestled against his body, but in the end, it won. His eyes opened, and he arose, having, through grit teeth, accepted the new day.
@@ -860,9 +864,9 @@ Then, Purbakos remembered his sins, all the people he had hurt. He remembered th
 
 *I must take you home*.
 
-\
-\
-**Chapter XII**\
+<br>
+
+### Chapter XII
 14 Early Spring IA129 
 
 The baths beneath the Anax Krastor Inn were warm and dark. Slit-windows sat high on the walls, beneath vaulted ceilings, and scarlet candles, scented with saffron, dotted shelves and tables. Marble gorgons, but beautiful to behold, with serpentine hair, lined the perimeter of the central pool, holding towels, oils, and soap. Men and women mingled freely in the pool; there were no separate hours for men and women as there were in Aestia. 
@@ -937,26 +941,30 @@ Lucius sat again. "Okay, Lira."
 
 As she let herself relax, and sleep began to overcome her, softly, she sang, almost under her breath.
 
-	Father kept a little inn
-	Beneath the sparrow's nest,
-	On the silver-bricked highway
-	Where all the pilgrims rest,
+<br>
 
-	Where the apple trees would grow
-		And travelers' plates were full.
-	The warm cider for winter;
-		Rose wine for summer's lull.
+> Father kept a little inn \
+> Beneath the sparrow's nest, \
+> On the silver-bricked highway \
+> Where all the pilgrims rest, 
+>
+> Where the apple trees would grow \
+> And travelers' plates were full. \
+> The warm cider for winter; \
+> Rose wine for summer's lull. 
+>
+> In the shade the pilgrims slept. \
+> Was it all just a dream? \
+> Father woke up at midnight; \
+> Last dying embers' gleam. 
+>
+> "It's so cold," his daughter cried. \
+> He stoked the pilgrims' fire. \
+> Father made night warm like day... 
+>
+> ...Like the dream of a summer day... 
 
-	In the shade the pilgrims slept.
-	Was it all just a dream?
-	Father woke up at midnight;
-	Last dying embers' gleam.
-
-	"It's so cold," his daughter cried.
-	He stoked the pilgrims' fire.
-	Father made night warm like day...
-
-	...Like the dream of a summer day...
+<br>
 
 Then, she had drifted off to sleep.
 
@@ -1266,9 +1274,9 @@ As far as Aledonus could recall, that had been one of the only times he and his 
 
 An unexpected and muffled voice upstairs, at the door to the cellar, jolted him back to the present moment; he rose from the tub, and, keeping silent, slipped over his head a clean and white tunic of fine-spun wool. He armed himself with a ball-peen hammer, and slowly proceeded up the steps; the voice continued. Then, he heard, more clearly now, his friend's voice. He dropped the hammer and rushed up into the main room, pushing past Pannanus. Lucius was bruised, bleeding, half of his face purple and swollen. Alé went to him, and they embraced.
 
-\
-\
-**Chapter XIII**\
+<br>
+
+### Chapter XIII
 15 Early Spring IA129 
 
 Sixty years ago the sprawling gardens of the Golden Hills District, now yellow-green treetops and many-colored spring flower-meadows all waving at the sea, had replaced the landscape of boulders and dry grass that came before. Anax Yonos Kaylakôlophô had then ruled Pounos. He was the brother and puppet-king of the infamous Heremyos of Taurom, and uncle of the later Governor Pharegyus of Taurom.
@@ -1398,11 +1406,11 @@ She could not wait to be out of this room, and so skipped all formalities or ple
 ⁂
 
 <!--new Mezkyos section here-->
-<!--OR Ikra (not properly introduced, but appearing enigmatically) visits Mezkyos, shortly after he has received word of Mudi's death. Ikra tells Mezkyos that he will die soon; he was marked for death as soon as he lost the Red Diamond. Mezkyos resists the news, but ponders, and starts to make peace with the idea.-->
+<!--Mezkyos recounts to someone his rise from humble origins to the top. Ikra (not properly introduced, but appearing enigmatically) visits Mezkyos, shortly after he has received word of Mudi's death. Ikra tells Mezkyos that he will die soon; he was marked for death as soon as he lost the Red Diamond. Mezkyos resists the news, but ponders, and starts to make peace with the idea.-->
 
-\
-\
-**Chapter XIV**\
+<br>
+
+### Chapter XIV
 16 Early Spring IA129
 
 Amnar pounded on her door, waking Lira up. She had collapsed onto her bed just after returning from her meeting with Stefanus yesterday, and she slept well into the morning. Rolling out of bed as the pounding continued, she scrambled across her apartment, and answered the door. Aledonus, Amnarillaeus, and Lucius stood outside.
@@ -1613,9 +1621,9 @@ Once they had returned to the sub-basement's corridors, Lucius marked the door o
 
 The party proceeded up the stairs to the upper basement, closing the heavy doors behind them, and then snuck into the Temple proper, where Aledonus made prayers and offerings to Draconus and Heror. When he finished, they entered the open air of Helyopol. The temple overlooked much of the city, now bathed in twilight.
 
-\
-\
-**Chapter XV**\
+<br>
+
+### Chapter XV
 16 Early Spring IA129 
 
 Adorned by engravings of the goddess Filicia carved into the stone walls, between the arches that held up the ceiling, the dim candle-lit mortuary basement had a smoky and sacred air about it. There were no windows, save narrow ones high on the walls, and incense mingled with the scent of the dead. 
@@ -1754,9 +1762,9 @@ Megalye continued. "If it's alright with Amos, if you help us, we'll give a thir
 
 "Took them long enough!" exclaimed Amos, patting Purbakos on the back. "Took them long enough."
 
-\
-\
-**Chapter XVI**\
+<br>
+
+### Chapter XVI
 17 Early Spring IA129 
 
 While the vendor was distracted, haggling with two angry older women, their faces caked with leaden powders and kohl, fake silk ribbons in their wiry hair, Rokô stole two oranges from his stall. Barefoot, he quietly slipped away into the shadows of a tight side-street which led to an alley where Parakeet slept in the shade, curled in a worn sheet of linen cloth. She was his best friend, and, because she was mute, he didn't know her real name, but with her fingers she had told him that she was five. That was last year. Rokô was nine.
@@ -1849,9 +1857,9 @@ Then the high-priest turned to face Mara, and he grinned wide. With an outstretc
 
 Rokô and Parakeet refused to eat from the bowl. A few of the children had not hesitated at all, but most waited a few minutes, out of shame more than fear. "For the most part, it's all we get. It doesn't really taste bad at all, even if it smells bad; it's sweet," Mazos said. "Sooner or later, hunger wins out."
 
-\
-\
-**Chapter XVII**\
+<br>
+
+### Chapter XVII
 17 Early Spring IA129 
 
 Under the House of Pannanus, through an archway and corridor, opposite the cellar, there stood an almost empty room. Within, a single, large reed mat sat upon its floor, and a handful of training dummies, formed of wood and rolled hemp cloth, stood against its far wall. Candles on corner-shelves and narrow window-slits high on the stone walls, just beneath the cieling, provided the light. It was hot and humid down here, always. In this room, Pannanus and Zandrilos could test the arms they forged, and here Amnarillaeus and Aledonus now, in the late afternoon, trained.
@@ -1946,9 +1954,9 @@ Then, Aledonus asked, looking at his teacher, his mind continuing its wandering 
 
 "For that reason, Naevius will pay all the more when we capture him...But, as you said, such things are yet remote. We have the children of Helyopol to concern ourselves with now."
 
-\
-\
-**Chapter XVIII**\
+<br>
+
+### Chapter XVIII
 19 Early Spring IA129 
 
 It was twilight. Lucius awaited her in the Nekropol--the City of the Dead, a city of mausoleums and tombstones beneath which urns full of ash and burnt bone were buried, all of it in the shadow of the citadel-palace. It was always quiet here, especially as the daylight sank away, and the astriad nymphs emerged into the sight of heaven, taking up their sentry posts--the stars. The other mourners--elderly aristocratic women--who had come to place gifts of flowers, or of honey and bread, or of posthumous advice, were leaving. She had chosen this place to meet.
@@ -2065,9 +2073,9 @@ The Curator backed away, and then it lunged the party. It flew past their shield
 
 The children rushed to Aledonus as he lay wounded on the floor. Many among them shed tears of joy.
 
-\
-\
-**Chapter XIX**\
+<br>
+
+### Chapter XIX
 (19 Early Spring IA129)
 
 "What do you mean, Mezkyos already sent someone?!" shouted Bopor. *Fuck Mezkyos' orders.* He was going to kill that self-righteous fool, Aledonus, tonight.
@@ -2320,9 +2328,9 @@ Aledonus laid on his back a while, staring at the unadorned ceiling above him. T
 
 One of them approached closely. He noticed Aledonus' leg wound, and pushed the butt of his spear into it, and it was excruciating. Aledonus screamed amid their jeers, and, with that, spent the last of his strength. He passed from consciousness and into captivity, having accomplished what he, on this night, had set out to do. 
 
-\
-\
-**Chapter XX**\
+<br>
+
+### Chapter XX
 23-26 Early Spring IA129 
 
 Wagon wheels rolled through the muddy road just before the gates of Huporpol. The road was forgotten, left to its own fate, with missing stones and patches of grass sprouting among its remains. The air was still, the sky overcast. Mara sat, hands bound, in the back of the uncovered wagon. A masked man, his ceramic face still and cold, watched her in-case she should seek escape. But as the high-priest had said, lifting her into the wagon, "Where would you even go?" She had been afraid then, and for some time after, but now she struggled to keep her eyelids open, and her thoughts wandered off to distant memories. The masked man had periodically forced her to drink from a bottle throughout their journey; its liquid numbed her tongue as she swallowed, and it made her weak and tired.
@@ -2368,3 +2376,4 @@ But Mara said, "The darkness does not belong to you." These were her final words
 Mara had not become his; she did not accept his anointing, nor did she drink from his chalice of blood. She did not become his queen, and he did not become her prince.
 
 For several minutes, Nemon stared at her corpse in silence, in disbelief. He did not understand it. Then he let out a piercing scream, and rushed to the nearest of his attendants. Nemon beat on him, and pulled flesh from flesh, spit in his wounds, and crushed his bones. His wrath was not sated, and he beat on the attendant's body until his anger turned to tears and sniveling. 
+
