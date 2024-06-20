@@ -154,7 +154,7 @@ So he closed his, and pushed. He heard her gasp, felt the spray of blood upon hi
 <br>
 
 # Book III: Book of the Justiciar
-"The Anax gives Wisdom, from his countenace comes knowledge and understanding. He keeps safe the upright, and protects the innocent, preserving the footpaths of justice, and guarding the way of the saints."
+"Hear these words of the Sublime Anax, to the mountains, to the hills, to the rocks, and to the valleys: Behold, I will bring upon you the sword, and I will destroy your high places. I will throw down your altars, and your gods shall be broken into pieces. And I will lay the dead carcasses of your people and your children before them. I will scatter your bones round about your altars, in all your dwelling places. The cities shall be laid waste, your temples shall be destroyed, and your works shall be defaced. And the slain shall fall in your midst: and you shall know that I am your Anax."
 
 -- from the oracular book, *The Sublime Sayings*
 
@@ -1430,35 +1430,35 @@ Then, they entered the courtyard, wrapped in large towels like robes, for the ai
 
 Gardens, young pine trees and mountain flowers, adorned the courtyard, but most of it had been paved with stone tiles. Benches and tables lined the pools, where patrons might drink, eat, or read. On one such bench, situated next to a brazier, Naevius spotted a man receiving a massage from a young attendant.
 
-Naevius was smitten by the youth, and found him beautiful, and, at the same time, the youth reminded him of a student of his--a novice he had brought into the Brotherhood of the Forgotten Heart years ago named Xanthos. He had been the first of several; he had been the best. It had been Phyebe's idea. Once Master Carolus Aquavita had vouched for him, as a friend and mentor, the Brotherhood had entrusted Naevius with recruitment. He had shared with Phyebe during one of their many trysts, before she became a priestess, and he had thought little of it, but she had recognized an opportunity. And so, beginning with young Xanthos, Naevius began to groom a clique of his own within the Brotherhood.
+Naevius was smitten by the youth, and found him beautiful, and, at the same time, the youth reminded him of a student of his--a novice he had brought into the Brotherhood of the Forgotten Heart years ago named Xanthos. He had been the first of several; he had been the best. It had been Phyebe's idea. Once Master Carolus Aquavita had vouched for him, as a friend and mentor, the Brotherhood had entrusted Naevius with recruitment from within the Doran Republic. He had shared this with Phyebe during one of their many trysts, before she became a priestess, and he had thought little of it, but she had recognized an opportunity. And so, beginning with young Xanthos, Naevius began to form a clique of his own within the Brotherhood, united in their common yearning for liberation.
 
 Yokasteya caught Naevius, lost in recollection, staring at the attendant, and teased him. She knew that his tastes were not exclusive to women, and had attended several symposia with him, where such desires were indulged, often introducing him to young men. "You know, Naeve," Yokasteya said, "even among the Monolatrists, it is not unheard of--not at all--that the company of bath attendants can be purchased for the right price."
 
-"Perhaps later, Yoa," Naevius replied. "The boy is handsome, but I did not mean to gawk. I became lost in memories. He reminds me of Xanthos, do you see the resemblance?"
+"Perhaps later, Yoa," Naevius replied. "The boy is handsome, but I did not mean to gawk. I became lost in memories. He reminds me of Xanthos, do you see it?"
 
-She squinted, and then smiled. "Ah, I think I see it now, yes. He was a lovely boy, kind-hearted, and always so considerate. He was so shy when you first brought him to the Kukô Nokhyom; it was adorable."
+She squinted, and then smiled. "Ah, I think I see do, yes. He was a lovely boy, kind-hearted, and always so considerate. He was so shy when you first brought him to the Kukô Nokhyom; it was so adorable!"
 
 "He was the first," Naevius said, idly allowing himself to slip back into memory. "The first of our infection of the Brotherhood, and, for now, the only one remaining among their ranks. The rest of our little coterie were with me when I...did what had to be done to the Macandri. He though, I did not want to risk his life that night; I couldn't bring myself to do it."
 
 She took hold of his arm, seeing the sorrow and confusion upon his face as he gazed skyward. "Do not think of such things. A hard journey awaits us tomorrow; tonight is for respite, for joy and beauty on the eve of trial."
 
-He willed himself to smile for her, to show her the confident fighter she knew him to be. "The Brotherhood teaches that leisure is as important as labor, even more-so, in a sense. For leisure is to remind the soul why it labors. It is wherein we affirm to the soul that life is worth living."
+He willed himself to smile for her, to show her the confident fighter she knew him to be. "The Brotherhood teaches that leisure is as important as labor, even more-so, in a sense. For leisure is to remind the soul why it labors. It is wherein we affirm to the soul that life is worth living." He spoke as though quoting an ancient text.
 
 "There are some things that they got right," Yokasteya said.
 
 "And so much that they got wrong," Naevius replied. "Their way of life is impossible. They think they can just bottle up desires, and meditate them or exercise them or pray them away. But it was so easy to shape traitors from that bottled-up desire. This error has now cost them everything."
 
-"The world will be better without them," Yokasteya said. "I've heard that they have beautiful chanting though, like what the priestesses in Dogor sing every dawn and dusk. I've heard that the wind would carry their voices through field and village, and fill the valley with their music."
+"The world will be better without them," Yokasteya said. "I've heard that they have beautiful chanting though, like what the priestesses in Dogor sing every dawn and dusk. I've heard that the wind would carry their voices through field and village, and fill the valley of the Macandri with their music."
 
-Naevius looked at her now. "That's hyperbole, but it's somewhat true." He remembered lauds with the other brothers, when ancient songs would break open their lips, and they would, together, greet the sun rising over the Daebariae. He recalled how their voices would become like strands of silk conjoining to form a single, elegant, chord, and how both he and his voice would melt away into the choir, and the brothers would become as one angelic singer. "I miss that much," he confessed.
+Naevius looked at her now. "That's hyperbole...but there's *something* to it, yes." He remembered lauds with the other brothers, when ancient songs would break open their lips, and they would, together, greet the sun rising over the Daebariae, its rays penetrating into the basilica-shrine. He recalled how their voices would become like strands of silk conjoining to form a single, elegant, chord, and how both he and his voice would melt away into the choir, and the brothers would become as one singer. "I miss that much," he confessed.
 
-Seeing the pain return to his face, she said, "In time, in the Paradise-Dream, we will sing our own song."
+"Hey now...in time, in the Paradise-Dream, we will sing our own song."
 
-"I apologize, Yoa," Naevius said. "Today and tonight should not be about painful memories. They are a celebration. We are alive, and we are free. I intend to seize the night, and..." He started caressing her. "I hope you intend to join the fun."
+"I apologize, Yoa," Naevius said, shaking his head. "Today and tonight should not be about painful memories. They are a celebration. We are alive, and we are free. I intend to seize the night, and..." He started caressing her arm. "I hope you intend to join the fun."
 
 She nodded, biting her lip, but then Naevius withdrew from her. "But, for now," he said, "I need a hot bath, some wine, and a decent meal."
 
-And, with a giggle, Yokasteya left him to unwind.
+And, with a giggle, Yokasteya left him to unwind in solitude, making a show of her near-naked form as she walked away, one last parting gift for her friend.
 
 Later, the four companions sat at a table in the courtyard, their towels again donned. They shared a meal and a pitcher of wine. As they ate, an the others chatted, Phyebe considered the journey ahead. Before their departure, and more than once as they traversed the prairie, the party had considered its options. 
 
@@ -1803,11 +1803,11 @@ Pecunio remained steadfast, leaning against the trunk of a dead tree, crossing h
 
 ⁂
 
-Dusk began to descend upon Helyopol when Pecunio arrived at his own house after spending the afternoon with Paolanye at her apartment, with her and her son. When they met, a year ago, she had been living on the sixth floor of the same insula building, overshadowing Numphidol. It had been not so much an apartment as a crawlspace, shared with mold and pigeons. To this day, no one had bothered to repair the roof, which leaked during rainfall. 
+Dusk began to descend upon Helyopol when Pecunio arrived at his own house after spending the afternoon with Paoleya at her apartment, with her and her son. When they met, a year ago, she had been living on the sixth floor of the same insula building, overshadowing Numphidol. It had been not so much an apartment as a crawlspace, shared with mold and pigeons. To this day, no one has bothered to repair the roof, which leaked during rainfall. 
 
-He had met her while investigating a string of burglaries in the area. Every day, she would loiter by a communal fountain, a shy girl with her four year-old boy hiding behind her skirt. Pecunio recalled that the boy was always a little sick. Boys his age died all the time, and he was her only company. Some insulae have a more neighborly atmosphere, but many more do not, especially not among those who lived on the upper floors. Paolanye lived in the latter sort.
+He had met her while investigating a string of burglaries in the area. Every day, she would loiter by a communal fountain, a shy girl with her four year-old boy accompanying her everywhere. Pecunio recalled that the boy was always a little sick. Boys his age died all the time, and he was her only company. Some insulae have a more neighborly atmosphere, but many more do not, especially not among those who lived on the upper floors. Paoleya lived in the latter sort.
 
-Pecunio would talk to her. He was kind to her, and handsome, and confident. They formed a sort of friendship, and even once he had caught the burglar, he kept visiting her. He rented for her a suite of rooms on her insula's second floor. She kept him company when his duties allowed him to sit with her on the balcony, and play his windpipe, and sing a few songs he learned in the snows of Thur. She thought he had a good voice. He became like a sort of father to her boy, whose real father Paolanye and Pecunio never discussed, for he was gone. 
+Pecunio would talk to her. He was kind to her, and handsome, and confident. They formed a sort of friendship, and even once he had caught the burglar, he kept visiting her. He rented for her a suite of rooms on her insula's second floor. She kept him company when his duties allowed him to sit with her on the balcony, and play his windpipe, and sing a few songs he learned in the snows of Thur. She thought he had a good voice. He became like a sort of father to her boy, whose real father Paoleya and Pecunio never discussed, for he was gone. 
 
 They fell in-love, and planned to marry in the Late Spring.
 
@@ -1861,7 +1861,7 @@ Pecunio nodded. "I asked around. Aledonus' allies--High-Priestess Vorena and the
 
 "Have a good evening, Miadoma."
 
-She returned his formality, and left, her bodyguards following her out of the study, and out of Pecunio's house. Now alone, he looked through the open door, and at his house-shrine. It was about the time that he normally made pious offerings at it, if at home, and he had not made any such offerings in many days. He would not tempt the Justiciar's wrath. From his study, he prepared a small bowl of frankincense, and then in his kitchen, he had his elderly and half-blind servant produce for him a fresh pomegranite.
+She returned his formality, and left, her bodyguards following her out of the study, and out of Pecunio's house. Now alone, he looked through the open door, and at his house-shrine. It was about the time that he normally made pious offerings at it, if at home, and he had not made any such offerings in many days. He would not tempt the Justiciar's wrath. From his study, he prepared a small bowl of frankincense, and then in his kitchen, he had his kitchen servants produce for him a fresh pomegranite. 
 
 Aledonus resembled the small soapstone bust of Vitus Macander which stood at Naliarus' side, opposite the fat candle which Pecunio had just lit. He had reduced the proud scion of the Macandri to twitching and begging with days of hunger and darkness, with the daily abuse of his flesh. Pecunio felt a surge of pride as he considered how he had overpowered Vitus' heir. He felt relief when he saw that his blood ran as red as any other man's. He felt guilt. He felt terror as he considered what Saint Vitus might do in retaliation. 
 
@@ -1869,7 +1869,7 @@ Aledonus resembled the small soapstone bust of Vitus Macander which stood at Nal
 
 Pecunio felt silly. How many injustices, how many cruelties, did either of these deities permit every day? In mortal life, the gods neither punished nor rewarded morality. Such judgements, if they happened at all, happened after death, beyond the confines of Mundus. He felt himself a small child again, quivering at his overbearing mother's warnings of monsters and fatae that hunt misbehaving children. 
 
-He thought of Paolanye, and her boy, and of retiring from this line of work. It took its toll on him. Now, he wished only to be left alone, to put all the cruelty of the world behind him. He would learn a new trade, or live off of rents. He would finish this business with Aledonus Macander, and he would marry amid the spring. There would be dancing, and laughter, and new songs would be sung in the gardens of the Golden Hills. The image of his woman, a crown of flowers upon her head, a gown of lace and silk donned, her warm eyes meeting his, a child in her womb. He would do anything for her--for their dream. 
+He thought of Paoleya, and her boy, and of retiring from this line of work. It took its toll on him. Now, he wished only to be left alone, to put all the cruelty of the world behind him. He would learn a new trade, medicine perhaps since he already knew so much about the body, or he would live off of rents. He would finish this business with Aledonus Macander, and he would marry amid the spring. There would be dancing, and laughter, and new songs would be sung in the gardens of the Golden Hills. The image of his woman, a crown of flowers upon her head, a gown of lace and silk donned, her warm eyes meeting his, a child in her womb. He would do anything for her--for their dream. 
 
 "I am sorry, Vitus, Almius, Aledonus Macander. I cannot allow you to bring destruction to us." He looked then upon Naliarus, his face hidden by the dread hood, great wings like a swan's spreading forth from his back, a sword in one hand and a scale in the other. "I mourn those children who must be Nemon's tribute, but think of how many more you doom by inviting the bandit army into these walls. This is the way of the world, since the Protopatricide. There can be no justice here." 
 
@@ -2029,15 +2029,9 @@ If he did not play his part and play it well, there would be no quarter given, n
 
 What would he gain by defying his role now? His pride has been broken beneath Pecunio's instruments. Ego is a mere abstraction in the face of the undeniable reality of suffering. Old Holtarna, repeating the wisdom of Gato Pensarius, had once taught him that this was the very reason why the Creator had allowed suffering into his creation. Suffering can humble a man, and shed of his pride, he can better receive divinity. In suffering, man can begin to meet the Godhead.
 
-In the rancid torture chamber of the House of the Justiciar, Pecunio, and his empty eyes, numbed by moonmilk, had been the god he met amid the greatest suffering he had ever endured. And Alé knew it was folly to defy a god. Now, standing before the people of Helyopol encaged, in rags stained with blood and stinking of his own filth, beaten to inhuman form, he wept.
+In the rancid torture chamber of the House of the Justiciar, Pecunio, and his empty eyes, numbed by moonmilk, had been the god he met amid the greatest suffering he had ever endured. And Alé knew it was folly to defy a god. Now, standing before the people of Helyopol encaged, in rags stained with blood and stinking of his own filth, beaten to inhuman form, he wept. For he recalled the failure of his courage in Svortheið, in Thur, and he saw now his failure in Helyopol.
 
-⁂
-
-<!--Svortheið-->
-
-⁂
-
-The people of Helyopol beheld him, scarred and pathetic, barely strong enough to hold himself up. The corner of Aledonus' lips curled into a gentle smile. The crowds became quiet at the disgusting sight before them. When he spoke, the still air carried his voice so that all of the Square of Zophye heard him, and he did not speak with frailty, but boomed. "*I am your Anax*! By ancient blood, confirmed by my slaying of the witch Selena, I am your Anax. This trial holds no authority over me. From Arcadia, alongside Heror and all my purple-born forebears, I will watch over you, Helyopol. Despite your many sins, I will beseech Heaven on your behalf. Nemon approaches."
+And the people of Helyopol beheld him, scarred and pathetic, barely strong enough to hold himself up. Then the corner of Aledonus' lips curled into a gentle smile. The crowds became quiet at the disgusting sight before them. When he spoke, the still air carried his voice so that all of the Square of Zophye heard him, and he did not speak with frailty, but boomed deep and loud. Madness, like clearest water, consumed him. "I am your anax. Nemon approaches."
 
 Then, he slumped suddenly, and stumbled again to the floor. Neither from the people, nor from the jurors, nor the governor, nor the prosecutor, did any response--enthusiastic or fearful, mocking or critical--come. No one knew what to make of the mad and broken heir of ancient kings. Distant thunder roared; the sky grayed, and Vares moved to expedite the trial. Governor Flavius did so. He announced another recess, that the jury might deliberate, but he, and most everyone else in Helyopol, knew that they had made their decision before the trial had begun. They returned only minutes later, and pronounced Aledonus Macander guilty of the murder of Mudi.
 
@@ -2056,12 +2050,217 @@ And then she left him. He tried to reach out, and hold on, but she had gone alre
 ### Chapter XXXIX
 03 Mid-Spring IA129
 
-<!--nu Lucius chapter-->
+He crushed a skittering roach under his sandaled foot as it sped across the tiles of the kitchen in Pecunio's domus. Ash and smoke drifted thick in its air, and it was dark, even in the afternoon, though an open door to the garden provided a stream of light. Touras, the elderly, half-blind slave, the one who had purchased him on Pecunio's behalf, sighed in relief. "Disgusting things...thank you so much, Marcus."
+
+"My pleasure, sir." He returned to his duties. He finished sweeping the floor, and taking a pot full of scraps and refuse to the compost bin in the narrow, walled garden behind Pecunio's home. Come morning, another slave, Bladomor, now sleeping in the loft above the kitchen where all three of the slaves slept, would use it to tend to the daffodils, ornamental grass, and topiaries which lined the brickwork path therein. The garden's owner almost never came out here, and in the afternoons it remained empty for hours on end. 
+
+Lucius had lived here for the eight days. A representative of the Temple of Agapa had sold him--or rather, Marcus--to Touras, who was in need of more help due to his age. Pecunio trusted the old slave. Pecunio had laid eyes on Lucius many times since he began working in his household, even greeting him a couple of times, but never was there a hint of recognition. Lucius kept his head low, apologized for being in someone's way, kept quiet unless spoken to. Touras and Bladomor grew to like, and take advantage of, the hardy and shy new slave. He could lift heavy things, and work long hours, and he never complained. Their shared master was rarely home at any rate, spending his days about the city, especially in the bowels of the House of the Justiciar of late. Or at Paoleya's home. Lucius had collected a wealth of information from perusing the items in his bedroom and in his study, and even more from gossiping with his fellow house-slaves.
+
+He had learned, of course, about Paoleya, and how much the woman made their master happy and even, if they dared to say it, kind. He learned about Pecunio's troubled conscience, his strained relationship with torture, the Thuric War, and moonmilk. He had learned that, before meeting Paoleya, Pecunio had been infatuated with Ilicia. In a codex the size of a hand, he kept a journal which, although it never explicitly stated anything, was full of poetry and philosophical reflections--the deeply personal ramblings and longings of a sensitive soul. He would speak in thinly-veiled euphemisms, Ilicia was his *Anxious and Beautiful Mistress*, the war was the *Unravelling*, and so on. The entries went back as far as the days of the Thuric War. Pecunio had inherited his profession as a torturer from his legionary father, apparently, as well as his deeply-held loyalty to the *Light of Civilization*--the Republic. He barely recalled his mother, who died in his childhood, and yet, it seemed that Pecunio missed her. And Lucius gleaned that Aledonus was not well. Recent entries spoke of a love-and-hate struggle with the *captive son of Vitus*.
+
+"Once this business in the House of the Justiciar is done," Touras had commented a few days back, "Master will retire from Ilicia's foul service. He'll be bringing his lady to live here, at least until we can move elsewhere, and she's to be a proper lady. We'd best make sure everything is perfect for her arrival."
+
+Two days ago, while alone in the garden, Lucius had pressed Amnar's ear horn against the wall just outside of Pecunio's study. He eavesdropped on the meeting with Ilicia, keeping a careful eye on the door which led into and out of the house. He heard everything. He decided then that he would need to kill Pecunio.
+
+First, he had considered poisoning Pecunio's moonmilk, but found that, much to his surprise, Pecunio kept none at his house. Then, he decided on trying to poison food or drink, as Touras sometimes entrusted him with serving the master's meals, but Lucius soon realized he had no quick way to acquire a reliable poison quickly. He tried to kill Pecunio in his sleep, but Pecunio kept his bedroom door locked every night, with a key he alone kept. Yesterday, Touras entrusted Lucius with leaving the domus, and fetching groceries for the household. He had asked for, begged for the duty, pleading stir craze, offering to submit to branding or tattooing. He was permitted the duty without either. He had taken the opportunity to learn yet more about his mark.
+
+Today, as he dumped the last of the pot's contents into the compost, he heard a woman and her husband arguing in the street beyond the domus' wall. "They're trying the son of a doxe, my sweet!" the man said. "You can't expect me to miss that just because *she* might be somewhere in the crowd. So many people will be there--it's history--there's barely even a chance I'll run into her."
+
+"History? You've lost the right to be trusted with *history*! If you don't want my father to know about what you did, you'll stay away from history." Today was the trial. No matter what happened, Alé's death would soon follow, whether by the executioner's axe or by Pecunio's knife. And Lucius knew that Alé would not choose a quick death, not at the price Pecunio offered it. If Lucius did not do the necessary work today, Alé would suffer an unfathomable end. His mind raced to find the solution.
+
+A hand on his shoulder pulled Lucius from the argument, and from his rumination. It was Touras. "Good work so far today, Marcus," he said. "I just need you to dust in Master's study...it's just...you know how hard it is for me to reach the top of the scroll shelves...and I'm really tired from the--"
+
+"It's no problem," Lucius said, "I'll do it gladly."
+
+The old slave smiled. "I'll make sure to have some barley cakes ready for you, once I've had a short nap."
+
+Lucius went back inside and washed out the pot with a bucket of water and a sponge, and then he put it back in the larder-closet with the other pots, the smoked meats, fish sauce and olive oil amphorae, and the sacks of flour. He made his way from the kitchen across the path beneath the courtyard peristyle, and into the atrium. His imagination wandered to the future. He considered how he would rush to the Square of Zophye, how he would find Pecunio, guarded as ever by watchmen or tin-masks or Ilicia's men. He envisioned plunging a dagger into Pecunio's throat, stabbing as many holes as possible before the guard killed him. Perhaps he would get an opportunity to deliver a killing strike and then run. If he hurried, perhaps he could gather help from Pannanus and Zandrilos, but to do so would likely mean their deaths too...no, he would not ask them for that. He would strike alone. When the realization struck him that these things he would have to do in perhaps two or three hours, a stone manifested in the pit of his stomach, and his muscles seized. He silently prayed to the death-goddess Filicia, to steady to his hand, and grant success to his assassination. 
+
+Lucius entered the study, feather duster in hand, and began his work. Soon, though, the faint smell of perfume distracted him. Lucius followed his nose, and atop the desk, half-tucked beneath a heavy codex, a square sheet of papyrus with elegant handwriting upon it proved to be the scent's source. He lifted the codex and examined it. "A love letter," Lucius whispered. He read it over twice.
+
+<br>
+
+> *There's so much darkness behind us, my love. You saved me from mine, and it all feels like no more than a distant nightmare. Finish what you must finish, and then wake up with me. Do not linger in the dark. We can forget all of it, together. \
+> \
+> The oracle confirmed it: your child is in my womb. I love you so much.*
+
+<br>
+
+Lucius found Touras snoozing, snoring loud, in the courtyard--upon one of the couches, under the shade of an overhanging canopy, arranged about the pool and dolphin statue in the courtyard's center. He gently shook the old man awake. He blinked repeatedly, startled, as he emerged unexpectedly from sleep. "Marcus is that you, my eyes aren't--" His vision steadied and confusion cleared. "Marcus. What's happened? Why do you wake me?"
+
+"Where has Master gone today? Did he go to the trial?" Lucius' voice was firm, uncharacteristic for Marcus. 
+
+Touras examined him with bemusement. "Why do you ask?"
+
+"This is important, Touras. He didn't go to the trial, did he?"
+
+The old slave lifted himself to a sitting position. He looked about him, and then again at Lucius. The house was still. Bladomor still slept the afternoon away himself. Even the remote chattering of the streets of Old Seboridol had quieted. The sun reflected brightly off of the limestone floor of the courtyard. "No, he did not," Touras replied.
+
+⁂
+
+It was quiet. Pigeons and dogs made more noise amid the streets and the coutryard just below, and the walkway just outside, than people did. Paoleya busied herself at her loom, and her boy, normally energetic, eager to play with the neighbor children--whom at last he had become familiar and comfortable with--seemed content to play with a set of toy gladiators, carved from olivewood and sold just outside Helyopol's own stadium-arena.
+
+Pecunio could not dismiss the unease lingering within him. Aledonus Macander would play his part, and the last son of Almius would die. He would earn his exit. And even if Aledonus found a courage beyond all reason, he would be dead by tomorrow's sunrise. Pecunio had paid his due dilligence to the gods. His cause was just. All sober analyses told the same conclusion, that fate would grant him the peace he sought with all his heart.
+
+Yet, for all the blood he had spilt, much was owed. 
+
+*Many wicked men go unpunished in this life.* He comforted himself. Paoleya lifted her eyes from her threadwork, and offered him a smile. She could feel his unease; she wanted to comfort him. *In time, we will find healing.*
+
+He reclined on the couch beside the window sill, beneath the row of potted coreopsis, where he had been sitting. He placed a sky blue cushion beneath his head, and crossed his hands on his belly. He could hear the birds singing, outside.
+
+"In a while, we can visit the Golden Hills, see the construction site," Pecunio said, closing his eyes a moment. He spoke of the place, tucked away amid the Hills' gardens, where he had purchased a plot of land with Ilicia's blessing, and where the laborers had already begun constructing a new mansion.
+
+"I still can't believe it," Paoleya replied. 
+
+"You will when you see it with your own eyes."
+
+"No...not even then. This is all just a very long, very vivid dream." She gently beat the weft into place, with a few taps of her paddle. A sheet of fine, a plain, pale yellow wool was beginning to emerge from her work. An older woman, a lonely widow who lived on this same floor, had taken to teaching her the art of weaving, something any proper Pounosian woman ought to know, even if, soon, she could have slaves of her own to do it for her.
+
+"Shall I pinch you? Prove to you that this is no dream."
+
+"Do not dare." She laughed; Pecunio smiled. "I'm going to miss my neighbors here. The handful I know, anyway."
+
+He knew that she worried about being shunned from polite society, once they wed, and once she became a woman of means. "Ilicia was born an actress and now the ladies of Helyopol line up for her favor. Do not fret over your origins. We have so much to look forward to."
+
+"Ilicia is a ruthless bitch." She covered her mouth in shock, and scolded herself under her breath, not meaning to speak so in front of her boy. 
+
+"I just mean to say that, there will be others of common birth. It's not like it used to be. Aestian and Pounosian, common and noble. Everyone mingles."
+
+"Oh, I suppose you're probably right...it's just...it's hard not to worry. Like, things can't just be going good, you know?"
+
+He sighed out loud and chuckled. "Don't I...But things are going good, love." Their eyes met a moment, and they agreed to try, together, to put aside their unease. 
+
+Yet, Pecunio could not, in his heart, let it go.
+
+Some minutes later, Pecunio heard the shuffle of footsteps stop just outside Paoleya's apartment door--more than one pair. No knock, but the feet did not move past either. Pecunio peaked outside the window. A man, armed with a falx, stood just beneath it, looking up at him with a neutral expression. Under the hood and the leather cowl that this man wore, Pecunio recognized him, Pannanus the Smith.
+
+"No," he whispered. 
+
+A fist pounded against the door. Paoleya became flooded with fear as soon as she heard it. The spindle in her hand dropped as she shook. "Pecunio..."
+
+"No, no...this isn't possible...I told no one, I..." His mind raced to find an explanation. 
+
+"Pecunio, what should I do?" Paoleya whispered the question, all but mouthing it silently. Mechanical clicking and shuffling issued forth from the door's lock. Tumblers moved, and the bolt slid back. A second later, the knob turned. The door opened.
+
+His new slave, Marcus, accompanied by Zandrilos and a third man, tall and muscular, whom he did not recognize, walked into the apartment from the walkway outside. They each wore cloaks and torso armor, and they each held a blade in hand. He tried to make sense of what was happening. It felt surreal, like one of his nightmares, born of the bouts of anxiety he regularly endured.
+
+Then, examining Marcus' eyes, the timid slave completely gone from them, he understood. "Lucius Raquilus."
+
+"Indeed," Lucius replied. He kept his gaze locked on Pecunio, his hand white as he gripped his gladius. 
+
+Paoleya screamed. "No! No!!!" She repeated it again and again, as she tore at her hair. 
+
+Lucius and his companions waited patiently. The boy sat, staring at his maddened mother, paralyzed. At last, Paoleya paused her screeching to vomit. When the heaving finished, she spit, and wiped her mouth on her forearm. She rushed then to her child, and held him to her breast. "Please, don't do this."
+
+"Investigator Pecunio," Lucius spoke to him alone, "come outside with us."
+
+"No, don't leave, you--" The woman pleaded to her lover.
+
+"Quiet, my love," Pecunio said. "Just let me say goodbye to her and the boy, okay?"
+
+Lucius nodded. "Of course."
+
+Pecunio knelt. He cupped Paoleya's cheek, reddened with tears. "It will be okay." He smiled, despite the stone in his stomach, desperate to offer her some assurance which defied reason. "I love you." 
+
+"This isn't real, Pecunio..." 
+
+"It is, Pao. I'm sorry, but it is. Ilicia will make sure everything I have goes to you." He did not know if that would be true. "I'm so happy for what we...what we had. You're the only good thing I've ever had in my life." He kissed the boy's forehead, and then he placed one last kiss on Paoleya's lips, though she remained still, her eyes lost in horrified confusion. Then he stood, and he straightened his tunic, and he followed the men outside. They closed the apartment door behind them.
+
+The four of them began to walk down the walkway, walking in silence. They proceeded down a wooden staircase and into the now empty insula courtyard.
+
+"Well played, Lucius," Pecunio said.
+
+"I'm sorry it has to be like this," Lucius replied. "But I can't let you hurt Aledonus." They got to a shaded spot. "Kneel. We'll make it quick. A peg through the base of your skull." 
+
+Pecunio turned his neck. The man unknown to him sheathed his sword, and produced a large iron nail, and a hammer, from a satchel at his side. And as Pecunio beheld the point of the nail which was to be his death, his acceptance of it, his courage, fled from him. Instinctively, he tried to run, but at the first hint of resistance, Lucius drove a fist into his core. The wind fled from his lungs and he keeled over. Zandrilos, behind him, forced him to his knees. "I'll run," said Pecunio, between ragged breaths. "Let me take my woman and her son, and we'll flee Helyopol right now. You will never see me again."
+
+"Stop," Lucius said.
+
+"I never wanted the life I got, please...you, and Aledonus, you men are men of honor are you not? Clement men? Noble men? Have mercy! Please..."
+
+"If you resist, I will have no choice but to end you with my blade."
+
+Raising his hand as though in prayer, Pecunio continued to beg. "Why?! Why do you have to kill me? You've been watching me for days now, you've overheard my prayers and my conversations, you've read my letters and my writings. You know I do not intend to deceive you, but to live a new life, a better life--"
+
+Lucius backhanded him. "There are no words that can save you. Soldier of the Eighteenth, face your death with dignity."
+
+He met Lucius' eyes. They were like iron, full of wrath, and pity, and resolve. "I don't want to die, brother..." Tears welled in his own eyes. He wondered why fate had opted to end his life only when he had finally caught sight of a life worth living. His thoughts turned to his Paoleya. Lips quivering, he braced himself for what he could not avoid. He nodded, and shut tight his eyelids.
+
+Someone tied his hands behind his back with a hempen strand. He heard the sound of a blade's sheathing. Then, warm oil anointed his forehead. Lucius prayed for him, whispering his request to the gods, that Pecunio be guided to Arcadia by grace of Agapa's mercy, and by his own repentant heart. And indeed, as Pecunio began to shake with terror, as he knew the moment approached in mere seconds, his heart did swell with sorrow for all those souls whom he had tormented amid the snows of Thur and in the dungeons beneath Helyopol.
+
+Then, he felt cold iron against the base of his skull.
 
 <br>
 
 ### Chapter XL
 03-04 Mid-Spring IA129
 
-<!--ALEDONUS' EXECUTION-->
+<!--the night & morning before-->
+
+⁂
+
+<!--the following needs reworking-->
+With no anxiety in his heart anymore, nor sorrow nor blistering anger, he followed the tin-masks outside and into their armored carriage. They did not go quite so far this time. It was not in the Square of Zophye that Procurator Vares and the other magistrates had chosen to carry out this rushed execution, but upon the sands of the great Stadium of Helyopol.
+
+When the carriage door opened again, the sun had climbed a little higher, but still it was dawn. The crowd which filled the lower tiers of the stadium's stone seats was not so large as that which had attended his trial, but neither was it small. The governor was not in attendance, and instead Vares, accompanied only by bodyguards and his body-slave, sat in the governor's box, amid the stands. 
+
+On the sand itself, a few dozen city watchmen stood in two lines, flanking the temporary wooden platform which had been set-up in the stadium's center. Upon the platform, a black-cowled priest of Naliarus awaited him, standing, axe in hand, by the chopping block. A wicker basket sat adjacent to it. Above, amid deep blue skies, a fleet of clouds like sheep's wool sailed by.
+
+As Aledonus emerged through the arched tunnel and into the stadium, he heard the band, situated among the stands, begin to play--the thumping of a giant drum, the sounding of brass horns and bone flutes. The jailers accompanying him began to march to its beat, and so did he. Though Aledonus knew Vares had set them up so that their music would drown out any last words he might attempt to give, he had not intended on saying anything. He had said what he had come to this city to say; Helyopol was now in the gods' hands.
+
+With only a slight limp, he walked by the lines of watchmen, and up the steps to the executioner. He stood now before the chopping block, and after a short cadence by some flautist, the music ceased. Before leaving the platform, one of the tin-masks then gagged him.
+
+Vares announced that Aledonus Macander was condemned to die by the authority of the United Republics of Aestia, and addressed the crowd with some oratory about the values which give us strength and the importance of the rule of law. The crowd did not listen because, high up, amid the rolling clouds, a winged serpent flew by, its head adorned as by a mane of flame.
+
+Then, the time came. The executioner tapped Aledonus' shoulder, and he knelt, and placed his head upon the block, and looked into the bottom of the empty basket. Then he closed his eyes, and smiled, and remembered long-gone better days.
+
+A woman's voice echoed in the distance, and it grew closer. It was the Reverend-Mother Vorena's. Alé opened his eyes and turned his head to see. Following her, he saw several of her temple guardsmen, and also Pannanus, Zandrilos, Purbakos, Ariela, and even Titus, with tight bandages and leather strap about his head, and a bow in his hand. And following them, another crowd poured into the stadium, curious to see what the high-priestess of Agapa had been shouting about.
+
+"He is pardoned!" screamed Vorena at the top of her lungs, again and again as she approached the executioner's platform. "Free him at once." She held high in her hands a large, encased scroll.
+
+With dozens of provincial auxiliaries in tow, and then dozens more city watch commanded by their prefect, Vares descended from the stands, and also came onto the sand. He stormed ahead of his guard, yelling, "Madwoman! Begone from here before I have you beaten like a stray dog!"
+
+Purbakos rushed out from behind Vorena and shoved Vares to the ground. "You can't talk to the high-priestess like that!" He then began to tustle with a couple of the auxiliaries until the roaring concurment of the crowd convinced them to release him and back away.
+
+Vares, furious, and refusing his body-slave's help, made it back to his feet. He snatched the scrollcase from Vorena and withdrew its contents, discarding the case as he unrolled the papyrus.
+
+"By the decree of myself, His Most Serene Highness, the Doxe Lancus Maximus, the citizen Aledonus Macander, son of Almius Macander, is to be pardoned of any and all crimes committed since the twenty-sixth of Late Winter of the 129th year of our republic's unification. He is to be released from any detention, spared any lashings, forgiven any fines, and spared execution, effective immediately," said Vorena as Vares read. "You will see there, clear in the wax, the unmistakable seal of the doxe, Procurator. Release Aledonus at once!"
+
+"This...this is a forgery!" Vares yelled as he began to tear at the document, but Pannanus and Purbakos took hold of his arms as the temple guard kept the auxiliaries and watchmen at bay. When they had pried the pardon from Vares' arms, they threw him back at his guards. The watch and the auxiliaries quickly took the procurator behind them, and formed two spear walls.
+
+"You, executioner!" Vares said, "the pardon is a forgery. Proceed to give the condemned his lawful punishment. Now!"
+
+Titus knocked an arrow in his bow and aimed it at the executioner, who threw down his axe without hesitation, hopped off the platform, and ran.
+
+"Prefect Martinus," Vares addressed the watch prefect who stood nearby him with gladius drawn, "We outnumber these rogues. I hereby charge Vorena with insurrection, with aiding-and-abetting a known criminal, and with conspiracy in the murder of Mudi. Seize her and cut down anyone who would dare intervene!"
+
+"No," Martinus replied. "We've got to get out of here." The crowd on the sand began to roar as they heard Vares' charges, and the crowd in the stands joined them, and began to descend onto the sand themselves. Stale crusts of bread, shards of pottery, womens' sandals, and other debris began to shower the shields of the watchmen and auxiliaries.
+
+The auxiliary prefect nodded in agreement with Martinus, and, despite Vares' protestations, they forcibly escorted him out of the stadium and back to the palace amid the mocking jeers of the people. The tin-masks had also long-since evacuated.
+
+Pannanus and Zandrilos helped Aledonus down from the platform, and when he had rejoined Vorena and her guards, and their friends, they all began to depart the stadium.
+
+Still alight with a newfound energy, intoxicated by a sudden wave of excitement and a hunger for vengeance, the crowds too left the stadium, and trashed the shops and vandalized the houses of the surrounding district. The city watch would spend the rest of that day putting down sporadic riots which, throughout the slum districts, arose in a growing circle radiating forth from Helyopol's stadium.
+
+After Vorena's party had passed through the arched tunnel, and back into the streets of Helyopol, the physician Theyomnon came up to them and greeted Aledonus against the background noise of cheering and stampeding crowds all around them.
+
+"Aren't you worried about Mezkyos seeing you?" Aledonus asked him.
+
+"No," replied Theyomnon, "he's dead. Bopor's leading the House of Delight now."
+
+"Huh," said Alé, "it would seem I've missed a thing or two during my detention. So, then, physician, are you coming with us?"
+
+"It's that or work for Bopor," he replied. 
+
+"Fuck Bopor," Purbakos interjected.
+
+"Would you be willing to take me on?" Theyomnon asked.
+
+"Well, we're a bit short on funds to pay you with, at least for a while. The money Nereus' left us is starting to run out," Aledonus replied, "but if you can be flexible as regards salary..." He looked Theyomnon in the eye. "Then I would be happy to have the man who saved my life in my service."
+
+Theyomnon smiled and nodded, and shook hands with Aledonus.
+
+"We need to get out of the main roads as soon as possible," Pannanus said. "These crowds are getting dangerous fast."
+
+Theyomnon then accompanied Aledonus and his friends as they made their way, along lesser-walked streets, toward the Orphanage of the Temple of Agapa, amid the crashing of windows, the collapsing of vendors' stalls, and the shouts calling for the heads of the rulers of the City of the Sun.
 
