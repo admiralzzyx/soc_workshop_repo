@@ -858,7 +858,9 @@ When he awoke, late the next morning, Valiska was in his arms, cold and motionle
 
 Purbakos rolled her corpse off his arm, and arose. He cut his feet on the shards of cermanic and glass as he walked into the apartment, but he did not care. He sat on the first bed he found. He put his hands to his face, and he cried, the old man’s decaying body at his side. He had felt hope last night; why had it been seized from him so quickly? *The gods are cruel*. 
 
-He thought of Valiska, of how she had, in her role, died on stage that night in the House of Delight, where he had first set eyes on her. It was the conclusion to a salacious historical tragedy. She was the tragic priestess Kholenye Gabor, dying at the hand of a slave she had commanded to kill her after a life of failures and defeats. It was then that the nervous Aestian man had handed the red gem to Mezkyos, and he had caught a glimpse of it. He saw the blood flowing from his own cut-up feet.
+He thought of Valiska, of how she had, in her role, died on stage that night in the House of Delight, where he had first set eyes on her. It was the conclusion to a salacious historical tragedy. She was the tragic priestess Kholenye Gabor, dying at the hand of a slave she had commanded to kill her after a life of failures and defeats. It was then that the nervous Aestian man had handed the red gem to the grotesque madame of *The Laughing Hare*, who giggled with delight upon its reception. It was then that Purbakos had caught a glimpse of it. 
+
+He saw the blood flowing from his own cut-up feet.
 
 Then, Purbakos remembered his sins, all the people he had hurt. He remembered the dark satisfactions that filled his heart when he killed. He remembered how he had done so much evil for status, women, and money. He remembered how he had defiled the beauty which was *this week's* deepest longing on a dirty table, with her father's fresh corpse in the next room. He remembered that his amber has killed her. Then he remembered the dead old man, next to whom he now sat. 
 
