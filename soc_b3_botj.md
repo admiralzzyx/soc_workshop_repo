@@ -538,7 +538,7 @@ Ilicia giggled at that thought. The giggle grew into a hearty laugh, and she bec
 
 He took a keyring from his belt, found the key he needed, and as he touched it to the cell door’s lock, Aledonus said, "Pecunio, if you enter right now, I will kill you." 
 
-Pecunio rescinded the key. A pause, and then he chuckled. "That would doubtless help you at trial." He put the keyring back on his belt. "As you wish, *Decurion*. I will return later with more men, and we will see how long this stoic, brave, act of yours lasts. Don't think I forgot the frightened, confused boy in Thur. I know, sir, your secret. I know that you are only human."
+Pecunio rescinded the key. A pause, and then he chuckled. "So, you remember me, princeling." He put the keyring back on his belt. "As you wish, *Decurion*. I will return later with more men, and we will see how long this stoic, brave, act of yours lasts. Don't think I forgot the frightened, confused boy in Thur. I know, sir, your secret. I know that you are only human."
 
 "In that, at least, you speak the truth, soldier. Do as you must, and let us be done with this business."
 
@@ -1916,7 +1916,49 @@ With an eager nod, Pecunio replied with a scowl, "We both have innocent blood on
 ### Chapter XXXVII
 02 Mid-Spring IA129
 
-<!--mostly nu Rokô & Ariela chapter-->
+<!--Ariela has been feeding the children a special potion to slow & lessen the effects of the ichor in them. It has the side-effect of keeping them lethargic. The body must be slowed down to slow down the ichor. She is terrified of the ichor. It also causes evil impulses in the children. The ichor beckons to Ariela, but she refuses it, enraged. She receives news from Rev Mor Vorena that the flute was stolen from the jail's storeroom.-->
+
+The grinding of marble pestle against mortar, the coughing and moaning of half-asleep children, the candlelight flickering against the darkness of the night. Sweat beaded on Ariela's forehead as she prepared a powder of burdock root, agathosma leaf, rhyzome of crestlark, and dried hawberries, to be later mixed with water and gently boiled. She had fed this potion to the children afflicted by the ichor, hoping that it would slow down the development of their symptoms. It caused them to urinate for frequently, and made them more lethargic. She ensured that the priestesses of Agapa and their servants delivered plenty of water to her ward--an entire floor of one of the wings of the orphanage. 
+
+Nonetheless, the children had worsened, and dramatically so over the past several days. The ichor acted as a toxin; their veins bulged and they ached everywhere they had flesh. In time, the ichor might choose to render some of that flesh necrotic, and it would be lost forever thereafter. Some children cried tears, and it terrified them. Some priestesses spent hours comforting the children, others were afraid and avoided them as much as they could without defying the high-priestess' orders. Many of the children exclaimed blasphemies against the gods, and spoke lewdly though they had never done so before; others whispered sadistic insults and showed an uncanny intuition for detecting the weaknesses of the servants and priestesses around them, as well as one another.
+
+Ariela witnessed all of this as she spent her waking hours--and she slept little--preparing her potions, tending to the frequent bruises and lesions which appeared on the children, changing their bandages or their bed linens, performing acupuncture upon them, and pouring through whatever texts she could to find--to conjure in her mind--some cure. Throughout, the ichor beckoned to her invisibly. It tugged at her heart, but she kept the flame of her hatred alive; she remembered what her parents had done to her. She remembered what the ichor was, and she wordlessly swore to it a hundred times a day that she would kill it.
+
+She needed the Curator's flute, and she could play the hypnotizing tune which her dark father had taught her in the immaterial realms, and the ichor march outside of the young bodies of the innocents and into the fire which she had prepared for it--a hearthfire which ever burned in the dormitory room of her makeshift medical ward. 
+
+Yet, whenever she looked upon its dancing flames, the ichor would beckon her to snuff it out, to accept the inevitability of her return to her wretched origins. Most often, she would scoff at its lies, but sometimes, when she was exhausted from her labors, tears would join the drops of sweat which fell from her and onto the wood of her desk. But she continued to grind away at the medicinal herbs in her marble mortar.
+
+Reverend-Mother Vorena's hand, placed upon her shoulder, pulled her out of the labyrinth of her toughts and anxieties, and though she had startled, she was glad for the unexpected company. It was late in the night, perhaps some four or five hours prior to sunrise. Faintly, she could hear some among the priestesses chanting matins in their bedrooms.
+
+"How are you holding up, dear?"
+
+Ariela put down the pestle. She exhaled pain. Her hand throbbed and shook. "I need the flute."
+
+"I know," replied Vorena, frowning, "and I come with news about that. Disappointing news. My contact in the House of the Justiciar finally reported back. The Curator's flute, alone among those possessions found on Aledonus, is missing from the jail's stores. It is his firm belief, as well as that of the warden, that the item was stolen."
+
+The hope of acquiring the flute had held her together, and now Ariela slumped and sobbed into her arms, now resting upon the top of her desk. She resisted the thought that there was no real hope for a cure, that the ichor would take these children, body and soul, in victory. "Who stole it?"
+
+"I don't know, dear. Perhaps the Curator, or one contracted by it. The warden had little interest in the item, thinking it no more than some exotic bone instrument. My contact, if I pay him, will hire an investigator to look into it--"
+
+Ariela raised her head anew, her face reddened and she shook her head, sniffling. "No, Your Excellency. Don't. It will draw attention to it. It is best that the flute is seen as just a flute."
+
+"What will you do?" Vorena asked.
+
+"I will find a way. I will keep doing my work here, Excellency." Hatred contorted her face, and Reverend-Mother Vorena said nothing more, only giving Ariela one last compassionate look, and then she left.
+
+⁂
+
+Rokô's veins burnt like embers; his skin itched, as though it were being pricked by a million needles all at once. He could see from Parakeet's incessant scratching all about her body, that she felt the same way. She could see the darkened, swollen arteries inside both of them, and how pale their flesh had become, almost ghostlike. He wanted to hurt Parakeet, sometimes too, but it wasn't him, it felt like someone else inside of him, and sometimes, he would look into Parakeet's eyes, and he could see that she hated him like he had never been hatred before. He had not seen such disdain even from Chicken-Eyes. 
+
+But that wasn't her either.
+
+The two of them were still friends, and they had snuck out of their beds when they saw that Ariela had left her desk, and the dormitory, and only a priestess, snoozing upon a plush chair, remained in the room. At first, they sought curds and honey, but after they had stolen their fill from the dark and quiet kitchens downstairs, they proceeded upstairs, all the way to the quarters which had once belonged to the witch Selena. 
+
+To their surprise, the door atop the staircase leading to it had been left cracked open, and dim candlelight seeped through. The two orphans peeked inside, Parakeet's head atop Rokô's. A young woman knelt before a seal drawn in chalk upon the floorboards. Shadow obscured her face, but she let down her hair, and copper-colored locks fell into the candlelight. In the seal's center, a tiny bead of black goo squirmed; the same stuff the Curator had fed them; the same stuff now in their bodies. 
+
+The woman took a dagger which had been laying at her side, and which Rokô only now noticed, and she placed its edge against the palm of her left hand. She dug the blade in and drew it across her flesh. Then, she hovered her now-bleeding fist above the eager black goo, and squeezed. The goo seemed to eat the drops and dribbles of her blood, and the woman whispered words in a language which Rokô could not understand.
+
+The two children suddenly felt this new witch's eyes upon them as she shifted her shadow-shrouded head, and they did not hesitate to flee back downstairs.
 
 <br>
 
@@ -1939,7 +1981,7 @@ Reverend-Mother Vorena spoke. "Innocent, Excellency."
 
 Vares turned to face the crowd. He motioned his open hands toward Aledonus, as though presenting him to the people. "This man murdered Mudi in the baths under the Anax Krastor Inn. Mudi died unarmed, naked, his throat slit from behind. Many among you..." He turned to face the jury. "...perhaps hold the victim of his crime in contempt on account of his alleged involvement in illicit businesses. I will not lie; that is understandable. Mudi was a complicated man. But he is not on trial. He is dead. In Helyopol, in the Republic, in civilized lands, justice is not the purview of the individual, but of the *law*. Aledonus Macander took justice, or what he decreed to be justice, into his own hands. He violated the law."
 
-Turning back to the crowd, Vares continued. "It is the way of the Macandri, perhaps, to see the law as beneath them. To undermine the very pillar of civilized society that they, like barbarous despots, might decide for themselves who is guilty and who is innocent. But behold," he briefly glanced at Aledonus, "It has brought them death, death at the hands of those who had sworn to protect them. For when we throw away the law, what are we left with but an ethos of might makes right.
+Turning back to the crowd, Vares continued. "It is the way of the Macandri, perhaps, to see the law as beneath them. To undermine the very pillar of civilized society that they, like barbarous despots, might decide for themselves who is guilty and who is innocent. But behold," he briefly glanced at Aledonus, "It has brought them death, death at the hands of those who had sworn to protect them. For when we throw away the law, what are we left with but an ethos of might makes right?
 
 "Many of you know that bandits roam the countryside. You remember their entrance into these walls last year. Yes, I do not deny it, did you think I would? Do you think I can simply pretend it never happened? I do not deny it. But they left. They did not loot the city. They did not kill. No, they ran off with their tails tucked between their legs. Why? Because the government of this province of the United Republics of Aestia reminded them that these people were not theirs to do with as they please, and that if one hair on one citizen's or one subject's head were to be harmed, they would feel the full wrath of our Republic.
 
@@ -2182,11 +2224,11 @@ Pecunio turned his neck. The man unknown to him sheathed his sword, and produced
 
 Raising his hand as though in prayer, Pecunio continued to beg. "Why?! Why do you have to kill me? You've been watching me for days now, you've overheard my prayers and my conversations, you've read my letters and my writings. You know I do not intend to deceive you, but to live a new life, a better life--"
 
-Lucius backhanded him. "There are no words that can save you. Soldier of the Eighteenth, face your death with dignity."
+Lucius said, "There are no words that can save you. Soldier of the Eighteenth, face your death with dignity."
 
 He met Lucius' eyes. They were like iron, full of wrath, and pity, and resolve. "I don't want to die, brother..." Tears welled in his own eyes. He wondered why fate had opted to end his life only when he had finally caught sight of a life worth living. His thoughts turned to his Paoleya. Lips quivering, he braced himself for what he could not avoid. He nodded, and shut tight his eyelids.
 
-Someone tied his hands behind his back with a hempen strand. He heard the sound of a blade's sheathing. Then, warm oil anointed his forehead. Lucius prayed for him, whispering his request to the gods, that Pecunio be guided to Arcadia by grace of Agapa's mercy, and by his own repentant heart. And indeed, as Pecunio began to shake with terror, as he knew the moment approached in mere seconds, his heart did swell with sorrow for all those souls whom he had tormented amid the snows of Thur and in the dungeons beneath Helyopol.
+Someone tied his hands behind his back with hempen strand. He heard the sound of a blade's sheathing. Then, warm oil anointed his forehead. Lucius prayed for him, whispering his request to the gods, that Pecunio be guided to Arcadia by grace of Agapa's mercy, and by his own repentant heart. And indeed, as Pecunio began to shake with terror, as he knew the moment approached in mere seconds, his heart did swell with sorrow for all those souls whom he had tormented amid the snows of Thur and in the dungeons beneath Helyopol.
 
 Then, he felt cold iron against the base of his skull.
 
