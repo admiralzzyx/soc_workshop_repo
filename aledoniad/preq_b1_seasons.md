@@ -243,4 +243,64 @@ Brennus kept Aspia as his concubine for that year, though she remained living in
 
 After Aledonus' and Brennus' departure, Aspia continued to live and work at Nectar Hall in Veymarr.
 
+<hr>
+
+# Otumnus
+**Northern Thur, amid the Macandrian siege of Eðlhaldr, Jarldom of Eðlr, Late Autumn IA125**
+
+Snow, melting upon meeting the earth, dusted the layer of rotten leaves throughout the abandoned farmlands just north of the siege camp. Scant red and gold leaves clung to the branches of the oak trees, those rare few which had been spared a legionary's axe, which adorned the countryside--between the fields, upon old barrows, along the riverside. 
+
+The hooves of Aledonus' horse--Fuertitu--trotted across the wet, dead, white-dusted leaves. A dozen cavalrymen, both noble and auxiliary, of Legio XVIII followed. Some hours behind, more of his men dragged a line of captives with them toward the same camp. The sentries, atop their watchtowers, in iron helms and chainmail, ordered the pallisade gates opened. The leaves were all but gone within the camp, its ground a patchwork of pale grass and trampled mud. 
+
+"Decurion."
+
+He heard the address from above as he crossed into the camp. It was mid-morning; everywhere men labored. Some drilled. Others emptied the latrine ditches, bucketful by bucketful. Others inspected the pallisades. Many, alongside camp slaves, under the direction of engineers, continued work on the massive siege tower which, upon its completion, would join another--under construction at West Camp.
+
+Three legions of the Republic besieged the lakeside fortress-city of Eðlhaldr, the key to controlling the two rivers which fed the last bastions of resistance to Macandrian hegemony in Thur. Aledonus, and the whole of the Eighteenth, was stationed at North Camp. There also existed East Camp and West Camp; Lake Eðlr sat to the south of the besieged city. Each camp had its own pallisade walls, mounted atop earthworks. And a long pallisade had been built around the whole city, save its waterfront, forming almost a half-circle, from the lakeshore to the banks of the River Mor. This to ensure none would enter Eðlhaldr by land.
+
+The enemy controlled the lake, however. The Macandrian Navy remained unable to sail upriver. The port of Bosthaldr, at the mouth of the Mor, also remained in enemy hands. Smuggling food by river and lake into Eðlhaldr was trivial. The hosts of the rebel-queen, Astrid II, would not be starved into submission.
+
+*Astrid*. As he dismounted his horse, and handed its reigns to the stableman, Aledonus' lips curled into a wry smile, as memories of the spring festival flashed before his mind's eye. He did not recognize the young man in those memories. He wondered how Astrid fared, on the other side of those broad stone walls, and how she had fared since this war between their nations had begun. He wondered how she would fare when they captured her.
+
+Aledonus made for his tent. He greeted the soldiers of Legio XVIII with curt nods, addressing them, if he said anything at all, with a rank. These days, he spent his days hard at work, either at his writing desk, compiling reports, or beyond the pallisades. He had embraced his work as an *explorator*, a gatherer of intelligence for the Legion, and he waged a tedious war against the insurgents who fought in Astrid's name. 
+
+He entered the countless villages within a half-hundred miles of Eðlhaldr, sometimes even those yet further afield. He spread silver, the denarii each bearing the likeness of his father, Doxe Almius, about these villages liberally. When silver did not work, he spread fear. Names came forth, like the rapid waters of the Mor, from the lips of the farmers, their wives, their grandmothers, their children. His auxiliary horsemen, Lalites from the yet-untamed plains of Galdiens Orente, dragged those names out from houses and barns, or from cabins, or burrows, deep in the country.
+
+For months, the men of Aledonus' turma had lived in fear of an insurgent ambush, like the one which had preceded, and incurred, *Svortheið*. It drove them to continue through the tedium of their labor, even as the air began to freeze, and another harsh winter approached. Those suspects captured were more often than not simply harmless peasants, hated by a neighbor--or sometimes not even hated, but merely named for the sake of providing a name. Regardless, they'd be brought before the Legion interrogators. Most would be released after only a few questions. Some would not be released so soon.
+
+Aledonus did not watch the torture, a weakness he was ashamed of, given that he delivered men to be tortured. When the interrogations finished, he would question the torturers as to what information they had extracted. He recorded their findings on a wax tablet--sometimes himself, but sometimes a slave did so for him. These he would then include on the papyrus or parchment, alongside what he learned among the villages, of his reports for the legate.
+
+Mud caked his closed-toe winter boots, and his trousers, and the hem of his cloak and his red military tunic. A pen of hogs, spoils of war, wallowed in the mud beside the path to his turma's tents. He walked past the long tents, which the auxiliaries shared, and past the individual tents too, where noble cavalrymen stayed, and past the slave tents too. Unfastening and then pushing aside its leather door-flap, Aledonus entered his own tent, no different than the others the noble cavalry used, save for its greater distance from its neighbors.
+
+He had no duties until his captives arrived for interrogation in a few hours, save for the delivery of any critical intelligence, gathered in the field, to the tribunes. And today, as had become typical during the months of the siege, there was nothing of the sort. 
+
+His cloak fell to the floor--goatskins atop grass and earth. He loosened the straps on his boots, and slipped them off. He left his door-flap open, for light. Still, he wanted more. When the opportunity arose, he ordered a passing camp slave to bring him fire, and when it came, he lit a couple of candles. Then he closed his tent off to the outside, and he sat upon his cot.
+
+The men of the Eighteenth were growing restless. Subtle fear, but more than that, boredom, and something else he could not quite name, weighed them down, grinding away at their spirits day after day. Eðlhaldr needed to fall. 
+
+Those whom the explorators captured, and whom the legate and his tribunes were certain were insurgents, were crucified in the land between the siege camps and the walls of the besieged city, just beyond the range of enemy artillery. When Aledonus would, on occasion, visit the catapults and ballistae harassing the walls, in order to deliver some report to a tribune there, he would see the crucified. Their arms outstretched beneath the gray sky, the yet-living groaned and wept. 
+
+Guilt. 
+
+It was a force of nature, as inevitable as disease amid poor hygiene, or hunger amid famine, or exhaustion amid sleeplessness. War often required men to march without such basics, and as surely as the sun rises in the morning, disease and hunger and exhaustion followed. Likewise, guilt followed from sin, and sin was, beyond any *reasonable* doubt, a constant strategic necessity. And as a man might take pride in his fortitude against hunger or exhaustion, so too could he boast of his resistance to the toll which guilt extracted.
+
+Even the mightiest man starves, eventually, if he is not fed.
+
+Ever since the summer before last, when the Legion crossed the River Ylga in force, invading the north of Thur, the men of the Eighteenth descended, day by day, into cruelty. Noble intentions whither away when marching forbids sufficient sleep. When victories become stalemates, and the chill of winter seeps into the bone, and insurgents interrupt the wagons bringing the meat and soap and letters from home. Then you learn the humble farmers, even the pretty peasant girl who greeted you with offerings of white cheese and a smile, are lying to your face. They're hiding the scoundrels who killed your friends.
+
+Aledonus recalled the woman in the barn, wearing studded leather armor. She struck him with a waraxe, her face smeared with black paint, her eyes bloodshot. She had feigned surrender, but the surprise attack did not penetrate Aledonus' steel segmentata. He broke her arm disarming her, and she was later sold into slavery. 
+
+He remembered the boy, the son of the miller whose home was razed, like all the others in Svortheið. *Those* legionaries, unbridled hatred and sadistic delight in their eyes, did unspeakable things to him in the wood just beyond the village. Aledonus had seen it. They joked as they hurt the child; they laughed, pained laughs, and they justified themselves out loud again and again.
+
+Nearly a year had passed since Svortheið. And still, Aledonus went over what he should do...have done. He had considered stopping the men, mid-act. He had considered, after, reporting what he had seen to Arcturus. He was afraid, not of death, but of being hated, of being called *traitor*, of being alone so far from home. And, worse, he did not understand his own fear.
+
+Then, one act of cowardice became another. And cowardice became a habit. It became *him*. He continued his work of uncovering and hunting suspected insurgents. He continued his part in the strategy of brutality the legates had chosen to counter insurgency. He handed over Vintyrmen to the torturers, making no judgements himself, not anymore. He was glad almost none of them begged for mercy. He thought about deserting sometimes, in some bid to save his soul from ruin, but he knew that was no option. He thought again about reporting what he had seen, but it was so long ago, and only one incident among many like it. Then, he stopped thinking about such things altogether, at least as anything more than flights of fancy. 
+
+Aledonus did his duty. He looked ahead only to the day his part in this war was to end. And in the evenings, alone in his tent, sometimes with Lucius as company, but usually alone, he drank until he slept. Sometimes, he wept quietly in the dark. He did not speak much with his men, nor with the other legionaries, outside of what duty necessitated. He had come to hate them, in truth. He felt guilty about that hatred. He knew many among them hated him too. Aledonus also hated the Vintyrmen, for their pointless and stupid resistance. He did not feel as guilty about that hatred. He hated his brother for not having the answers he needed. He hated his father for sending him here.
+
+To escape his rumination, Aledonus left his tent in a hurry, and he fled the camp, taking his horse with him. He rode west around the outside of the great pallisade, surrounding Eðlhaldr, to the shore of Lake Eðlr. He watched the calm waters, mist hovering just above. Fuertitu grazed on the patches of grass and winter clover. 
+
+He sat still, and cleared his mind using the method Old Holtarna had taught him, many years ago, on the Villa Viti. An hour and a half passed, and a small barque emerged from the mist. Aledonus produced the spyglass from his satchel. The vessel flew the flag of the neutral Republic of Song, and it traveled away from the docks of Eðlhaldr, in the direction of the outgoing river which led to Bosthaldr, and to the ocean. On deck, he could make out armored Vintyrmen, and a single woman, young seemingly, and beautiful. Though he could not properly see her, he knew that she was beautiful. And a fresh snow fell over the lake. Each figure seemed as though a distant spectre to his perception. He stuck out his tongue, and caught upon it a flake. The barque continued on its path. If he hurried, he could report it to the outpost on the lake's southernmost edge, and it might be sunk by the ballista there. 
+
+But he chose once more to say nothing, and he mounted Fuertitu, and slowly returned to his camp, in time to process the suspects his men had gathered up.
 
