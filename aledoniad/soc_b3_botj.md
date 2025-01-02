@@ -1455,7 +1455,7 @@ The baths were never more quiet than in the first hour after the sun's rising. A
 
 Frescoes of the scholarly bull-god Taurus adorned the grand, circular chamber wherein she now sat, most of her body submerged in warm--almost hot--water. She ran the strigil over herself, her movements efficient, determined to waste no time here. She had much to do today, as she had every day of late. The ichor-infected children needed her, and she still had day-to-day duties to the Hospital of Filicia the Hopeful, for whom she worked as a mortician and also, occasionally, a physician. Further, there was a young man here, perhaps more properly a boy, about thirteen or fourteen, with cropped hair and sad eyes, who watched her whenever she visited this Bathhouse of the Tauroneum. He was a slave here, owned by the Temple of Taurus; he helped keep the various bathing chambers clean, and restocked supplies of oil and towels, and sometimes helped fuel the furnace which heated the caldarium.
 
-Much to her own surprise, it was not lust that she saw in the boy's eyes whenever he looked her way, but rather, fear. Of late, whenever she left her mortuary or the orphanage, watchmen, or other men at times, would follow her through the city's streets. This servant-boy, she firmly believed, had been hired to keep Pecunio's eyes on her while she bathed. She knew that he hunted for Lucius.
+Much to her own surprise, it was not lust that she saw in the boy's eyes whenever he looked her way, but rather, fear. Of late, whenever she left her mortuary or the orphanage, watchmen, or other men or women at times, would follow her through the city's streets. This servant-boy, she firmly believed, had been hired to keep Pecunio's eyes on her while she bathed. She knew that he hunted for Lucius.
 
 Ariela met the boy's eyes, and he averted them, returning to his task of wiping down the stone-paved walkways of the caldarium. His movements, however, were becoming slow, sluggish. He paused again and again, more frequently as the minutes passed, and his eyelids seemed to become heavy. He shook his head, but this did not avail him. At last, he could not resist resting his broom against the wall, and sitting upon a nearby bench, in a corridor cooler than the caldarium, but still warm. There, the boy fell asleep.
 
@@ -1467,17 +1467,17 @@ Ariela scraped the last of the scented oil off of her arms, and rushed through t
 
 "Library. *Herbs of Karumpei: Medicinal Analysis*, Ulpius Reman." He said these words in a whisper. "Have a good day, miss." He said that louder, in a rustic Sobanian accent, and then he left the caldarium.
 
-She had returned to the dressing chamber as quickly as she could, and slipped on her long tunic. Her hands trembled as she tied the linen belt over it, just below her chest. She secured her sandals. Then she evaluated herself in a hand-mirror of polished brass, and noted many imperfections--she looked so red, and too pale, and her face was gaunt, and her hair seemed thin...
+She had returned to the dressing chamber as quickly as she could, and, over her underwear, slipped on her long tunic. Her hands trembled as she tied the linen belt over it, just below her chest. She secured her sandals. Then she evaluated herself in a hand-mirror of polished brass, and noted many imperfections--she looked so red, and too pale, and her face was gaunt, and her hair seemed thin...
 
-She realized she was being silly. Surely, this was no social call. 
+She realized she was being silly. 
 
-Ariela put her mirror away, back into the chest in her cubby, and slipped the electrum bangle onto her wrist. She made for the Tauroneum's library, leaving the bathhouse, and walking along a packed dirt path through a garden. Old teachers and young students walked past her; they gossiped, or spoke of those academic subjects which captivated them. Soon, Ariela reached the library's front doors. They were large, timber plated with embossed bronze, faced the rest of the now more-crowded Palatial Agora. She entered. Sunlight poured through the large west-facing windows high in the library's walls. The building was full of bookshelves and marble tables, and on its wall were woven tapestries and alcoved busts of celebrated alumni. 
+Ariela put her mirror away, back into the chest in her cubby, and slipped the electrum bangle onto her wrist. She made for the Tauroneum's library, leaving the bathhouse, and walking along a packed dirt path through a garden. Old teachers and young students walked past her; they gossiped, or spoke of those academic subjects which captivated them. Soon, Ariela reached the library's front doors. They were huge, timber plated with embossed bronze, facing the rest of the now more-crowded Palatial Agora. She entered. Sunlight poured through the large west-facing windows high in the library's walls. The building was full of bookshelves and marble tables, and on its wall were woven tapestries and alcoved busts of celebrated alumni. 
 
 At a desk in the center, Ariela asked the librarian for the location of Ulpius Reman's treatise, and waited as he poured through the hefty codex which was the library's catalog. He told her it was a scroll and gave her a location number, a quiet and far corner amid the medical shelves, and she made her way to it.
 
 Lucius pretended to read from some scroll when she arrived. She ensured no one was near, and then she greeted him with his name, in a whisper.
 
-"Ari," he answered. He took hold of her hand, and she wanted him to kiss her. "Unfortunately, this meeting cannot last long, for the safety of both of us." And he released her hand.
+"Ari," he answered. He took hold of her hand, and she wanted him to kiss her. "Unfortunately, this meeting cannot last long, for the safety of us both." And he released her hand.
 
 She nodded.
 
@@ -1503,9 +1503,9 @@ She knew what he intended, and did not have to ask her next question before he a
 
 He knew it was. "We have to try, Ari."
 
-"The Brotherhood will come." She strained her whispering voice, wanting to exclaim what she had said. "You could be arrested. It's a likely outcome."
+"The Brotherhood will come." She strained her whispering voice, wanting to exclaim what she had said. "You could be arrested. It's the most likely outcome."
 
-"The Brotherhood might not arrive in time, or they might have Aledonus killed when they learn the Brotherhood is approaching in force; he's saved my life, Ari, more than once." He pleaded with her, with his eyes.
+"The Brotherhood might not arrive in time, or Ilicia might have Aledonus killed when they learn the Brotherhood is approaching in force; he's saved my life, Ari, more than once." He pleaded with her, with his eyes.
 
 "I don't have anyone else..."
 
@@ -2092,17 +2092,17 @@ And Ariela promised to, though she knew that even if she wanted to--and she did-
 
 ⁂
 
-He had eaten sea turtle, grilled fins splashed with fish sauce and peppered; grilled green onions served as garnish. Nereus had insisted. And they drank good wine too, a sweet East Galdienese vintage from decades ago. Ramye, along with some of Old Holtarna's servants, had outdone herself in the kitchen. Uli had also been at the dinner table, alongside Nereus' two children, and they seemed happy. Debye did not, and she was cold with Amnar, for the first time since they had met. 
+He had eaten sea turtle, grilled fins splashed with fish sauce and peppered; grilled green onions served as garnish. Nereus had insisted. And they drank good wine too, a sweet East Galdienese vintage from decades ago. Ramye, along with some of Old Holtarna's servants, had outdone herself in the kitchen. Uli had also been at the dinner table, alongside Nereus' two children, and they seemed happy. Debye did not, and she was cold with Amnar, for the first time since they had met years ago. 
 
 As good as the meal had been, there had been--at least among the adults--a tension throughout it. He had seen guilt in Nereus' face, and he had not seen that for a very long time. Now, Amnarillaeus sat in the sand of the moonlit beach. The waters of Gora's southeastern coast were always calm, as they were tonight. It was a calm night, clear and mild. 
 
 Some distance to the north, still within sight, a small dock jutted out into the Bay of Gora. A boat, a lantern hanging above its stern, idled in the water; two fauns from the nearby village sat within and fished by rod. One of them slept. Looming above them was the obsidian tower of Old Holtarna.
 
-A felt cap on his head, and smoking a pipe, carved from a tusk, Old Holtarna sat beside Amnar. The sweet smell of Angworse pipe-leaf. This sage seemed so normal, so ordinarily human, though all in the Brotherhood knew he was something more. Yet, he did not have that uncaniness that spirits disguised as men often do, nor the aura of a celestial visitor. He ate, and drank, and smoked, and when one touched him, his flesh was warm, and his heart beat. And when the children on the Villa Viti would pluck at his beard, he would wince in pain.
+A felt cap on his head, and smoking a pipe, carved from a tusk, Old Holtarna sat beside Amnar. He smelled of the sweet smell of Angworse pipe-leaf. This sage seemed so normal, so ordinarily human, though all in the Brotherhood knew he was something more. Yet, he did not have that uncaniness that spirits disguised as men often do, nor the aura of a celestial visitor. He ate, and drank, and smoked, and when one touched him, his flesh was warm, and his heart beat. And when the children on the Villa Viti would pluck at his beard, he would wince in pain.
 
 "What will make her happy again, Holtarna? Why must she torment her husband like this? Is Nereus not a good man?" Amnar asked.
 
-"Victory," Holtarna answered. "That alone will assuage her angst. But do not worry about Nereus, even in these matters, he is strong."
+"Victory," Holtarna answered. "That alone will assuage her angst. But do not worry about Nereus, even in these matters, Nereus is strong."
 
 "Victory..." Amnar repeated. "Is Aledonus going to die?" He looked the sage in his eyes, which were ever warm and kind.
 
@@ -2112,7 +2112,7 @@ A felt cap on his head, and smoking a pipe, carved from a tusk, Old Holtarna sat
 
 "All of creation is the Ouranax's riddle to us. In these times," Holtarna said, "riddles we loathe. It is understandable. But, even so, when the riddle is unraveled, what delight always follows. Even more so when we did not solve it ourselves, no? When the answer exceeds the limits of our imaginings? In many matters, if I were to speak other than in riddles, I would not be speaking the truth as it is. Though, for what it's worth, I am sorry for your pain."
 
-Amnar remembered. He had arrived on the island of Gora, bypassing the port of its main city; his lembus docked by Holtarna's tower. After eight days of nearly-continuous travel, injured still, Amnar had collapsed the moment his feet left the wood of the dock for the sand of the beach. His body could take no more. He next awoke in the bed in Nereus' guest room. 
+Amnar remembered. He had arrived on the island of Gora, bypassing the port of its main city; his lembus docked by Holtarna's tower, dropping him off, before departing. After eight days of nearly-continuous travel, injured still, Amnar had collapsed the moment his feet left the wood of the dock for the sand of the beach. His body could take no more. He next awoke in the bed in Nereus' beach house guest room. 
 
 Here, he had stayed, recovering for the past five days. He had given Nereus the gift which Aleanna had given him during his second passing-through of the Urbecora. He had shared news of all that happened in Helyopol since Nereus' departure, and then of his brief meeting with Vitu Tizho, grandmaster of their Brotherhood. Then, he had spent the rest of these days sleeping, meditating, eating, and rod-fishing. A faun physician would visit him each morning, to bring him medicine (at Nereus' expense) and examine the progress of his healing. Amnar had not seen Holtarna until this night, at dinner.
 
@@ -2124,13 +2124,13 @@ Now, as evening became night, candlelight glowed from the window of Nereus' stud
 
 "Indeed, but I will not be more specific. In any case, Amnarillaeus, I should like to know of what our *Praeceptor* decided to do, as regards Aledonus."
 
-Amnar shrugged. "He decided nothing. He of course blessed my quest to rescue Alé. At his command, a handful of brother-sentinels, from the city of Gora, will be accompanying me on the lembus tomorrow. As for aiding in Alé's...*political ambitions*...Vitu insisted on consulting with the rest of the Brotherhood masters. He, and the other masters, and the bulk of the Brotherhood including its novices, are coming here."
+Amnar shrugged. "The grandmaster decided nothing. He of course blessed my quest to rescue Alé. At his command, a handful of brother-sentinels, from the city of Gora, will be accompanying me on the lembus tomorrow. As for aiding in Alé's...*political ambitions*...Vitu insisted on consulting with the rest of the Brotherhood masters. He, and the other masters, and the bulk of the Brotherhood including its novices, are coming here."
 
 "Here?" Holtarna raised an eyebrow. "We are to meet on Gora, and not in the Daebariae?" 
 
 "When I arrived at the Temple-Academy, they were preparing a mass exodus. Everything was being packed onto mules and wagons. A brother told me that they had ships waiting for them already in the port of Vuus. One of our informants had overheard Grand Legate Florian Baluta speaking with his wife about sending the First Legion to the Daebariae. We are to be officially blamed for the massacre of the Macandri"
 
-"Ah," Holtarna replied. "It looks like we masters will have little choice but to wage war alongside young Aledonus."
+"Ah," Holtarna replied. "It looks like we will have little choice but to wage war alongside young Aledonus."
 
 "The Republic Navy will blockade Gora, if they can't sink the exodus fleet in the open ocean." 
 
@@ -2279,6 +2279,24 @@ As the tin-mask unlocked his cage, and the crowds in the Square of Zophye slowly
 
 And then she left him. He tried to reach out, and hold on, but she had gone already, returning to the realm beyond the flesh, where the dead await the end of all things, and Aledonus began to, involuntarily, shake as the mules began to walk forward, and the wheels began to turn. Each passing moment, each breath he took, each inch they traveled, brought him closer to Pecunio's flaying knife in the House of the Justiciar.
 
+Aledonus could not stop shaking. 
+
+The flesh--the brain--will not allow a man to behold raw despair, even when the soul can perceive damnation's approach and understands its inevitability. The imagination will conjure phantasies of escape, of survival, however far-fetched or ridiculous. Cognition will form a scaffold of rationale, justifying however absurdly why there is reason to hope, anything to avoid beholding the truth. 
+
+Some aspect of Aledonus' soul, watched bemusedly as his body resisted the truth, imminent and inevitable agony beyond comprehension. But he did comprehend it, for Pecunio had made it manifest to his senses. And so his body waged war within itself, struggling violently between false hope conjured in the brain, and the reality of suffering already overtaking the nerves just under his skin.
+
+He went mad then. 
+
+Fate had dished him more than he could endure, and the seams between flesh and spirit burst. And then, as they drifted apart, amid a flash of lightning and the crack of thunder, they rejoined. He, all of him, returned, and he *knew* that he would suffer greatly. In the back of that armored carriage, before he could even think, he begged the gods for the impossible. He did not bargain, for he had nothing of value to offer them, neither now nor tomorrow. He did not hold back his cries, nor his tears, for he understood the worthlessness of composure before the seat of divine judgement. He offered no justification for himself as he had none. In a distant realm, the dogmen-monks prepared the scales upon which his heart would be weighed. 
+
+In howling glee, Huu and Muli, all those eons ago, at world's dawn, struck the dying creator with razored lashes, and chunks of divine flesh were torn from divine bone and divine sinew. 
+
+Aledonus had not noticed when the jailers hauled him, writhing and sobbing, into the torture chamber. They removed the table and chairs from the room, and they took with them their lanterns, leaving him alone in the darkness to await Pecunio.
+
+And he prayed, all piety forgotten, he prayed in the ink black darkness. He prayed in the shadow. He prayed to the darkness which came before all things, and which would remain after all things. And without the motions of the sun, nor of the moon, nor the rotating dome of stars, time melted away, and Aledonus prayed. At last, his body exhausted itself with shaking, and tears, and then dry crying, and the unrelenting racing of his heart. He slipped into a dreamless sleep.
+
+Pecunio never arrived.
+
 <br>
 
 ### Chapter XXXIX
@@ -2410,7 +2428,7 @@ The four of them began to walk down the walkway, moving in silence. They proceed
 
 "Well played, Lucius," Pecunio said.
 
-"I'm sorry it has to be like this," Lucius replied. "But I can't let you hurt Aledonus." They got to a shaded spot. "Kneel. We'll make it quick. A peg through the base of your skull." 
+"I'm sorry it has to be like this," Lucius replied. "But I can't let you hurt Aledonus." They got to a shaded spot. "Kneel. We'll make it quick. A gladius straight into your heart." 
 
 Pecunio turned his neck. The man unknown to him sheathed his sword, and produced a large iron nail, and a hammer, from a satchel at his side. And as Pecunio beheld the point of the nail which was to be his death, his acceptance of it, his courage, fled from him. Instinctively, he tried to run, but at the first hint of resistance, Lucius drove a fist into his core. The wind fled from his lungs and he keeled over. Zandrilos, behind him, forced him to his knees. "I'll run," said Pecunio, between ragged breaths. "Let me take my woman and her son, and we'll flee Helyopol right now. You will never see me again. *Never*."
 
@@ -2418,7 +2436,7 @@ Pecunio turned his neck. The man unknown to him sheathed his sword, and produced
 
 "I never wanted the life I got, please...you, and Aledonus, you men are men of honor are you not? Clement men? Noble men? Have mercy! Please..."
 
-"If you resist, I will have no choice but to end you with my blade."
+"If you resist, I will have no choice but to hack you to death."
 
 Raising his hand as though in prayer, Pecunio continued to beg. "Why?! Why do you have to kill me? You've been watching me for days now, you've overheard my prayers and my conversations, you've read my letters and my writings. You know I do not intend to deceive you, but to live a new life, a better life--"
 
@@ -2428,36 +2446,20 @@ He met Lucius' eyes. They were like iron, full of wrath, and pity, and resolve. 
 
 Someone tied his hands behind his back with hempen strand. He heard the sound of a blade's sheathing. Then, warm oil anointed his forehead. Lucius prayed for him, whispering his request to the gods, that Pecunio be guided to Arcadia by grace of Agapa's mercy, and by his own repentant heart. And indeed, as Pecunio began to shake with terror, as he knew the moment approached in mere seconds, his heart did swell with sorrow for all those souls whom he had tormented amid the snows of Thur and in the dungeons beneath Helyopol.
 
-Then, he felt cold iron against the base of his skull.
+Then, he cold iron pressing gently against his chest, just to the left of his sternum, between two ribs. It stung, and Pecunio gasped, and the sword withdrew. It all proceeded so quickly. Muscles throbbed with ache. Blindness. Sleep.
 
 <br>
 
 ### Chapter XL
-03-04 Mid-Spring IA129
-
-All the ride to House of the Justiciar, Aledonus' body could not stop shaking. The brain will not allow a man to behold raw despair, even when the soul knows something akin to damnation is inevitable. The imaginative faculty will conjure phantasies of escape, of survival, however far-fetched or ridiculous. The cognitive faculty will form a scaffold of rationale, to justify why there is reason to hope, anything to avoid beholding the simple truth. 
-
-Some aspect of Aledonus, his soul, watched amusedly as his body violently resisted the final bottom of despair. It knew that the final hours of his life would be spent in agony. Piece by piece, skin would be sliced and pried from his muscle, tearing every nerve fiber. He had felt it. And so his nervous system was at war with itself, stuck between despair and desperate hope.
-
-Yes, he had gone mad. Fate had dished him more than he could endure, and the seams between flesh and spirit burst. And then, as they drifted apart, amid a flash of lightning and a crack of thunder, they crashed back together, and he returned, and he knew that he would suffer greatly. In the back of that armored carriage, he begged the gods for rescue. He did not bargain, for he had nothing of value to offer them, neither now nor tomorrow. He did not hold back his cries, nor his tears, for he understood the worthlessness of composure before the divine court. He offered no justification as, in a distant realm, the dogmen-monks prepared the scales upon which his heart would be weighed. For he had none.
-
-In howling glee, Huu and Muli, all those eons ago, at world's dawn, struck the dying creator with razored lashes, and chunks of divine flesh were torn from divine bone and divine sinew. 
-
-Aledonus had not noticed when the jailers hauled him, writhing and sobbing, into the torture chamber. They removed the table and chairs from the room, and they took with them their lanterns, leaving him alone in the darkness to await Pecunio.
-
-And he prayed, all piety forgotten, he prayed in the ink black darkness. He prayed in the shadow. He prayed to the darkness which came before all things, and which would remain after all things. And without the motions of the sun, nor of the moon, nor the rotating dome of stars, time melted away, and Aledonus prayed. At last, his body exhausted itself with shaking, and tears, and then dry crying, and the unrelenting racing of his heart. He slipped into a dreamless sleep.
-
-Pecunio never arrived.
-
-⁂
+04 Mid-Spring IA129
 
 With the morning, announced not by the sun, but by a tin-mask's lantern, Aledonus understood that Pecunio was dead. He asked the jailer about it, and the jailer confirmed that it was so. Of the few who knew precisely what Pecunio had intended to do with Aledonus after his disobedience in the Square of Zophye, none were willing to do it. In truth, none knew how.
 
-Though his entire body ached, fatigued and sore, and dirt and salt from his tears, sullied his appearance, there was no anxiety in his heart anymore, nor sorrow. He felt as though he had been given a hot bath and a fresh tunic, but he had not been. 
+Though his entire body ached, fatigued and sore, and dirt and salt from his tears, sullied his appearance, there was no anxiety in his heart anymore, nor sorrow. He felt as though he had been given a hot bath and a fresh tunic, though he had not. 
 
 Aledonus followed the tin-masks outside and into the same armored carriage. He enjoyed the brief shining of the morning sun upon his face as he shuffled between the two doors. The carriage did not go quite so far this time. It was not in the Square of Zophye that Procurator Vares and the other magistrates had chosen to carry out this rushed execution, but upon the sands of the great Stadium of Helyopol.
 
-When the carriage door opened again, the sun had climbed a little higher, but still it was early in the morning. The crowd which filled the lower tiers of the stadium's stone seats was not so large as that which had attended his trial, but neither was it small. The governor was not in attendance, and instead Vares, accompanied only by bodyguards and his body-slave, sat in the governor's box, amid the stands. 
+When the carriage door opened again, the sun had climbed a little higher, but still it was early in the morning. The crowd which filled the lower tiers of the stadium's stone seats was not so large as that which had attended his trial, but neither was it small. The governor was not in attendance, and instead Vares, accompanied only by bodyguards and his body-slave, sat in the governor's box, amid the stands. Ilicia sat quietly by his side. 
 
 On the sand itself, a few dozen city watchmen stood in two lines, flanking the temporary wooden platform which had been set-up in the stadium's center. Upon the platform, a black-cowled priest of Naliarus awaited him, standing, axe in hand, by the chopping block. A wicker basket sat adjacent to it. Above, amid deep blue skies, a fleet of clouds like sheep's wool sailed by.
 
@@ -2473,7 +2475,7 @@ A woman's voice echoed in the distance, and it grew closer. It was the Reverend-
 
 "He is pardoned!" screamed Vorena at the top of her lungs. Again and again she screamed this, the strain and tear on her vocal chords audible as she approached the executioner's platform. "Free him at once." She held high in her hands a large, encased scroll.
 
-With dozens of provincial auxiliaries in tow, and then dozens more city watch commanded by their prefect, Vares descended from the stands, and he too came onto the sand. He stormed ahead of his guard, yelling, "Madwoman! Begone from here before I have you beaten like a stray dog!"
+With dozens of provincial auxiliaries in tow, and then dozens more city watch commanded by their prefect, Vares descended from the box, and he too came onto the sand. Ilicia remained in place, but watched, worry painted on her face. The procurator stormed ahead of his guard, yelling, "Madwoman! Begone from here before I have you beaten like a stray dog!"
 
 The crowd gasped at his dishonoring of the holy woman of Agapa.
 
@@ -2495,6 +2497,8 @@ Vares jerked his head toward the stands. A pregnant silence filled the arena. Th
 
 Then another voice yelled the same. And six more joined in. Then three dozen more. "Hail, Hero of Helyopol!" the crowd in the stands shouted at the top of their lungs. The crowd in the sands then did the same. "Hail, Hero of Helyopol!"
 
+Ilicia, along with a handful of watchmen, fled the stadium at once.
+
 "You, executioner!" Vares said, his face as red as a beet, "the pardon is a forgery. Proceed to give the condemned his lawful punishment. Now!"
 
 Titus Orso knocked an arrow in his bow and aimed it at the executioner, who threw down his axe without hesitation, hopped off the platform, and ran.
@@ -2507,10 +2511,9 @@ The auxiliary prefect nodded in agreement with Martinus, and, despite Vares' pro
 
 Pannanus and Zandrilos helped Aledonus down from the platform, and when he had rejoined Vorena and her guards, and their friends, they all began to depart the stadium.
 
-Still alight with a newfound energy, intoxicated by a sudden wave of excitement and a hunger for vengeance, the crowds too left the stadium. They trashed the shops and vandalized the houses of the surrounding district. The city watch, later aided by legionaries stationed outside of the city at Casto Prótubaner, would spend the rest of that day putting down sporadic riots which, throughout the slum districts, arose in a growing circle radiating forth from Helyopol's stadium.
+Still alive with a newfound energy, intoxicated by a sudden wave of excitement and a hunger for vengeance, the crowds too left the stadium. They trashed the shops and vandalized the houses of the surrounding district. The city watch, later aided by legionaries stationed outside of the city at Casto Prótubaner, would spend the rest of that day putting down sporadic riots which, throughout the slum districts, arose in a growing circle radiating forth from Helyopol's stadium.
 
-<!--bm-->
-After Vorena's party had passed through the stadium's arched entrance tunnel, and back into the streets of Helyopol, carrying an exhausted and weakened Aledonus along the way, the physician Theyomnon came up to them panicked against the background noise of cheering and stampeding crowds all around.
+After Vorena's party had passed through the stadium's arched entrance tunnel, and back into the streets of Helyopol, carrying the exhausted and weakened Aledonus along the way, the physician Theyomnon came up to them panicked against the background noise of cheering and stampeding crowds all around.
 
 "Theyomnon, from Bopor's house?" Aledonus asked him, almost inaudibly soft.
 
@@ -2518,7 +2521,7 @@ After Vorena's party had passed through the stadium's arched entrance tunnel, an
 
 Purbakos repeated the question exactly.
 
-"Oh, yes I'm Theyomnon, Lira's friend. Uhm...Aledonus, right?"
+"Oh, yes I'm Theyomnon, Lira's friend. Uhm...Aledonus Macander, right?"
 
 Aledonus cleared his throat and spoke louder this time. "Pleasure meeting you again."
 
@@ -2540,11 +2543,11 @@ Aledonus cleared his throat and spoke louder this time. "Pleasure meeting you ag
 
 Lucius then introduced himself, and Theyomnon quickly greeted each of Aledonus' companions.
 
-"We'll make our way back to the orphanage," Vorena said, "though shouldn't stay there for long, Aledonus."
+"We'll make our way back to the orphanage," Vorena said, "though you shouldn't stay there for long, Aledonus. We will figure something else out."
 
 "I understand," Aledonus replied. And he did understand.
 
-"I have a place where you can lay low," Theyomnon said. "Once we get to safety, and the riots cool...I can get you set-up there. It's my old neighborhood in Old Helyopol. I...have family there..."
+"I have a place where you can lay low," Theyomnon said. "Once we get to safety, and the riots cool...I can get you set-up there. It's my old neighborhood in Old Helyopol. I have...family there..."
 
 "What's the neighborhood called?" Purbakos asked.
 
@@ -2552,7 +2555,7 @@ Lucius then introduced himself, and Theyomnon quickly greeted each of Aledonus' 
 
 "The Hydra's Lair," Aledonus said in Aestian.
 
-"We need to get out of the main roads as soon as possible," Pannanus said. "These crowds are getting dangerous fast."
+"We need to get out of the main roads as soon as possible," Amnar said. "These crowds are getting dangerous fast."
 
 Theyomnon then accompanied Aledonus and his friends as they made their way, along lesser-walked streets, toward the Orphanage of the Temple of Agapa, amid the crashing of windows, the collapsing of vendors' stalls, and the shouts calling for the heads of the rulers of the City of the Sun.
 
