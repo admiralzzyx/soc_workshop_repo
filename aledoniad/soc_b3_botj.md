@@ -1466,21 +1466,21 @@ Much to her own surprise, it was not lust that she saw in the boy's eyes wheneve
 
 Ariela met the boy's eyes, and he averted them, returning to his task of wiping down the stone-paved walkways of the caldarium. His movements, however, were becoming slow, sluggish. He paused again and again, more frequently as the minutes passed, and his eyelids seemed to become heavy. He shook his head, but this did not avail him. At last, he could not resist resting his broom against the wall, and sitting upon a nearby bench, in a corridor cooler than the caldarium, but still warm. There, the boy fell asleep.
 
-Ariela scraped the last of the scented oil off of her arms, and rushed through the washing of her hair, wanting to leave before the boy re-awakened. When it was time to move to a cooler chamber, to plunge herself in lukewarm water, and relax there some minutes, for the sake of health, she left the strigil on the floor, and reached for a towel, to cover herself with as she walked. Suddenly, a man, his head shaved, and his manner strangely familiar, appeared at her side. She startled. The man held out a hairpin, glimmering, crafted from electrum. The man regarded her with interest, and she steeled herself, and met his gaze. *Lucius*.
+Ariela scraped the last of the scented oil off of her arms, and rushed through the washing of her hair, wanting to leave before the boy re-awakened. When it was time to move to a cooler chamber, to plunge herself in lukewarm water, and relax there some minutes, for the sake of health, she left the strigil on the floor, and reached for a towel, to cover herself with as she walked. Suddenly, a man, his head shaved, and his manner strangely familiar, appeared at her side. She startled. The man held out a bangle, glimmering, crafted from electrum. The man regarded her with interest, and she steeled herself, and met his gaze. *Lucius*.
 
 "You dropped this, miss," he said.
 
-"I..." She caught on, and restrained herself. Her heart raced, as did her mind. She took the hairpin, but forgot to say *thank you* for it. She just lost herself in Lucius' eyes, and smiled without meaning to. "I worried--" she whispered, but he interrupted her. 
+"I..." She caught on, and restrained herself. Her heart raced, as did her mind. She took the bangle, but forgot to say *thank you* for it. She just lost herself in Lucius' eyes, and smiled without meaning to. "I worried--" she whispered, but he interrupted her. 
 
 "Have a good day, miss." He said that in a rustic Sobanian accent, and then he left the caldarium.
 
-She noticed a small strip of leather tied around the hairpin. She unfurled it. Aestian letters appeared written on the inside. "Library. *Herbs of Karumpei: Medicinal Analysis*, Ulpius Reman."
+She noticed a small strip of leather wrapped around the bangle. She unfurled it. Aestian letters appeared written on the inside. "Library. *Herbs of Karumpei: Medicinal Analysis*, Ulpius Reman."
 
-She had returned to the dressing chamber as quickly as she could, and, over her underwear, slipped on her long tunic. Her hands trembled as she tied the linen belt over it, just below her chest. She secured her sandals. Then she evaluated herself in a hand-mirror of polished brass, and noted many imperfections--she looked so red, and too pale, and her face was gaunt, and her hair seemed thin...
+She had returned to the dressing chamber as quickly as she could, and slipped on her long tunic. Her hands trembled as she tied the linen belt over it, just below her chest. She secured her sandals. Then she evaluated herself in a hand-mirror of polished brass, and noted many imperfections--she looked so red, and too pale, and her face was gaunt, and her hair seemed thin...
 
 She realized she was being silly. 
 
-Ariela put her mirror away, back into the chest in her cubby, and slipped the electrum hairpin into her hair. She made for the Tauroneum's library, leaving the bathhouse, and walking along a packed dirt path through a garden. Old teachers and young students walked past her; they gossiped, or spoke of those academic subjects which captivated them. Soon, Ariela reached the library's front doors. They were huge, timber plated with embossed bronze, facing the rest of the now more-crowded Palatial Agora. She entered. Sunlight poured through the large west-facing windows high in the library's walls. The building was full of bookshelves and marble tables, and on its wall were woven tapestries and alcoved busts of celebrated alumni. 
+Ariela put her mirror away, back into the chest in her cubby, and slipped the electrum bangle onto her wrist. She made for the Tauroneum's library, leaving the bathhouse, and walking along a packed dirt path through a garden. Old teachers and young students walked past her; they gossiped, or spoke of those academic subjects which captivated them. Soon, Ariela reached the library's front doors. They were huge, timber plated with embossed bronze, facing the rest of the now more-crowded Palatial Agora. She entered. Sunlight poured through the large west-facing windows high in the library's walls. The building was full of bookshelves and marble tables, and on its wall were woven tapestries and alcoved busts of celebrated alumni. 
 
 At a desk in the center, Ariela asked the librarian for the location of Ulpius Reman's treatise, and waited as he poured through the hefty codex which was the library's catalog. He told her it was a scroll and gave her a location number, a quiet and far corner amid the medical shelves, and she made her way to it.
 
@@ -1540,7 +1540,7 @@ She wanted to tell him everything so badly, but she just nodded. She wanted to a
 
 "Yes, Ari?"
 
-"We could communicate while you're in hiding via my birds. The rooftops are full of pigeon coops, and--"
+"We could communicate while you're in hiding via my birds. The rooftops are full of pigeon coops, and I could get some--"
 
 "No. Pecunio almost certainly knows about your birds. I'm sorry. I don't know when we will meet again."
 
