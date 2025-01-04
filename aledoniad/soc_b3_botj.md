@@ -1,4 +1,11 @@
-### Mesologue: Massacre
+<div style="text-align: center;">
+
+# THE SHADOWS OF CHAOS
+*Angus Palafox*
+
+</div>
+
+## Mesologue: Massacre
 25-26 Late Winter IA129
 
 Dread. A cold, invisible hand pressed Aledonus into his bed. Its electric tendril fingers choked him, and Dread sat in the corner, staring. Its body a writhing of worms, from its mouth, tentacles hung, moving gently about in the air as if in water. From the three black eyes on either side of its head, Dread beheld Aledonus and whispered its wordless song.
@@ -45,7 +52,7 @@ Naevius swung. Aledonus dodged. Arcturus grabbed Naevius' leg and, pulling it, b
 
 *It is our father's dying will*. Aledonus tried to attack Naevius, but was knocked back. The blade had entered Arcturus' shoulder, but he still held tight to Naevius' leg. "Go!" he repeated, screaming in agony. Naevius withdrew his blade and then chopped hard into Arcturus' skull. Blood and shattered bone; Arcturus' eyes stopped moving and fluid poured freely from his nose and mouth, but he held on. Naevius chopped again and, with great effort, wrested himself free. But Aledonus was gone. He had fled through his window. And then he fled from the manor grounds, climbing a tree in the back garden, and jumping over the walls and onto the streets of Macandria Urbecora.
 
-⁂
+\*\*\*
 
 The knocking had interrupted his sleepless stirring. Amnarillaeus opened the door and found Aledonus before him, shaking and painted with drying blood all over his clothing. "Naevius killed them," he said. Amnarillaeus did not bother processing those words, nor the sight before him. He led Aledonus inside, and sat him down. "I didn't do anything to stop it. Arcturus said Father demanded I come here, but I shouldn't have listened. I let my family die, Amnar."
 
@@ -121,7 +128,7 @@ Amnar looked into the young man's eyes and, for a moment, became afraid. He saw 
 
 "I will go with you to recover the diamond," said Aledonus. He lay upon the bed, and Amnarillaeus left to speak with Carolus. After that, he left Macandria Urbecora and traveled on horse and by night to the nearby port town of Pescagladia, and learned from the portmaster there that Naevius had shortly before left by lembus-ship to the city of Helyopol in Poenica. Amnarillaeus then arranged for a lembus of his own to take them there tomorrow. Then, he returned to Carolus' inn by afternoon of the next day, where he learned that Carolus had killed another of the Mirmidon traitors who had arrived at his inn in the morning. He thanked the innkeeper, and then traveled with Aledonus to the City of the Sun.
 
-⁂
+\*\*\*
 
 On the night of the massacre at the Macander Manor, Naevius and his five conspirators dwindled to Naevius alone. Three had fallen to Arcturus' blade, the fourth and fifth had left with a drugged and bound Aleanna. By a mix of diversion, deception, and the use of his office, he had ensured that only the conspirators would be left guarding the Macandri. Five had agreed to participate directly. Many more had agreed to let it happen. The rest were kept busy by an assault on the manor's front gate, the work of mercenaries in Naevius' employ.
 
@@ -164,7 +171,7 @@ So he closed his, and pushed. He heard her gasp, felt the spray of blood upon hi
 
 <br>
 
-### Chapter XXI
+## Chapter XXI
 26 Early Spring IA129
 
 The prairie-lands of Dora were particularly verdant at this time of year. The wind blew before him gently, shaping waves of green and sunlit gold; its breath, giving and then receding, as though a man's breath, was the only sound. From the back of his old horse--the only friend remaining from his life as a Brother of the Forgotten Heart--Naevius saw that he was alone on the highway between Dorepol and the sacred city of Dogor. No other travelers walked beside him, or anywhere in sight. No homesteads or inns, no shepherds and their flocks, no pilgrims or camps. He could see only the grass sea, and an old worn stele, bearing an engraving of the First Khara and a word--a word which he could not understand--carved carefully long ago in the curvy, ancient script of the Kharaxite people native to these lands. To him, the characters looked as if the wind were itself entombed within the stone.
@@ -183,7 +190,7 @@ Torment, ever his companion, like a miracle, vanished in the gyrations of her da
 
 His mind's eye slipped deep into memory, and he recalled Phyebe vividly. 
 
-⁂
+\*\*\*
 
 In the mid-morning of that day, she stood on the balcony of the hunting lodge, before the mounted skull of a great lizard slain long ago. She had towered above Naevius as he patrolled the forested perimeter. Her dress was revealing--blood-red and purple silk--and she was beautiful. The first words of any note she spoke to Naevius, she had spoken to him there and then, "Come to me tonight." And then, he saw almost nothing of her for the rest of that day, as she stayed in her study. 
 
@@ -209,7 +216,7 @@ He was silent, returning her stare with a cooling wrath as he recalled his pleas
 
 Phyebe stood and gathered her clothes in her arms. "I'll see you tomorrow." And she left Naevius alone in the parlor.
 
-⁂
+\*\*\*
 
 As Naevius rode toward Dogor, gathering black clouds loomed in the distance. They towered high, like obsidian pillars, overshadowing the endless grassy expanse. *No matter,* he thought, *I will be in her temple-palace tonight*. Again, he turned to pleasant memories to ease his worry. 
 
@@ -245,7 +252,7 @@ Phyebe and Naevius spent the evening feasting and talking and making love. It wa
 
 <br>
 
-### Chapter XXII
+## Chapter XXII
 20 Early Spring IA129 
 
 The cleansing fragrance of the herbal poultice all but lulled Amnarillaeus back into carefree slumber and, as Ariela applied it to his skin, wrapping fresh bandages about him, it soothed his bruises. Bruises which covered near every stretch of his torso, his arms, his legs. Just breathing ached, but Ariela knew her craft, and for the first time since the high of battle had worn off the night before, Amnar almost felt relief.
@@ -304,7 +311,7 @@ Ariela nodded. "It won't be easy on your body. I will prepare what potions and p
 
 <br>
 
-### Chapter XXIII
+## Chapter XXIII
 20 Early Spring IA129
 
 He rested upon a crimson bed in the *House of White Roses*, surrounded by bronze pillars, each the likeness of a different nymph--some blushing and demure, averting their eyes, and others gazing sultrily upon those in their midst. Pressed against the wall, a fountain flowed at the foot of the marble platform upon which the bed was raised, as though this brothel chamber were a hidden grotto, the secret place of two forbidden lovers. Four candelabra provided warm light, and gave the impression that the bed and its immediate surroundings were an island amid endless shadow.
@@ -395,7 +402,7 @@ Coscades shook his head.
 
 <br>
 
-### Chapter XXIV
+## Chapter XXIV
 20 Early Spring IA129
 
 Scattered candles and jars of Water of Tswangal illuminated the black marble chamber, windowless, buried within the bowels of the Great Ziggurat-Temple of Dogor. When Phyebe had found this forgotten mausoleum, its only feature had been the heavy coffin in the room's center, wherein a high-priestess who had died a centuries before, Khara LXVI, rested forever more. Now, Phyebe, the ninety-first Khara, had furnished this tomb as her own laboratory. This desecration was a scandal, but only one of many in her four years as high-priestess thus far. Many, those who feared the potential the future held, those who projected their inner shame onto others, hated her. Others, who had grown weary of old and vestigial ways, embraced her. She continued her occult labors for both of their sakes.
@@ -431,7 +438,7 @@ Phyebe cupped Aster's cheek with tenderness. She had done it. At long last, she 
 
 <br>
 
-### Chapter XXV
+## Chapter XXV
 21 Early Spring IA129
 
 Reverend-Mother Vorena led Lucius into the courtyard garden. The sun warmed his face; this place remained a sort of refuge from the unseemly smells and sights of the city. Butterflies fluttered about the greenery. Flowers continued to blossom amid the spring weather, and flowing water, fed by aqueduct, cooled the garden. He looked at the olive tree, surrounded by the little blue flowers, and remembered the peace on Alé's face in the morning light, after he had slain Selena, and slept there under. He felt his friend's absence, like a void in his chest, since Titus had shared the news with him. His mind raced with thoughts of rescue, but he knew he needed more information.
@@ -534,7 +541,7 @@ He knew Pecunio, in passing. Nereus had known him, as a fellow professional. Luc
 
 This woman was terrified. Lucius could feel it. Yet, she had, at some point, without telling a soul, made the same choice Lucius had, even though she likely believed Aledonus' a lost cause, and for that, she had his admiration. "Thank you, Excellency, for everything." Then, he left the orphanage without further delay.
 
-⁂
+\*\*\*
 
 The House of the Justiciar--the Dungeon of Naliarus. In both the Pounosian and Aestaic traditions, the duty of guarding those who awaited trial was a sacred one; the dungeon was the antechamber to the Hall of Judges, from which the gods could be heard. For in the dungeon's silence, truth resounded, and so no common soldier was welcome here. By ancient tradition, only three kinds of men were--the accused, their advocates, and the jailer-priests. 
 
@@ -564,7 +571,7 @@ Pecunio nodded. "Yes, sir." And he left Aledonus alone for a time.
 
 <br>
 
-### Chapter XXVI
+## Chapter XXVI
 20-22 Early Spring IA129
 
 Amnarillaeus wasted no time in hiring a swift lembus in the greater of Helyopol's two harbors. Such boats carried little cargo, and their captains offered their vessels to wealthy clients or officials in need of rushed travel. Passage was costly, and the funds which Nereus had left behind were beginning to run out, but their speed could not be matched, and their crews were among Mundus' most skilled. 
@@ -631,7 +638,7 @@ Carolus stroked his beard, far less surprised at the admission than Amnar antici
 
 "I would talk to Vitu, and whoever else is at the Temple-Academy. Perhaps, it is the time of the Promised Prince..." And then, without even realizing it, Amnar drifted into sleep, the warm cup nestled in his hands, in his lap.
 
-⁂
+\*\*\*
 
 A hand on his shoulder awakened him from a sleep. Carolus spoke. "Come, sentinel, it is time to proceed."
 
@@ -705,7 +712,7 @@ At another alcove, in the same forum, the two found a vendor--an herbalist, begi
 
 When Amnar climbed into the carriage, he found it warm and clean and spacious. Maroon upholstery lined its interior, and pillows stuffed with gosling down flanked him as took his seat. The window was small, and its hardwood walls were thick. Carolus sat across from him, and handed Amnar the tincture. He downed it, and, in a short time, it eased the constant pulsing pain, and amid the muffled turning of wheels against stone, and the clatter of horses' hooves, he allowed himself to sleep.
 
-⁂
+\*\*\*
 
 Over six hours later, the carriage had covered twenty-five of the one hundred twenty-five miles between the Urbecora and the Daebariae. The carriage had ceased moving, and he began to awaken. "We've just arrived at Oestriina," Carolus said. It was a sizeable town of some two or three thousand souls--the first settlement larger than a hamlet on the westward road out of Andium Transrivo (the Urbecora's twin across the river). When the driver opened the door to the night-shrouded outside, the cold air which flooded in finished waking Amnar. The two Brotherhood men stepped out.
 
@@ -719,7 +726,7 @@ Through the rest of the night, they rode hard. The stars became like comets and 
 
 <br>
 
-### Chapter XXVII
+## Chapter XXVII
 25-26 Early Spring IA129
 
 He had been Marcus for the past five days. Marcus had a shaved head; he walked shuffling his feet; he couldn't meet others' eyes. Marcus spoke with a particularly rural Sobanian accent, and he had come to Helyopol after overwhelming debt cost him his family farm. No one ever would know that fiction, as unremarkable a fiction as it was, as no one would ever ask Marcus, but Lucius knew it, and he believed it whenever he had to leave the cramped apartment he now rented and become Marcus. It was on the fourth floor of an unremarkable insula in the heart of the Old Helyopol district. 
@@ -770,7 +777,7 @@ First, it was a message from Ariela, assuring him that the children still did no
 
 Lucius knew where to meet Anton. He read the papyrus over once more and then threw it into the brazier, which he then proceeded to light again. He considered his approach. He would go to that cellar, beneath that abandoned shop. He had to know if there was any truth to this so-called rumor. Lucius would wait until Penelopye was certainly asleep, and then he would head out.
 
-⁂
+\*\*\*
 
 Even the rooftops of the crowded Zotiripol, especially in the Old Helyopol district, were not devoid of people at night. Amid the pigeons, a scattered handful of vagrants slept or idled amid the terracotta slopes. Lucius ignored them, and they ignored him, as he made his way across their temporary homes. He wore a dark indigo hooded cloak and mask, and was all but invisible under the cloudy sky. 
 
@@ -798,7 +805,7 @@ The investigator and his men said nothing more; they left. From the rooftops, an
 
 <br>
 
-### Chapter XXVIII
+## Chapter XXVIII
 27 Early Spring IA129
 
 At the place where the aqueduct's water fell into a complex network of canals and pipes which carried it down the terraces of the great Ziggurat-Temple of Dogor, where it fed a myriad of fountains and hanging gardens, there was a circular bath. Like the greater structure itself, it was built of sandstone, and decorated with gold leaf, lapis lazuli, and countless gems. Under the cloudless dawn's rising light, rose petals floated about the High-Priestess Khara XCI--born Phyebe--as she bathed. Three lesser priestesses of this temple of Mirmus, attended her, washing her long hair, carefully scraping olive oil from her skin, massaging her. A squad of eunuch-guards kept watch about the perimeter.
@@ -815,7 +822,7 @@ Now, she had fewer hours. Throughout the dawn, as she went about her business as
 
 As Phyebe recalled this, still in her bath, she worried, but then she refused to worry any more; she would escape. Naevius would protect her, Aster would guide her, and she would escape. She closed her eyes and surrendered to the touch of her handmaidens, and recalled instead happier times. 
 
-⁂
+\*\*\*
 
 In IA110, less than a year before she had, of her own free will, taken her first client at the Kukô Nokhyom, Phyebe spent her days as a student in the suite of rooms which her grandmother, the bordello's madame, Lady Mirye, called her home. 
 
@@ -847,7 +854,7 @@ He replied, "Damulos spoke often to me of a great obsidian monolith far to the n
 
 She now held the ox in her hands, beaming at her tutor, she placed it back upon the table, and released the knob which she had quietly cranked as Rahuq had spoken. As it danced anew, she said, "I will visit before I die, Teacher Rahuq. I swear it."
 
-⁂
+\*\*\*
 
 Naevius arrived in Phyebe's study. It was spacious and nearly empty save a few shelves and the desk, itself carved from the same sandstone as the rest of the grand temple. Across from where she might sit to study ancient texts, or meet dignitaries, or sign decrees, a line of columned arches stood in place of a wall. Beyond it lived hanging gardens, and beyond it, the open sky above Dogor. Among those gardens, a path led visitors into the study, where they might meet the high-priestess. 
 
@@ -905,7 +912,7 @@ His eyes widened.
 
 Before he could say anything more, she gave him a hungered look, against which he could not but be silent in anticipation. As again they passionately embraced, she had just confessed that she had manipulated the very threads of fate themselves to have him betray everything he had given his life to, and far from being horrified, Naevius was overjoyed, near to burst with ecstatic delight. "How could any doubt that you are a goddess?" he whispered, his gaze piercing through her auburn hair, through the hanging gardens' leaves, to the endless expanse of heaven above the sacred city.
 
-⁂
+\*\*\*
 
 Before noon, Phyebe and a small party of companions departed the grand temple, and then the city, of Dogor. They had dressed in boiled leather armor and common cloaks, and Phyebe had dyed her hair black; those who noticed them at all thought them no more than pilgrims returning home. Toward the mountains of the Lyhevic border, they traveled on foot. 
 
@@ -929,7 +936,7 @@ She, the ninety-first Khara, would become what her ninety predecessors only pret
 
 <br>
 
-### Chapter XXIX
+## Chapter XXIX
 27 Early Spring IA129
 
 Already, Purbakos and his friends had found a fence for the high priest's demonic idol. He held the gold--*gold*--from that in the coin-pouch at his belt, and he held the pouch tight with his sword hand as he made his way through the Helyopolitan streets toward the Sorrowful Satyr. 
@@ -994,7 +1001,7 @@ Bopor's smirk now returned. "Clever, this lie you have improvised. I almost admi
 
 Some of Bopor's men rushed out to follow him, but lost him in the crowds and alleys, running out of breath long before he ever did.
 
-⁂
+\*\*\*
 
 Later that day, it rained in Helyopol. Purbakos had, through speed and endurance, and then later by disguising himself as a vagrant, using a stolen rag as a head-cover and hunching over, made his way to the Tannery Hill district. Now, he almost enjoyed the nostalgaic smell of urine and rainy mud. He found a small yard behind a shack, built against the brick wall which separated districts. Next to a pile of discarded chicken bones and apple cores and wet moldy bread, he sat, beneath an overhanging woven-grass roof. The downpour surrounded him like a waterfall, blurring him from any Kleoba who might bother to be looking for him here.
 
@@ -1008,7 +1015,7 @@ And so, Purbakos decided he would seek-out the Hero of Helyopol.
 
 <br>
 
-### Chapter XXX
+## Chapter XXX
 27 Early Spring IA129
 
 Ikra handed Lira a small, onyx-black vial. "The toxin of the blue-ring octopus, as requested." It was night. Ikra's irises shone bluish-white, like a wolf's, as her ilk's did when they willed not to conceal their nature. 
@@ -1031,7 +1038,7 @@ Ikra displayed her razor-teeth. "I know you are, my sweet. That is why you did n
 
 Ikra grabbed Lira's arm as she turned away, and Lira nearly dropped the vial. When the vampiress saw the terror in Lira's eyes, she released her, and smiled again, though this time she seemed calmer, almost human in her countenance. "Good," Ikra said. "Deep down, you still know your place, daughter of Muli." Then, she departed from Lira and disappeared into the night.
 
-⁂
+\*\*\*
 
 Crickets chirped and wind howled about the streets of Helyopol below as candlelight flickered over the teak of Mezkyos Ekganta's desk. He looked up from his papyrus to watch Lira depart his office; she went to fetch him tea from the kitchen of the House of Delight. His heart softened as he looked upon her back; his heart had softened since he had seized her from Dareon, and he had no desire to harden it again.
 
@@ -1073,7 +1080,7 @@ Then, Mezkyos *let her go*, and closed his eyes. He would wake up in the vast de
 
 A dogman met him in the nighttime desert, under moon and star. His eyes and fur were blacker than the night, and he wore a black scapular adorned with a burning red diamond. In it, he saw Helyopol aflame, its walls crumbled to gravel, its people wailing and begging heaven's reprieve. Then darkness shrouded the world, as though a great stone were rolled before the sun, enclosing dying Mundus in her tomb. The stars above him and the dogman began to disappear into shadow, and the moon's light faded to nothing. Then he heard a howling and mighty wind, and the desert's shifting sands, fast approaching. A kind warmth enveloped him as all else ceased to be.
 
-⁂
+\*\*\*
 
 In Mezkyos' office, she had stashed a fresh dress. She removed her bloody garments, washed in Mezkyos' water basin, and put on the clean white clothing. In a linen sack, she stored her stained black dress, along with what gold and silver coin and trinkets she could find in the office. She did not bother with papyri, for time's sake. Then, she departed the House of Delight.
 
@@ -1117,7 +1124,7 @@ Saying nothing more, Lira stood from her stool, and left her plate to grow cold.
 
 <br>
 
-### Chapter XXXI
+## Chapter XXXI
 28 Early Spring IA129
 
 For the price of a copper asarius each, not one, but three separate beggars, living in their tents and loitering at their spots by the road to the tannery, had assured Purbakos that the Hero of Helyopol had been arrested by the Watch. The elderly one-eyed, one-armed, vagrant had told Purbakos that he had seen Anax Heremyos enter the city as a boy over six decades before, and that that was the last time Helyopol had ever hosted a heroic sort.
@@ -1268,7 +1275,7 @@ As the children did likewise, Purbakos returned to his feet. Embarrassed, he tho
 
 <br>
 
-### Chapter XXXII
+## Chapter XXXII
 28 Early Spring IA129
 
 In the depths of his memory, Aledonus met his father, Almius, on the back balcony of the Macander Manor, overlooking one of the Ubercora's many plazas. It was night, and the plaza was almost empty. He had just arrived, returned from the Legion, travelling on horseback and then by carriage, his tour of duty completed. He did not intend to stay home long. Aledonus had rehearsed what he intended to tell his father. When the balcony doors opened, Almius turned around, a warm smile upon his wrinkled face. "Alé? My son, is that you?" he asked, but when he saw his son's eyes, the wrath in them, all levity gone, ripped from him, Almius hardened his heart and became stern.
@@ -1449,7 +1456,7 @@ Nadoros then handed him a waterskin, and Aledonus drank deeply its cool water, a
 
 "Helyopol had made its peace with death too," said Nadoros, withdrawing the tin rod, the soft metal now full of grooves, "And then you arrived."
 
-⁂
+\*\*\*
 
 The baths were never more quiet than in the first hour after the sun's rising. Ariela could hear the songbirds' muffled chirping atop the roof, their perches and nests encircling the dome above the bathhouse's caldarium. The handful of others within at this hour--more servants than bathers--spoke to each other softly, in hushed voices. 
 
@@ -1459,19 +1466,21 @@ Much to her own surprise, it was not lust that she saw in the boy's eyes wheneve
 
 Ariela met the boy's eyes, and he averted them, returning to his task of wiping down the stone-paved walkways of the caldarium. His movements, however, were becoming slow, sluggish. He paused again and again, more frequently as the minutes passed, and his eyelids seemed to become heavy. He shook his head, but this did not avail him. At last, he could not resist resting his broom against the wall, and sitting upon a nearby bench, in a corridor cooler than the caldarium, but still warm. There, the boy fell asleep.
 
-Ariela scraped the last of the scented oil off of her arms, and rushed through the washing of her hair, wanting to leave before the boy re-awakened. When it was time to move to a cooler chamber, to plunge herself in lukewarm water, and relax there some minutes, for the sake of health, she left the strigil on the floor, and reached for a towel, to cover herself with as she walked. Suddenly, a man, his head shaved, and his manner strangely familiar, appeared at her side. She startled. The man held out a bangle, glimmering, crafted from electrum. The man regarded her with interest, and she steeled herself, and met his gaze. *Lucius*.
+Ariela scraped the last of the scented oil off of her arms, and rushed through the washing of her hair, wanting to leave before the boy re-awakened. When it was time to move to a cooler chamber, to plunge herself in lukewarm water, and relax there some minutes, for the sake of health, she left the strigil on the floor, and reached for a towel, to cover herself with as she walked. Suddenly, a man, his head shaved, and his manner strangely familiar, appeared at her side. She startled. The man held out a hairpin, glimmering, crafted from electrum. The man regarded her with interest, and she steeled herself, and met his gaze. *Lucius*.
 
 "You dropped this, miss," he said.
 
-"I..." She caught on, and restrained herself. Her heart raced, as did her mind. She took the bangle, but forgot to say *thank you* for it. She just lost herself in Lucius' eyes, and smiled without meaning to. "I worried--" she whispered, but he interrupted her. 
+"I..." She caught on, and restrained herself. Her heart raced, as did her mind. She took the hairpin, but forgot to say *thank you* for it. She just lost herself in Lucius' eyes, and smiled without meaning to. "I worried--" she whispered, but he interrupted her. 
 
-"Library. *Herbs of Karumpei: Medicinal Analysis*, Ulpius Reman." He said these words in a whisper. "Have a good day, miss." He said that louder, in a rustic Sobanian accent, and then he left the caldarium.
+"Have a good day, miss." He said that in a rustic Sobanian accent, and then he left the caldarium.
+
+She noticed a small strip of leather tied around the hairpin. She unfurled it. Aestian letters appeared written on the inside. "Library. *Herbs of Karumpei: Medicinal Analysis*, Ulpius Reman."
 
 She had returned to the dressing chamber as quickly as she could, and, over her underwear, slipped on her long tunic. Her hands trembled as she tied the linen belt over it, just below her chest. She secured her sandals. Then she evaluated herself in a hand-mirror of polished brass, and noted many imperfections--she looked so red, and too pale, and her face was gaunt, and her hair seemed thin...
 
 She realized she was being silly. 
 
-Ariela put her mirror away, back into the chest in her cubby, and slipped the electrum bangle onto her wrist. She made for the Tauroneum's library, leaving the bathhouse, and walking along a packed dirt path through a garden. Old teachers and young students walked past her; they gossiped, or spoke of those academic subjects which captivated them. Soon, Ariela reached the library's front doors. They were huge, timber plated with embossed bronze, facing the rest of the now more-crowded Palatial Agora. She entered. Sunlight poured through the large west-facing windows high in the library's walls. The building was full of bookshelves and marble tables, and on its wall were woven tapestries and alcoved busts of celebrated alumni. 
+Ariela put her mirror away, back into the chest in her cubby, and slipped the electrum hairpin into her hair. She made for the Tauroneum's library, leaving the bathhouse, and walking along a packed dirt path through a garden. Old teachers and young students walked past her; they gossiped, or spoke of those academic subjects which captivated them. Soon, Ariela reached the library's front doors. They were huge, timber plated with embossed bronze, facing the rest of the now more-crowded Palatial Agora. She entered. Sunlight poured through the large west-facing windows high in the library's walls. The building was full of bookshelves and marble tables, and on its wall were woven tapestries and alcoved busts of celebrated alumni. 
 
 At a desk in the center, Ariela asked the librarian for the location of Ulpius Reman's treatise, and waited as he poured through the hefty codex which was the library's catalog. He told her it was a scroll and gave her a location number, a quiet and far corner amid the medical shelves, and she made her way to it.
 
@@ -1549,7 +1558,7 @@ She waited a while, and then she removed Ulpius Reman's treatise from the shelf,
 
 <br>
 
-### Chapter XXXIII
+## Chapter XXXIII
 01-02 Mid-Spring IA129
 
 Where the grasses ended, and pine trees began to sprout, in the hills beneath the Doro-Lyhevic Mountains, six prospectors came across hot springs in their search for gold over one hundred years ago. There, they established a hamlet, for the water was not too hot, and the climate not too cold, and it was a beautiful place. Other prospectors, miners, trappers, and lumbermen would stop by to bathe in the springs. When word spread of this spot, merchants and women began to arrive, and then after them, artisans and clerks. In time, the hamlet became a town of over two thousand, and it is to this day called Sela.
@@ -1614,7 +1623,7 @@ Naevius, who had traveled these mountains in the course of his work for the Brot
 
 "Of course, I know it was just a question," Phyebe said, "And I was just clarifying. Sorry to scare you, love. It should be trivial to avoid them; Naevius knows the mountain paths."
 
-⁂
+\*\*\*
 
 Deep into the night, Naevius awoke suddenly. A terrible cold seized his heart, and burned its flesh. He had slept almost dreamlessly after the evening of excess, but just before awakening, he saw a glimpse of the late Helena Macander, her skin as ivory, her countenance still and passionless, and yet he could feel...no, he knew, the otherworldly depth of her hatred for him. Even now, as he sat up in his bed, that bath attendant sleeping at his side, he believed in earnest that she had not yet departed. And in both his mind and heart he understood, in the same way that one understands that he is himself, that he was damned.
 
@@ -1670,7 +1679,7 @@ The two of them returned to the inn, and Phyebe slept in Naevius' bed, her head 
 
 <br>
 
-### Chapter XXXIV
+## Chapter XXXIV
 29 Early Spring IA129
 
 Blood, old and dry, like rust, stained every surface of the room. He could feel it against his bare feet. The air held a sour, rancid taste. His hands bound by iron, four men--including Pecunio--led Aledonus into the chamber's center. They hung the chain linking his cuffs upon a heavy hook, descending from the cieling by its own chain, and when their hands released him, he fell to his knees. By means of a mechanism behind him, which he could not see, they raised the chain until he could only just barely touch the floor if he extended his toes downward.
@@ -1719,7 +1728,7 @@ Then, he tortured Aledonus, for hours. He ensured that he did not prematurely lo
 
 As time in that foul chamber slowly passed, Pecunio became as silent as Aledonus had been; something alien replaced him, and hatred gave way to mechanistic ritual. Twice more amid the torture, Pecunio drank moonmilk, and as his humanity faded he did worse and worse, until at last, it ended, and the torturer promised to resume his work tomorrow.
 
-⁂
+\*\*\*
 
 Filicia was near. He could feel it. He had lost so much blood. Aledonus felt cold, and very tired. As ever, no light shone anywhere in his cell. There was only impenetrable darkness here, day and night. 
 
@@ -1747,7 +1756,7 @@ His mind wandered to what had transpired hours earlier, and only just briefly to
 
 <br>
 
-### Chapter XXXV
+## Chapter XXXV
 01 Mid-Spring IA129
 
 "All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, now matriarch of all Macandria, followed him into the Consilium Chamber.
@@ -1874,7 +1883,7 @@ He removed his silken toga, allowing it to fall to the floor, and he climbed ont
 
 <br>
 
-### Chapter XXXVI
+## Chapter XXXVI
 01 Mid-Spring IA129
 
 Pannanus put the hammer down; with a woolen handkerchief tucked into his vambrace, he wiped the sweat from his brow. He took the curved blade, its steel still red with heat, and quenched it in the barrel of water at his side. It hissed and a cloud of steam joined the humidity of the dark room. The forge, its bellows worked by his apprentice, Zandrilos, glowed against Pannanus' back. A handful of cheap waxed wicks ensconced on the stone walls added to the basement's light and also to its unwelcoming warmth.
@@ -1913,7 +1922,7 @@ Pannanus took his hammer back into his hand. "I'd say it's rude to call a man a 
 
 Pecunio realized he wouldn't get anywhere with him today. He'd come back in force, when he had more evidence, and then the quality of his steel would not protect him anymore.
 
-⁂
+\*\*\*
 
 During low tide, the vagrants huddled in the afternoon shade of the insulae of the subdistrict called the Coral Strip. The sea before them housed a reef which ships circumnavigated to arrive at Helyopol's port, and which the men of the nearby hovel-neighborhood of Gul Udra fished. This beach was a dirty beach, an ugly beach. Discarded pottery and food refuse littered its dingy sands. And it was thin, only a couple dozen paces between the raised street and Helyopol Bay. The vagrants liked to chat and eat and nap here, often after a morning of begging or pickpocketing. Though they kept to their own corner, a gang of urchin boys and girls also loitered here. The priestesses of Agapa would sometimes come by and distribute bread or barley among them, and some would, in-turn, entrust them with their own humble religious offerings--a copper pencus, a shard of colored glass found amid the sands, a flower plucked from a public garden.
 
@@ -1939,7 +1948,7 @@ A door opened, and a young woman with long brown hair half-tied into a bun, carr
 
 Pecunio remained steadfast, leaning against the trunk of a dead tree, crossing his arms as he regarded her. But he did return her joy, in his eyes, and in the little laugh he could not quite suppress. "Men," he spoke to his watchmen without facing them, "you are dismissed."
 
-⁂
+\*\*\*
 
 Dusk began to descend upon Helyopol when Pecunio arrived at his own house after spending the afternoon with Paoleya at her apartment, with her and her son. When they met, a year ago, she had been living on the sixth floor of the same insula building, overshadowing Numphidol. It had been not so much an apartment as a crawlspace, shared with mold and pigeons. To this day, no one has bothered to repair the roof, which leaks during rainfall. 
 
@@ -2015,7 +2024,7 @@ How many times he had made this argument to Aledonus. At first, to disillusion h
 
 Pecunio understood which god controlled Helyopol, and many cities and lands beyond it, to the endless oceans around the world-island, all the places that the sun's light touched. This lord of the world would not be content with fragrant smoke and burnt offerings, but only with innocent blood.
 
-⁂
+\*\*\*
 
 The clanging of club against the iron bars of his cell jolted Aledonus awake. Lantern light flooded the darkness. Pain flooded his flesh as sleep fled from him. The door opened. Tin-masks entered and pulled his weakened body from the bed, and planted him on his feet. He strained to remain standing when they ceased supporting his weight. Dragging his feet, his leg-wound burning with each contraction of his thigh, he followed them into the torture room. His eyes welled with tears. These past two days, he ended his sessions with Pecunio begging for reprieve. Exhaustion had at last drained his willpower, and yesterday, he finally agreed to do as his aunt, Ilicia, had demanded. After, his mind had raced with shame; he had failed his ancestors, he had failed his father and mother, and his sister, and his friends, the tribute-children, and all the people of the Republic. He had wept in his cell, in self-disgust until his body again betrayed him and he fell into a dreamless slumber.
 
@@ -2053,7 +2062,7 @@ With an eager nod, Pecunio replied with a scowl, "We both have innocent blood on
 
 <br>
 
-### Chapter XXXVII
+## Chapter XXXVII
 02 Mid-Spring IA129
 
 The grinding of marble pestle against mortar, the coughing and moaning of half-asleep children, the candlelight flickering against the darkness of the night. Sweat beaded on Ariela's forehead as she prepared a powder of burdock root, agathosma leaf, rhyzome of crestlark, and dried hawberries, to be later mixed with water and gently boiled. She had fed this potion to the children afflicted by the ichor, hoping that it would slow down the development of their symptoms. The potion caused them to urinate frequently, and made them lethargic. She ensured that the priestesses of Agapa and their servants delivered plenty of water and salt to her now-quarantined ward--an entire floor of one of the wings of the orphanage. 
@@ -2090,7 +2099,7 @@ Ariela raised her head anew, her face reddened and she shook her head, sniffling
 
 And Ariela promised to, though she knew that even if she wanted to--and she did--that she could not. Reverend-Mother Vorena said nothing more, only giving Ariela one last compassionate glance, and then she left.
 
-⁂
+\*\*\*
 
 He had eaten sea turtle, grilled fins splashed with fish sauce and peppered; grilled green onions served as garnish. Nereus had insisted. And they drank good wine too, a sweet East Galdienese vintage from decades ago. Ramye, along with some of Old Holtarna's servants, had outdone herself in the kitchen. Uli had also been at the dinner table, alongside Nereus' two children, and they seemed happy. Debye did not, and she was cold with Amnar, for the first time since they had met years ago. 
 
@@ -2150,7 +2159,7 @@ Old Holtarna pondered the question carefully, scratching at his beard. He stared
 
 <br>
 
-### Chapter XXXVIII
+## Chapter XXXVIII
 03 Mid-Spring IA129
 
 Atop the limestone steps which led up to the Citadel-Palace's grand entrance, at the edge of the now-crowded Square of Zophye, in the shadow of gargantuan columns of black marble, arcane guardian-warriors carved at their capitals, the judgement seat of the governor sat empty. The Lyhevic spearmen--provincial auxiliaries serving as palatial guards--stood at its side, and so did Procurator Vares, a scarlet-trimmed and clean white toga wrapped about him. In two rows of chairs to the governor's right, sat the twelve aristocratic jurors, Aestian men mostly from the plantation-estates not far outside of the city. Each of them was hand-picked by Ilicia, though the magistrate entrusted with selecting juries claimed that they had been drawn by lot.
@@ -2299,7 +2308,7 @@ Pecunio never arrived.
 
 <br>
 
-### Chapter XXXIX
+## Chapter XXXIX
 03 Mid-Spring IA129
 
 He crushed a skittering roach under his sandaled foot as it sped across the tiles of the kitchen in Pecunio's domus. Ash and smoke drifted thick in its air, and it was dark, even in the afternoon, though an open door to the garden provided a stream of light. Touras, the elderly, half-blind slave, the one who had purchased him on Pecunio's behalf, sighed in relief. "Disgusting things...thank you so much, Marcus."
@@ -2354,7 +2363,7 @@ Touras examined him with bemusement. "Why do you ask?"
 
 The old slave lifted himself to a sitting position. He looked about him, and then again at Lucius. The house was still. Bladomor still slept the afternoon away himself. Even the remote chattering of the streets of Old Seboridol had quieted. The sun reflected brightly off of the limestone floor of the courtyard. "No, he did not," Touras replied.
 
-⁂
+\*\*\*
 
 It was quiet. Pigeons and dogs made more noise amid the streets and the coutryard just below, and the walkway just outside, than people did. Paoleya busied herself at her loom, and her boy, normally energetic, eager to play with the neighbor children--whom at last he had become familiar and comfortable with--seemed content to play with a set of toy gladiators, carved from olivewood and sold just outside Helyopol's own stadium-arena.
 
@@ -2450,7 +2459,7 @@ Then, he cold iron pressing gently against his chest, just to the left of his st
 
 <br>
 
-### Chapter XL
+## Chapter XL
 04 Mid-Spring IA129
 
 With the morning, announced not by the sun, but by a tin-mask's lantern, Aledonus understood that Pecunio was dead. He asked the jailer about it, and the jailer confirmed that it was so. Of the few who knew precisely what Pecunio had intended to do with Aledonus after his disobedience in the Square of Zophye, none were willing to do it. In truth, none knew how.
