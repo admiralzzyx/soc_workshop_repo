@@ -82,34 +82,6 @@ The servant brought the children water, and they sat in silent thought for some 
 ## Chapter I
 01-02 Early Spring IA129
 
-She stepped into the filth of Helyopol, wood-smoke hiding the stars above, tenements towering on either side of her. At this hour, sometime after midnight, most of the city slept. The streets were dangerous, but the hearts of men are restless. Houses of pleasure, red lanterns glowing by their open doors, lined this avenue. It was amid these, in these, that Lira had grown from a girl into a woman. 
-
-The noisy music--bass drums and lyres--faded in and out of her ears as she walked. Women, boys, crossdressers, little girls stood in the hallways just beyond the entrances, their eyes glazed, their poses inviting. In an alley, Lira saw a girl of no more than twelve, her sweat-matted hair clinging to her face, falling down her bared shoulders. Her eyes met Lira's, a silent pleading which knew it would be answered. A pot-bellied man kissed her flesh, feasting. Lira moved on.
-
-Those who allowed themselves pity, or outrage, or hope would be likewise devoured. 
-
-Every step she took, hungry eyes roamed their way up her body. She was a young woman, fit, and beautiful. When they met her own eyes, they darted away, nervously, as they recognized the object of their lust. Her bodyguard was her reputation, her name. Lira Serva Nedui. Lira, slave of nobody. With poisoned blade, she had made her name. In all the world she had ever known, ruthlessness was the only game. She survived because she too had learned to become a predator. The girl in the alley would be food for stray dogs sooner or later, her fate from the moment of her conception, itself most likely in one of these brothels.
-
-The establishments on this avenue all belonged to one man, her employer, Mezkyos Ekganta. He had built an empire of pleasure in the slums of Helyopol, offering it cheap. The hungry, the resentful, the lonely masses huddled into his arms, and he did not leave them deprived. He fed them flesh and fire, and they called him master in return.
-
-Mezkyos had sent Lira, his most trusted lieutenant and assassin, to collect a package from a certain madame of a certain brothel, and then deliver it to Mezkyos' mansion in the distant Golden Hills District of the city. She came to it at last, *The Laughing Hare*. She entered.
-
-The corridor was bathed in red light, moans and tears came from behind the rows of curtains flanking her. It opened into a central space, where an obese man in a woman's silken stola, sat. Braziers and censers surrounding him, filling the air with thick-scented smoke, he sat upon a pile of ornate pillows. A leather-masked man mindlessly, rythmically, beat on a drum. Another played the same set of notes on a bone flute, over and over. 
-
-"Lira," bellowed the madame, a long pipe, smelling of hashish, in his hand. His face was caked with cosmetics--kohl for his eyes, powder for his cheeks, and coral lipstick. He retained a greasy beard; a pair of fake horns, like those of a satyr, sat amid the curls of his hair. "What brings you to my domain? No doubt, Mezkyos sent you to collect a certain precious item?"
-
-"Yes," she replied. "Where is it?"
-
-"What a relief! I have tired of holding onto it. It has an oppressive energy! I cannot wait to be rid of it. Tell Mezkyos that he owes me for this one. It was no small favor, darling." The madame snapped his fingers, and an attending slave, a boy with a missing arm, rushed into a back room to fetch it.
-
-Lira looked around her. Children and adolescents sat about, on scattered pillows and couches, the smoke rendering them numb and docile. Every now and then, a visitor would toss some coins to the madame, and take one by the hand, leading them away. The madame sat there, waiting, a dull smile on his lips. He made no further attempts at conversation. Lira was repulsed by this man, and he knew it. She daydreamed of slitting his fat throat, just for the satisfaction of it. She had once lived in a place like this.
-
-With another of the madame's gestures, the boy handed the pouch in his hand to Lira, his movements careful, even reverent. It was heavier than it looked. It made Lira even more uneasy than the madame did. She peaked inside the pouch; she had to be sure of its contents before she could leave. The blood-red gem within looked ordinary. Yet, it felt like an alien visitor, hostile, and unwelcome in this world. She hurriedly closed the pouch. Without another word spoken to the madame, Lira left the Laughing Hare at once. 
-
-She had no desire to walk through the little red-light avenue again, and so she slipped into the back alleys, to snake her way back to the city's main road. Vagrants loitered among these, alongside mangy and hungry hounds, piles of refuse, and corpses. She knew the corners where crazed cutthroats liked to lie in wait, and avoided those, just-in-case. At last, she joined the caravans of carts, moving goods from warehouses to shops, on Helyopol's broad main road. It bifurcated the city. To her left, the slums, forges, warehouses--the filth. To her right, the walled houses, the gardens, the municipal offices, and the workshops of skilled artisans. Patrols of well-armed watchmen moved about her right. Mezkyos lived on the right, quite some way to the south, amid the hills beyond the urban core. So, she went that way.
-
-\*\*\*
-
 Since he had left that villa, many years ago, the light had grown dim, dimmer with each passing season, and five nights ago, it was extinguished. By the sword and by treason, Aledonus' family had died. The Macandri, always one step ahead, had lost. In one night, their rule of the Republic had ended.
 
 Swirling silence, upon the highway, aboard the ship, in this dark chamber, beneath the gaze of his ancestors, had filled his every moment since. No living soul would witness if, here, he shed the tears he owed his mother and father, his older brother, his captive little sister. Yet, his cheeks remained dry, his countenance unflushed.
