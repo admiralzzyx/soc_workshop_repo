@@ -1143,7 +1143,7 @@ Lira replied, "We need the diamond more than we need them dead...for now that is
 
 "The missing children. They're honorable men. Their sense of duty is their weakness and it's our in. If I give them a little something there, even if it's nothing of actual value to them, I can get close, and I can steal the diamond off of them, or find out where they sent it. Then, once we have that, we kill them."
 
-"Agapa's cunt!" Galagos laughed. "What are you afraid of blood or something? Mezkyos, let me handle this."
+Galagos blasphemed Agapa and then laughed. "What are you afraid of blood or something? Mezkyos, let me handle this."
 
 "Do you think Nemon is going to care if we spill blood but don't have the diamond to show for it? He'll have you killed, Mezkyos. But if you tell him you have me searching for his diamond, that'll buy you time," Lira said.
 
