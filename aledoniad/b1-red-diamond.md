@@ -1,74 +1,8 @@
 <div style="text-align: center;">
 
-# PRINCELING
-*Angus Palafox*
+# BOOK OF THE RED DIAMOND
 
 </div>
-
-<br>
-
-## Prologue: Cosmogony and Patricide
-01 Early Spring IA116
-
-After the day's lessons, Lucius played in the villa's gardens with his friends. Winter had ended, the sun warmed his face, and it smelled of spring. A white sparrow flew onto the branch of the tree in the middle of the garden. There, it sang to its far-off beloved.
-
-Old Holtarna, his tutor, walked, cane in-hand, into the gardens, into the shade of the tree. He looked upward and plucked a ripe fruit, a golden apricot, and the children followed him into the shade. Holtarna asked an attendant servant to bring them water. The children sat with him, and Lucius asked, "Teacher, will you tell us a story today?"
-
-Holtarna scratched his white beard as he considered the request. "No," he answered, "I think not. I'm quite tired, you see." Then he bit into the fruit.
-
-"But we want a story," said another boy.
-
-"And I want to rest in the shade," replied Holtarna.
-
-A third boy, the oldest there, whose name was Aledonus Macander, said, "You want one thing, and we another. It follows then, that we should do a trade."
-
-"Oh?" said Holtarna, "but if we are to trade, you must have something I want. I have something that you want--a story--and a good one at that, a classic. But what do you have to offer to me?"
-
-"You want to rest in the shade," said Lucius, "We could pester you, and then you would not be able to rest."
-
-"And since when is a threat a trade?" scoughed Holtarna. "Besides, I could simply have Lady Helena take you inside as punishment for...disrespecting your elders."
-
-"I offer you, in trade," said Aledonus, "the chance to defeat us in a game of riddles. Is this enough for a story?"
-
-The old man's eyes came alight. "Yes. Yes, I do think this is a fair trade. If you answer my riddle correctly, and because I am kind I will ask only one, I will tell you the story. If you fail to, however, I shall have my rest and also the satisfaction of victory, and you, children, shall have nothing." He took another bite, delighted, and then spoke his riddle. "The darker it is, the more I can see. There are no shadows if I am absent, but shadow is all there is without me. Even at my greatest, I am not known by the blind, yet at my greatest, blindness is all men find. What am I?"
-
-The servant brought the children water, and they sat in silent thought for some time; a few shouted out answers which Holtarna gleefully rejected, and then Aledonus spoke. "It is the light."
-
-"Yes, young master," said Holtarna nodding, "It is the light." He paused to collect his thoughts, "The story I will tell to you today, children, is about the light. For in the beginning, there was only darkness, but before that, there was the light.
-
-"Before the beginning, the One Who Is sang the *Carmena Carmenarum*--the eternal song--and he beheld his song, and it was good. It had need of nothing. But, infinite love, overflowing, he sang a new song nonetheless, and all that is came to be. He created the Aethereum and the gods, and greatest among them he made the most brilliant sun, the brightest fire, who illumined the day and rested in the night. This first sun was named Icnionus, flame-bearer, and his father loved him dearly.
-
-"The One Who Is then made the air, and in the air and for the air he made the birds, as he had made the gods for the higher heaven. Then he made the water, and in the water and for the water, he made the fish. And then he made the earth, whom he shaped after Agapa, his beloved daughter, wise and fair above all, to be as a mother and to nurture. From her, he made all the creatures of the earth. Last among them, he made the small child of clay.
-
-"Now this small child was special, for he was made in his father's likeness, finite clay shaped after the infinite. And it was by this small child that the new song and the eternal song would harmonize. And this harmony is love.
-
-"The One then breathed the child alive, and named him Man."
-
-"Now the creatures of heaven and sky, and of sea and land, kept the company of Man. Though some were above him, and others below, they were his friends. But the One saw that Man had no companion of his own kind, and so he took from Man's heart-flesh and made for him, in the likeness of Agapa undivided, beautiful to behold, a friend and a wife for Man whose name was Woman. She was of one kind and flesh with Man so that two might become one, and so become three.
-
-"One day, Icnionus, the first sun, admired his own brilliance, but looked neither upon its source nor upon what beauty it illumined. So, as the time for night came, and he descended to his place of rest, he whispered the first lie, 'I alone am.' And he became like a worm, and his name became Liar. When daytime came, he could not again ascend into heaven, but saw that it was still alight, for the One Who Is still was. The worm saw Man and Woman, and saw that they were joyful and still beloved, and so he loathed them. He waited until night, so that his father would not see him, and he awoke Woman, crawling into her ear. He whispered again, a second lie, 'You alone are.'
-
-"She awoke and asked, 'Who are you?'
-
-"And he replied, 'I am Wisdom.'
-
-"She said, 'I do not think it is so. You are death, and my father told me that you are not good.'
-
-"He said, 'I am life. If you will but listen to me, Father knows, that you will become as he. You will be held by no limit, and become free, the mistress of all that is or ever will be.'
-
-"Woman heard the worm's voice, and, to her ear, it was sweet and gentle and *wise*. 'What would you have me do?'
-
-"'In the night, go to Man, and speak to him what I have spoken to you. Then, together with him, fashion a blade of adamantine, and when Father's back is turned, kill him and behold that none shall stop you from becoming as he.'
-
-"So Woman went to Man and told him what the worm had told her, and man rebuked her, but she threatened to stop loving him, and he so loved her that he could not bear even the thought. So, together they fashioned a blade of adamantine, and as the One rested in the shade of a tree, they pierced his heart, and they killed him. His blood covered all the world, and then daytime came. A sun blacker than black did rise, and from it poured forth a great dragon to swallow all things.
-
-"The other gods of the Aethereum awoke. The eldest still among them, whose name was Rex, the king-lion, saw the great dragon and did battle with him, singing as best he could his dead father's song. And he won, defeating the dragon, but not before its body had consumed his, and so Rex became the lion-headed dragon, and his name became like that of his enemy--*Draconus*.
-
-"Woman and Man ran to hide, for they were filled with guilt and shame and fear, but Draconus found them. Enraged, he desired to swallow them for their treachery, but Agapa pleaded with him, and he relented. Instead, the king of the gods cast them to the edges of the world where they would await until death took them. The two were placed upon a lone, frozen isle amid endless black sea. There, they learned hardship and hunger, disease and rot, and suffering.
-
-"Woman cried and begged her mother for clemency, and filled with great compassion, Agapa imbued herself in the frozen isle. From it grew plants which bore fruit and animals for meat and milk, and in the waters near appeared fish, but all these things, like Man and Woman, knew death too, and they would not last. Still, Man and Woman had nourishment, but the endeavor had so exhausted Agapa that she became divided. Her youth and beauty faded from her, and it coalesced again onto another, the goddess called Nimfe, who is all the things of nature which are dangerous and yet appealing to the senses.
-
-"Later, as the time of his death approached, Man stood atop a high mountain. He looked over all that was his domain. No light but his own to illumine it. The cold was biting. It was dim. He said, 'I have killed my father. To whom shall I turn for comfort? For guidance? What fire will warm me? What water will wash the blood from my hands? To whom will I offer up my pleas for mercy? To whom will I atone? I have become as a god and more, I who killed God, and yet none are left to despair before my terrible greatness. I have subdued Heaven and I am alone.'"
 
 <br>
 
@@ -113,7 +47,7 @@ He and the high priestess negotiated prices and spoke their closing formalities,
 
 Aledonus said, "It is ultimately my duty to find the diamond. I could investigate it, and you the orphanage."
 
-"Gods, no," replied Nereus, "Your father's ghost would haunt me unto death if I put you in such danger. A witness spoke with us this morning, shortly before the high priestess arrived. He gave us an invaluable, but difficult, lead. We believe that the traitor, Naevius, took the diamond to the tavern called the *House of Delight*, in this city. It is the headquarters of the local leader of the Kleoba. You are not only unfamiliar with Helyopol, but unfamiliar with its criminal underworld. These men are peddlers of the basest vice, petty and cruel like few others. No, Aledonus, you cannot go there alone."
+"Gods, no," replied Nereus, "Your father's ghost would haunt me unto death if I put you in such danger. A witness spoke with us this morning, shortly before the high priestess arrived. He gave us an invaluable, but difficult, lead. We believe that the traitor, Naevius, took the diamond to the tavern called the *House of Delight*, in this city. It is the headquarters of the leader of the Helyopolitan Triad. You are not only unfamiliar with Helyopol, but unfamiliar with its criminal underworld. These men are peddlers of the basest vice, petty and cruel like few others. No, Aledonus, you cannot go there alone."
 
 "Fine. Then allow Lucius and me to investigate the orphanage. Is it not here in the Artisans' District? Respectable and *safe*?"
 
@@ -231,9 +165,9 @@ A relieved ease washed over the boy, "She's the one who protects us from the mon
 
 Selena kissed his forehead. "Okay, back to your lessons." Once Uli had left, she spoke to Aledonus, "Why did you want to know about their nightmares, if I may ask?"
 
-"I'm not so sure that those are nightmares, Reverend-Sister. Sometimes, the young and innocent bear witness to evil things and they can only interpret it as monsters, but that does not mean the evil they see is unreal. Is it wrong for me to assume that a good portion of these children were orphaned by the Kleoba?"
+"I'm not so sure that those are nightmares, Reverend-Sister. Sometimes, the young and innocent bear witness to evil things and they can only interpret it as monsters, but that does not mean the evil they see is unreal. Is it wrong for me to assume that a good portion of these children were orphaned by the Triad?"
 
-"It would not be wrong. Many of the recent arrivals lost their parents to Kleoba thugs, and many more to Kleoba vice. Uli's father was a baker, and he liked to gamble, and when he found himself unable to keep paying Mezkyos, he and his wife were stabbed to death."
+"It would not be wrong. Many of the recent arrivals lost their parents to Triad thugs, and many more to Triad vice. Uli's father was a baker, and he liked to gamble, and when he found himself unable to keep paying Mezkyos, he and his wife were stabbed to death."
 
 "I see. For now, I'll have to settle for keeping it in my mind as I continue the investigation, but I sense that the horned man Uli spoke of may be the one who is kidnapping the children...or at least directly connected to whoever is. Sometimes, demons take an all too human form, Sister."
 
@@ -464,6 +398,300 @@ Aledonus fell asleep, at peace for the first time since he left the Villa Viti.
 <br>
 
 ## Chapter II
-<!--date goes here-->
+01-02 Early Spring IA129
+
+The House of Delight: where the sensuous pleasures of the world--music, wine, food, flesh, and spectacle--normally enjoyed in abundance only by the wealthy were shared here generously, by Mezkyos Ekganta, with the common man. A fresco painted on the wall above its main entrance displayed a nude woman holding an overflowing goblet of red wine, and inside everything excited the senses. The air was a complex and relaxing haze, lavender and spice, and a hint of perspiration. In it, the sounds of exotic instrumental music, lyres and skin drums, carried itself to the ears of the tavern's patrons. The eyes were drawn to women dancing about in thin, colorful fabrics, and the light of candles and lanterns within bounced off of their brass jewelry. Beer and wine flowed like a tranquil stream, and no belly wanted for food.
+
+But that was in the evenings. Now, the morning sun watched over Helyopol, and its rays penetrated even into the House of Delight. The pleasures of the world would have to wait for dark, and the House of Delight was mostly empty, save for its workers and a few vagrants and their drinks.
+
+"Salu, Nereus, Amnar," said Mikhô, the barkeep, as the pair entered. He was ordering employees about, cleaning up and restocking the supply of alcohol and food for later. "What brings me the pleasure of your company?"
+
+Amnarillaeus jingled a pouch of coins in front of Mikhô. "Let's have a chat, the three of us, in a nice quiet place."
+
+The tavernkeeper stared at the pouch, then said, "Of course, my friends. Please, follow me." He took three clay cups and a jug of wine from the counter and walked over to a lone table in a corner, away from anyone else. He began pouring Nereus' cup, but Nereus stopped him, placing a hand over it. Amnarillaeus did likewise. "Oh, this *is* serious," said Mikhô, smirking, putting the jug aside.
+
+"I am afraid it is," said Nereus. Mikhô poured himself a cup and began to drink. "One of our informants at the docks told us this morning that he had seen a certain Naevius Micu enter this tavern. Naevius may be using an alias. Regardless, we have reason to believe he was carrying a certain red diamond, which is of...irreplaceable...sentimental value to my client. Now, Mikhô, I know that your eyes and ears miss nothing within these walls, and so it would be a great kindness to me if you could tell me anything about the whereabouts of that red diamond."
+
+"You are in luck," replied Mikhô, "I did see a man hand off a red diamond last night. He tried to be...guileful...about it, but he had drunk liberally while awaiting another man, to whom he later gave said diamond. He was very nervous, you see. This must have been your Naevius."
+
+"I know that you know the recipient's identity too; I can see it in your eyes," said Nereus.
+
+"And I know that you know that I am hardly a charitable man," replied Mikhô.
+
+"Which is precisely why I won't give you a single copper asarius until I know the information you hold is valuable to me."
+
+"Coin first, then I share."
+
+"Do not make me to believe you are conning me, Mikhô. You know that I have always kept my word to you, and you know also that you are less than honest. You have me at a disadvantage, and so I cannot afford to pay you and then have you give me trivial information. Give me first what you know, and if it is useful, I swear on the gods that I will give you five denarii. And if it is useless, I will still give you one, in honor of our friendship."
+
+"Hmmm..." Mikhô took a sip of his wine. "Ten if it's good, and two if it's not."
+
+"Six and one," countered Nereus.
+
+"Eight and one," offered Mikhô.
+
+"Deal."
+
+"Okay. Well it's good, you'll see. This Naevius of yours, he handed the red diamond to Mezkyos himself." Mikhô looked at his two companions with anticipation, as if the gossip was its own reward.
+
+"That's a start, but so far it's only worth one denarius. Tell us more."
+
+"Well, I overheard Mezkyos talking with some of his top lieutenants in the kitchen about the diamond too. He said that he would personally keep it in a safe place while the Kleoba, to whom the Triad swears a sort of fealty now, sent a courier from *Huporpol* to retrieve it. Mezkyos even sent one of his best men, Galagos, to deliver the message of its arrival to Nemon." He spoke of Nemon, the leader of the Kleoba.
+
+"I take it Galagos hasn't returned?" Amnarillaeus asked.
+
+"Not yet. He left four days ago."
+
+"That means the courier could be here in as soon as five days," said Amnarillaeus.
+
+"You don't happen to know where this safe place is, do you Mikhô?" asked Nereus.
+
+"My good man, I sure wish I did. From the look on your faces, I wager you'd sell your house to pay me for that information."
+
+"I'd say you've earned your eight denarii, but if you can tell me something more about how to find the diamond, I'll make it twelve," said Nereus.
+
+Mikhô's mouth briefly went agape at the number. "Well, if anyone knows where Mezkyos is keeping it, Lira would. He is fucking her after all. Why she'd share said information with you, however, is another question...unless..." Nereus began placing the silver coins, one by one, on the table. "She's been asking other House of Delight enforcers for help on a sort of personal project of hers. She's trying to rob silphyon herb from another Triad boss in the city--Mudi, who has the monopoly on it--but she needs help, and everyone is too afraid of going against Nemon's insistence on peace between the three Triad outfits here in Helyopol; the Kleoba's meant to be one big league of gangs, you see, no infighting allowed. Even Mezkyos won't give her this one, and he's completely in love with her. Whatever this is about, it's important to her, so...I don't know, but maybe she'll tell you whatever you want to know if you do find her some help."
+
+"Thank you, Mikhô," said Nereus, "and one more thing..." He pushed the twelve coins toward the barkeep. "Could you deliver to Lira a message on our behalf? Don't mention our names, merely that there are two of us and we might be willing to help her with the silphyon. Tell her to meet us, today, or if not, tomorrow, at noon under the colonnades just outside the odeon in the Palatial Agora, a nice public place."
+
+Mikhô pocketed the coin and smirked again. "Sure thing. I'll even do it free of charge."
+
+\*\*\*
+
+From the shade of the colonnades, Amnarillaeus and Nereus watched the agora. The weekly market day was still two days ahead, but there was no shortage of people present today--trading and browsing wares, conversing with friends, criers announcing events and parties, and a scholar (too poor to afford a hall in the Tauroneum no doubt) was giving a lecture to a small assembly of students. A troupe of actors in white tunics with costume wings on their backs passed before them, and when they passed, as if she had emerged from their midst, a black-haired woman in a long white stola appeared. She wore a single leather vambrace on her right forearm.
+
+"Lira?" asked Nereus.
+
+"Mikhô told me you two might help me with my problem," she replied, "but that you would want something in exchange. So what is it?"
+
+"Information," said Amnarillaeus.
+
+"Have you seen a red diamond recently?" asked Nereus.
+
+Lira nodded.
+
+"A client of ours wants it back. We want to know where Mezkyos is keeping it."
+
+She thought a moment. She knew more about that diamond than they had hoped. "I don't know that, but I could easily find out. What exactly are you offering me though? I won't betray my employer for free," she said.
+
+Nereus checked his surroundings carefully for eavesdroppers, or anyone who might otherwise be within earshot, and then he spoke softly. "We will help you take as much silphyon as you need from Mudi's warehouse."
+
+"I need the help soon, very soon," said Lira.
+
+"How soon?" asked Amnarillaeus.
+
+"Tomorrow night."
+
+"That doesn't give us a lot of time to prepare."
+
+"No it doesn't. Are you still interested?"
+
+"But why does it have to be so soon?" asked Nereus.
+
+"That's not your concern," she replied.
+
+"How the hell not? If we're going to risk our lives for you on short notice, and the best you can give us is a vague promise that you can get the information we need, that's not enough. Do you want that silphyon or not?"
+
+"You're asking me to risk my life too. I'd be betraying the Kleoba Peace," Lira replied.
+
+"We know Mezkyos is infatuated with you; don't exaggerate your risk here," Amnarillaeus said.
+
+"Look...she's running out of time," Lira said.
+
+"Who is?" asked Nereus.
+
+She chuckled to herself, a wry chuckle, shaking her head as though in disbelief at her own choice to share what she was about to share. "My neighbor. My elderly neighbor. Khayle. She needs regular doses of silphyon." She looked at Nereus with her icy blue eyes. "And because you idiots trusted Mikhô with this message, it's only a matter of time before he tells Mezkyos about this for an extra silver or two."
+
+Amnar shrugged. "If he does, I'll kill him."
+
+"How do we know you'll deliver on your end if we deliver on ours?" asked Nereus.
+
+"Gods damn you two," Lira bitterly laughed. "If I cheat you, hunt me down and put a knife in my gut. That's how we do collateral in Helyopol. I don't cheat people."
+
+"Fine. Tomorrow night, we will show up where you need us to, and do what you tell us to. But after that, you get us what we need to know." Nereus offered her his hand. She gently took it, and they shook hands. "Where and when exactly?" he asked.
+
+"An hour before midnight, meet me at the docks of the Stelyos Harbor. I will be waiting in the alley between the Kholenye Gabor Warehouse and the Fifth Timber Warehouse." With that, she walked away and melted into the agora crowd.
+
+\*\*\*
+
+His eyes had been torn from him. He swam blind in endless black ocean under starless night sky. In the distance, a flicker appeared, not more than an ember. With all his might, he swam toward it; the water became thick, like pitch. Slowly, he approached and it grew brighter, and as the waters drained him of his strength, he could faintly see what the ember truly was: a tree alight with fire.
+
+*Awaken, Aledonus*.
+
+He opened his eyes. He saw the purple of the dawn through the leaves of the olive tree. Lucius, Amnarillaeus, and Nereus were with him. Mouros was too, but at a distance, as were several watchmen. "Are you alright?" asked Lucius.
+
+He nodded.
+
+"What happened last night?" asked Nereus. He held a clean tunic, and offered it to Aledonus, who accepted it.
+
+Aledonus took a moment to collect his thoughts before answering. His mind was a fog. "It was Reverend-Sister Selena. She used sorcery to trick the orphans into leaving at night, right into the hands of the kidnappers--Triad thugs. They're disappearing the children in this city, sending them to the Kleoba."
+
+"I took a cursory look at her quarters," said Amnarillaeus. "Obvious signs of black magic, but the corpse I found was that of an old woman. Selena was young."
+
+"No," Aledonus said, "She was using sorcery to hide her true appearance."
+
+Amnarillaeus turned to Nereus, and said, "We need to do a careful examination of those quarters. Selena may be the *reliquarian* Youlye. It's a serious possibility, considering the circumstances."
+
+A flash of fear appeared, for a fraction of a moment, and then disappeared on Nereus' face at the mention of that word. "The Antimother? Maybe..." he said. "You go ahead and get started, I'll be up there in a moment."
+
+"Who is Youlye?" asked Lucius, who had been examining the cut on Aledonus' face.
+
+"A sorceress we've been hunting for almost thirty years now," said Nereus softly. "She's a body-hopper. Nemon's mother, most likely." He then addressed Aledonus. "Are you sure that the dead woman is Reverend-Sister Selena? This won't be easy to explain to the authorities..."
+
+"I am certain. If you and Mouros examine her carefully, he'll recognize her face."
+
+Mouros then interrupted. "I recognize nothing. This is all wrong. How can you claim that sweet Sister Selena was secretly some monster? I knew her for years, and she was nothing but compassionate and good to everyone." He walked closer to Aledonus. "How do I know you didn't just kill her to...to rob her, or even just to sate your own blood-lust?" He pointed at Aledonus' blood-stained tunic.
+
+"Have you seen her room?" replied Aledonus.
+
+"Murderer!" shouted Mouros. "Liar! Why in the heavens would she hurt any of these children? She loved them."
+
+Aledonus understood that he needed the delusion, for now. He did not answer his question. "You need to have a servant deliver a message to Reverend-Mother Vorena," he said instead. "Someone also needs to look after these children until a new overseer is appointed." He stood up. Mouros glared at him, eyes ready to burst with hatred.
+
+"Listen, Aledonus," said Nereus, "people are going to ask a lot of questions for a while--the high priestess, the city watch, the governor's office...me. I want you to get ready for that, but I need to talk to Her Excellency first, and I need to help Amnar examine that mess you left upstairs...are you sure you're alright?"
+
+"Yes, I am sure. I feel fine; I'm not even tired."
+
+"Okay, good. Good...Lucius, take Aledonus to the baths--relax a bit, clean yourself up--and then return to the house. I'll be by later." He handed Aledonus the clean tunic, then put his hands on Aledonus' shoulders. "You did well. Seriously." Then he left to enter the orphanage.
+
+Mouros had been silently standing, unsure of what to do. He broke off his glare and avoided Aledonus' eyes. "Will you do as I have asked?"
+
+Mouros merely replied, "To the Abyss with you!"
+
+"What would the kind woman you once knew have you do?" said Aledonus.
+
+In response, Mouros spat on him. Then he quickly walked away, also entering the orphanage. A little later, a lean slave with a cloak rushed outside through the courtyard and out the front-gate, a rolled-up sheet of papyrus in his hand.
+
+\*\*\*
+
+The Temple of Agapa stood atop a small hill in Helyopol's *Golden Hills* district, surrounded by gardens and mansions; it was still within the city walls, but it was not the city. The House of the Virgins, where the celibate priestesses of Agapa lived, was at the bottom of the temple's hill. A smaller building near it housed the temple offices. In the eyes of the Hearth-Mother and of the faithful alike, the circular hilltop marble sanctuary was the temple, but to the bureaucrats and merchants, that unremarkable third building of brick and plaster, hiding in the shadow of the sacred hill, was the true temple. It was within there that Aledonus and Lucius had been summoned, escorted by the city watch.
+
+Reverend-Mother Vorena listened patiently and attentively, sitting upright and facing the two from behind her desk, as Aledonus told her the truth of what had happened the night before in detail. On a couch to the side, a representative from the provincial government--Vares Lucian, a procurator and the governor's defacto second-in-command--reclined casually, but was no less attentive. According to him, Governor Flavius Valerius had contracted his own investigation into the incident at the orphanage in order to corroborate Nereus'. "More than anything it's to remind the people of Helyopol that we do care," he had said regarding it.
+
+Aledonus gave his account of events to the procurator. Then, Revered-Mother Vorena spoke, "It's still hard for me to believe that Selena, after seeming so faithful and so compassionate for all these years, would be capable of such evil, but everything you've told me aligns with everything I've been hearing about this throughout the day."
+
+"Will Aledonus have to face trial for this?" asked Lucius.
+
+Vares spoke. "Neither the governor's office nor anyone else has opted to charge him with anything. The evidence that he acted in self-defense and that the former priestess was, if not behind the kidnappings, then certainly up to something horrid is fairly straightforward. If nothing else, she was a sorceress of the most obscene sort. So, no, there won't be a trial," Vares then paused in thought. "As a matter of fact, I am thinking...that there will be a public award ceremony...if you'll have such a thing, Master Aledonus."
+
+"What exactly would be the purpose of such a thing, Vares?" interjected Mother Vorena.
+
+"To bolster the public morale, Your Excellency," replied Vares. "The people need a hero."
+
+"A hero? Or do you mean a spectacle?"
+
+"If you insist, your excellency, I can speak cynically. I will succeed Flavius as governor someday. That is not a secret. And when I do, I will need the votes of the Senate in Macandria Urbecora. The popular approval of the governor and his procurator goes a long way toward that support. The Senate rather hates revolt. So, yes I mean a spectacle. But what does it matter my intentions? If I draw attention to the orphanage, donations will follow, and the people of Helyopol will have hope, something which they need desperately. No?"
+
+"People need real hope, not false hope. The kind that uplifts, not the kind that disappoints. And I know, all to well, that you know, Vares, either kind purchases the short-term political capital you want," said Vorena. "I do not suppose that in addition to giving the people a 'hopeful' spectacle, you will also do something about the actual problem--the Triad, the Kleoba?"
+
+"If the governor made an actual stand against the Kleoba, he and those loyal to him, would soon be dead. The Kleoba would still be here, but so would new orphans. It is tragic, but nonetheless true.
+
+"In any case, this award would not come from the temple, but from the governor's office. I do not need your consent...no offense, Your Excellency. I only need Aledonus'." He rose from the couch, adjusted his toga, and smiled at Aledonus. "Like I said, the people need a hero."
+
+"Yes, they do." Turning from Vares, Aledonus looked toward the thick, translucent glass of the office window. He saw the waning daylight shining on the blurred garden outside. The night approached. He considered the offer carefully. Without turning to face the procurator, he spoke. "I accept, Your Honor."
+
+Vorena shook her head in silence, and Lucius also said nothing, though he was clearly bemused. "Excellent!" said Vares. "I will make arrangements at once; it should only be a few days. I'll not have bureaucracy get in the way of this. Watch for a message from me sometime tomorrow." He then offered his hand to Aledonus, but that Aledonus did not accept, and Vares took note of that.
+
+On the road back to the house of Nereus, Lucius asked Aledonus, "Why did you accept the procurator's offer? You know that the high priestess was right--this can only set the people here up for disappointment."
+
+Aledonus did not immediately answer. They walked just a little more, and near the edge of the Golden Hills district, atop a hill outside the city proper, the two of them stopped and rested on a bench, overlooking the many streets and buildings below--from clusters of thatch-roofed mudbrick shacks, to towering insulae, to temples of marble, and countless plaster-walled houses like Nereus'. They both watched the sun set over Helyopol. "This city offers it children, like lambs, to be slaughtered. 
+
+"When I stepped into that orphanage, and I saw the garden just beyond its gates, and the children playing, and the sun shining its warmth upon them...the pain went away, Lucius. For a little while. They're willing to defile and kill *that* so they can keep wallowing in the muck. When I ran my sword through that deceiver, that witch, it felt right." His eyes became red with tears, but he smiled, not just with his lips, but with those same eyes.
+
+Lucius let his friend speak. He did not yet reply.
+
+"I'm not going to be a coward anymore, like I was in Thur. I will do the will of my father, and I will do the will of Heaven. I am Macander, son of Heror, son of Draconus, son of Heaven. Helyopol is my birthright. The flow of innocent blood will stop." As the fading sky reddened, his thoughts turned to the diamond. *I must find it*. He dried his eyes with the hair on his forearm.
+
+Lucius understood; a new spirit had strengthened his friend, and though he was afraid of what Aledonus intended to do, he knew in his heart, that it must happen. "I am with you, Aledonus Macander. To whatever Fate intends for us."
+
+The corner of his lips curled upward, ever so slightly. Something within him came loose, just for a moment, not longer. And Aledonus replied, his voice a sigh of relief, "Thank you..." He then turned from the sunset to Lucius. "You, Amnar, and Aleanna, are all I really have left."
+
+"To the very end, Alé. Even if we should both die." 
+
+They watched the sunset together a while longer, in silence, and when the moment passed, the two rose from the bench and continued their journey back to Nereus' house.
+
+\*\*\*
+
+As Nereus entered his front door, and unfastened his cloak, he smiled, seeing his son and daughter arguing over a game of marbles in the twilit atrium. Debina spotted him and complained that her older brother, Caius, was cheating. Nereus knelt and took a marble from his son's feet in-hand and another from his daughter. He weighed them, and raised an eyebrow in surprise. "Son," he said, shaking his head, "yours is heavier. Much heavier. I've always admired your competitiveness, but...son, you're playing against your eleven year-old sister." He gave the marbles back. "Save the cheating for when you're playing against the other Academy boys next year, yea?" Caius was due to begin the long initiation into the Brotherhood of the Forgotten heart soon. The boy nodded at his father, a bit embarassed at having been caught. He had so much growing up to do yet. "Children, where is your mother?"
+
+"She's in the kitchen with Ramye and Uli, making a supper for you," replied Debina.
+
+Nereus entered the kitchen and stole a taste of the hot dessert Ramye was putting the finishing touches on. The old servant-woman scowled at him, and Nereus fled her to plant a kiss on his wife's lips. Debye melted in her husband's arms, but once he let her go, she shook her head clear of any spousal affection and scolded him. 
+
+"Why did you miss the afternoon meal?" she asked.
+
+"Work, dear." He smiled, putting a hand on her shoulder. "Amnar and I ate with an informant."
+
+Uli shuffled slowly out of the kitchen and into the dining area, staring intently at the bowl of hot soup in his hands, ever threatening to spill.
+
+"I had a nightmare last night, Ner," Debye said. She was serious. "Something feels off here in Helyopol. I'm scared for our family."
+
+"It's Helyopol. Something *is* off." Nereus chuckled to himself.
+
+"I'm not joking!" she said. Nereus had known that. "Promise me you'll be extra careful." She looked at him with those girlish doe eyes that, despite being well into her forties, retained their power over him.
+
+"I promise," he relented. "I will always put our family first. You know that."
+
+"You're not just saying that to make me calm down, right?"
+
+Nereus shook his head with vigor. "No, I'm not. I mean it. Everything is fine right now. Come, serve me, eat with me."
+
+The two of them went into the table and sat. Hot leek soup, a small flask of fish sauce, some day-old bread, and the promise of a cherry-tart after--it was almost enough to make Nereus forget the fact that, for once, his wife's anxieties were not utterly unfounded.
+
+Nemon would not accept the loss of the red diamond. And fearing Nemon, nor would Mezkyos, nor the rest of the Triad bosses in Helyopol. Very soon, he and his family would have to flee the city, their home. Very soon, each of them would be a target for some of the deadliest men--and worse--walking the face of Mundus. This was his duty as a Brotherhood man. Whatever evil the Kleoba might inflict upon him and his, the wrath of the gods would be worse. At times like this, he understood why some of the other Brotherhood men chose celibacy, but he loved his wife, and his children. 
+
+Very soon, he would have to tell them that they must begin packing their things...but not tonight.
+
+\*\*\*
+
+The night was alive in the House of Delight. Lira sipped from a cup of spiced beer. An old, worn man with a lyre took the stage in the center of the tavern as the dancers stepped off of it, and the clamor died down to accommodate him. Lira caught Mikhô's attention by touching his arm. She whispered, "I need to talk to you about something in private. Business."
+
+"Of course, we can talk in the kitchen, that work?"
+
+"Let's make it the cellar," she replied, smiling. Mikhô nodded and licked his lips. The poet began to pluck his lyre and sing.
+
+*The sands are always shifting*.
+
+Lira followed Mikhô into the kitchen, past the cooks and serving girls, but she could still hear the muffled song.
+
+*The winds will never stop*.
+
+In the kitchen, Mikhô grabbed a nearby candlestick and walked down the stairs, key-ring in one hand and light in the other. He unlocked the cellar door.
+
+*The cold air conquers the hearts of all..*.
+
+She followed him into the cellar, and shut the door behind her. The music continued above her.
+
+*...in all places, here and there*.
+
+"So, what's this about Lira?" asked Mikhô.
+
+*The cowards will run when they see the setting sun*.
+
+"It's about the message from those two men you gave me," she replied.
+
+*The dreamers will try to fight it*.
+
+"Was there a problem?"
+
+*But in the end, our struggle means nothing..*.
+
+"Just one."
+
+*...for the shadows of chaos devour all things*.
+
+Lira focused her eyes on his neck, on a spot just below the corner of his jaw. She had hidden a small but thin dagger in her vambrace. Behind her back, she had carefully drawn it into her hand. She looked at the ceiling with feigned surprise, and Mikhô raised his head with her. In one swift, rehearsed, motion she plunged the knife into his neck, withdrew it and blew out his candle.
+
+"Ouch!" Mikhô said. "What did you do to me?"
+
+Lira backed quickly away. In the pitch dark cellar, she heard Mikhô shudder as he realized what had happened. "No..." For a moment he fumbled about, looking for the way out, but then his motions became suddenly frantic. His breathing, panicked. "Gods, this is how I die..." Then, he slowed down. He spoke, but his tone had changed; his voice was tired and ragged. "Lira...why?"
+
+"I know you, Mikhô. You don't know how to shut up, and I can't have Mezkyos know about this. Not yet. I'm sorry..." She felt the memory of sorrow as she spoke. She heard him collapse against the shelves.
+
+"Lira...I'm scared," he said, each of the three words weaker than the last. They were barely even a whisper. He fell asleep.
+
+She found her way out of the cellar, locked it behind her with her own keys, and slipped out of the House of Delight.
+
+<br>
 
 
