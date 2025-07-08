@@ -594,9 +594,9 @@ Vorena shook her head in silence, and Lucius also said nothing, though he was cl
 
 On the road back to the house of Nereus, Lucius asked Aledonus, "Why did you accept the procurator's offer? You know that the high priestess was right--this can only set the people here up for disappointment."
 
-Aledonus did not immediately answer. They walked just a little more, and near the edge of the Golden Hills district, atop a hill outside the city proper, the two of them stopped and rested on a bench, overlooking the many streets and buildings below--from clusters of thatch-roofed mudbrick shacks, to towering insulae, to temples of marble, and countless plaster-walled houses like Nereus'. They both watched the sun set over Helyopol. "This city offers it children, like lambs, to be slaughtered. 
+Aledonus did not immediately answer. They walked just a little more, and near the edge of the Golden Hills district, atop a hill outside the city proper, the two of them stopped and rested on a bench, overlooking the many streets and buildings below--from clusters of thatch-roofed mudbrick shacks, to towering insulae, to temples of marble, and countless plaster-walled houses like Nereus'. They both watched the sun set over Helyopol. "This city offers it children up," Aledonus said, "like lambs, to be slaughtered. 
 
-"When I stepped into that orphanage, and I saw the garden just beyond its gates, and the children playing, and the sun shining its warmth upon them...the pain went away, Lucius. For a little while. They're willing to defile and kill *that* so they can keep wallowing in the muck. When I ran my sword through that deceiver, that witch, it felt right." His eyes became red with tears, but he smiled, not just with his lips, but with those same eyes.
+"When I stepped into that orphanage, and I saw the garden just beyond its gates, and the children playing, and the sun shining its warmth upon them...the pain went away, Lucius. For a little while. I didn't hurt so much, missing my family. Helyopol, they're willing to defile and kill *that* so they can keep wallowing in the muck. When I ran my sword through that deceiver, that witch, it felt right." His eyes became red with tears, but he smiled, not just with his lips, but with those same eyes.
 
 Lucius let his friend speak. He did not yet reply.
 
@@ -691,6 +691,149 @@ Lira backed quickly away. In the pitch dark cellar, she heard Mikhô shudder as 
 "Lira...I'm scared," he said, each of the three words weaker than the last. They were barely even a whisper. He fell asleep.
 
 She found her way out of the cellar, locked it behind her with her own keys, and slipped out of the House of Delight.
+
+<br>
+
+## Chapter III
+02-03 Early Spring 
+
+As he had last night, and the night before that too, Aymilyos stood watch outside of the Kholenye Gabor warehouse. It was shortly before midnight, and two things kept him awake--first, the fact that if he was caught sleeping on duty, Mudi would likely have him killed or at the very least beaten near to death, and second, the Amber-of-Euphoria. He had smoked only a little, of course; the resin kept a man awake and alert in small doses, but anymore than that and mania followed, which was great fun but a bad idea on the job. And ever since Mudi hired him, Aymilyos considered himself something of a professional. Naturally, he still knew how to have a good time, but he was better than the lowlives who lived off of the public dole, trading whatever grain they didn't eat for a little sour wine or just enough amber for one good high. Aymilyos was a salaried man now, and when he was on the job, he had to put aside his whims, and endure the boredom to help keep the burglars from touching the cargoes of a respectable businessman like Mudi.
+
+Plus, he was on outside duty now, guarding the warehouse door, and the Helyopolitan air was pleasant in the evening when it wasn't so choked with the day crowds, just some carts now and again. The only advantage of inside duty was that you could catch a bit of sleep with little risk of being caught. Aymilyos figured that's what Kemnon was doing in there now.
+
+He nodded his head at a patrol of city watchmen passing by the road in-front of him, in-between the warehouse and the harbor; it was another boring night. He heard a sound, like the clamor of metal against brick, coming from nearby, to his left. He picked up his club and grabbed the lantern by the door, and he shined it into the shadows where he heard the sound. Nothing. Then, he dropped his lantern and club, and grabbed at the arm around his throat, trying to pry it off. He felt a hand pushing the back of his head forward as the arm pushed against his neck. It was much stronger than him; he scratched at it, and he even tried to bite at it, but to no avail.
+
+*Oh gods*, he thought, and then he couldn't think or fight anymore; he was going to fall asleep. He hoped that Mudi would not catch him.
+
+\*\*\*
+
+Amnarillaeus waited until the guard's body went limp, and then laid him against the wall. Lira slipped into the lantern light from the left; she carried rope on her shoulder and wore a black mask on her face, as did he. She knocked hard on the door. Another one of Mudi's guards opened. The sleep in his eyes left in a flash when Lira put a dagger to his throat as Amnar opened the door all the way.
+
+"Inside, now," she said, and the guard complied without comment, with his hands raised. Amnar dragged his passed-out companion inside as well, and then he shut the door behind them. On a table amid the crates there was a lit lantern, and by it, one chair, to which Amnar tied the conscious guard. The other guard was just beginning to recover from the choke-hold, letting out a groan, but Lira flipped him onto his back and tied his hands and legs. "Which of these crates has the Silphyon?" she asked.
+
+"I'll not speak one word, cunt," said the guard in the chair, spitting at her.
+
+Lira laughed. "I have all night, and if I find it without your help, then I'll slit your throats." She found two prybars and threw one to Amnarillaeus. She looked at the guard tied to the chair, but he remained silent, and so she shrugged and then began to open crates.
+
+"There's a small office on the second floor," said the guard on the floor. "There's probably an inventory in there somewhere. That's all we know, I swear; we just watch the stuff at night. Please just don't kill us, okay?"
+
+"That's going to cost you, Big Mouth," said the guard in the chair.
+
+"What, why?" replied the other guard. "I spoke under duress!"
+
+"Shut up, both of you," Lira said, and then turned to Amnar, "I'm going to go find it. Watch them." Then she climbed up a ladder and disappeared for a couple of minutes. When she returned, she said, "there's eight crates of Silphyon in the back-left corner, here, on the first floor. Signal for our friend, and let's get started."
+
+Amnarillaeus cracked the warehouse door open; he checked for any passing watchmen, and then whistled. Nereus appeared from an alley pulling a wagon-cart. The three of them spent the next while loading crates onto the cart in-between patrols. 
+
+"Alright, I'll slit their throats real quick and be right back," Lira said.
+
+"Don't you dare," Amnar replied.
+
+"They probably recognized my voice."
+
+Amnar walked past her, into the warehouse. He crouched down by one of the tied-up guards. "Aymilyos son of Tauroton," Amnar said, "I don't believe in killing men unless they give me reason to. I know who you are, where you live who your mother is, okay? If I find out you spoke what I suspect you know...need I elaborate?"
+
+Aymilyos shook his head. 
+
+Amnar then did something similar with the other guard, Kemnon son of Izidor the Baker. Lira seemed satisfied enough with that.
+
+Nereus, Amnar, and Lira then took the crates of silphyon to a nearby apartment which Lira had rented and kept empty, for storage.
+
+After it was all done, Lira met with Amnar and Nereus outside of the apartment building. "You two delivered, and it went down without any problems, so," she said, "I'll deliver on my end. I'll ask Mezkyos about the red diamond tonight."
+
+"And when and where will you tell us what you find out?" asked Nereus.
+
+She thought a moment, and then said, "We'll meet tomorrow in the Palatial Agora, just outside the odeon again, like we did yesterday afternoon. Same time too. Okay?"
+
+Nereus replied, "Tomorrow then." She departed from them.
+
+Nereus waited until she was at some distance, and then he pulled from his satchel an ear trumpet, crafted from a ram's horn. He offered it to Amnar, saying, "Follow her, eavesdrop."
+
+Amnar took the device and nodded. He stuck to the shadows and followed her to Mezkyos' mansion in the Golden Hills district.
+
+\*\*\*
+
+Her face was flushed. She hated him. Lira sat on the window ledge, and she gazed at the stars in the open sky above. There was not one cloud tonight. Like a thousand floating lanterns, held by a thousand angelic sentinels, the stars kept the void from consuming the earth. She saw the gold of the *Nube Diorum*, the great unmoving, unchanging milky cloud--the home of the gods, but not to Filicia, the Lady of Death who reigned from the moon. She heard Mezkyos behind her, sighing with contentment as he finished downing a cup of wine. Lira looked at the filling moon, and she prayed, *Alabaster Virgin, please take him from me*.
+
+"You are beautiful, staring with awe at the above," Mezkyos said. "You are something special, my starlight goddess."
+
+She turned to him and smirked, "Goddess? Feeling poetic?"
+
+"And what if I am," he laughed. He put out his hand, summoning her to the bed again. Lira left the window and took his hand, and she sat on the bed with him. He looked into her eyes, seeking her soul, and she became angry, and hid hers from him. "I love you," he said. He put a finger beneath her chin, and brought their lips together. He was gentle; he was always gentle. Then, again meeting her eyes, he said, "I do not believe in the gods, Lira."
+
+"You believe in what works," she replied, to flatter him.
+
+He smiled at that, and then laid down again, reclining. He traced the small tattoo of a bird on her arm with his finger as he spoke. "I trust what works. I trust money and weapons and smart-thinking. I trust what I can see and what I know. That's what I've built my little empire on. It's what makes men happy...well happy enough anyway--women, comfort, power. But sometimes, I wonder how it's all going to end. I wonder if any part of me will live on after I die. I wonder if anything I do will mean anything tomorrow." He turned to face her. "You are what I believe in, Lira. You're my one eternal thing." He sat still for a moment.
+
+Lira summoned a false smile from within, and it was not easy to do so. She leaned down to him, and gave him another kiss. "I want to see the diamond. Where is it?"
+
+"Stay, I'll go get it." He rose, took a nearby key, and went to a chest at the foot of the bed. He opened it, and took from it a small leather pouch. "Hold out your hand." She did, and Mezkyos emptied the pouch onto her palm. There it was. Like a red flower, an eye, a round face, which looked at her as she looked at it. Calm washed over her, but then she felt ashamed, and with her free hand, she pulled up the sheets to cover her nakedness.
+
+"It's beautiful," she whispered.
+
+"It's just a diamond," Mezkyos said. "But all the same, we need to make sure this reaches Nemon. Whatever it is, it's important to him, and I don't ever want to see that madman angry. You remember what he did to the Galdienese."
+
+And she did. She remembered when the Galdienese refused to submit to Nemon--refused to become *Kleoba*--when he entered the city with his bandit army. She remembered when her first love, Dareon, died fighting when Nemon ordered Mezkyos to war with the Galdienese. She remembered accompanying Mezkyos' men, after they won, as they demanded each Galdienese family relinquish a child of their choice or be slaughtered. 
+
+She remembered delivering the Galdienese children across the Pounosian countryside to the gates of Huporpol, where they would be sacrificed to devils--the first such delivery. She remembered meeting Nemon, who came out to greet her, his pitch-black right eye and blood-spattered skin, and his brilliant smile. It was not a madman's smile, but warm and tender. The same smile that Dareon had shown her many times. 
+
+Lira remembered Nemon touching his blood-covered hand to her cheek, and telling her, "You are mine now. I own you." She had killed the last man who said those words, but when Nemon did, she could not but fall to her knees and behold him. "Mezkyos will fall in love with you, and you must give your body to him, but remember that *you* are mine. What he says, I shall hear from your lips. What he does, I shall see through your eyes," he had said.
+
+The diamond now filled her with sorrow. "Put it away." Mezkyos obeyed at once. She laid down to sleep, facing away from him, and toward the window and the night sky.     
+
+\*\*\*
+
+Aledonus sat at the desk in Nereus' library and study. Shelves of papyrus scrolls and codices on either side of him, he examined a particular shelf labeled as his host's open cases. He had had enough of rest during the day, and silence brought to mind only painful memory. He had arisen in the morning and made prayer and offering to Agapa and Draconus, to his ancestors, and today to Taurus too--that the ox-headed god might illuminate their search for the red diamond. He had eaten breakfast with his companions, his host, his host’s family, and Uli, whom Nereus had aiding his house-servant Ramye with her duties. A scroll unrolled before him, Aledonus stared ahead and recalled the conversation he had had at breakfast.
+
+"What is to be done now?" he had asked Nereus as they ate in the atrium.
+
+"Last night, Amnar and I met with an informant who may just have revealed for us the diamond's whereabouts. At the moment, none of our other leads have borne any fruit," Nereus replied. "No one else seems to have witnessed anything beyond what we already know--that Mezkyos holds the diamond somewhere. Amnar and I will spend today asking around for other possible leads, but for the most part I'll be working on another case."
+
+"And what can I do today, aside from wait?" asked Aledonus.
+
+"Enjoy the city a little perhaps? Play a few board games at a nice tavern, have a chat at the baths, watch a show at the odeon. It is okay to relax some after what you went through, no? Speaking of, how are you holding up?"
+
+"This city is...not easy to rest in," Aledonus replied, half-hiding a frown behind a bite of bread.
+
+"I suppose there's some truth in that, Alé," said Nereus with a sigh. "Perhaps I've become too used to life here. You did handle things well two days ago, with regards to the orphanage, and so, if you wish it, I give you my permission to choose from one of my open cases--nothing involving a dead body--to help me with. Gods know I've always too much to do between the cases and the Brotherhood's needs." He turned to Lucius, "And you keep an eye on him if he decides to take something serious on, but do a better job of it this time. I don't need either of you getting into more trouble, I really don’t." He paused, and then patted Aledonus’ arm. "I am glad to see you beginning to find something vaguely resembling to normalcy again. Restlessness, perhaps that's a good sign, actually. Welcome back to the world of the living."
+
+Aledonus had choked at the sudden remembrance of his loss, and had said nothing more. He preferred not to think about it at all.
+
+Now, he found himself back in the study, in the present moment, examining one of his host’s scrolls. They were full of notes and brief records of events past--a lot of husbands and wives wanting to know if the other had found some new love, stolen cloaks and coin-purses, respectable and paranoid mothers suspecting their respectable daughters of prostituting themselves in secret, and, no less common, more reports of missing children.
+
+Most of these cases, Nereus would pass on to professional colleagues, when he got around to it. The few that remained would probably end up going to Lucius. Aledonus had no interest in investigating petty intrigues, and so he began perusing the theft cases when Ramye entered the study. "Miodomo, a man has arrived and has asked to meet you in the atrium. He gives me the name Lalus and says he is an aide of Procurator Vares."
+
+Aledonus nodded. "Tell him I'll be there shortly."
+
+He put the scrolls back on the shelves and walked through the peristyle surrounding the courtyard garden before entering the atrium. A lanky man in a sleeveless long-tunic of silk, with oiled hair elaborately adorned, sat next to a bowl of figs. His attire had a Lyhevic, and a somewhat feminine, flair. He reclined on a couch by the pool in the center of the atrium. He played with the water with his foot, a lone sandal on the floor, off to the side. "Aledonus Macander?" he asked, without taking his eyes off of the pool. His face was oddly plump and his voice was almost that of a young woman.
+
+"I am he. Do you come about the award ceremony?" said Aledonus. He found this Lalus' manner rude, over familiar and irreverent toward ancient customs of respect between guests and their hosts.
+
+"As a matter of fact, I do."
+
+"Speak then."
+
+Lalus took his foot from the pool and placed it back into the sandal. He faced Aledonus. Despite his colorful apparel and bright smile, his eyes were very still. "Straight to business? Aren't you going to offer to have a drink with me? Tell me a delightful little tale? A joke or two maybe, to lighten the mood? You shouldn't be so rude to a guest; I might be a god you know." He giggled a little at his own joke.
+
+"You are a slave, one who has been pampered too much. And this is not my house, and I am not your host," said Aledonus. "What have you come to tell me?"
+
+Lalus rolled his eyes and pouted his lips. "You're a bore, aren't you? No idea what Vares sees in you. Anyhow, the ceremony is to happen in three days--that is, the sixth day of Early Spring--at three hours past noon. Short notice, I know, but that's how it worked out. And I'm a freedman, manumitted a year ago."
+
+"Then you should act like a free person," Aledonus replied.
+
+Lalus ignored that. "The ceremony will happen on the grand balcony of the gubernatorial palace before an audience gathered in the Square of Zophye. It won't be a long and drawn out affair so don't worry. First, we'll make you look nice, and then Vares will give his little speech, and then he'll introduce you. Governor Flavius will present you with a ceremonial sword of some sort, I don't know quite what. After that, you'll make your speech." He handed Aledonus a papyrus. "It's something nice, written by a very witty slave the province owns--hero's words to uplift the people and all of that. Anyway, after you've made your little speech, you will salute the people and exit, and...that's about it for you. The governor's wife will be hosting a little banquet after, but you'll probably want to be gone before any fun starts, won't you, darling?"
+
+Aledonus read the written speech without comment.
+
+"Any questions?" asked Lalus.
+
+"Is there anything else?"
+
+Lalus rolled his eyes again. "Given your surname, I thought you'd be more fond of the adoration of the mob. This is your chance to slake that Macander vainglory and powerlust, just a little." He smirked. 
+
+"Do you speak with everyone so brazenly?"
+
+"Only the handsome ones," Lalus replied. "Oh relax; I was joking. The Populists, vulgar as they are, made some good points about our beloved Republic. At any rate, report to the governor's palace at no later than noon in three days. Remember that." He stood and stretched, took one last fig, plopped it into his mouth, and approached the front door. "Have a good day," he said, and then, with an exaggerated bow, "Miodomo."
 
 <br>
 
