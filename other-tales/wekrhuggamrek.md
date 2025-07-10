@@ -14,7 +14,7 @@ At a certain point, after years and years of living in his cells, one might accu
 
 And Bawaur always ate slowly, savoring his meals.
 
-These men and women were babes which the villagers who lived beyond the walls of Wëkrhuggamrek would lay at the tower's door, a tribute paid to Bawaur to stay in his abode. Such had been the practice for countless generations. Before that, Bawaur could grow his own men and women, to be raised by the glass-ghosts, for his crop. But that machine had broken down long ago, and Bawaur did not know how to repair it, so he made due with the tribute. However, both the quantity and quality of the crop left him ever-unsatisfied. Sometimes, he would venture forth on moonless nights, and hunt for victims to take into his tower, where he would feast upon them at once. These would be those who had grown strong in real villages, under real sunlight. Their flesh was the most delectable to eat, and their blood had, by far, the sweetest nectar. It was a subtle meal, its flavors so perfectly balanced, so *whole*, in that way that only nature, and never artifice, could produce.
+These men and women were babes which the villagers who lived beyond the walls of Wëkrhuggamrek would lay at the tower's door, a tribute paid to Bawaur to stay in his abode. Such had been the practice for countless generations. Before that, Bawaur could grow his own men and women, to be raised by the glass-ghosts, for his crop. But that machine had broken down long ago, and Bawaur did not know how to repair it, so he made due with the tribute. However, both the quantity and quality of the crop left him ever-unsatisfied. Sometimes, he would venture forth on moonless nights, and hunt for victims to take into his tower, where he would feast upon them at once. These would be those who had grown strong in real villages, under real sunlight. Their flesh was the most delectable to eat, and their blood had, by far, the sweetest nectar. It was a sublime meal, the flavors so perfectly balanced, so *whole*, in that way that only nature, and never artifice, could produce.
 
 The nighttime hunts were risky. At first he only dared do them once every decade, but over the centuries, his yearning drove them to venture forth more frequently. Now, Bawaur hunted twice or thrice per year. Someone caught him on this latest hunt. At first, he thought he would fight, but then he saw that the man who had spotted him was of immense power; his eyes betrayed it. It had been an elderly man. What such man would travel the wood, so far off of the road, alone, on a moonless night?
 
@@ -22,7 +22,7 @@ Bawaur ran, sprinting with his great leg muscles, faster than the fastest slende
 
 It was too late.
 
-The old pilgrim stood in the halls of Wëkrhuggamrek with him. He removed his gray felt cap, that Bawaur might see the dark glint in his eyes well in the strobing lights of his tower. A sword materialized in his hand, made of an translucent alloy, as though forged of the air itself.
+The old pilgrim stood in the halls of Wëkrhuggamrek with him. He removed his gray felt cap, that Bawaur might see the dark glint in his eyes well in the strobing lights of his tower. A sword materialized in his hand, made of a translucent alloy, as though forged of the air itself.
 
 The Philoter knew he would not win this fight. He stood now before a sage of the Hidden Fire. Still, he shot forth his spear-like tail in desperation, aiming for the old man's heart.
 
@@ -30,4 +30,5 @@ With a swipe of his aerosteel blade, cutting clean through chitin and tough musc
 
 "They do not belong to you." This was all the old man spoke before he sprung forward and lopped off the Philoter's head.
 
-With incense and water, the sage blessed the tower, and made it his own. The remaining denizens were put to the sword. The ghosts of the glass, and the spirits of the living metal, were condemned to the outer darkness. To this day, the old man abides within Wëkrhuggamrek.
+With incense and water, the sage blessed the tower, and made it his own. The remaining denizens were put to the sword, save for those who had not yet lived so long that its corruption had utterly consumed them. The ghosts of the glass, and the spirits of the living metal, were condemned to the outer darkness. To this day, the old man abides within Wëkrhuggamrek; it is his tower.
+
