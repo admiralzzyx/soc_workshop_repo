@@ -1175,3 +1175,71 @@ The woman took her brother's hand, and they ascended the stairs of the odeon, to
 
 <br>
 
+## Chapter VI
+05 Early Spring IA129
+
+Before sunrise, Nereus had left the city for the coastal village of Luretyes, some fourteen miles away by road to the west. He had taken his wife and two children, and Uli and Ramye, with him. They would stay at the inn there, and wait for Aledonus, Lucius, and Amnarillaeus. Then, all would depart for the island-city of Gora, where Old Holtarna would welcome them, his house a rare safe haven--an old seaside tower of Ancient Tauromite construction. And then, with the Diamond and Aledonus safe, the Brotherhood would deliberate--on the rescue of Aleanna, on how to respond to the massacre and Naevius' betrayal, on what comes next. First, though, Aledonus had to retrieve it. This is what he had come to Helyopol for. He had to take the Red Diamond from the house of Mezkyos.
+
+The day before, Amnarillaeus had made his preparations amid the festival of Gema. He had bribed one of Mezkyos' house-servants, while she moved about the agora, at the outskirts of Mezkyos' pavilion, dancing and chatting with the other slaves and paupers. Amnar offered her and her friends a platter of food from Ramos' feast--not leftovers, half-eaten and cold, but fresh--and a couple of silver denarii on top of that. In exchange, they sat together on a bench, and she helped him draw a map of the interior of her master's mansion. It was quality food and coin for her, and it came with little risk of discovery, and so she did help him. Later, that night, Amnar, Nereus, Lucius, and Aledonus planned their retrieval in the study of the house of Nereus. Time was short. They slept little that night.
+
+As the darkest hour of the night passed, Nereus and his household departed for the city gates. The other three departed for the house and smithy of Pannanus, who had served in the Macandrian Legion under Amnar, and who sold arms and armor. For friends, like his old centurion, he offered discounted prices.
+
+More hours passed, the sun rose, and then the time came. The three men traveled to the Golden Hills district. Aledonus wore the boiled leather and red cloak of a courier of the Republic of Macandria. He had a satchel strapped across his body, meant for holding papyri, but instead holding a ball-peen hammer and a chisel. He knocked on the reinforced wooden gate to the outer courtyard of the house of Mezkyos. 
+
+Down the dirt path that led to the mansion, in the shade of a tree by a shrine to Agapa, Amnar and Lucius prayed amid the spring morning. They wore the sunhats and cloaks of Pounosian farmers; their cart rested nearby. They watched Alé as the gate opened, and then turned away.
+
+"Who are you?" asked one of the household guards.
+
+"The courier," said Aledonus.
+
+"The courier?"
+
+"From Huporpol."
+
+A man in a clean long-tunic poked his head out from the front door, and then rushed out. He was bald and gaunt, and his ears were pierced. "Please!" he shouted with a sudden enthusiasm. "Come in, come in. My master said you are to be treated as an honored guest." He led Aledonus into the mansion, and then into a parlor, where Mezkyos received guests. The guard closed the gates behind them. A shy slave-girl poured Aledonus wine as the bald steward sat him on a silk-covered couch. He began to speak. "May I offer you--"
+
+"I'm here to pick something up for Nemon. It is best that this is minimally delayed. Where is Mezkyos Ekganta?" Aledonus interrupted.
+
+The steward was taken aback and nervous. "I...shall dispatch a servant at once to fetch him. He is in Old Helyopol--or maybe the Docks district--attending to his business, but he told me he'd come at once upon receiving word of your arrival. It shouldn't take more than...forty minutes in all."
+
+Aledonus picked up the cup of wine and examined it. "I've no need for pampering. Send for Mezkyos at once." He put it down. The steward rushed into another room and shouted at someone. Aledonus could hear hurried footsteps and the opening and closing of the outer courtyard gate. That was their cue.
+
+\*\*\*
+
+A boy in a slave's tunic ran past them. Immediately, Amnar and Lucius took their cart and moved to the gate uphill. When they were close enough, they flung off their brown cloaks and hats, revealing helmets and chainmail armor--neither ideally fitting, but they would do. Lucius removed the tarp covering the inside of their cart. The two of them slung the oval shields within onto their shoulders, and each grabbed a handle of a small, iron-capped battering ram. It wasn't until the first strike against the gate that the guards within even noticed their presence. With Mezkyos out of the house, Amnar expected six household guards, including their commander, within. Only a few more strikes and the gate broke open for them. As they had rehearsed, Lucius and Amnar dropped the ram and readied their shields; they drew the gladii at their sides. Five guardsmen, holding blades of their own, awaited them in the outer courtyard.
+
+"These two got shields and good armor, don't try to be heroic, just hold them back," said one of the guards, an older man with an authoritative voice, the commander. "Yozonelos, go inside and cover us from the second floor. Send a slave out one of the side doors to get the city watch."
+
+Amnar and Lucius slowly marched inside the courtyard. "We're getting in that house, the only question is how many of you are going to die first," taunted Amnar. Several times, he struck his shield with the flat of his sword, as did Lucius. When one of the guards attempted to maneuver so that he might flank the two of them, Amnar or Lucius--whoever was closer--would rush at them and they would hurry back to their original position.
+
+"When they get at the door, we'll surround them at once," said the commander. Then he addressed the two intruders. "Your choice. Come in and die, or back out of here alive. It won't be long before the watch is here in numbers."
+
+At that, Amnar laughed. "Counter-offer: you run off or we kill you one by one." He aimed his blade at Lucius. "To me!" The two came together and rushed one of the guards, who retreated. The commander ordered the others to attack at once, but when Amnar cut the first one down, the rest hesitated to close the distance. Out of the corner of his eye, Lucius saw a guardsman aiming a crossbow at them from a window above. He warned Amnar, and as the bolt was loosed, the two raised their shields. Only its tip pierced the leather and wood of Amnar's shield.
+
+"Men, gather around me," shouted the commander. "When Yozonelos looses the next one, charge them, and do not hesitate lest you die."
+
+Amnar shouted, "Charge!" And then both he and Lucius rushed the commander.
+
+\*\*\*
+
+As he heard the crash of the courtyard gates being forced open, Aledonus downed the wine he had not touched. He shot forth from the couch. He drew his own shortsword, and made for the stairs as per his memory of the map Amnar had shown him. He passed through the inner courtyard, where a panicked servant hid behind the stone well. As he hurried up the stairs, he heard a shout from behind him--a man in a padded armor vest. "Come down here at once thief!" Aledonus finished his climb to the second floor. He hid behind a wall, and heard the guard coming after him. The footsteps stopped just short of the top. "So, you want to dance?" asked the guard.
+
+Aledonus remembered that the red diamond was somewhere in Mezkyos' bedroom, and that was on the other side of this second floor, past the inner courtyard balcony. The guard took the last stair-step, and he met with a spray of wine in his eyes as Aledonus turned the corner, and before he could stumble, Aledonus chopped into his arm and shoved him back down the stairs. Aledonus ran for it, dashing across the balcony. Down below, he could hear the now distant cursing of the guard at the foot of the stairs. "I'll kill you!" 
+
+He entered Mezkyos' bedroom. Inside was another guard, in the midst of reloading a crossbow. "Leave," Aledonus said. And seeing the fresh blood on his clothing, the stained gladius in his hand, the guard dropped the bow and cautiously left the room before running downstairs. Aledonus closed the bedroom door, and pushed a set of drawers in front of it to block it. Aledonus looked around the room. He knew that Mezkyos kept it somewhere in here, but where? He looked about, and he saw two windows, the bed, its pillows, the drawers and the wardrobe, a jewelry box on a stand. *Guide me*, he whispered, and his eyes were drawn, gently tugged, to the chest at the foot of the bed. He had not seen it earlier. He knew that it was within. From his satchel, he readied the hammer and the chisel. He again knelt, and he forced open the lock with a single, firm blow. He opened the chest--papyri and parchments of some import on one side, ingots of silver and bags of gold coin on the other. In the center, there was the small pouch. Its leather had touched it. Aledonus could feel it, to his own surprise. But something was not right. He did not feel the rhythmic beating of a heart, but rather, fast-cooling warmth--a signature, a memory. 
+
+His hand reached out and seized the pouch. He loosened the string on it, and let its contents fall into his left hand, but it was not the Red Diamond. It was just a stone. 
+
+\*\*\*
+
+The guard-commander rushed back into the mansion as Amnar and Lucius charged him. The other guards in the outer courtyard lost heart and fled too. Only one remained, wounded, on the ground. Seeing that the fight had been won, Amnar and Lucius left the courtyard and awaited Aledonus beneath a window in Mezkyos' bedroom. The city watch would soon arrive. Amnar whistled. *Hurry*.
+
+Aledonus climbed out of the window. He hung onto its sill and then dropped into the grass below, outside of the mansion grounds. The three of them hurried to a pond elsewhere in the Golden Hills district, where they had left another cart, by a gardener's shed. They cleaned hurriedly, as best they could, in the water. And in the shed, they donned fresh attire, taking on again the guise of farmers. 
+
+"It was not in there," Aledonus said, as he stuffed what he had earlier worn into a black cloth sack. "It had been, in the chest, just as you conjectured. But in the pouch which had held it, was a stone instead."
+
+And Amnar knew then who had taken it. All the same, time was precious, and they could no longer stay in Helyopol, and so the three of them made for the inn at Luretyes, and exited the City of the Sun.
+
+<br>
+
+
