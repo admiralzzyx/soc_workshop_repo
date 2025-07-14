@@ -1238,7 +1238,162 @@ Aledonus climbed out of the window. He hung onto its sill and then dropped into 
 
 "It was not in there," Aledonus said, as he stuffed what he had earlier worn into a black cloth sack. "It had been, in the chest, just as you conjectured. But in the pouch which had held it, was a stone instead."
 
-And Amnar knew then who had taken it. All the same, time was precious, and they could no longer stay in Helyopol, and so the three of them made for the inn at Luretyes, and exited the City of the Sun.
+And Amnar knew then who had taken it. All the same, time was precious, and so the three of them made for the inn at Luretyes, and exited the City of the Sun.
+
+<br>
+
+## Chapter VII
+05 Early Spring 
+
+"On the highway north of Helyopol, where the road touched the coast, there was an inn built many centuries ago by a fisherman and his wife. In those early days, it was just a house, but many passed by it, and they were hungry and tired. This fisherman had himself once been a traveler, and he knew what it was to be weary. And he and his wife feared the gods. So, this fisherman and his wife refused no one. He shared his catch until it was no more. She shared the bread she baked until she had no flour left. They shared their beds, and then the spaces on their floor, until none remained.
+
+"Among their many visitors, there was one whose face had been scarred by having survived the Red Death; he wore always a mask and hood. He arrived on a moonless night amid a storm. The traveler knocked upon the fisherman’s door, and the fisherman answered. 'Please,' said the traveler, 'I need shelter from this storm. I need food, for I have not eaten in many days. And I have heard that you turn away no man in need.'
+
+"The fisherman had no room in his house for another guest, save his own bedroll. He had no food in his house left, save his own meager supper of fish-sauce and bread. Yet these he offered to his guest, and he endured the dark night and the storm, hungry. When the morning at last arrived, the masked traveler came to him and pulled back his hood. His mask was golden, his clothing majestic; he was the god Taulus, of trust and fair dealings, and thus the god of true commerce. He said, 'I give you my blessing, and my wealth will come upon you mortal, for you have treated me well with no regard for yourself. With the gold of heaven, build here a great inn, that no traveler be turned away, a sanctuary for the weary and a home for the generous.'
+
+"It was thus that, six hundred years ago, this inn in Luretyes, the *Fisher’s House*, was built," said Nereus, for Uli had asked where they were.
+
+Together with his household--his wife, Debye, and his son and daughter, Caius and Debina, and his house-servant Ramye, and Uli too--he sat at a large table in the common room of the Fisher’s House. It was mid-afternoon. His friends sat there too this evening--his nephew Lucius, and Amnar and Aledonus Macander. Like that night six centuries prior, there was a storm outside.
+
+"I pray the storm subside soon," said Debina.
+
+"As do I," said Nereus. "But I do not think it will. No fisherman will take us anywhere in this. So, after we eat, we must depart on foot for the port of Aythô, and there await calmer skies, and take the first ship destined for Gora. I apologize. I fear greatly that Mezkyos may pursue us, but if we are careful, soon we will all be safe. I promise."
+
+Debye did not respond. She hadn't touched the bowl of stew before her. In leaving her lifelong home behind, in marking herself and her children as Kleoba targets, she had no words to share--only a flinch, a quick and half-hidden scowl, when Nereus tried to comfort her by taking her hand.
+
+It was at this that Aledonus spoke. "I am going back to Helyopol."
+
+Nereus responded only by looking at him.
+
+"Lira took the Red Diamond, and I have no doubt she means to deal for it. So, I will deal."
+
+"You could die. You probably will die," Nereus said.
+
+"Take your family to safety, Master Nereus, and then relay to Grandmaster Vitu my order, as Protector of the Brotherhood of the Forgotten Heart: come to Helyopol in force."
+
+"You mean to seize the city?"
+
+"I do."
+
+"Madness, Alé. Abandon this notion. Come with me to Gora, join the Brotherhood masters in their deliberations. We will reach out to this Lira, and meet her on neutral ground, pay whatever ransom she seeks for the Heart's return."
+
+But Aledonus shook his head. "Mother Vorena said it, and you know it besides. The Triad sends children by the hundreds to Nemon. Orphans, urchins, sons and daughters, both wanted and unwanted by their parents. I know what they face in Huporpol. I cannot permit it."
+
+"As do I, but I repeat, you will surely die." Nereus' nostrils flared.
+
+"It is his duty," Lucius said.
+
+Debye did not look up at anyone, but she interrupted, "A curse on you, Aledonus. Has not your *duty* done enough? Was it not enough to take me from home, never to return. To make my son and my daughter into prey? I am sorry that you lost your family, but must you lose mine too?"
+
+"Quiet, both of you!" Nereus shot at his apprentice, and then his wife. Then he spoke again to Aledonus. "Why are you so eager to throw your life away?"
+
+"I'm sorry, Debye," said Aledonus. "If you must hate me, I understand. You’ve been kind to me, and I wish none of this had happened." She would not meet his eyes and did not reply. He turned to Nereus "I ask that you relay my order, and help me just one more time, though you've done more than enough for me already, my friend, and you've honored my father's name."
+
+"Alé," Nereus said, "what do you imagine will happen? That you will shout your name before the people and they will accept you as their prince?"
+
+"I'm not running away again."
+
+"You won't save one child if you're dead, boy. What is your plan?!"
+
+"I will go with him, and protect him," Amnar said. "I have a few friends in the city. We will hide, and move covertly. At the very least, we must secure the Heart as soon as possible."
+
+"I will go as well, and help. I know the city better than both of them," Lucius said.
+
+Nereus put his face in his hands and groaned. "What madness has overcome you all?"
+
+Amnar put his hand on Nereus' shoulder, and he stood. "Come with me," he said. The two of them walked to a private corner in the inn, a shadowed nook, far from the hearth. Amnar spoke. "The madness of hope, my old friend. Do you remember what it was like? When we were much younger, and we dreamt of righting wrongs and giving our lives over to the good fight? When our faith enflamed us?" Nereus looked at Amnar; he was listening. "You love your nephew, and you love Alé, and so I would remind you of your faith. You too have heard the words of Old Holtarna--the time is at hand. Things will not be for our children as they were for us, for soon the long-forgotten will be seen again. Now is not the time to cling to this passing life, but to summon forth courage. What good would it be to preserve Alé's life another while and yet deny him his destiny?"
+
+"You and your prophecies. You believe him to be the Promised Prince?"
+
+"I do. But consider our situation pragmatically. We do not know how long Lira Serva Nedui will possess the Red Diamond. We must finish what we came to Helyopol for."
+
+"Aledonus means to do more. He means to seize power in Helyopol."
+
+"With the aid of the Brotherhood, that is not so impossible. And Aledonus is Macander, heir of Hupatos the Conqueror. He has a claim on the city."
+
+"A claim based in remote history, and one of absolutely no importance to the Optimates now in power over the Republic. Even if we were to back Aledonus and seize Helyopol, and that is not a small 'if', we would quickly be a city under siege. Whoever is made to be the new doxe will not hesitate to send the Legion to Poenica."
+
+"No matter where the Brotherhood goes--the Daebariae, Gora, Helyopol--we will be under siege. They slaughtered the Macandri. What do you expect they intend for us?" 
+
+Nereus did not have ready a response to this, for he was afraid because he understood it was true. "We have no choice but to fight. To fight a war we will almost certainly lose." He stared into the hearth-flame as he spoke.
+
+"Should we not then act boldly?" Amnar asked.
+
+"I do not know if Vitu will see it thus. He will want to negotiate with the Optimates. Or flee to some far off land, Karumpei or Angwor."
+
+"Aledonus is the head of the House of Macander, Protector of our Brotherhood. We must obey him. The Grandmaster will not betray his duty."
+
+But Nereus thought of his family, and he considered fleeing with them, adopting new names in some small city, living in peace. He loved his wife. He loved his children. "They will hunt me down to the end of my days, won't they, Amnar? Even if I should hide in distant Angwor myself..."
+
+"Both of us. If we flee, Zarekos and his Manus Ascondito will hunt. If we treat, they will use any truce to lay an ambush against us. If we fight, we will honor the gods, and we will see Arcadia when our lives are concluded, whether in victory or in defeat."
+
+"Amnar, guard Alé, and guard my nephew, with your life."
+
+"I will. I swear it."
+
+"Then...I will make for Aythô, and from there to Gora." He spoke, formulating his plan aloud. "There, I will entrust my family to Holtarna's protection, and I will sail to Aestia, and I will relay Aledonus' order." He turned to face his friend, face half-shrouded in the dark. "Amnar...pray that Dread not seize hold of me."
+
+"It will not. We know fear, but we are not cowards, for our hearts do not belong to the world, and the world is passing away."
+
+Nereus and Amnar returned to the table, and Nereus put his thumb to Aledonus' forehead and traced the shape of a diamond. He closed his eyes and he prayed, "May Draconus give you strength. May Heror shield you. May Zophye counsel you, and Vitus be your example. May Agapa console you, and Almius and Helena watch over you. As a master and priest of the Brotherhood of the Forgotten Heart, I give you my blessing, Aledonus Macander." He opened his eyes and touched Lucius' head similarly. "And I give you my blessing, in the name of the twelve god-archons, Lucius Raquilus." He paused, to let the sacred moment pass. "I will speak with the Brotherhood, and support you however I might."
+
+Few further words were shared as all finished their food. Then, all stood and prepared their bags and cloaks. Nereus left to give the innkeeper some coin for the meal. Aledonus addressed Debye, who was at the doorway, leaving the inn, once more. "I promise you, you will see home again." She met his eyes, and walked away.
+
+\*\*\*
+
+In his office, above the House of Delight, Mezkyos slammed a dagger into his desk. "I want those sons of whores dead!" he yelled at his lieutenants, all present--Mateus and Bopor, Naxos and Galagos, and Lira. For a moment, only the rain and howling wind outside, could be heard. "Gods-damnit! I want to hear ideas," Mezkyos continued. He struggled in pulling the dagger out of the teak, and then pointed it at Galagos.  
+
+"We know they went north. I could gather my men right now," Galagos said, "we could check every hamlet and inn between Helyopol and Aythô, bringing one of your house-guards to identify them. My men and I could kill these fools quick and dirty and loud, send a message to all: don't fuck with Mezkyos."
+
+"Don't forget about the diamond," said Mateus.
+
+"Yes, yes. I'll retrieve that too," said Galagos with a laugh.
+
+Mezkyos frantically nodded. He put the dagger down and grabbed a cup of wine from his desk, drinking from it greedily. Some spilled from his lips and onto his tunic in his eagerness. "Yes. Go do that, at once. Naxos, back him up. If you can, Galagos, find out who they are. I want their families dead too, if they have any."
+
+"Wait," said Lira. "I know who did this."
+
+"Then tell me!" said Mezkyos.
+
+"Nereus Balbus, the investigator, and his friend, Amnarillaeus. They had been asking me about the red diamond. I told them to fuck off, but they must've found out from Mikhô, and pieced together where you were stashing it."
+
+Bopor nodded at that. "Mikhô was a nosy rat. Good riddance."
+
+Mezkyos said, "Well do you have any idea where Nereus and this Amnarillaeus are, Lira?"
+
+Lira replied, "We need the diamond more than we need them dead...for now that is. By the time Galagos has gathered the men needed to have a chance at taking them down, maybe they're on a ship to who knows where. I wouldn't bet on that. Maybe they've already handed the thing off. Give me a horse and allow me, alone, to find them. I know what they want."
+
+"Which is?" asked Mezkyos.
+
+"Gold. It's a blood-red diamond the size of a fig, Mezkyos. Why else would they steal it? Let me buy it back from them. Then, we can hunt them. Hell, maybe I can convince them to walk into an ambush."
+
+Galagos blasphemed Agapa and then laughed. "What are you afraid of blood or something, little girl? Mezkyos, let me handle this."
+
+"Do you think Nemon is going to care if we spill blood but don't have the diamond to show for it? He'll have you killed, Mezkyos," Lira said.
+
+Mezkyos had sat behind his desk. He ran his hands through oiled hair, pulling it back. His eyes fixated on rainwater dripping onto the floor behind his lieutenants, from a leak in his ceiling. It was a black vein creeping from an unadorned corner, an upside-down river delivering the storm without into his office, drop by drop. "Galagos, Naxos, my orders remain," he said. "Lira, you will have your horse. Whoever reaches this Nereus and Amnarillaeus first will do it their way. No more talk. Go."
+
+\*\*\*
+
+The lower heaven poured itself upon the land and the road. On their horses, which Nereus had prepared for them the night before, Amnar, Lucius, and Aledonus followed the road south, returning to Helyopol. In the rain, few traveled the roads--only those, like them, with a sense of urgency. One such rider, a woman in a leather cloak, passed them by, her horse moving at a gallop. Then, she turned around. Through the rain and wind, she shouted, "Amnarillaeus!"
+
+He recognized the voice which called his name. "Stay behind me and be prepared to fight or run," he said to Lucius and Aledonus. Then he turned his steed around to face the woman. "We were just looking for you, Serva Nedui!"
+
+"We should talk," she said. She trotted toward him, but stopped before she came close enough to threaten him. "I want to sell you something."
+
+"How much?" said Amnar.
+
+"More than you're carrying on your belt."
+
+"I'm not a wealthy man."
+
+"The one who killed Selena is." Lira looked at Aledonus, his eyes hidden in the shadow of his hood.
+
+"We will be staying at the Anax Krastor Inn. If you wish to talk, let us talk there," Amnar said, no longer shouting, but trotting past Lira.
+
+"Wait," she said, "Some of Mezkyos' men, under Galagos, are searching for you, further down the road. They have orders to kill you, unless I should find you first. I must come with you back into the city."
+
+Amnar laughed. "Thank you for the warning, but I think we shall go by another way. And if you follow us, Lira...I will kill you." He motioned to Aledonus and Lucius, and they continued on their journey.
 
 <br>
 
