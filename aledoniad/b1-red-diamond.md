@@ -1397,4 +1397,39 @@ Amnar laughed. "Thank you for the warning, but I think we shall go by another wa
 
 <br>
 
+## Chapter VIII
+06 Early Spring IA129
+
+The storm had cleared. Bright-colored butterflies fluttered about the palatial gardens, and the song-birds sang from its trees. The seagulls circled around the thousand year-old Citadel-Palace of Heror. The sun shined against its great dome, the Dome of Theraos, which had been added many centuries later, atop the flat and rectangular roof, to mark the dawn of a new era. The new era did not last long. The crowds were gathered below, in the Square of Zophye, stony ground dotted with puddles. Before them, on a grand balcony, Governor Flavius Valerius and his wife, and a handful of ceremonial guards, stood silent. Just beyond the railing, on a platform of its own high above the people, a marble statue of Doxe Almius stood too. And the people honored his image.
+
+The handsome Vares emerged onto the balcony, and he took his place behind a podium, and he addressed the masses, speaking the Pounosian language. "I tell you, good people of Pounos, of the City of the Sun, my dear friends, that those who speak words of dread have been made fools of today. Feel the warmth of the sun on your faces. The gray clouds and downpour belongs to yesterday, see how Foscionus moves the winds that we might know, there is no need to worry. The gods are saying to men, 'Be merry!' It is you, the common man, whom I am proud to humbly serve, who has defeated his enemy today. It is you, the common man, before whom evil trembles. And so, in the name of the Macandrian Republic, please, allow me to offer you my sincere congratulations.
+
+"Five days ago, the sister-priestess of Agapa called Selena was discovered by a simple investigator's assistant to have been betraying the very children--orphans who had already suffered so much in these dark times--to whom she was entrusted. This brave and yet humble man, having no other recourse, ended her life to defend those children--our children. Indeed, justice happened. But some yet ask how evil had hidden so well in our midst, within kind and sweet Selena. I tell you, my friends, that she carried a great anguish in her heart, and so let us not go mad with anger, but have compassion for her too. The very same poisonous anger which led her to do such evil things cannot be allowed to seep into our own hearts. Do not dwell then on what belongs to yesterday, but instead rejoice and hold your children tight, for the tragedy has passed." He motioned to the blue skies above.
+
+"In his celebration of your endurance, people of Helyopol, the governor has decreed that at his expense the grain dole will be doubled and market taxes on wine will be lifted for the next three days." The crowds cheered at that, and he smiled gently, glowing, as their adulation washed over him. After a moment, he lifted his hands, asking them in a gesture to let him speak again. "And now, I introduce to you, the very hero who emerged from amongst you, who exposed and stopped Selena--*Aledonos ek Helyopoli*."
+
+\*\*\*
+
+Aledonus was alone in a dressing room within the palace. Racks of various outfits, each meant to display different images to the people who crowded into Zophye's square from time to time--the togas of the dutiful statesman, the armor of a loyal officer, the conservative stolae of virtuous Macandrian matrons. It was a far cry from the silk tunics and vainglorious dress he had seen the various dignitaries in the palace wearing on his way in. Lalus had handed Aledonus a brown and rough-spun woolen tunic--common among the city's working poor. He had also given Aledonus, days before, a short speech, scrawled onto a piece of papyrus.
+
+"Put this on, go out there, receive the sword from Governor Flavius with your eyes on the ground...remember, you're overwhelmed with honor at this...and then confidently deliver the words we've prepared for you," Lalus had told him. The speech was a few words of gratitude toward the governor, Vares, and the people. It spoke of doing what felt right, and then a few closing words about unity and hope. It was well-written, but typical for Macandrian orators of recent years, more of the rhetoric appealing to the commons, employed by both Optimate and Populist.
+
+Aledonus placed both the common tunic and the speech on a table in the room. He searched the racks and wardrobes until, hidden away in a small drawer, he found the traditional purple-lined toga of the highborn of Aestia, the heartland of the Macandrian Republic. Its color, a mix of violet and blood-red, was the secretion of a rare sea-snail which lived only in the waters surrounding the city of Prista, a dye exported from one location to all the world. In the ancient and bygone days of the early Aestian republics, it was a capital crime for a common-born citizen, no matter how wealthy, to wear the hue.
+
+Over a simple but fine woolen tunic, Aledonus donned the toga. Then Lalus knocked on the dressing room door. "It's almost time. Please tell me you're ready."
+
+"I am," Aledonus replied. He opened the door. Lalus looked upon him with exaggerated horror.
+
+"Um...what do you think you're doing?"
+
+Vares was ending his speech. Aledonus walked by Lalus, ignoring him, and the palace guard let him onto the balcony when the procurator spoke his name aloud.
+
+Governor Flavius and his wife looked upon him bemused. Vares turned around, and he became suddenly pale. The governor guided Aledonus to the center of the balcony, to the podium there, and handed him an ivory-gripped gladius. Its blade was etched with his name on one side in Aestian letters, and on the other side with Pounosian letters which spelled: *Protector of Helyopol*. Aledonus bowed his head. The governor spoke a brief word of congratulations. He touched Aledonus' shoulder, and then returned to his wife's side.
+
+The crowd anticipated his words in silence. He could hear the birds singing. "I am Aledonus Macander," he began. "I am the son of the late Almius Macander, your doxe." Indeed, he resembled the statue just below. He cleared his throat. "Innocent blood has been shed. Do not be merry. Be ashamed." He paused, the audience looked at each other, and he could see their lips moving as they whispered. He saw a songbird perch, before him, on the balcony rails, and he spoke more loudly. "To the fathers who did not teach and protect, but who fled into the brothels, who gambled and fornicated and drank...to the mothers who lost themselves in song and dance, and who sold their children to purchase intoxication...to the criminals who rule through vice and fear...to the statesmen who lie, and think themselves clever because they are two-faced...innocent blood is on your hands.
+
+"Divine chastisement approaches. I come to you, the sacred blood of Macander, bearing a message from Heaven. Not one more child is to be taken to Nemon to be tormented and butchered and sacrificed to the darkness. The little ones will not be forgotten, and I will bring to light the crimes of those who have snatched them away in the night. I am speaking of the Triad men behind the kidnapping, transporting, and support of these crimes against your children. This will stop, and they will answer for what they've done. I swear it."
+
+He turned around, and saw a furious Vares, flanked on each side by a guard. "Get out of *my* palace you gods-damned imbecile." Aledonus did so, escorted by one of the guardsmen. He heard the crowd behind him laughing hysterically. He heard them jeer *Hail! The Hero of Helyopol!* amid their laughter. They did not stop for a long time.
+
 
