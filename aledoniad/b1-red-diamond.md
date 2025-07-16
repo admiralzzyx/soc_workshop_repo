@@ -1387,7 +1387,7 @@ He recognized the voice which called his name. "Stay behind me and be prepared t
 
 "I'm not a wealthy man."
 
-"The one who killed Selena is." Lira looked at Aledonus, his eyes hidden in the shadow of his hood.
+"Your Brotherhood has money." Lira noticed Aledonus then, his eyes hidden in the shadow of his hood.
 
 "We will be staying at the Anax Krastor Inn. If you wish to talk, let us talk there," Amnar said, no longer shouting, but trotting past Lira.
 
