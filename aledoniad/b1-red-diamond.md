@@ -418,7 +418,7 @@ The tavernkeeper stared at the pouch, then said, "Of course, my friends. Please,
 
 "And I know that you know that I am hardly a charitable man," replied Mikhô.
 
-"Which is precisely why I won't give you a single copper asarius until I know the information you hold is valuable to me."
+"Which is precisely why I won't give you a single copper pencus until I know the information you hold is valuable to me."
 
 "Coin first, then I share."
 

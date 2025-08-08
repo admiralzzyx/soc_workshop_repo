@@ -374,5 +374,334 @@ Bopor hesitated, clenching and unclenching his fists, breathing and sobbing and 
 
 His countenace both disgusted and bemused, Aledonus removed his hands, empty, from his toga, and left. 
 
+\*\*\*
+
+Mezkyos was tense. Lira sat in the walled garden behind his mansion. She had been sunbathing, and now she picked at a salad prepared from its produce. He watched her from a balcony, hesitating to confront her. He downed the cup of wine in his hand, his grip almost bending the pewter. Ilicia's man had just informed him. Lira stole from Mudi.
+
+The day was clear and sunny, but very still. Lira was exhausted, and numb, after the night before. She did not sleep, and had taken a carriage to the Golden Hills District at dawn, and in Mezkyos' house she had slept all morning. She woke up with a splitting headache, and cured it with more wine. There was some moment of joy she recalled from the night before, attaining it and then losing it. But she could not recapture it, not even for a moment, no matter how hard she tried. She could not recall the object of her bygone joy. 
+
+She sighed in the garden.
+
+"Mudi has threatened to break the Kleoba Peace, Lira," Mezkyos said, now suddenly before her. He could barely contain his anger, his face flushed red. Lira could not care less for his worries, and she remained silent, shading her face from the sun with her hand. "He wants me to hand you over to him," he continued.
+
+"Okay," she replied.
+
+Mezkyos stood up and knocked his chair over with his hand. "Did you steal his silphyon Lira!?"
+
+She looked at him, bags under her eyes, and gave him a disdainful smile. "No."
+
+He struck her, and she fell out of her chair. She hurried to her feet, and she laughed at him. He had forgotten to remove his ring, and she bled from an eye. Mezkyos froze. He sunk to his knees and took her hand, and begged her forgiveness. "I'm so sorry, Lira. I'm going mad with worry."
+
+She pulled her hand away. How she loathed this man, this most pathetic of captors. All her life she had been a slave, but none were so disgustingly stupid. How she wanted to spit on his face, to mock his manhood, to slit his throat and laugh as he died, knowing he had been betrayed.
+
+Then, she remembered herself, and knew that she still had to play her part. She breathed deep, and instantly changed her expression, and she knelt and threw herself in his embrace.
+
+"I don't know what we should do," Mezkyos said.
+
+Lira rested her chin on his shoulder. "I will deal with Mudi," she said. "*We* will be okay."
+
 <br>
 
+## Chapter XI
+11 Early Spring IA129
+
+Purbakos awoke but did not open his eyes. He could feel the slivers of light, entering through the closed shutters. He could see them through his eyelids. He wished to sleep longer, but the light would not let him rest. Half-asleep and half-awake, he wrestled against the light, and in the end, it won. His eyes opened, and he arose, having, through grit teeth, accepted the new day.
+
+First thing, he drank some sour wine, and drank deeply. As he wiped his beard on his forearm, he spotted the sketch--charcoal on vellum--two naked women. His eyes scanned their bodies, and then focused on a face, one face. He stared for a long moment. She was a street actress he had seen. They posed for these drawings, to earn extra coin. A man who knew how to sketch a woman could make a lot of silver. He need not even be that good at it, as long as he could draw a smooth curve, but if he were good at it, he could make even more silver. The actress was Valiska. And she was beautiful. 
+
+Old wine stained his unmade bedsheets. He imagined her smiling at him. The floor was littered with rags and papyrus scraps. She held his hand to her cheek. A drained cup stuck to his table by honey, spilled weeks ago. He saw her holding his son in her arms. He smelled of sweat, and sour. She smelled of flowers.
+
+Purbakos washed with a pitcher and bowl of water. He would need to refill it again before nightfall. Then, he put on his tunic and belt, and over it, a leather-encased vest of padded linen armor. He grabbed the sheathed, curved blade of the *sica* and secured it to his side. Then he left his third-floor apartment for the communal latrine.
+
+After, he made his way through Helyopol's streets to a tavern called the *Sorrowful Satyr*, one of over two dozen owned by Mezkyos Ekganta. It was here that he would meet his crew and, perhaps, Bopor, their wrangler. It was a simple establishment, a hole in the wall, and far smaller than the House of Delight; men came here not for entertainment, nor for women, nor for good food. They came here to drink--some alone, others not--and to not be at home.
+
+The tavernkeep and cook present was a plump girl, just shy of thirty, named Megalye. She wasn't pretty (except in her eyes), but she wasn’t ugly either. Purbakos had once been with her. She had even half-jokingly spoken of marriage with him, but she was now with Amos--the leader of his crew, and his childhood friend.
+
+Bopor *was* here. He sat at a table in the middle of the tavern, holding a cup of ice to his head. His face was red and tired. He had sobbed and drank--both wine and moonmilk--the night before. He had not slept much if at all. Bopor sighed, closing his eyes, and then motioned for Amos, who had also just entered the tavern, to come to him. 
+
+On a normal day of business, Bopor wouldn’t even show up. On such a day, in the morning, the crew--four enforcers in all--would receive that day's various shopkeepers and landlords who owed Mezkyos money, and would take their denarii, to be delivered to Bopor before sunset. Otherwise, they would sit about, drinking and playing cards and chattering, ensuring that the tavern's supply of food, drink, moonmilk, and amber-of-euphoria flowed without incident. Further, if Mezkyos or Bopor needed anything of them, their location would be known.
+
+Purbakos sat at the corner table with the two other men of his crew--Vulpus and Nelos. The two of them shared a haunch of roasted meat for breakfast, cutting off morsels with their daggers, dipping them into some thick brown sauce. They invited Purbakos to eat with them, and he did.
+
+Having finished speaking with Bopor, Amos approached the table. He placed a knapsack on it. It landed with a thud, louder than expected. As he drew his own knife, and began cutting some meat for himself, he spoke to his crew, "That, boys, is Mezkyos' money. Bopor wants us to buy amber from some sailors, and make sure it gets to the warehouse."
+
+"Where at?" asked Nelos.
+
+"Where the fuck do you think are sailors gonna be at?" replied Amos, plopping a morsel into his mouth.
+
+Nelos casually extended his middle finger. It was a fairly typical job, part of ensuring the distribution of the lifeblood of the city, amber-of-euphoria, to where it was needed--everywhere, from mansions to tenements. Food sustained the body, but the amber enlivened the spirit.
+
+The crew walked to the docks, meeting with Gaius the Thinker (and a team of strong slaves and a wagon-cart) on the way. It was Gaius who would actually make the purchase on behalf of the House of Delight this time. Purbakos and his companions served merely as security and, if need be, extra labor. 
+
+They found the Tainsic merchants concluding, with various pleasantries, their dealings with the provincial customs officials--namely, bribery. Amber was perfectly legal...once it was within the city of Helyopol or within the province of Poenica, but the Macandrian Senate had outlawed its *trade* nearly a hundred and thirty years ago, at the Republic’s inception. 
+
+The merchants, recognizing Gaius with a grin, hailed him, and the two parties worked out the details of the transaction with each other. Purbakos was surprised to learn Gaius spoke the Tainsic language. He seemed to know every language. Meanwhile, the House of the Delight enforcers and the Tainsic sailors stared attentively at each other, hands resting on their weapons. 
+
+Purbakos had been told to carry the knapsack, and he handed it to Gaius when asked. One at a time, Gaius stacked the two electrum ingots onto the barrel which he and the merchants had used as a makeshift table for paperwork. One of the merchants tested the authenticity of both ingots, and, when finished, nodded to one of the others, who offered Gaius his hand. Gaius took it, and they shook. He then laughed insincerely, but cordially, at some quip one of the Tainsmen made, and then he thanked each of them. 
+
+As both parties walked away, and the sailors and strong slaves began loading crates of amber onto the wagon-cart, Gaius spoke to Purbakos and his crew. "It went well; you boys didn't fuck it up. I'll make sure to let Mezkyos know."
+
+"You think Mezkyos will care if we take a rock of amber?" asked Amos as Gaius attempted to leave them.
+
+"Don’t take any unless you’re going to pay for it," Gaius replied.
+
+"Come on, brother, we’ve been loyal to Mezkyos; just one rock."
+
+Gaius turned around and looked Amos in the eyes, his own remaining dispassionate and still, "I am not your brother."
+
+"Well, fuck you too then," scoffed Amos.
+
+"Mezkyos is watching you," continued Gaius, "Don't forget that. He is always watching. Now, have a nice afternoon, gentlemen." Then, he departed.
+
+Amos jerked two fingers upward, sharply, at the accountant’s back. He turned back to his crew, showing them a face paralyzed with rage. But then Amos relaxed and laughed, saying, "Fucking Gaius, right?"
+
+His crew laughed with him, and when no one--save Purbakos--was watching, he snatched a rock anyway, slipping into his tunic.
+
+\*\*\*
+
+In the latter half of the afternoon, the rest of his crew napped in the Sorrowful Satyr. Purbakos nested a half-drained cup of warm beer in his two hands. He sat at the bar rather than the usual corner table, speaking with Megalye, mostly making wry observations as she gossiped about people he did not know well, and shared little stories about her life of late. She laughed at almost every comment he made. 
+
+As they conversed, a boy rushed into the tavern. "I got a message from Bopor for you guys," he said loud, scanning the room, his eyes settling on Purbakos. The other enforcers of Amos' crew reluctantly awoke. 
+
+"This better be important, Sticks" said Amos through a yawn.
+
+"Bopor said you gotta meet with Stelye. One of her actresses got killed," Sticks said.
+
+Purbakos felt his heart freeze. *Valiska*. He then calmed down, reminding himself he didn’t even know the girl; he had just seen her perform a few times and owned some sketch of her. Still though, it would be sad if she were dead. Life in the city was bleak enough without another dead girl.
+
+Once again, the crew took to the streets. Twice in a day was not unusual. Dead actresses and dead whores were not really that unusual either. Actually investigating these deaths, however, was. Stelye’s father, before dying an old man some months prior, had been a friend and a client of Mezkyos, and Mezkyos found it prudent to look after his friends and clients. Even though it was silver that ruled Helyopol, the exchange of favors remained an important secondary currency, at least among those who did more than just get by on the dole.
+
+After several minutes of walking, they entered the common courtyard of an insula, passing through an arched tunnel. A wooden stage had been set up there, along with cheap chairs scattered chaotically throughout, and the guests wore Aestian fashions--togas and finer stolae, chattering at a subdued volume. The common garden lining the edges of the courtyard was unkempt and full of weeds, with insects dancing about them in the waning afternoon sun. The fountain in its center, from which the residents drew water, however, continued to flow and was in good condition. Purbakos spotted Valiska sitting on the edge of the stage alone, and he felt his shoulders relax and his heart calm.
+
+"Lady Stelye, I have come on behalf of Mezkyos. Whatever it is that troubles you, I am here. Tell me: what happened?" spoke Amos, though she was not a noblewoman. He eyed her up and down, for she was beautiful, but as he did so, he nodded with much seriousness, to let her know he was listening. 
+
+"Oh, Amos. I am distraught, but it truly is a comfort to know you are the one Mezkyos chose."
+
+"'Tis an honor to be of service." With a hand on his chest, Amos half-bowed.
+
+"Our troupe was hired to do a celebration performance," she continued. "Our clients' brother had just finished his time in the Legion and they wanted to welcome him back with something special, something...raunchy. I brought out my most graceful girls, and we set up with stage here, and they danced and performed *Nestor and Izikye and the Cyclops III*. It's one of the *Nymph Island* comedies. Anyway, after, some of the actresses and actors did what they normally do and mingled with the audience. Some took tips.
+
+"Well, one of my stars, a darling, sweet girl, Augusta, she was taking a tip from one of the brothers. I didn’t know anything was wrong until Valiska told me about what happened. He almost kill Augusta!" 
+
+Purbakos had been listening, glancing at Valiska throughout. He then asked Stelye, "Do you know this brother’s name?"
+
+She was taken aback by his butting-in, but shook her head and answered Purbakos. "I..." she said, "I actually don’t remember." She waved her hand at Valiska, calling her over. Valiska sighed and pushed herself off of the stage and onto her feet, and came up to the crew. Stelye asked her, "What was the name of the brother that beat on Augusta?"
+
+"Umm...Garrus, I think," she replied with an inflection better suited for asking than answering a question. Her accent, like her name, was Vintyric. "Is she going to be okay?"
+
+"Theyomnon is tending her," Stelye said. "She is fighting for her life. Pray, darling, pray. But first, tell these gentlemen everything."
+
+Valiska smiled at Purbakos when she looked at him. Perhaps she did remember him. Then, she continued, but with sorrow on her voice. "He actually tipped *both* me and Augusta, and we went to his apartment to have some drinks and some smoke. At first we had the normal kind of fun. Augusta thought he was cute. I...not as much, but I was nice. Well, this Garrus man, he wanted to do something with me that, well, that I don't do, and Augusta told him--we are not whores; we are actresses. I’m an artist. Then he laugh at us, and Augusta started mocking him, and I say stop, but she say more things in Aestian I think. Garrus did not like what she was saying. He was angry, and Augusta didn't stop, and then, all of a sudden, he just started beating on Augusta. He was strong. I was so scared I couldn’t move. He beat on her until she did not move anymore. Then, he gathered some money, and ran."
+
+Amos said, "Well then, I guess we have our mark. Any idea where he went off to?"
+
+"Not really. I'm so useless!" said Valiska, her eyes watering, her cheeks flushed.
+
+"You were overwhelmed with fear, sweetie," said Stelye, hugging her. Valiska took comfort on her shoulder. For once, Amos waited patiently. Then, Stelye turned to him, and spoke firmly, "Mezkyos assured me somebody would pay for this."
+
+"Yes, of course; we’ll kill the bastard. We just got to find him first."
+
+Still in Stelye's embrace, Valiska said, sniffling, "I saw him walking away from his apartment window." She pointed toward the apartment, and she briefly described his appearance.
+
+Nelos chimed in then, straightening his arm in a certain direction, squinting his eyes. "He went south then."
+
+"He’s going to the docks," said Purbakos. 
+
+Stelye said, "That makes sense! Yes, this Garrus' older brother was trying to impress me, as many men are wont to do. He spoke to me of a galley their family owned."
+
+"Alright then, let’s hurry," said Amos with a whistle. "Don't worry, miss. Lady Stelye. We'll get him," he said to both of the women. Then his crew was off at once.
+
+It did not take long before they found Garrus, buying provisions that he might need for a couple of days at sea. He was at a small general store, at the edge of the docks district. On a beggar’s tip, the crew followed him into the shop, and there, stabbed him to death in front of the owner and the other customers.
+
+\*\*\*
+
+"Two whole hours left before we're off the hook, and it's passing by so gods-damned slow," said Nelos. "I'd die for some amber just about now. Fucking Gaius, man."
+
+"I don't disagree," said Amos, "but you don't have to repeat it every quarter-hour. We just gotta find something to do without leaving this tavern or being so out of it we're useless."
+
+"We don't gotta do shit, not today anyway," said Vulpus, "You really think Bopor's gonna stop by a second time...in one day? He's probably off sorting his dresses by color, or stalking someone's kids, you know, for his art. He cares less about this organization than we do. I say fuck the whole House of Delight. Let's head out and have some fun."
+
+"What if Mezkyos shows up though?" Purbakos asked. "It's his tavern, technically."
+
+"The fuck? When was the last time you even saw that perfume-wearing barbarian?"
+
+"Yeah, I'm not worried about Mez," said Amos. "Too busy sniffing Lira's farts to check in on us. He doles out our pay, we scare the common man for him. Simple as."
+
+"I'd geld myself if it meant I could inhale just one of hers," Nelos chimed in as Megalye poured him a cupful of beer.
+
+Amos stared at him until he opted not to reply.
+
+"We don't just scare people though," Purbakos said. "Sometimes we do the city a favor, like we did today, with that woman-killer."
+
+"I suppose so," said Amos, "but it's not often. You want to be a hero, join the Brotherhood, do some charity for the Agapite sisters, rescue a kitten. For the most part, we gotta play the bad guys."
+
+"Hell of a lot better than the alternative," said Vulpus. "I'd rather be the guy shaking someone down than having half my dole grain taken for the privilege of sleeping in a moldy dark room."
+
+"Aye," replied Amos. "I'll drink to that. Megalye, my sweet, top me off, would you?" 
+
+She did so, and filled each of the men's cups, with the last few drops from the pitcher dribbling into Purbakos'. "I'm afraid that's just about the last of it for now. We got wine though."
+
+"What the hell's going on, girl?" Amos asked. "A tavern's run out of beer, and not long before the evening rush? Patrons are not gonna be happy."
+
+"I know, I know. It's Radomibon, he's so sickly, the poor thing. He's not feeling his best."
+
+"Who?" Vulpus asked.
+
+"The slave Bopor bought to help maintain this place," Amos replied. "Bopor went with affordability over quality."
+
+"Meg, you can't keep pampering your slaves like that. They take advantage you know," Vulpus said.
+
+"Well you might as well bring out the wine, we're gonna be here a while yet, and I want to start getting that nice buzz going before evening time," Nelos said. 
+
+"I should warn you. It's going to be a bit strong. I haven't yet refilled the water, and so I can't dilute it for you. Radomibon's supposed to do that job normally."
+
+"I'll do it," said Purbakos. "The public fountain's not far, and I need a spot of fresh air."
+
+"Good man," commented Amos, patting Purbakos' shoulder.
+
+"I'd really appreciate that, Purbo," Megalye said. "You're a good friend."
+
+Purbakos left the tavern out the back door, hauling a small cart behind him, four empty amphorae, unadorned save a streak of blue paint, standing within it. He merged from the alley into the street; one more left turn just a minute's walk ahead, and on the corner, set against the wall of a six-story insula, was his target. A stone relief of a satyr's head--not the best artistry--overlooked a grated basin, and the ends of two lead pipes poked out from just below the satyr's eyes, out-pouring two generous streams of falling water.
+
+After patiently waiting for a woman to finish filling her own jug, Purbakos placed the first of his amphorae under the pipe, carefully balancing its narrow bottom in-between the grates. Then, a ripe-smelling and shaggy man, wearing a loincloth and roughspun cloak, rushed to the other waterfall on Purbakos' right. Hunched over, he began to lap from it. But Purbakos paid him no mind, once he glanced over and realized it was not a street dog. He had done likewise on many a drunken evening, when strongwine and salty meats had him thirsty.
+
+When the tramp felt sated he wiped his lips dry with his cloak. "Purbo?!" he exclaimed. "Is that you?" He lightly tapped on Purbakos' leather and padded-linen body armor. "Don't tell me you're still rolling with these crooks?"
+
+"I'm sorry to report that I am, Philô." He recognized the tramp now. He had not had that unkempt beard when they last had spoken. "I still gotta earn my bread, and I'd rather not be at the bottom of Helyopol's food chain...no offense..."
+
+"No need to apologize, old bud. If I could go back and take your path, maybe I would, but everything's got its price, and working for the House of Delight, or for Mudi, or gods forbid for that Aestian whore's outfit...well, hell, at least you're not with the provincial government. What's it been? A year?"
+
+"Three," Purbakos answered.
+
+"Wow. Time flies. So, morals aside, how's life on top been treating you?" He took a seat on the edge of the fountain's basin. 
+
+Not wanting to seem arrogant or self-important in the slightest to his childhood friend, Purbakos lowered himself to do likewise. "The days tend to blend into one another. It's mostly pretty boring, but the pay's good, and sometimes something exciting goes down, though, I'm not sure I like exciting as much as I used to."
+
+"You're getting older, bud." Philô slapped a hand on Purbakos' back, a couple of hearty pats. "Boring's paradise, man. In Helyopol, boring means you've made it."
+
+"How about you, Philô? How've you been? Still living in Gul Laras or..."
+
+"No, no, like most of the old neighborhood, they drove me out of my old place. It's a garden now, for the orphanage, you know?"
+
+"Yeah, I heard...so, do you live in..."
+
+"I live wherever I want these days. Debt caught up with me. And so did the moonmilk."
+
+"And Hereya?"
+
+"Yeah...it didn't work out between us after they cleaned-up Gul Laras. She took losing her childhood home rather hard, and, well...Last I heard, she married some potter or confectioner or tatooist or something; lives in the Artisans' District now. She's better off. So, it's all good."
+
+"Are you okay, Philô? I mean--"
+
+"I'm good! It was aeons ago. Life is short, Purbo. And you don't get two chances. I got it how I like it. I sleep, I drink, I game, and I just take it easy in general. It's not so bad. No need to pity me."
+
+"No, of course not. I...well, I could get you a place..."
+
+"Oh, fuck no," he replied, "I can't stand landlords. I'd rather sleep under the stars when I can, and I like to keep moving. Better to die a free man. Though, hey, if you want to help, perhaps...you can lend me a denarius, or two. Or give me a little moonmilk, just a taste, of course. I'm good for it."
+
+"Well, I don't have any moonmilk, but..." Purbakos fished about in the coinpurse on his belt, and then handed Philô three silver coins.
+
+"Filicia bless you, my good man." He stuffed the denarii into his loin cloth, and bowed his head. "Until the next time, Purbakos." Then he hugged Purbakos, and Purbakos hugged him bag, breathing through his mouth.
+
+"I'd best get going," Purbakos said. "I'll see you around, Philô, yeah?"
+
+"Yeah, of course." With a parting smile, Philô left.
+
+\*\*\*
+
+In the evening, on his way back home from the Sorrowful Satyr, as usual, the common people gestured signs of respect--bowed heads, friendly waves, cordial words--as he passed them wearing the identifying armor of a Kleoba enforcer. He acknowledged them minimally, and maintained a stern and unwelcoming expression, though it did not come to him naturally. He had found that if he smiled back, as he was so inclined to do, or returned their niceties, then they were prone to go up to him and ask him for a favor--to relay a message to Bopor or Mezkyos or even Nemon, or to help them with some perceived injustice, or to loan them some money, or to sleep with their daughters (this was a trap). It was all very annoying.
+
+Purbakos' thoughts were on Philô, and then on Garrus, who was far from the first man Purbakos had killed, but it was always tiring. He didn’t feel guilt over it, but murder was an intense experience. He liked the thrill of it. The dread on Garrus' face when he spotted the crew, and the way he kept trying to negotiate for his life even as blood poured out of dozens of stab wounds, like wine from a cut skin, these things excited Purbakos. He was a bit ashamed that they did, but they did. And today, fortunately, the man who died actually deserved it--a rare bonus. Really, it was a good day, but he was exhausted. 
+
+He turned his head upward, to see the hanging laundry, and the half-moon half-hiding behind the insulae, its white light shining onto an apartment balcony. There, he spotted a beautiful girl smoking amber, leaning against the balcony's railing. She took his breath away, yes. He slowed the pace of his walking. She looked so calm, gazing at the stars with a gentle, genuine smile resting on her lips. He stopped walking. Her skin was like milk, yes. Her eyes were blue like the noontide sky, and kind. It was the actress, Valiska. He had stepped into the glow of some door-side lantern, and she spotted him and said, "Come up here and join me." She tossed a brass key down to him, which glinted in the moonlight, like a comet, as it fell. 
+
+As he passed through her apartment, he saw the blanket-shrouded form of an old sleeping man on a bed. He passed through an open door onto the balcony. It was shared between several neighbors, but clearly saw little use. Dry dirt and broken shards of pottery littered its floor. Valiska sat on a table. Her bare feet were dusty. The Helyopol Bay breeze blew her hair across her cheek, and she brushed it back behind her ear. She wore no make-up except for the slightest residual lines of kohl she had applied in the morning. All of this stirred Purbakos, and he felt his tiredness vanish, and his heart beat.
+
+"It’s a mess out here," she said to him. "Sit next to me."
+
+He did so.
+
+"This balcony used to be full of rows of potted flowers from the Vintyrland, from Thur, of every color and shape," she said, putting the glass pipe to her lips. She gazed at the cosmos, and they appeared in the black of her eyes.
+
+"What happened?" asked Purbakos. 
+
+"It was destroyed by vandals," she replied. "A gang of little boys who thought it would be fun, I guess."
+
+"I’m sorry to hear that."
+
+She let out a singular laugh. "It was my father’s life. He would sell those flowers downstairs; they were rare, exotic. People bought them for their wives, their mothers, their lovers." She moved her hand to his.
+
+Purbakos didn’t say anything, but smiled sincerely, perhaps for the first time in days. 
+
+"It was almost two years ago," she said. "Nobody has ever gotten around to cleaning it up. I haven’t even been out here since…not until tonight."
+
+"Why tonight?"
+
+She looked at him with a coy smile and sad eyes.
+
+*Of course*. He remembered Augusta. "Right," he said. She offered him a bottle of wine which had been sitting with her, on the opposite side. He took it and drank. It was not sour.
+
+"It feels good out here," she said. 
+
+"Yeah," he replied. He wanted this moment, like a dream, to last forever.
+
+"My fa is dead," she said. 
+
+"Hmm?" He was unsure if she had just said what he thought.
+
+"My father is dead, Purbakos."
+
+"I’m…sorry. When--"
+
+"Tonight. He was dead, in his bed, when I came home."
+
+Purbakos did not know how to respond; he thought of the old man in the bed. He suddenly started to feel sick, light-headed, as if he had physically been moved from one place to another far too quickly. She was not crying. Why was she not crying?
+
+"It was a long time coming, I know. He was sick, and old," she said, "but of all the nights...why tonight?" She drank from the wine bottle which Purbakos had put down. "The Ålfar has turned his back on me, as my fa turned his back on his home years ago."
+
+"The gods are cruel," Purbakos commented in a whisper.
+
+"Reality is cruel," she replied. Then, she turned to kiss him, and he kissed her. He grabbed desperately at her body, and she held him to her with her legs. He had desperately wanted to possess, utterly, her beauty, and lose himself in it. He stared at her closed eyes as he took her. When, after a short time, it was done, her tears again began to flow. She saw the worry on his face. "Tears of joy, my *hjaelr*, my hero." 
+
+Assured, he smiled, and embraced her.
+
+"What should I do, Purbakos? About my father?" she asked, resting her head on his chest, her cheek to his heart.
+
+"I can make sure he gets a pyre, a nice urn, and a grave in the Golden Hills cemetery."
+
+"No," she said, "When he first fell ill, and the monks in the Vusaazhist temple here told us he would likely die, I promised him I’d bury him in Kapal, in Thur--home."
+
+"Okay," he said, thinking. "Pounosian and Aestian sailors don’t like dead bodies in their cargo; it won’t be cheap. But I’ll see what I can do to help you, Valiska."
+
+"Thank you, Purbakos." She cuddled him, "I saw you when I performed at the House of Delight, and I thought you were handsome." 
+
+"Do you want to be my girl?" Purbakos blurted.
+
+"Okay. If you want...Do you have any more amber? I want to feel good again."
+
+He remembered that Amos had snatched a rock from the Tainsic shipment when Gaius wasn’t watching. The crew had smoked a little in the Sorrowful Satyr, and then broke it four ways between them. Now, Purbakos handed Valiska a quarter of a rock. She crushed it further with a stone and put the coarse, bright blue amber powder into her glass pipe. She then heated it with a candle’s flame. When it was ready, she put it to her lips and inhaled deeply.
+
+They shared the pipe, and just enjoyed the evening breeze without further words. 
+
+"I love…" she said, and passed into a gentle sleep. Purbakos held her to his body, and fell asleep too, on the table on the balcony, surrounded by broken pots and dirt, happy for the first time in a long while.
+
+\*\*\*
+
+When he awoke, late the next morning, Valiska was in his arms, cold and motionless. She had vomited into his chest as they slept, and then suffocated. She had struggled in her sleep. Though her eyes were closed and serene, her neck and face were dotted with little bruises. Her nose pressed into the pool of vomit, and she had knocked the wine bottle off the table, flailing in the night.
+
+Purbakos rolled her corpse off his arm, and arose. He cut his feet on the shards of cermanic and glass as he walked into the apartment, but he did not care. He sat on the first bed he found. He put his hands to his face, and he cried, the old man’s decaying body at his side. *The gods are cruel*. 
+
+He thought of Valiska, of how she had, in her role, died on stage that night in the House of Delight, where he had first set eyes on her. It was the conclusion to a salacious historical tragedy. She was the tragic priestess Kholenye Gabor, dying at the hand of a slave she had commanded to kill her after a life of failures and defeats. It was then that the nervous Aestian man had handed the red gem to Mezkyos. It was then that Purbakos had caught a glimpse of it. 
+
+He saw the blood flowing from his own cut-up feet.
+
+Then, Purbakos remembered his sins, all the people he had hurt. He remembered the dark satisfactions that filled his heart when he killed. He remembered how he had done so much evil for status, women, money, habit. He remembered how he had defiled the beauty which was *this week's* deepest longing on a dirty table, with her father's fresh corpse in the next room. He remembered that his amber had killed her. Then he remembered the dead old man, next to whom he now sat. 
+
+*I must take you home*.
+
+<br>
+
+## Chapter XII
+11-12 Early Spring IA129
+
+<!--wip-->
