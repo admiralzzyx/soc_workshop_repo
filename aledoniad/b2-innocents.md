@@ -372,7 +372,7 @@ He looked up from the pool as he retrieved the cloth. It was not salvageable. He
 
 Bopor hesitated, clenching and unclenching his fists, breathing and sobbing and shaking, and Aledonus reached for the sheathed dagger in his toga's fold. "Let him go!" Bopor ordered. "Why..." he whimpered to himself, cupping his face in his hands as his kohl smeared. "Why, why, why..."
 
-His countenace both disgusted and bemused, Aledonus removed his hands, empty, from his toga, and left. 
+Disgusted and bemused, Aledonus removed his hands, empty, from his toga, and left. 
 
 \*\*\*
 
@@ -398,12 +398,12 @@ Then, she remembered herself, and knew that she still had to play her part. She 
 
 "I don't know what we should do," Mezkyos said.
 
-Lira rested her chin on his shoulder. "I will deal with Mudi," she said. "*We* will be okay."
+Lira rested her chin on his shoulder. "I will deal with Mudi," she said. "I'll be okay."
 
 <br>
 
 ## Chapter XI
-11 Early Spring IA129
+11-12 Early Spring IA129
 
 Purbakos awoke but did not open his eyes. He could feel the slivers of light, entering through the closed shutters. He could see them through his eyelids. He wished to sleep longer, but the light would not let him rest. Half-asleep and half-awake, he wrestled against the light, and in the end, it won. His eyes opened, and he arose, having, through grit teeth, accepted the new day.
 
@@ -702,6 +702,110 @@ Then, Purbakos remembered his sins, all the people he had hurt. He remembered th
 <br>
 
 ## Chapter XII
-11-12 Early Spring IA129
+11 Early Spring IA129
 
-<!--wip-->
+Around midnight, they heard her knock.
+
+When Lucius opened the door, Lira entered the parlor of their private suite at the Anax Krastor Inn. Standing oil lamps and white tapers lit the parlor. Lira's left eye was bruised and red. She sat upon a cushioned armchair, across from Aledonus and Lucius. Amnar stood, leaning against a corner.
+
+"What happened?" Lucius asked, pointing at his own eye.
+
+"One of Mudi's men attacked me," she replied.
+
+"Why aren't you dead?" Amnar asked
+
+"They ran off when some of Mezkyos' showed up."
+
+"Mudi's men attacked you?" asked Lucius. "What of the Kleoba peace?"
+
+"He hates me."
+
+"Why?"
+
+"I can answer that question," snapped Amnar, his eyes fixed on Lira, that she might know not to interrupt him. "Nereus had many scrolls in his house: histories, orations, all sorts of reports. He had one shelf, a big shelf, like an oaken honeycomb covering half a wall. It was full of dossiers. Some he wrote himself, or had Lucius write. Others, he had copied from the archives of fellow investigators. There was one for everybody of note in Helyopol. Lira included." He turned to Lucius. "She and Mudi have been feuding for the past three years." 
+
+Lira spoke up. "What does this have to do with anything?"
+
+"It began," Amnar continued, "when she killed her first owner, Hinô."
+
+Lira's lips tightened. She glared at Amnar, and yet not at anyone, as if paralyzed. "He deserved it."
+
+"Indeed," Amnar said. "He was a pimp. He traded in younger girls, and in children. Mundus is better for your deed. Hinô was Mudi's friend. When Mudi learned, nearly two years after the fact, that it was Lira who had plunged a dagger into his friend, he sought revenge."
+
+Lira looked like a ghost, silent. "Like I said, you fucking asshole, he hates me." 
+
+"Let's drop the subject," Lucius suggested. "Lira, what is the meaning of your visit?" 
+
+"No," she said, her voice strained. "I want you guys to trust me. And Mudi's why I'm here. Amnar told the truth, but there's more. When Mudi learned I had killed Hinô, he asked Mezkyos to hand me over. I was serving drinks in the House of Delight then. Mezkyos considered it. I wasn't really anyone to him. But he didn't do it."
+
+"Because that's when you stopped being his barmaid, and you became his assassin," said Amnar.
+
+"No," Lira said. "That was the price of Mezkyos' favor. The reason he refused Mudi was because my Dareon asked him not to..."
+
+"Mudi wasn't happy with that answer, I take it?" Lucius said.
+
+"He took my little sister instead. Now I know how he got Sister Selena let his men take Tara." She glanced toward Aledonus. "He had his son hunt her down, like some animal, for sport. These people are devils." Her eyes reddened, lips quivered.
+
+No one commented, nor asked anything.
+
+"So yes, we wanted to fucking kill each other, obviously," she said, "but a war between the House of Delight and Mudi's Outfit would be...Mezkyos was against it. The Triad had only just seized Helyopol from the Pikô, he said. And so we agreed to a peace of our own, with Ilicia's mediation. This was before Nemon entered Helyopol and forced us all to become subsidiaries of his *Kleoba*. Now, Mezkyos and Ilicia are terrified of breaking the peace."
+
+"And Mudi is not?" Amnar's voice dripped with sarcasm. 
+
+"Fuck you. You don't know what he's done, or if you do, you've only read about it in some scroll. I lost my little sister. One of his *friends* sold my flesh for coppers. I was a fucking child. I was nine years old! Fuck your skepticism." Her fists were pulsing clenched. She wanted to slap him. She turned to Aledonus, eyes pleading, but he remained, still and silent yet.
+
+"Don't forget that we robbed one of his warehouses recently," added Amnar.
+
+Lira did not respond to that. "You don't care about my sob story, fine. But Mudi is erratic. He's too dangerous to be left alive. He's mad, and he's going to break the Kleoba Peace to get to me."
+
+"And what exactly happens if the Kleoba peace is broken?" asked Lucius.
+
+"The city gates are opened for the bandit army, and they will kill everybody. This Nemon promised us. It's not a bluff."
+
+Amnar spoke. "Mudi's Outfit is held together by the man. If we kill him, his lieutenants might start killing each other, and the Kleoba Peace will be broken anyway. No, killing Mudi is hardly an answer. The most prudent solution, Lira, is to hand you over to him."
+
+Those words robbed her face of its color, and her eyes darted to the exit, and to the three men, armed and armored beneath their tunics. 
+
+"Amnar, stop," Lucius said.
+
+"He's right," said Lira, "but you're honorable men...you're just bluffing. And...I still have the diamond."
+
+"Honor," Amnar scoughed. "You defile the word when you speak it." He addressed Aledonus. "We've played her games long enough. Miodomo, I can *easily* force her to relinquish the Forgotten Heart to us, free of charge, and we can be done with this snake." Amnar put his hand on the pommel of his gladius.
+
+"I'm not playing any games! I just want out of this fucking city. I just want to survive."
+
+The door shut with a thud and a click. Aledonus spoke, "Lira." She turned to him, and he saw the white of her eyes. "You delivered the little ones to Nemon, the first ones, the Galdienese children. You do not have my pity." He did not wait for her to lie in response. "Speak only the truth. Tell me, what will happen to you if we do not lift a finger against Mudi?" Aledonus asked.
+
+"He will try to kill me," she replied.
+
+"Why did you, and my companion, steal from his warehouse?"
+
+"I did it for my neighbor, Khayle. I swear." She cast her eyes down as she spoke.
+
+"Amnar, is there any other reason she may have had?"
+
+He searched his thoughts, but soon Amnar let out a sigh like a grunt. "No. In truth, no other explanation makes sense. The robbery did little damage to Mudi, and served only to agitate him. This assassin does not strike just to posture."
+
+"You risked Helyopol for the sake of your neighbor?" Aledonus asked.
+
+Lira did not answer for a prolonged moment. They all could hear the young crickets outside, the muffled chatter downstairs, her labored breathing. She could not conjure an excuse for herself. "I did." She looked at Aledonus with her reddened eyes. "So, you will torture me, and then you will hand me over to that devil to die?"
+
+Aledonus looked into her eyes, and saw that she did not want to die. "I will not hand you over, Lira. I will negotiate with Mudi."
+
+Lira slumped and released her terror with a shaky sigh, and she wanted to cry. "Thank you...Aledonus Macander." She was shy in meeting his eyes. 
+
+"In exchange, you will accept a lesser price for the Red Diamond, but it will be enough for you to make a new life for yourself elsewhere."
+
+"Thank you," she repeated, falling to her knees. "Thank you." Tears dropped onto the tile floor, and Lucius offered her a handkerchief.
+
+"Remember this night," Aledonus said. 
+
+<br>
+
+## Chapter XIII
+12 Early Spring IA129
+
+<!--Lucius, Vorena, and the Watch rescue the children-->
+
+<br>
+
