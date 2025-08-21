@@ -97,7 +97,7 @@ Lucius had been taking notes with stylus and wax tablet, but he spoke next. "Whe
 
 "How does delivery happen, and when?"
 
-"Ox-drawn wagons, covered. I don't know how Bopor gets them through the city gates, but he does. The kids stay quiet. They always leave at night, the night between the first and second of the month."
+"Ox-drawn wagons, covered. I don't know how Bopor gets them through the city gates, but he does. The kids stay quiet. They always leave at night, the night between the twenty-ninth and thirtieth of the month."
 
 "Can you arrange for me to speak with Bopor," Aledonus asked.
 
@@ -804,6 +804,100 @@ Lira slumped and released her terror with a shaky sigh, and she wanted to cry. "
 
 ## Chapter XIII
 12 Early Spring IA129
+
+The vendor was distracted, haggling with two angry old women, faces caked with lead powder and kohl, fake silk ribbons in wiry hair. Rokô stole two oranges from the stall. Barefoot, he slipped away, into the shadows of a winding side-street, then into an alley, a forgotten gap between two ancient buildings. Parakeet slept in their shade, curled-up in a worn woolen blanket. She was his best friend, and, he did not know her name, her real name. She was mute. He knew, for with her fingers she had told him, that she was five. That was last year. Now she was probably six. Rokô was nine.
+
+As she heard Rokô approach, she opened her eyes, and beamed when she spotted the oranges in his hand. Rokô saw the still-healing cut across the whole of her face as he handed her one. It had been the work of an older boy, thirteen or fourteen, cruel and petty. Rokô also did not know his name, but they called him Chicken-Eyes, for his eyes were small and dark, and his nose was like a beak. He liked hurting the younger urchins, and he led a small gang--boys who followed him because he knew how to rob better than they did. He had cut Parakeet's face as a joke. That's what he said when his gang had asked him what he was doing, pinning the mute girl against the dirt, slicing, even though she and Rokô had given them what they demanded. He had thought that Chicken-Eyes was killing her, and Rokô knocked him down to defend his best friend. 
+
+After he had done it, Rokô was sure that Chicken-Eyes would kill him. He had killed a little boy once before, Rokô had heard, and so he had braced himself for death, but a group of Triad had enforcers passed by and dispersed the children. Rokô took Parakeet by the hand and ran. They'd been running from Chicken-Eyes since. Rokô had considered taking shelter in one of the orphanages, but the good one was full, and it turned out Reverend-Sister Selena was a demon, so maybe it wasn't so good anymore. The other orphanages wouldn't keep Chicken-Eyes out, and the food was bland, and they were dirty too.
+
+Parakeet deftly peeled her orange, and ate it, plopping one slice at a time into her mouth. Rokô watched her as he took longer to peel his. Admittedly, since the two of them met, she had mostly listened to Rokô when he spoke, but it still felt like they both talked. The two would often just sit together, enjoying shade, or food, or cool water, or watching strange people pass by, or a street play, or the muffled music from taverns. Before Chicken-Eyes, when it was a little safer, they'd play hide-and-seek or tag.
+
+Rokô closed his eyes to savor the first orange wedge, finally peeling enough skin off to pull it free. Then the shade became a little darker. He opened his eyes, and his heart dropped. At the mouth of the alley stood Chicken-Eyes and his gang. "Finally found you two," he said. His knife was in his hand. 
+
+Shaking, Rokô maneuvered so that Parakeet was behind him. "I thought you were killing her, I swear, I didn't know it was just a joke," pleaded Rokô.
+
+"Maybe, maybe not. But you still gotta pay for disrespecting me."
+
+"Please, don't kill us. I'll give you anything you want, I promise. It was just a mistake!"
+
+"Oh don't worry, I won't kill you." Chicken-Eyes smiled. "I'm just going to cut you two up a little bit and then I'll sell you to Bopor. You're lucky we need some coppers, else I *would* kill you."
+
+Rokô tried begging a little more, but it was no use. He tried to fight. He had nothing to lose, even if he knew he would not win. He had heard what happened to the children sold to Bopor. Rokô fought with all his might, but it was no use. Chicken-Eyes and his boys overwhelmed him. First they beat him until he couldn't get back up, and then cut him a little just to make it hurt more. Chicken-Eyes then caught his breath, and he put his knife at Parakeet's neck. His eyes were fixed on hers, an excited gleam possessing them. His breathing was heavy, and fast. He bit his lip. Rokô could only groan in protest, his body broken. Chicken-Eyes was really going to kill her this time. 
+
+But Chicken-Eyes stopped when his gang reminded him they needed the coin, and begged him to stop.
+
+The gang tied the two of them up with some rope they had brought. They forced Rokô and Parakeet to walk to the tavern where Bopor often hung out, and Rokô fell several times because of the pain, and he apologized each time, but Chicken-Eyes hit him more anyway. In the tavern, Chicken-Eyes received one silver coin for each of them, not from Bopor, but from one of his enforcers. Chicken-Eyes didn't dare haggle, for he was deathly afraid of the Triad, and even more of the Kleoba. Rokô and Parakeet were made to wait in an empty apartment above the tavern for several hours, but the lady who kept the tavern brought them water and sweet bread, and she was nice. Then they were taken, by wagon, to an abandoned foundry somewhere near the docks. Several enforcers, with tattooed faces, patrolled it. Rokô and Parakeet were taken across a big empty yard, to a storehouse, shaped like a pair of open arms, behind the big furnace. 
+
+No mosaics or frescoes portraying the gods, nor heroes, nor saints, decorated the walls. Nor even windows. Scattered crates and barrels and blankets adorned the room. Dust settled upon every visible surface. The floor was compacted dirt floor. The walls were brick and old, peeling plaster. It was dark inside. A tallow candle hung by the double doors through which Rokô and Parakeet entered--the only way in or out. And there was an oil lantern too, which sat on a crate next to a boy with blond hair. Around this boy, dozens of children huddled, sitting on the floor in a half-circle, listening intently as he spoke. Some of the girls held babies in their arms as they listened.
+
+The blond boy spotted the new arrivals. They heard the clicking of a lock, the sliding of a bolt, as the enforcer closed the door behind them. The blond boy motioned Rokô and Parakeet over to him. "Hello friends, my name is Mazos, Mazos the Storyteller," he said. He couldn't have been older than nine. "I'm sure you two have many questions. I have some answers. What are you called?"
+
+"I'm Rokô, and this is Parakeet; she doesn't talk," Rokô replied. "What is going to happen to us?" He was overwhelmed, his body still aching, but more than anything else, he was confused. The fear he had felt when Chicken-Eyes sold him and Parakeet, and when he was made to sit still and silent during that long wagon-ride, had given way to tiredness and too much confusion. He needed rest. He needed answers.
+
+Mazos nodded. "They're going to take us to a very bad place. They're taking us to where the devils live. The soldiers outside are loyal to Mudi. They almost never talk to us, and if they talk to us, they just tell us we're going to new homes, but they're lying. Everyone knows it."
+
+"Well, we have to get out of here, then!" said Rokô.
+
+"It's impossible. That door is the only way out. No windows, no other doors. It's heavy, and locked, and they guard us day and night. A couple of us tried some days ago, brave souls, when some street ladies came to bring us treats, and give milk to the babies. They never made it through the soldiers, and they got beaten for it too."
+
+"There's got to be something we can do! We can't just wait for them to take us to the devils!"
+
+"Well, this is what we were about to talk about as you arrived. Some of the kids who arrived here a few hours before you two have brought news. Tell me, Rokô, what do you know of the *War*." Mazos hopped down from his crate. He interlocked his hands behind his back and paced through the crowd of children, Rokô and Parakeet following.
+
+"I know the basics," said Rokô. "I know that the Sky Father died, and the demons destroyed his crystal palace in heaven." He was recalling from the stories he had heard on the streets, and during his short stays in the orphanages, stories told to him by other children like Mazos, those who collect stories. "I know the archon-gods are losing to the demons. I know that black glass, or even just dark glass, is how they get into this world--the demons, that is. I know that if we do good, it helps the archon-gods win. I know that they're going to lose anyway, but I'd rather help them than the demons."
+
+"Me too," said Mazos. "And you've heard of the...*Antimother*?" He said that name in a whisper.
+
+"Of course! Even the devils are afraid of her."
+
+"Well we've heard news about that. There's talk of a prince in the city, and they say the prince has killed her."
+
+"That's impossible!" interjected another boy, this one older, leaping to his feet. "No man can kill her."
+
+"This is Khayon," said Mazos.
+
+"Hello, I guess," said Khayon, and then sat back down, crossing his arms, huffing.
+
+"You've heard the news from the orphanage of Agapa?" continued Mazos.
+
+"I know Reverend-Sister Selena was a black witch. She had a demon inside," Rokô said. "I know she died."
+
+"Maybe she did, but not the demon," said Khayon.
+
+"We'd also heard she had been posing as the Blue Lady to the orphans there," said Mazos.
+
+"Not the True Blue Lady, though." It was the voice of a girl some feet away.
+
+"There is no *True* Blue Lady, Mara," Khayon said. "It was just a trick the Antimother has been playing on us." He sighed.
+
+"That's not true!" Mara replied, but Khayon did not respond. She instead stood and walked-over to Rokô and Parakeet. "I was there. I'm from that orphanage. I've met the True Blue Lady. She told me a prince would come soon. She told me, he'd kill the Antimother, and would lead the armies of archon-gods against the demons, and he'd beat them and kill them all."
+
+Khayon shook his head vigorously, but said nothing. He reached into his pocket instead, and pulled out a toy figurine, a man painted orange and yellow. 
+
+"The prince would have golden hair, like the sun, and he'd ride a white horse, the True Blue Lady told me the truth," Mara continued.
+
+"Maybe," said Mazos, "I certainly want to believe it. But, I just don't know." He stopped pacing about and looked at Rokô. "This is Mara, she and I were the first ones brought here. I don't know if the sun-haired prince is here or not, or if the Antimother is dead or not, but if it's true...well that's our only hope, Rokô. If he's not coming to the rescue, well...I don't know what else to do or say then."
+
+"Do you know anything about where they're going to take us?" asked Rokô.
+
+"It is a place where the nightmares do not stop," answered Khayon, again breaking his silence. "The devils learn what you fear the most, and then they make it real, over and over again." Tears welled in Khayon's eyes as he spoke, and he turned away from the others to hide them as best he could.
+
+Some hours passed. On the dimly lit walls, the children had drawn images of country houses, horses and dogs, and some had drawn images of the Blue Lady and of the god-archons. Apparently the prostitutes brought-in as wet-nurses had supplied them with chalk. Parakeet had taken a stick of this chalk which Mara had given her, and on a space on the wall, she sketched clouds and the celestial crystal palace of the dead Sky Father, crumbling to dust as a dragon breathed fire onto it. 
+
+Then the door to their holding place opened. Accompanied by a single enormous guard--hidden within cloak and hood--an old man in a black and hooded cloak of his own entered. His features were delicate and his eyes were like black glass. A shiver ran through Rokô's spine, and the other children fell silent. Mazos, who was near, whispered, so lightly that Rokô could barely here the words. "The High Priest." This man, and whatever now accompanied him, were demons too.
+
+The high-priest walked over, slowly, to Parakeet. His stride was like that of someone floating and gliding through the air under his long cloak. His eyes studied her drawing. "The Sky Father isn't dead," he spoke loudly, so that all the children would hear him. "He's very much alive. I have met him." His words caught the attention of every child in the storehouse. "He hates each of you."
+
+His giant guard removed its hood, dropping it to the floor, and revealing his face. It had no face. It was inhuman. 
+
+Parakeet had closed her eyes tight upon seeing it. Rokô wished he could look away, but could not, even as its smell and sight nauseated him. The high priest placed a large ceramic bowl beneath its head, and from the abomination's mouth, spilled a viscous black substance until it filled the bowl. "Eat, children, eat," commanded the high priest, and he left the bowl on the floor.
+
+Then the high priest turned to face Mara, and he grinned wide. With an outstretched and shaky finger he pointed at her. The monster-guard seized her with one clawed hand. With the other, it picked-up its discarded cloak. As Mara screamed in terror, it carried her out of the room. The high-priest trailed just behind. Then the door closed and was locked again.
+
+Rokô and Parakeet refused to eat from the bowl. A few of the children had not hesitated at all, but most waited a few minutes, out of shame more than fear. "For the most part, it's all we get. It doesn't really taste bad at all, even if it smells bad. It's sort of sweet," Mazos said, but he could see his words were unconvincing. "Sooner or later, hunger wins out."
+
+\*\*\*
 
 <!--Lucius, Vorena, and the Watch rescue the children-->
 
