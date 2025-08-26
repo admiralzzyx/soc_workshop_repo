@@ -27,9 +27,9 @@ Aledonus knew that these sweet dreams were the comforts of his compassionate mot
 
 Through his room’s door, an unfamiliar woman's voice offered a greeting. It came from the atrium, where the others--Lucius his friend, Nereus his host, and Amnarillaeus (also called Amnar) his guardian--ate their breakfast. Nereus spoke to the unfamiliar woman. "Your excellency, Reverend-Mother Vorena, your visit is both a surprise and a blessing. I am honored to have you in my house. Might I offer you anything--food, drink?" 
 
-"And I am honored to be your guest, if only just briefly," replied the high-priestess of Agapa. "The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long. I come to you, as one in need, for I must rely on your services. You are an investigator of skill and discretion, no? It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, some from my own temple's orphanage."
+"And I am honored to be your guest, if only just briefly," replied the high priestess of Agapa. "The hearth-mother bless you. Thank you for your offer of hospitality, but I won't be long. I come to you, as one in need, for I must rely on your services. You are an investigator of skill and discretion, no? It is no secret that, in the past few months, hundreds of children have been disappearing from Helyopol. In recent nights, some from my own temple's orphanage."
 
-Aledonus rose, opened the door, and walked into the atrium, arm raised as shield against the sunlight pouring through the impluvium. As soon as he saw her, blurred though she was, he bowed his head. "Your Excellency." Then he sat and said nothing more as his eyes adjusted. Two temple guardsmen stood behind the high-priestess, at attention. Lucius passed him a cup of sweet breakfast wine.
+Aledonus rose, opened the door, and walked into the atrium, arm raised as shield against the sunlight pouring through the impluvium. As soon as he saw her, blurred though she was, he bowed his head. "Your Excellency." Then he sat and said nothing more as his eyes adjusted. Two temple guardsmen stood behind the high priestess, at attention. Lucius passed him a cup of sweet breakfast wine.
 
 Nereus said, "This youg man is Aledonus, a dear friend of my nephew and assistant. He has come to live with us for a time."
 
@@ -101,7 +101,7 @@ Aledonus answered. "First, I need you to have a servant show Lucius each of the 
 
 "When exactly did the children start disappearing and how many are missing?"
 
-"Three nights ago, and each night since, one more child has disappeared. After the first, I double-checked the locks on the doors. After the second, I stayed up all night to watch over them...but by sunrise, little Mara was gone anyway. I didn't know what else to do, so I sent word to the high-priestess."
+"Three nights ago, and each night since, one more child has disappeared. After the first, I double-checked the locks on the doors. After the second, I stayed up all night to watch over them...but by sunrise, little Mara was gone anyway. I didn't know what else to do, so I sent word to the high priestess."
 
 "In these past few days did you hear or see anything suggestive of an intruder?"
 
@@ -179,7 +179,7 @@ He and Selena returned to the garden and awaited Lucius.
 
 "The window shutters show no signs of damage, and Mouros tells me that they have been closed every night. Except for the windows on the second floor--Reverend-Sister's quarters--the windows are all barred anyway. The doors show no sign of forced entry, including the locks, which would not be easy to pick," said Lucius, "so I would have to conclude that whoever is taking the children is either among the world's best lockpicks or has access to the orphanage's key."
 
-Selena spoke, "Only three people have a key. Myself, the high-priestess, and Mouros. Surely, you don't think one of us is responsible for this?"
+Selena spoke, "Only three people have a key. Myself, the high priestess, and Mouros. Surely, you don't think one of us is responsible for this?"
 
 "Is there no one else who might have had access to it? Or perhaps might have stolen it?" replied Lucius.
 
