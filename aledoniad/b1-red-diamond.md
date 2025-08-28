@@ -510,7 +510,7 @@ Amnar shrugged. "If he does, I'll kill him."
 
 "Fine. Tomorrow night, we will show up where you need us to, and do what you tell us to. But after that, you get us what we need to know." Nereus offered her his hand. She gently took it, and they shook hands. "Where and when exactly?" he asked.
 
-"An hour before midnight, meet me at the docks of the Stelyos Harbor. I will be waiting in the alley between the Kholenye Gabor Warehouse and the Fifth Timber Warehouse." With that, she walked away and melted into the agora crowd.
+"An hour before midnight, meet me at the docks of the Nereid Harbor. I will be waiting in the alley between the Kholenye Gabor Warehouse and the Fifth Timber Warehouse." With that, she walked away and melted into the agora crowd.
 
 \*\*\*
 
@@ -596,15 +596,15 @@ On the road back to the house of Nereus, Lucius asked Aledonus, "Why did you acc
 
 Aledonus did not immediately answer. They walked just a little more, and near the edge of the Golden Hills district, atop a hill outside the city proper, the two of them stopped and rested on a bench, overlooking the many streets and buildings below--from clusters of thatch-roofed mudbrick shacks, to towering insulae, to temples of marble, and countless plaster-walled houses like Nereus'. They both watched the sun set over Helyopol. "This city offers it children up," Aledonus said, "like lambs, to be slaughtered. 
 
-"When I stepped into that orphanage, and I saw the garden just beyond its gates, and the children playing, and the sun shining its warmth upon them...the pain went away, Lucius. For a little while. I didn't hurt so much, missing my family. Helyopol, they're willing to defile and kill *that* so they can keep wallowing in the muck. When I ran my sword through that deceiver, that witch, it felt right." His eyes became red with tears, but he smiled, not just with his lips, but with those same eyes.
+"When I stepped into that orphanage, and I saw the garden just beyond its gates, and the children playing, and the sun shining its warmth upon them...the pain went away, Lucius. For a little while. I didn't hurt so much, missing my family. Helyopol, they're willing to defile and kill *that* so they can keep wallowing in filth. When I ran my sword through that witch, it felt right." His eyes became red with tears, but he smiled, not just with his lips, but with those same eyes.
 
 Lucius let his friend speak. He did not yet reply.
 
 "I'm not going to be a coward anymore, like I was in Thur. I will do the will of my father, and I will do the will of Heaven. I am Macander, son of Heror, son of Draconus, son of Heaven. Helyopol is my birthright. The flow of innocent blood will stop." As the fading sky reddened, his thoughts turned to the diamond. *I must find it*. He dried his eyes with the hair on his forearm.
 
-Lucius understood; a new spirit had strengthened his friend, and though he was afraid of what Aledonus intended to do, he knew in his heart, that it must happen. "I am with you, Aledonus Macander. To whatever Fate intends for us."
+Lucius understood. A new spirit had strengthened his friend, and though he was afraid of what Aledonus intended to do, he knew in his heart, that it must happen. "I am with you, Aledonus Macander. To whatever Fate intends for us."
 
-The corner of his lips curled upward, ever so slightly. Something within him came loose, just for a moment, not longer. And Aledonus replied, his voice a sigh of relief, "Thank you..." He then turned from the sunset to Lucius. "You, Amnar, and Aleanna, are all I really have left."
+The corner of his lips curled upward, ever so slightly. Something within him had came loose, just for a moment, not longer. And Aledonus replied, his voice a sigh of relief, "Thank you..." He then turned from the sunset to Lucius. "You, Amnar, and Aleanna, are all I have left."
 
 "To the very end, Alé. Even if we should both die." 
 
@@ -697,7 +697,7 @@ She found her way out of the cellar, locked it behind her with her own keys, and
 ## Chapter III
 02-03 Early Spring 
 
-As he had last night, and the night before that too, Aymilyos stood watch outside of the Kholenye Gabor warehouse. It was shortly before midnight, and two things kept him awake--first, the fact that if he was caught sleeping on duty, Mudi would likely have him killed or at the very least beaten near to death, and second, the Amber-of-Euphoria. He had smoked only a little, of course; the resin kept a man awake and alert in small doses, but anymore than that and mania followed, which was great fun but a bad idea on the job. And ever since Mudi hired him, Aymilyos considered himself something of a professional. Naturally, he still knew how to have a good time, but he was better than the lowlives who lived off of the public dole, trading whatever grain they didn't eat for a little sour wine or just enough amber for one good high. Aymilyos was a salaried man now, and when he was on the job, he had to put aside his whims, and endure the boredom to help keep the burglars from touching the cargoes of a respectable businessman like Mudi.
+As he had last night, and the night before that too, Aymilyos stood watch outside of the Fifth Timber Warehouse. It was shortly before midnight, and two things kept him awake--first, the fact that if he was caught sleeping on duty, Mudi would likely have him killed or at the very least beaten near to death, and second, the Amber-of-Euphoria. He had smoked only a little, of course; the resin kept a man awake and alert in small doses, but anymore than that and mania followed, which was great fun but a bad idea on the job. And ever since Mudi hired him, Aymilyos considered himself something of a professional. Naturally, he still knew how to have a good time, but he was better than the lowlives who lived off of the public dole, trading whatever grain they didn't eat for a little sour wine or just enough amber for one good high. Aymilyos was a salaried man now, and when he was on the job, he had to put aside his whims, and endure the boredom to help keep the burglars from touching the cargoes of a respectable businessman like Mudi.
 
 Plus, he was on outside duty now, guarding the warehouse door, and the Helyopolitan air was pleasant in the evening when it wasn't so choked with the day crowds, just some carts now and again. The only advantage of inside duty was that you could catch a bit of sleep with little risk of being caught. Aymilyos figured that's what Kemnon was doing in there now.
 
@@ -1315,7 +1315,7 @@ Amnar put his hand on Nereus' shoulder, and he stood. "Come with me," he said. T
 
 "No matter where the Brotherhood goes--the Daebariae, Gora, Helyopol--we will be under siege. They slaughtered the Macandri. What do you expect they intend for us?" 
 
-Nereus did not have ready a response to this, for he was afraid because he understood it was true. "We have no choice but to fight. To fight a war we will almost certainly lose." He stared into the hearth-flame as he spoke.
+Nereus did not have ready a response to this, for he was afraid because he understood it was true. "We have no choice but to fight," he realized, "to fight a war we will almost certainly lose." He stared into the hearth-flame as he spoke.
 
 "Should we not then act boldly?" Amnar asked.
 
@@ -1323,11 +1323,11 @@ Nereus did not have ready a response to this, for he was afraid because he under
 
 "Aledonus is the head of the House of Macander, Protector of our Brotherhood. We must obey him. The Grandmaster will not betray his duty."
 
-But Nereus thought of his family, and he considered fleeing with them, adopting new names in some small city, living in peace. He loved his wife. He loved his children. "They will hunt me down to the end of my days, won't they, Amnar? Even if I should hide in distant Angwor myself..."
+But Nereus thought of his family, and he considered fleeing himself, adopting new names in some small city, living in peace. He loved his wife. He loved his children. "They will hunt me down to the end of my days, won't they, Amnar? Even if I should hide in distant Angwor..."
 
 "Both of us. If we flee, Zarekos and his Manus Ascondito will hunt. If we treat, they will use any truce to lay an ambush against us. If we fight, we will honor the gods, and we will see Arcadia when our lives are concluded, whether in victory or in defeat."
 
-"Amnar, guard Alé, and guard my nephew, with your life."
+"Amnar, guard Alé, and guard my nephew, with your life." Nereus questioned no more.
 
 "I will. I swear it."
 

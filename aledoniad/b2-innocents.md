@@ -352,7 +352,7 @@ Bopor closed his eyes and sighed. "What the fuck do you want?" He barely restrai
 
 "An address."
 
-Bopor, stiff, his mind racing to find an alternative which did not exist, opened a drawer and produced a scrap of papyrus, a reed pen, and ink. He wrote down that address. Aledonus read. It was the storehouse of an abandoned tile factory in the Docks District. He stored the papyrus in his toga.
+Bopor, stiff, his mind racing to find an alternative which did not exist, opened a drawer and produced a scrap of papyrus, a reed pen, and ink. He wrote down that address. Aledonus read. It was the storehouse of an abandoned tile factory in the Ports District. He stored the papyrus in his toga.
 
 "You've made an enemy tonight, Aledonus Macander."
 
@@ -511,7 +511,7 @@ Stelye said, "That makes sense! Yes, this Garrus' older brother was trying to im
 
 "Alright then, let’s hurry," said Amos with a whistle. "Don't worry, miss. Lady Stelye. We'll get him," he said to both of the women. Then his crew was off at once.
 
-It did not take long before they found Garrus, buying provisions that he might need for a couple of days at sea. He was at a small general store, at the edge of the docks district. On a beggar’s tip, the crew followed him into the shop, and there, stabbed him to death in front of the owner and the other customers.
+It did not take long before they found Garrus, buying provisions that he might need for a couple of days at sea. He was at a small general store, at the edge of the Ports District. On a beggar’s tip, the crew followed him into the shop, and there, stabbed him to death in front of the owner and the other customers.
 
 \*\*\*
 
@@ -806,7 +806,7 @@ The next night, Aledonus sipped raisin wine, his eyes, over the goblet's rim, on
 
 "A tilery," Subprefect Lucian Romulus said. "A tilery?"
 
-Aledonus put his drink down. Lucian's wife, a slavegirl helping her, placed two patinas--each of the same red clay as the goblet--before the two men, and one more before Reverend-Mother Vorena, who also sat at the table. "The abandoned tilery, in the Docks District, near the Anax Krastor."
+Aledonus put his drink down. Lucian's wife, a slavegirl helping her, placed two patinas--each of the same red clay as the goblet--before the two men, and one more before Reverend-Mother Vorena, who also sat at the table. "The abandoned tilery, in the Ports District, near the Anax Krastor."
 
 "Right." Lucian knew exactly where it was. He just was not sure if he wanted to do what Aledonus Macander wanted him to do. "And how do you know your source didn't lie to you? No offense."
 
@@ -861,7 +861,45 @@ After a silence, sad and heavy, Vorena changed the topic of conversation. The su
 ## Chapter XIII
 12 Early Spring IA129
 
-<!--Lucius, Vorena, and the Watch rescue the children-->
+The abandoned tilery's gate crashed open, and the red-cloaks dropped the ram. Captain Glabius issued his command, his crest, striped black and white, standing out among the sea of bronze helms forming into a block, scuta held firm, spears held high. 
+
+Aledonus stood by the shuttered window of his room on the second floor of *Mirabella's Rest*, staring into the dark waters of the Stelyos Harbor, through the slits. He had extinguished the candles. Amnar was downstairs, eating, amid the drunken, chattering sailors. Aledonus could hear them beneath his feet. A woman sang and shook a tambourine. The docks were busy, nighttime unloading underway. The water, though, was calm and black.
+
+Lucius and Titus, their bodies clad in chainmail, their heads in hoods and masks, slipped through the gap in the old perimeter wall. Shadow-shrouded, they placed the ladder against the storehouse's side, and they climbed onto the roof. Lyhevic shouts echoed in the distance, and so too the subprefect's orders, demanding surrender in the name of the Republic. Lucius and Titus scurried across the slanted tiles, their feet gripping through soft leather soles as best they could. 
+
+Aledonus walked to his bed, and sat on its bottom edge. In the moonlight, he unfurled his fingers, palms up, before his eyes. Why were they so still? Why did he not tremble?
+
+On the ground below, emerging, sudden, from behind a cold kiln, two enforcers ran for the doors of the storehouse, keys ready to undo padlock and chains. Titus pierced one in the heart with an arrow, and Lucius threw a heavy dart into the cheekbone of the other. This man screamed, and he reached for the new portrusion, hooked into his flesh by the dart's barbed head. A second arrow flew into his skull, and he fell, body spasming and tight.
+
+"I am your son," Aledonus whispered into the darkness of the room. Cold fire burned in his heart.
+
+The fifty watchmen lowered their spears and marched across the yard, toward the still-forming line of Lyhev mercenaries. They would attempt to, at the last moment, split in two, and hurry around the heaps of discarded ceramic, to flank the watchmen. More arrows and darts peppered their backs, and they realized that they were outnumbered. They realized that they had kukris, and their enemy spears. They realized that they had not shields. They realized, glancing behind them, despite their commander's orders, that no one blocked their escape.
+
+Aledonus imagined himself, sinking into the sea, like a mirror of stars. He would sink into the deep, the waters underneath. Swimming, blind, into the Hydra's lair. He did not care. Why did he not care? He could smell the salt in the air. 
+
+"Do you care about them?" Reverend-Mother Vorena had asked him, just outside of her brother's house, as her servants prepared her litter. "The children, I mean."
+
+"I know that you do, and sincerely so," he had replied.
+
+The Lyhevs scattered in every direction, save forward, rushing for the gaps in the tilery walls. Lucius and Titus did not let up their attacks, though Lucius now loosed arrows from his own bow, having run out of darts. As one enforcer tried to slow himself, to circumvent a workbench that no man had touched in years, an arrow struck his back, and he coughed red onto its dusty wood. He continued his retreat, now hobbling ahead, but soon he too fell.
+
+Amnar entered the room in *Mirabella's Rest*, and spotted Aledonus in thought. "Are you ready for tomorrow?"
+
+"It could be the end for us, Amnar," he replied, not moving his gaze from the window.
+
+"I don't care, Alé. Your cause is worthy, and I stand by you, always."
+
+"I thank you, and I don't care either."
+
+The Lyhev mercenary commander alone had chosen to fight, and he roared, and held his kukri high, and charged into a wall of shields. Three spears pierced his ribs, and he fell back silent, standing, leaking, no longer wishing to fight at all.
+
+*Have I no fear of death? Do I desire it?* But Aledonus did not dwell on these questions. Only the unfolding of time could answer them, and all his life, his thoughts had, for the most part, served him little. For such are the nature of thoughts. 
+
+Of the thirty-five Triad men who had kept guard in the abandoned tilery, twenty-seven escaped with their lives. Lucius and Titus descended from the rooftop, and rejoined Subprefect Lucian and the watchmen. With the keyring, plucked from one of the enforcer's belts, Lucius unlocked the padlock, and they helped him remove the chain interlacing the iron handles. They opened the doors, and the moonlight flooded the inside. A reeking, putrid smell fled out. The children within--infants, toddlers, younger children, older children--huddled around a lantern, were dirty, faces painted in grime. They fed themselves with black sludge, in bowls, and they turned all as one to see the crowd of watchmen looking at them, fear, guilt frozen on their faces.
+
+Lucius and Titus, and then other watchmen, wiped their faces clean, with water and white linen. Lucius set fire to the bowls containing their rank meal, and the children shuffled outside, girls carrying the littlest ones in their arms, all quiet with shame. The Temple of Agapa had provided some covered wagons, which eventually arrived, and ferried the children to the Temple's orphanage, where Vorena herself awaited. On the way there, as the wagons rolled down the streets of Helyopol, guarded by the red-cloaks, Lucius went from wagon to wagon, hopping inside. Asking each child his or her name, if they knew their name, and their parents' names, if they had parents, and he inscribed these things into the wax of his tablet. 
+
+Aledonus slept well that night, for he knew that tomorrow would not be an easy day, and he needed to rest.
 
 <br>
 
