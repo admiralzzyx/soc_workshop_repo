@@ -30,5 +30,5 @@ With a swipe of his aerosteel blade, cutting clean through chitin and tough musc
 
 "They do not belong to you." This was all the old man spoke before he sprung forward and lopped off the Philoter's head.
 
-With incense and water, the sage blessed the tower, and made it his own. The remaining denizens were put to the sword, save for those who had not yet lived so long that its corruption had utterly consumed them. The ghosts of the glass, and the spirits of the living metal, were condemned to the outer darkness. To this day, the old man abides within Wëkrhuggamrek; it is his tower.
+With incense and water, the sage blessed the tower, and made it his own. The remaining denizens were freed, their memories made into something like a distant dream. And the ghosts of the glass, and the spirits of the living metal, were condemned to the outer darkness. To this day, the old man abides within Wëkrhuggamrek; it is his tower.
 

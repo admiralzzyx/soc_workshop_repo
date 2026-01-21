@@ -20,7 +20,7 @@ His wife had forgiven him that sixth time. And the seventh too. And a dozen more
  
 Susanna feared being left alone, for she was a plain woman of unremarkable pedigree. Naevius took comfort in how much more worthy he was than her in the eyes of the world. He felt bad that he felt such comfort, but guilt is more palatable than fear, a thousand times over. And he loved her in his way, because she would always forgive him. She would keep his household, cook his meals, and raise his children. She was a pathetic woman. Yes, Naevius knew he was a loathesome, selfish, rotten man. But Heaven's wrath never came, though he had awaited it on countless nights, hiding from the stars above.
 
-"The Allfather is merciful," he whispered, a venom in his utterance. His bare back was pressed against the alley wall. He sat upon the refuse-ridden floor. He shook his head, willing away thoughts of his wife and family, of his father and his friends who thought him a good man, and of aimless and meandering theological speculations.  
+"The Allfather is merciful," he whispered, a venom in his utterance. His bare back was pressed against the alley wall. He sat upon the refuse-ridden floor. He shook his head, willing away thoughts of his wife and family, of his father and his friends who thought him a good man, and of aimless and meandering theological speculations. 
 
 But his mind did not rest that night, cycling again and again through the same tired thoughts, until, not long before the dawn, he fell asleep in that alley.
 

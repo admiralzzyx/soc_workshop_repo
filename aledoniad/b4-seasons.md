@@ -1,9 +1,17 @@
-# Hiémarus
+<div style="text-align: center;">
+
+# BOOK OF THE SEASONS
+
+</div>
+
+<br>
+
+## Part I: Hiémarus
 **Macandria Urbecora, 02 Early Winter IA122**
 
 "You know you lost," Lucius said. "I've no idea why you're grinning like that."
 
-Aledonus chuckled in reply; he had that golden aura about him that made the quiet, bookish lad disappear. Little snowflakes melted the instant they met the marble of the front courtyard of the Macander Manor. It didn't often snow in Aestia, the Land of Summer, and yet it drifted about all around them, almost lighter than the air, clinging to the thick wool of their tunics and trousers. A breastplate of boiled leather clung to his frame, Aledonus said, "It means I've gotten good enough that Amnar's not holding back anymore, Lucius. It means I'm ready for the Legion." Firmly, he patted Lucius' own pauldron-clad shoulder. "And so are you."
+Aledonus chuckled in reply; he had that golden aura about him that made the quiet, bookish lad disappear. Little snowflakes melted the instant they met the marble of the front courtyard of the Macander Manor. It didn't often snow in Aestia, the Land of Summer, and yet it drifted about all around them, almost lighter than the air, clinging to the thick wool of their tunics and trousers. A breastplate of boiled leather clung to his frame. Aledonus said, "It means I've gotten good enough that Amnar's not holding back anymore, Lucius. It means I'm ready for the Legion." Firmly, he patted Lucius' own pauldron-clad shoulder. "And so are you."
 
 Lucius shrugged, "That's certainly one way to look at it. Though I suspect if a pigeon shat on you, you'd take it as an omen of Ludonia's good fortune." 
 
@@ -53,7 +61,7 @@ A new year, a new chapter in his life, and, perhaps, a new love--Aledonus looked
 
 <hr>
 
-# Vera
+## Part II: Vera
 **River Temporodum, near Logspyr, 09 Mid-Spring IA122**
 
 Casto Mercurian, a stone fort of the Macandrian Legion, sat on the bank of the River Temporodum, which separated the United Republics of Aestia from the Kingdom of Thur. The road leading to and from the islet-town of Logspyr passed through the fort, and if one walked north along it, past the fort's gate, across the bridge, through the town, and across another bridge, then, on this spring day, one could find splayed out upon a vast meadow a city of many-colored tents, larger than Logspyr itself, and overflowing with mirth and mead. The Festival of Blossoms.
@@ -118,7 +126,7 @@ The two of them stood, and they did not say another word to each other. One last
 
 <hr>
 
-# Aesta
+## Part III: Aesta
 **Southern Thur, in and near the Thanedom of Heyrokr, Mid-Summer IA123**
 
 In the heat of summer he had sought warmth. 
@@ -225,7 +233,7 @@ Aledonus froze. His mind raced to find some excuse, some lie, to save face, but 
 
 He looked into Arcturus' stern eyes, and he understood that he would not see her again. "It's not fair."
 
-Arcturus stood, and moved to sit by his little brother. He put a hand on his shoulder. "No. It is not. Please, though, you must not lose yourself here, Alé. Father needs us, the Republic need us, to return as strong men."
+Arcturus stood, and moved to sit by his little brother. He put a hand on his shoulder. "No. It is not. Please, though, you must not lose yourself here, Alé. Father needs us, the Republic needs us, to return as strong men."
 
 Aledonus shook his head and sighed. "I've always been soft-hearted, brother, ill-suited to this business of war."
 
@@ -245,12 +253,12 @@ After Aledonus' and Brennus' departure, Aspia continued to live and work at Nect
 
 <hr>
 
-# Otumnus
+## Part IV: Otumnus
 **Northern Thur, amid the Macandrian siege of Eðlhaldr, Jarldom of Eðlr, Late Autumn IA125**
 
 Snow, melting upon meeting the earth, dusted the layer of rotten leaves throughout the abandoned farmlands just north of the siege camp. Scant red and gold leaves clung to the branches of the oak trees, those rare few which had been spared a legionary's axe, which adorned the countryside--between the fields, upon old barrows, along the riverside. 
 
-The hooves of Aledonus' horse--Fuertitu--trotted across the wet, dead, white-dusted leaves. A dozen cavalrymen, both noble and auxiliary, of Legio XVIII followed. Some hours behind, more of his men dragged a line of captives with them toward the same camp. The sentries, atop their watchtowers, in iron helms and chainmail, ordered the pallisade gates opened. The leaves were all but gone within the camp, its ground a patchwork of pale grass and trampled mud. 
+The hooves of Aledonus' horse--Fuertitu--trotted across those wet, dead, white-dusted leaves. A dozen cavalrymen, both noble and auxiliary, of Legio XVIII followed. Some hours behind, more of his men dragged a line of captives with them toward the same camp. The sentries, atop their watchtowers, in iron helms and chainmail, ordered the pallisade gates opened. The leaves were all but gone within the camp, its ground a patchwork of pale grass and trampled mud. 
 
 "Decurion."
 
@@ -300,7 +308,7 @@ Aledonus did his duty. He looked ahead only to the day his part in this war was 
 
 To escape his rumination, Aledonus left his tent in a hurry, and he fled the camp, taking his horse with him. He rode west around the outside of the great pallisade, surrounding Eðlhaldr, to the shore of Lake Eðlr. He watched the calm waters, mist hovering just above. Fuertitu grazed on the patches of grass and winter clover. 
 
-He sat still, and cleared his mind using the method Old Holtarna had taught him, many years ago, on the Villa Viti. An hour and a half passed, and a small barque emerged from the mist. Aledonus produced the spyglass from his satchel. The vessel flew the flag of the neutral Republic of Song, and it traveled away from the docks of Eðlhaldr, in the direction of the outgoing river which led to Bosthaldr, and to the ocean. On deck, he could make out armored Vintyrmen, and a single woman, young seemingly, and beautiful. Though he could not properly see her, he knew that she was beautiful. And a fresh snow fell over the lake. Each figure seemed as though a distant spectre to his perception. He stuck out his tongue, and caught upon it a flake. The barque continued on its path. If he hurried, he could report it to the outpost on the lake's southernmost edge, and it might be sunk by the ballista there. 
+He sat still, and cleared his mind using the method Old Holtarna had taught him, many years ago, on the Villa Viti. An hour and a half passed, and a small barque emerged from the mist. Aledonus produced the spyglass from his satchel. The vessel flew the flag of the neutral Principality of Song, and it traveled away from the docks of Eðlhaldr, in the direction of the outgoing river which led to Bosthaldr, and to the ocean. On deck, he could make out armored Vintyrmen, and a single woman, young seemingly, and beautiful. Though he could not properly see her, he knew that she was beautiful. And a fresh snow fell over the lake. Each figure seemed as though a distant spectre to his perception. He stuck out his tongue, and caught upon it a flake. The barque continued on its path. If he hurried, he could report it to the outpost on the lake's southernmost edge, and it might be sunk by the ballista there. 
 
 But he chose once more to say nothing, and he mounted Fuertitu, and slowly returned to his camp, in time to process the suspects his men had gathered up.
 

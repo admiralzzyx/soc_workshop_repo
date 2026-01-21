@@ -6,6 +6,12 @@
 
 <br>
 
+"In all the history of the cosmos, across all of its countless days, there are but three suns. The first, the Sun Past, was Icnionus now named Mentax, also called the Black Sun. This sun was made for immortality, but instead, authored death. The second, the Present Sun, is the Sublime-Emperor Heregon, the One Who Withholds. From the moment of his conception, as all men are, this sun was doomed to die. Last, there is the Sun to Come. It is the destroying sun."
+
+-- Gato Pensarius, *The Shadows of Order*
+
+<br>
+
 ## Chapter I
 01-02 Early Spring IA129
 
@@ -17,11 +23,11 @@ In the snow and beneath the gray skies of Thur, he had learned how to hide from 
 
 His father had dreamt that the light would someday return and show itself, and once again, like the navigator's star, show men the way. But the light would not emerge from its tomb gentle and meek, but, iron rod in hand, as a million burning suns upon the wicked, to scorch the land and boil the sea.
 
-It would begin in here, in Helyopol, where, as per his father's dying wish, Aledonus sought a certain artifact: an heirloom red diamond, the *Forgotten Heart*. His father had cherished it, as had his father before him, and so on, to the ancient and divine origin of his bloodline. Now, it fell to him. The same wretch who had betrayed his family had stolen it too. With the help of his friends, he had hunted both man and gem to this city of filth.
+It would begin here, in Helyopol, where, as per his father's dying wish, Aledonus sought a certain artifact: an heirloom red diamond, the *Forgotten Heart*. His father had cherished it, as had his father before him, and so on, to the ancient and divine origin of his bloodline. Now, it fell to him. The same wretch who had betrayed his family had stolen it too. With the help of his friends, he had hunted both man and gem to this city of filth.
 
-He prayed to Draconus. “O vengeful god, you take far more than is yours to take, and yet even your mercies are cruel, that I should yet live.” Aledonus looked at those gold-scaled hands, handing to his forefather, Vitus, that red diamond, whose mystery at once drew him in and filled him with searing anger. “Was it that I should fulfill one last duty for you, O dragon-god? That I recover the prized gem stolen from your horde?” Quiet tears streamed down his face and he met eyes once again with the king of the gods. With rubine eyes, the icon of the Lion-Dragon returned his defiant stare. “Let us do a trade. If I recover your red diamond, as is both your will and that of my father in the Hidden Valley of Heroes, you must grant me *vengeance*."
+He prayed to Draconus. “O vengeful god, you take far more than is yours to take, and yet even your mercies are cruel, that I should yet live.” Aledonus looked at those gold-scaled hands, handing to his forefather, Vitus, that red diamond, whose mystery at once drew him in and filled him with searing anger. “Was it that I should fulfill one last duty for you, O dragon-god? That I recover the prized gem stolen from your horde?” Quiet tears now streamed down his face and he met eyes once again with the king of the gods. With rubine eyes, the icon of the Lion-Dragon returned his defiant stare. “Let us do a trade. If I recover your red diamond, as is both your will and that of my father in the Hidden Valley of Heroes, you must grant me *vengeance*."
 
-He sat in silence. These past five days, he had eaten only a little bread, and drank too much wine. He had been asleep more than he had been awake. His dreams had been worse than nightmares, for they had been full of fond memories of better times, remembrances of home. These long-past better days, much to his surprise, somehow echoed into eternity, and thus, haunted his dreams. As is so often the case, he did not cherish them until he had lost them.
+He sat in silence. These past five days, he had eaten only a little bread, and drank too much wine. He had been asleep more than he had been awake. His dreams had been worse than nightmares, for they had been full of fond memories of better times, remembrances of home. Such sweet thoughts had never come to him before the night of the massacre. Yet, these long-past better days, much to his surprise, somehow echoed into eternity, and thus, haunted his dreams. As is so often the case, he did not cherish them until he had lost them.
 
 Aledonus knew that these sweet dreams were the comforts of his compassionate mother, sent to him from the next life. And as much as they stung him when he awoke, he dared not even think to wish them away, and even as his heart ached with loss in the morning, he felt an inner warmth too and then his mind could not but move itself to two thoughts--first, of his mother Helena, and second, of that red diamond--before his wrath resumed.
 
