@@ -1065,7 +1065,7 @@ The bodyguards led Aledonus into the central pool area, around it, on a tiled wa
 
 Aledonus shook his head. 
 
-"Very good then," Mudi continued. "You may go, slave. Leave the drink. And don't close the door behind you." The boy obeyed. "When a little bird told me the Hero of Helyopol had a promising offer for me, I could not refuse to hear him out," Mudi said. "And so, Aledonus, I ask, what is this offer?"
+"Very good then," Mudi continued. "You may go, boy. Leave the drink. And don't close the door behind you." The boy obeyed, leaving the pitcher between Mudi and Aledonus, and then departing. "When a little bird told me the Hero of Helyopol had a promising offer for me, I could not refuse to hear him out," Mudi said. "And so, Aledonus, I ask, what is this offer?"
 
 "A trade," he replied. "I want you to drop your vendetta against Lira--"
 
@@ -1355,7 +1355,7 @@ Aledonus took a moment to steady his breathing, that he might speak clearly. "Li
 
 And the irony was intoxicating, for Mudi laughed too, and then Mudi spat on him, saliva thick with phlegm.  "Pathetic insect. You presumed to speak with me as an equal, and now look at yourself, *hero*." He then turned to leave, satisfied. "Once Lucius and you are reunited, and I have your gold, leave my fucking city."
 
-"Thank you," Aledonus said, shrinking as Mudi left. A terrible and urgent thirst clawed at his throat. He spotted the silver pitcher, half-full of hippocras, which Mudi had left behind. Trembling, he grasped its handle, and, with all of his strength, slammed it into the side of Mudi's head as he launched himself forward. The underboss fell. 
+"Thank you," Aledonus said, shrinking as Mudi left. A terrible and urgent thirst clawed at his throat. He spotted the silver pitcher, half-full of hippocras, which Mudi's boy had left behind. Trembling, he grasped its handle, and, with all of his strength, slammed it into the side of Mudi's head as he launched himself forward. The underboss fell. 
 
 Aledonus threw the bloodied pitcher at one bodyguard as he entered the steam room, and lept over Mudi, to grapple with him. The second bodyguard, just behind the first, reached for his sica, but struggled to draw it as Aledonus shoved both guards back into the narrow walkway around the pool. One fell in, slipping as he finally drew his sword. Aledonus grabbed the first guard's dagger before he could, and with it stabbed him in the lower gut, beneath the armor, again and again with quick thrusts, locking eyes with him, prying open his belly from below, and releasing him to bleed out. Meanwhile, Amnarillaeus swam to and wrestled the bodyguard who had fallen into the pool, eventually snapping his neck with a loud crack.
 
