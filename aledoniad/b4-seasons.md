@@ -6,7 +6,7 @@
 
 <br>
 
-## Part I: Hiémarus
+## Chapter XL: Hiémarus
 **Macandria Urbecora, 02 Early Winter IA122**
 
 "You know you lost," Lucius said. "I've no idea why you're grinning like that."
@@ -61,7 +61,7 @@ A new year, a new chapter in his life, and, perhaps, a new love--Aledonus looked
 
 <hr>
 
-## Part II: Vera
+## Chapter XLI: Vera
 **River Temporodum, near Logspyr, 09 Mid-Spring IA122**
 
 Casto Mercurian, a stone fort of the Macandrian Legion, sat on the bank of the River Temporodum, which separated the United Republics of Aestia from the Kingdom of Thur. The road leading to and from the islet-town of Logspyr passed through the fort, and if one walked north along it, past the fort's gate, across the bridge, through the town, and across another bridge, then, on this spring day, one could find splayed out upon a vast meadow a city of many-colored tents, larger than Logspyr itself, and overflowing with mirth and mead. The Festival of Blossoms.
@@ -126,7 +126,7 @@ The two of them stood, and they did not say another word to each other. One last
 
 <hr>
 
-## Part III: Aesta
+## Chapter XLII: Aesta
 **Southern Thur, in and near the Thanedom of Heyrokr, Mid-Summer IA123**
 
 In the heat of summer he had sought warmth. 
@@ -143,7 +143,7 @@ The resounding Macandrian victory on that day, combined with the broad support f
 
 For Aledonus, the rest of the war to this point had been a series of sieges. Aledonus and his men had spent much of their time either in camp, occupying towns, or scouting. They surveyed terrain, made maps for the legate and his staff, and bought or coerced information--much more the former than the latter--from the peasants of whatever region Legio XVIII passed through. For the most part, in all this time, Aledonus and his men had eaten well, idled much, and worried little. 
 
-Near to the encampment, a ways to the west where the soil permitted the cultivation of cereal crops and some vegetables, there was a town of about six thousand denizens. It was named Veymarr, and its graf was a friend to the Republic. The largest structure in this town, next to the graf's own keep, was a great inn--a flat-roofed limestone structure which stood in contrast to the wattle-and-daub townhouses and workshops surrounding it. Its name was *Nectar Hall*. 
+Near to the encampment, a ways to the west where the soil permitted the cultivation of cereal crops and some vegetables, there was a town of about sixteen thousand denizens. It was named Veymarr, and its graf was a friend to the Republic. The largest structure in this town, next to the graf's own keep, was a great inn--a flat-roofed limestone structure which stood in contrast to the wattle-and-daub townhouses and workshops surrounding it. Its name was *Nectar Hall*. 
 
 In the summer, the weather around Veymarr became mild and pleasant. Legionaries would visit Nectar's Hall, and they would feast there, for food in the farms around Veymarr was ever abundant. They would drink wine and ale, and cavort with the barmaids, and they would play games--card games and board games, games from Aestia and Pounos and games from Thur--in the trellis-roofed courtyard, green vines hanging above them. On Nectar Hall's third floor, there were bedrooms, for travellers and revellers to rent, and the serving girls could be rented too.
 
@@ -253,7 +253,7 @@ After Aledonus' and Brennus' departure, Aspia continued to live and work at Nect
 
 <hr>
 
-## Part IV: Otumnus
+## Chapter XLIII: Otumnus
 **Northern Thur, amid the Macandrian siege of Eðlhaldr, Jarldom of Eðlr, Late Autumn IA125**
 
 Snow, melting upon meeting the earth, dusted the layer of rotten leaves throughout the abandoned farmlands just north of the siege camp. Scant red and gold leaves clung to the branches of the oak trees, those rare few which had been spared a legionary's axe, which adorned the countryside--between the fields, upon old barrows, along the riverside. 
