@@ -1096,7 +1096,7 @@ So he closed his, and pushed. He heard her gasp, felt the spray of blood upon hi
 
 <br>
 
-## Chapter IV 
+## Chapter V 
 04 Early Spring IA129 
 
 Colorful canopy tents dotted the Palatial Agora for the festival of the goddess Gema. With the permission of the agora magistrate, and the blessing of various priests, the wealthiest families of Helyopol had erected them to host banquets--sun or rain--in the open air, the home of the lesser goddess of sun and grain. One such family was the Izkyandobenyi, a long line of stonemasons whose ancestor had ruled Helyopol as a beloved tyrant two centuries prior. 

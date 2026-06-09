@@ -302,7 +302,7 @@ Lira had a statuette of Filicia, the goddess of death and health, and of Agapa, 
 
 <br>
 
-## Chapter X
+## Chapter XI
 10-11 Early Spring IA129
 
 Full moon and brilliant stars, heaven watched the earth intently. Neat rows of blue-domed manses and luxury townhouses, with-walled, two or three stories high, with courtyards housing lavish gardens. These formed the neighborhood of the West Vineyard in the Stadium District, where long ago grapes were grown. Trimmed and well-tended greenery lined the streets instead of vendors or beggars, even during the day. Here, affluent merchants and renowned artists and athletes from across the Pounosian world maintained homes.
@@ -1510,7 +1510,7 @@ Bopor felt that rush in his spine, and his legs shuddered. He made himself cool,
 
 Stefanus' smile faded. "My curiosity is sated. You are exactly what I knew you'd become. Vulgar, clingy, desperate. The sight of you irks me. Please, leave already." He turned back to his reading, his hands shaking as he turned the page.
 
-Bopor just stood in place, trying to find words, trying to find how he might show the high priest that he was wrong. Ideas raced through his mind, and his lips quivered before failing to deliver his words. He remembered, in the aftermath of their unions, when Bopor was young and beautiful, Stefanus would read to him from forbidden books. *Do as you will. This is the whole of the law.*
+Bopor just stood in place, trying to find words, trying to find how he might show the high priest that he was wrong. Ideas raced through his mind, and his lips quivered before failing to deliver his words. He remembered, when Bopor was young and beautiful, Stefanus would read to him from forbidden books. *Do as you will. This is the whole of the law.*
 
 "I obeyed," he whispered now, so quiet that no one heard it. And then the old servant woman insisted Bopor depart. He mumbled his goodbye and obeyed.
 
@@ -1815,9 +1815,9 @@ Aledonus rubbed at the back of his head, considering how to proceed. "I'd like t
 
 Lucius shook his head.
 
-"We shouldn't wait," Amnar said, cracking his knuckles. "The Heart is probably somewhere in his bedroom, and not on his person. We should simply repeat what we did at Mezkyos', but with Pannanus and Zandrilos, and fewer guards to contend with."
+"We shouldn't wait," Amnar said. "The Heart is probably somewhere in his bedroom, and not on his person. We should simply repeat what we did at Mezkyos', but with Pannanus and Zandrilos, and fewer guards to contend with."
 
-Pannanus and Zandrilos both nodded, signalling their willingness to participate.
+Pannanus and Zandrilos both nodded.
 
 "Alright," Aledonus decided. "Tomorrow night. We'll gather everything we need tomorrow, and do the assault under cover of darkness. I want pila, plumbata, gladii, scuta, bows, arrows...heavy armor. Any strong slaves or thugs that try to get in our way need to realize that it's futile." 
 
