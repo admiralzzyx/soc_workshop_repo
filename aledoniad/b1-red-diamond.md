@@ -692,7 +692,7 @@ Lira focused her eyes on his neck, on a spot just below the corner of his jaw. S
 
 Lira backed quickly away. In the pitch dark cellar, she heard Mikhô shudder as he realized what had happened. "No..." For a moment he fumbled about, looking for the way out, but then his motions became suddenly frantic. His breathing, panicked. "Gods, this is how I die..." Then, he slowed down. He spoke, but his tone had changed; his voice was tired and ragged. "Lira...why?"
 
-"I know you, Mikhô. You don't know how to shut up, and I can't have Mezkyos know about this. Not yet. I'm sorry..." She felt the memory of sorrow as she spoke. She heard him collapse against the shelves.
+"You talk too much. I'm sorry..." She felt the memory of sorrow as she spoke. She heard him collapse against the shelves.
 
 "Lira...I'm scared," he said, each of the three words weaker than the last. They were barely even a whisper. He fell asleep.
 

@@ -1927,7 +1927,7 @@ One of the horsemen trotted forward, into the moonlight, and Bopor smirked. Of c
 
 Aledonus looked upon them, and Bopor could see that icy contempt, that self-righteous disgust he had back in Bopor's home. "Now!" the princeling roared, but he did not move.
 
-Bopor barely heard the whistling as an arrow struck the man to Galagos' left in the face. Immediately, his comrades shifted out of his way as he fell to the ground, convulsing. The man on Bopor's right gasped as a pilum pierced his armor, and he too collapsed. Another arrow struck the ground at Galagos' feet. Panic, like a wave, spread among the Triad men. More arrows and javelins came, and another man died. Everyone darted for the cover promised by the buildings and alleys nearby. Aledonus and the other horseman lowered their lances and charged.
+Bopor barely heard the whistling as an arrow struck the ground at Galagos' feet. Another arrow struck the man to Galagos' left in the face. Immediately, his comrades shifted out of his way as he fell to the ground, convulsing. The man on Bopor's right gasped as a pilum pierced his armor, and he too collapsed. Panic, like a wave, spread among the Triad men. More arrows and javelins came, and another man died. Everyone darted for the cover promised by the buildings and alleys nearby. Aledonus and the other horseman lowered their lances and charged.
 
 Galagos screamed at his men to form up at once, to present the galloping horses--only two of them--with a wall of spears and shields, but his orders were of no use. Never, not once, had these men drilled for such a thing. Bopor was already fleeing as the lances struck their first targets. A man running just behind Bopor was felled by hooves kicking in his head. 
 
