@@ -6,7 +6,7 @@
 
 <br>
 
-## Chapter XL: Hiémarus
+## Chapter XXXIX: Hiémarus
 **Macandria Urbecora, 02 Early Winter IA122**
 
 "You know you lost," Lucius said. "I've no idea why you're grinning like that."
@@ -61,7 +61,7 @@ A new year, a new chapter in his life, and, perhaps, a new love--Aledonus looked
 
 <hr>
 
-## Chapter XLI: Vera
+## Chapter XL: Vera
 **River Temporodum, near Logspyr, 09 Mid-Spring IA122**
 
 Casto Mercurian, a stone fort of the Macandrian Legion, sat on the bank of the River Temporodum, which separated the United Republics of Aestia from the Kingdom of Thur. The road leading to and from the islet-town of Logspyr passed through the fort, and if one walked north along it, past the fort's gate, across the bridge, through the town, and across another bridge, then, on this spring day, one could find splayed out upon a vast meadow a city of many-colored tents, larger than Logspyr itself, and overflowing with mirth and mead. The Festival of Blossoms.
@@ -126,7 +126,7 @@ The two of them stood, and they did not say another word to each other. One last
 
 <hr>
 
-## Chapter XLII: Aesta
+## Chapter XLI: Aesta
 **Southern Thur, in and near the Thanedom of Heyrokr, Mid-Summer IA123**
 
 In the heat of summer he had sought warmth. 
@@ -253,7 +253,7 @@ After Aledonus' and Brennus' departure, Aspia continued to live and work at Nect
 
 <hr>
 
-## Chapter XLIII: Otumnus
+## Chapter XLII: Otumnus
 **Northern Thur, amid the Macandrian siege of Eðlhaldr, Jarldom of Eðlr, Late Autumn IA125**
 
 Snow, melting upon meeting the earth, dusted the layer of rotten leaves throughout the abandoned farmlands just north of the siege camp. Scant red and gold leaves clung to the branches of the oak trees, those rare few which had been spared a legionary's axe, which adorned the countryside--between the fields, upon old barrows, along the riverside. 
