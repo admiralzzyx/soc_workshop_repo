@@ -1,7 +1,7 @@
 <div style="text-align: center;">
 
 # THE SHADOWS OF CHAOS: ANTIMOTHER
-*Angus Palafox*
+*Zzyx*
 
 </div>
 

@@ -43,7 +43,7 @@ Her being here, spending most of her hours alone and among the dead, many miles 
 
 "Your belongings, the ones you left at my house," Pannanus answered. "Your message said you intended on leaving Helyopol as soon as possible. Might I ask why, sir?"
 
-"Before first light, Luicus had visited." A dark gleam entered Amnar's eye. He soured. "Aledonus was captured by watchmen. He is in the custody of our enemies, Lucius said. I refuse to believe he is dead. No, the word of his death would *feel* different. It would permeate the streets of the city. Aledonus lives, but in captivity."
+"Before first light, Luicus had visited. He's hiding elsewhere in the city." A dark gleam entered Amnar's eye. He soured. "Aledonus was captured by watchmen. He is in the custody of our enemies, Lucius said. I refuse to believe he is dead. No, the word of his death would *feel* different. It would permeate the streets of the city. Aledonus lives, but in captivity."
 
 Pannanus gestured a prayer to the Hearth-Mother. "Gods," he said.
 
@@ -1391,5 +1391,5 @@ With an eager nod, Pecunio replied with a scowl, "We both have innocent blood on
 ## Chapter XXXIII
 01 Mid-Spring IA129
 
-<!--it's Ch. 35 in the 2024 version-->
+<!--The Consilium meets. It's Ch. 35 in the 2024 version-->
 
