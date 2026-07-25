@@ -384,8 +384,6 @@ Amnar sat upon one of the wooden chairs which the kitchen staff used when they h
 
 "Seven knights remain here?" Amnar asked. That same woman brought him something warm in a pewter tankard, bowing and then rushing to leave earshot.
 
-"We will have to make for Portus Arielae. With haste. Once the Legion realizes our Academia is vacated, they will make for Arielae."
-
 That word itself caused his sore muscles to flare in pain. Amnar groaned, and he put the tankard to his lips. "Mulled wine. Spiced."
 
 "Amnar, please, and allow yourself food and drink under my roof. Your journey here has clearly taken its toll. Do not think I haven't noticed that you come to me wounded."
@@ -1104,7 +1102,7 @@ She nodded.
 
 "He is sympathetic to Alé, for what he did for the orphans. I have offered him a little coin, and I will leave with him a sealed package, a goatskin satchel. Pretend to comission a certain vase, and check in at his shop every couple of days."
 
-"Should I know what's in the package?" She stood close to him, almost touching, so that they could hear each other. She could feel his body heat. He smelled of sweat and ashes.
+"Should I know what's in the package?" She stood close to him, almost touching, so that they could hear each other. She could feel his body heat. And he smelled of sweat and ashes.
 
 "Yes," he replied, "inside will be a token of dried clay, an impression of Pecunio the Investigator's seal, and a scrap of parchment--a sample of his handwriting."
 
@@ -1114,7 +1112,7 @@ She knew what he intended, and did not have to ask her next question before he a
 
 "How are you going to acquire the seal?" she asked.
 
-"For the sake of minimizing risk, I will say only this--I have found a weakness in the security of Pecunio's residence. I will exploit it."
+"For the sake of minimizing risk, I will say only this--I have found a weakness in Pecunio's security. I will exploit it."
 
 "This entire plan is risky, Lucius, extremely risky," she said. 
 
@@ -1246,7 +1244,57 @@ His mind wandered to what had transpired hours earlier, and only just briefly to
 ## Chapter XXXII
 01 Mid-Spring IA129
 
-<!--Pecunio meets with Ariela and intimidates her, bringing a piece of pottery as a gift. Still, she convinces him that Lucius has fled the city with Amnar.-->
+When she opened the door, sulfur and sweat filled his nostrils, and the red-haired girl had splatter stains on the apron she wore over her stola, and bags under her eyes. She saw the alchemical glassware past her shoulder, the dark room barely illuminated, save for a lamp near her work desk. "Miodoma," he said, and that very word made her uneasy, for it signalled precisely what Pecunio intended for it to signal. *I know who you are.*
+
+"Pecunio, investigator, working on behalf of the governor," he said to Ariela Amora. "I'd like to ask you some questions." 
+
+And, of course, she let him in. She was nervous, as he knew she would be, but when they walked over to the counter near the front of her clinic, and Pecunio produced a shard of cooked clay, a signature glazed onto its surface, he could feel her fear. Her heart raced, and she stopped her shyly-spoken niceties mid-word. 
+
+"Nourikos Ekbladomu," he said. The potter whose shop and abode was across from the Orphanage of Agapa. "I spotted you, Princess Amora--"
+
+"I'm not a princess," she interjected, almost as though in instinct.
+
+"No?" he asked, arching an eyebrow. "Are you not the granddaughter of Archon Alnos II?"
+
+"My father is Palmer Balbus," she said. She looked away, her posture closed in on itself, begging for Pecunio to leave.
+
+"Indeed," he said, sharpening his gaze. "You are a good friend of the Brotherhood, aren't you?"
+
+"I don't know anything."
+
+"Oh? So you were just in need of a new vase?" He glared, and before she could respond, he continued, "Nourikos helped Aledonus before, the night of Sister Selena's murder. You don't think I'd have him watched?"
+
+"I've got important work to do. Children are very sick, and Mother Vorena has me working on medicinal potions." 
+
+He could feel her heart racing still, but she was firm in her demeanor. Pecunio smiled, amused by the surprise. "I'll leave just as soon as you answer my questions, honestly. Why were you meeting with Nourikos?"
+
+"It was about pottery, yes." He could see it, that firmness of hers was cracking, just a little.
+
+"A mere coincidence then? Tell me what exactly about. I'll go and speak with him, and if your stories match, there'll be no further trouble." He smiled wide now, with his teeth. 
+
+She stepped back, instinctively as her type always did. Their bravery was always so fragile. He was sure he could break her.
+
+"Which one of them is Nourikos passing messages for? Lucius?" He took a strand of her hair, and played with it; he had no ill intentions, of course, but these sorts of boundary violations worked near every time in his experience against her type. These people, scarred young, always caved before fear. It was a way-of-being stored in their very flesh.
+
+"Lucius!" she retreated, backing against the wall, her eyes wet with tears. "Please..."
+
+He looked straight into those eyes, wet, reddening, terrified. Fear. There was truth in that kind of fear. 
+
+"He's hiding in the city, collecting information," she added. "Amnarillaeus left to gather Brotherhood knights. They were going to the House of the Justiciar, to free Aledonus by force. You won't find him. And they'll kill you after Alé is free. You should leave the city." 
+
+He looked at her, evaluating the nervous facial twitches fighting with that little fire she was trying to manifest. 
+
+"You won't find him," she repeated.
+
+"Where is Lucius hiding?" He drew his dagger, and  held it at his waist. "Don't you dare lie."
+
+She stared at the dagger, and she could no longer hide her quickened breathing. "Please..." she whispered. 
+
+"I'm running out of patience, Princess, to be perfectly honest."
+
+"He's renting a tenement in East Old Helyopol," she said, tears trailing down her cheeks, as the relief clashed with guilt. "Using the name Marcus."
+
+Pecunio grinned at her, and then he turned around and left.
 
 \*\*\*
 
@@ -1384,12 +1432,234 @@ Pecunio's nostrils flared and his breathing became heavy. "Why? Explain why."
 
 Aledonus met Pecunio's eyes, he pushed his half-empty mug away. Both of them recalled, as though they shared but one memory, snowy Thur. The village of Svortheið. Aledonus said that name out loud. "Svortheið."
 
-With an eager nod, Pecunio replied with a scowl, "We both have innocent blood on our hands. Don't forget that." With a wave of his hand, the tin-masks took hold of Aledonus and dragged him out of the chamber. Pecunio turned away from the son of Macander.
+With an eager nod, Pecunio replied, scowling, "We both have innocent blood on our hands. Don't forget that." With a wave of his hand, the tin-masks took hold of Aledonus and dragged him out of the chamber. Pecunio turned away from the son of Macander.
 
 <br>
 
 ## Chapter XXXIII
 01 Mid-Spring IA129
 
-<!--The Consilium meets. It's Ch. 35 in the 2024 version-->
+"All stand for the Doxe of the United Republics," a lictor said, slamming the foot of his fasces into the marble floor. Several of the Republic's highest magistrates, trusted advisers of the doxe, and both the grand legate and the grand admiral stood at the announcement. Preceded by a trusted Mirmidon guardsman, Lancus Maximus entered the room, silken toga wrapped around him, laurel-leaf crown upon his head. His mother, the aging yet much-feared Hadria, now matriarch of all Macandria, followed him into the Consilium Chamber.
+
+With a hand gesture, Lancus bid his ministers sit. He said nothing as he took his own seat at the head of the long mahogany table. Mother remained standing, just behind him; she was not a part of his Consilium, and yet, all the same, here she stood. He scanned the chamber. The old turkey-necked grand admiral, the balding and ever-tired president of the quaestorial council, the baby-faced adviser of religious matters, and the grotesquely rotund grand legate of the Republic's armies. He stuffed figs and olives into his mouth from the platter of refreshments the Senatorial Temple's servants had set out beforehand. No one else touched them, save for Grand Legate Florian Baluta, even as the straps of his under-sized gilded general's helm strained against his second chin. Lancus knew that he had never seen combat, not a single day's campaigning; no, he had never stepped foot in Thur.
+
+These men, Lancus could plainly see, were a pathetic bunch. Some sought only to relish in luxury, others flattered themselves the world's smartest and cleverest men, and yet others would sell their sisters for a ceremonial title. Not one of them had ever bled for what they have. They had been chosen for their merit, according to his mother's eye for merit--that is, their ability to be controlled. *Loyalty* some might even call it. The only exception among them was the director of the Manus Ascondito--the Republic's stoic spymaster--Zarekos Myekanadyi. Scars marred his face ugly, and he wore an eyepatch. He spoke little, but when he did speak, his words mattered. So unlike the others in this room.
+
+"Honored citizens, respected servants of the Republic," Lancus began, vinegar in his voice, "what matters warrant the doxe's attention on this day?"
+
+One of the advisers spoke first, a thin young man whose ambition far outpaced his skill, and whose name escaped Lancus. "Aledonus Macander is in Governor Flavius' custody, awaiting execution, Your Most Serene Highness."
+
+"Well isn't that great news?" Hadria said. "A splendid way to open such a meeting. Daris, please have my best wishes sent to Ilicia, and ask her to tell at once when the Macander Boy is dead."
+
+"Of course, Miodoma," the adviser replied.
+
+"There is also the matter of worsening inflation, *Serenisimus*," said the quaestor-president, looking at Lancus.
+
+The doxe had no intention of discussing fiscal policy today, nor price controls, nor imposing interest rate limits on the merchant associations, nor any such business. He knew, and the quaestorial council knew, that there was no tenable solution to those problems at the moment, and yet this gnat of a man always brought it up. One look at Lancus and, as he always did, he dropped the matter with a mumbled apology. Lancus wondered if he understood that his job was to sit there and accept blame for the inevitable consequences of the Republic's endless, unavoidable expenses.
+
+"In the aftermath of the Macander Manor tragedy, how would you guage sentiment among the populace, Thaddaeus?" Hadria asked, looking at the baby-faced adviser. His small eyes ever looked at once nervous and hungry. He lusted after Hadria, a thin and bony woman of seventy who, at best, could be said to harbor a faint reminder of former beauty upon her face. And yet, Thaddaeus' gaze always lingered on her in that unsubtle way. Mother knew it, and mother loved it.
+
+"My little birds inform me that the nobility remains mostly aligned with the Optimate cause, the mercantile classes are more-or-less evenly split, and everyone else...leans Populist," Thaddaeus replied. "But Miodma, little time has passed since the...tragedy. The people have short memories. They will forget their love of the Macandri soon enough."
+
+Lancus scoughed. "The only thing that has changed since the *tragedy* is that those who dislike us, dislike us more." The massacre which had propelled him into the doxeship was a travesty, a blunder of a plan by his faction. Lancus hoped only that it would not doom the Republic. "Zarekos, what do you think of our situation, as concerns what the people think?"
+
+The spymaster replied, "Many blame our government for what the Brotherhood did. This does not help us, but...we do not need to be popular to hold power, and at this time, it would be wasted energy to try for it."
+
+Lancus smirked. They knew to watch their tongues, of course, but those among them who had been a part of the conspiracy, or had at least deduced the truth, always seemed quite proud of their little murderous scheme. Yet, save Zarekos, not one took on any risk in the months and days leading-up to the massacre. They had feared the old, bookish doxe. They feared Lancus too.
+
+"Do they fear us, Thaddaeus?" Lancus asked.
+
+Thaddeus returned him a puzzled look.
+
+"The people. Do they fear us?"
+
+He glanced over to Hadria, unsure of what was expected of him. He cleared his throat. "The people will love us in time, Serenisimus. They have short memories..."
+
+"You said that already."
+
+"I..."
+
+The fool probably thought the question a trap. Lancus had led armies and occupied lands during his bid as a legate in Thur. As a matter of practicality, he valued fear far more than love. The latter was fickle, shallow, but the former was reliable, and it testified to the truth. Even brothers might betray one another, but the terrified never turned on the object of their terror. "Notice how you feel right now, Thaddeus. Pay close attention to it. You will say anything I ask you to, will you not?"
+
+He stuttered. He turned to Hadria. "I'm not sure what the doxe is getting at, Miadoma..."
+
+"Don't turn to her." Lancus groaned. "I want to know if the common people are going to be a problem, and I don't want to be flattered."
+
+When Hadria remained silent, deferring to her son, Thaddeus at last replied. "Yes, Serenisimus," Thaddaeus said. "With the Macandri gone, a sense of...resignation...has spread among the Populists."
+
+"Good," said Lancus.
+
+"Well," said Hadria, "we must ensure that the Brotherhood of the Forgotten Heart pays for their treason; in time, I'm sure the people will come to realize their mistaken judgement." 
+
+The grand legate turned his eyes downward.
+
+"And you, Legate Baluta," Lancus said, "What have you to say?"
+
+"Serenisimus, while the downfall of the Macandri has pacified unrest in the heartland, threats in the provinces and client-states continue," Florian replied. "Separatists still operate in the Galdienese forests. From the mountains, the Zealots raid and agitate against our allied government in the Republic of Dora. Insurgency in Thur is worsening, and I've not even discussed the autocratic governorships of Pharegyus in Taurom and Septimus in Lihevica Salvate; they could conceivably declare themselves independent rulers. I must recommend an expansion of the Legion."
+
+"From what manpower pool?" the grand admiral interjected. "Shall we arm a hundred thousand more Populist-sympathizing peasants and then pay them in debased coin?"
+
+"We could promise them land upon retirement," Florian said.
+
+"I'm sure that'd make the aristocrats overjoyed. Less land for the estates so an illiterate drunkard can mismanage perfectly good, fertile land," Thaddaeus said.
+
+"To be fair," the quaestor-president said, "it's not hard to buy up land from veterans on the cheap."
+
+"It still means you have a shit-heap of disgruntled veterans who either feel cheated of their pensions, or feel they were underpaid for their land," the grand admiral said.
+
+"Indeed, it would be better to keep the citizenry here at home, content and harmless," said some other adviser.
+
+"We could raise more auxiliary cohorts," Florian said. "However, we do it, it is imperative we meet these rising security threats."
+
+"Of course, Florian," Hadria said. "Miidomi, let us all refrain from such pointed language, we are all on the same side here. Let us also be frank. Our resources are limited, and so we must use them wisely. For reasons already mentioned, we cannot simply raise more legions, and we simply can't pay for many more auxiliaries. For the forseeable future, our hard power must be in how we are perceived."
+
+"Rhetoric is reality," said Thaddaeus, smiling fondly at Hadria.
+
+"Exactly, Thaddaeus, we must strike hard at the enemies of our republic. Only when our hold over the people is iron-clad, can we begin to meaningfully pass reforms and improve their lives, as is our duty," Hadria said.
+
+"If that is the strategy we are to prusue," Zarekos spoke now, "then it is imperative that Aledonus Macander die."
+
+"He is soon to be executed, rotting in some dungeon," said the skinny and young adviser.
+
+"Indeed," replied Zarekos, "but he has powerful friends, and he is not yet dead. And the jailers and watchmen of Helyopol are profoundly corrupt."
+
+"When you speak of his powerful friends, you speak of the Brotherhood, no?" Hadria asked.
+
+Zarekos nodded. "I believe the Grand Legate has some news regarding them."
+
+Florian beamed, sure that what he had to share would win him Hadria's praise. "Serenisimus...Miadoma...I have dispatched the First Legion in its entirety to the Brotherhood's Temple-Academy in the Daebariae Macandrorum. We will arrest these men, and if they should resist...worse. They will pay for their betrayal of the Macandri." He offered a wide smirk on his fat face.
+
+"Good," Thaddeus said, "they will be a thorn in this republic's side no longer."
+
+Lancus doubted it would be so easy. He looked over at Zarekos, and saw that the spymaster shared his sentiment.
+
+"And don't worry about them fleeing prematurely," Florian added. "Officially, *Legio I* is simply passing by the Daebariae on its way to Cartaegia for some rather routine training exercise. I have my closest confidants ready to spring the order for the arrest only once it is too late to flee."
+
+Hadria also looked underwhelmed, but she offered a polite smile to the grand legate. "Yes, well, make sure it all goes smoothly, Florian."
+
+Lancus said, "I shall make offerrings for the success of your legion, Legate...for its training exercises. I suspect we will need the gods' favor, as ever."
+
+The grand legate became quiet, and bowed his head like a scolded dog, realizing that only results would earn him any favor here. "Yes, of course. Thank you for that, my doxe."
+
+"I think, Miidomi, I should like to end this meeting. Yes, I know it was rather short, but...I am sure we could all use a bit of rest just now." Lancus stood from his chair, rushed through a closing prayer to Draconus and to their forebears, and then left the chamber. As he walked down the hallway of the doxe's annex of the Senatorial Temple, upon its black-and-white checkered floor, stained in twilight color pouring through its windows, Hadria caught up to him and took hold of his arm.
+
+"Mother," Lancus said.
+
+"My son." She rested her head on his shoulder a moment.
+
+"I intend to go to the Daebariae, to direct its occupation in the name of our house. I suspect the Brotherhood will be evacuating it very soon. I can trust no one else with that occupation, especially not Florian."
+
+Mother giggled. "Worry not my beautiful son, I shall have the grand admiral pursue the coming exodus before they can reach Gora or Helyopol or wherever else they might think to flee to."
+
+"Good. Thank you. As ever, Secundor Nixus and you will have my full proxy here in the capital. The people will know that we are yet strong."
+
+"Bored here in the Urbecora, Lancitus?" she replied.
+
+"I hate it here, yes," he said. "Why lie? And this way, I can stay out of your way, dear mother."
+
+"You could never be *in my way*, my boy. But I think this decision of yours wise in light of Florian's upcoming failure. Though it will leave me a lonely old woman." She hugged her son's arm. "I shall send your cousin Caradicus to aid you."
+
+"I should love to have him at my side," he replied. Then, he proceeded alone to his private quarters within the annex.
+
+"To aid me? No, to spy on me," Lancus whispered, once he was assured of his solitude. His eternal sycophant of a cousin would be dismissed from her bed at last. "She must be growing tired of him...or is keeping me ever under her eye and thumb really that damned important?" Either way, he would enjoy the time away from this city and from his mother.
+
+He removed his silken toga, allowing it to fall to the floor, and he climbed onto the white linens of the bed, and laid on his back. As he stared at the ceiling above, he wondered briefly if Doxe Almius had lied on this very mattress when business demanded he stay close to the senate, in the final nights of his life. If there was one thing he liked about the late Almius' daughter, his bride to be, it was that, unlike Hadria, she was quiet. 
+
+<br>
+
+## Chapter XXXIV
+01 Mid-Spring IA129
+
+The cold black stone of Wekrhuggamrek beneath his sandals, and the linen canopy above him, a bird landed upon its perch on the twilit rooftop of Old Holtarna's tower. The pigeons, in their coop, cooed and flapped their wings as they greeted their kin's arrival. Old Holtarna untied the parchment at the pigeon's neck, and he guided the bird toward the others, where corn awaited her.
+
+He walked down the makeshift wooden stairway into his study and bedroom, the tower's top floor. As he closed the door above him, two lanterns and a candle provided light--oaken furniture and obsidian walls. Curioes lined the shelves of an open cabinet. Fine-threaded wool and straw sat upon his bed, and a mess of codices and opened scrolls sat upon that. 
+
+Holtarna sat at his desk and, delicately, broke the wax seal of what the pigeon had delivered him, and he unfurled it.
+
+<br>
+
+> Governor Marcus Fenix,
+> My Consilium, and myself, are interested in meeting to discuss the state of the autonomous tribes in your province, and the Galdienese subjects of our Republic more broadly. Please, send a son or a trusted procurator or prefect to Aestia, if you yourself think it imprudent to leave your province at this time. I will be setting up a temporary court in the Daebariae Macandrorum, so direct yourself or your proxy there. 
+> 
+> May Ludonia's fortune be upon you, and good health. 
+> 
+> With prayers,
+> Doxe Lancus Maximus
+> SPQA
+
+<br>
+
+He rolled the parchment back-up and found a compact leather-and-bone case for it among his things. He spared a glance for the water clock (which doubled as a wash basin) sitting upon a table in the corner, and saw that the meeting of the Brotherhood masters was very soon to commence. He slipped the scroll case into his satchel, and slung the satchel over his shoulder. He wiped some dust off of his long tunic's sleeve, and noticed a wine stain there. 
+
+With a groan, he shook his head, and whispered a chastisement to himself, before proceeding to the circle of hieroglyphs in the room's center. They came alight, and, like a falling dish, the slab of stone upon which he stood flew into the void, down toward Wekrhuggamrek's front door.
+
+\*\*\*
+
+The night awakened far above, one star at a time. The frimament awakened amid the darkening violet and red of dusk. Five men met on the beach, calm waves lapping cooling sands. No refreshments, no attending servants, accompanied them--these men, the last five masters of the Brotherhood of the Forgotten Heart. On that beach stood Nereus Balbus, Old Holtarna, Grandmaster Vitu, Vicemaster Sericles Nuvus, and Amnarillaeus Antonnus. Amnar was no master, just a knight, but he partook of this meeting as Carolus' proxy, for Carolus had remained in Aestia, committed to his rescue of Aleanna.
+
+Masters Ioan Custonius, Kinayos Metalon, Brutus Uroquus, Oricalcius Primus, and Tårwald Heyljefysson had all died in the past month, slain by Ratulic assassins, or monstrous agents of Nemon. Nereus himself had almost died in Portus Arielae, but he was alert, and he caught his would-be killer just in time to force the vampire into a duel--a duel which Nereus only barely won. And Debye, and many other wives of the men of the Brotherhood, were driven to grief as the reality of being hunted became apparent. 
+
+*We've enjoyed much peace,* Amnar thought. *They are used to taking life for granted.* But Brotherhood knights had long died before old age wore them, and their widows mourned them, but with pride. Indeed, few women would be honored more among the Brotherhood than the widows of those who fell in war against evil.
+
+It felt almost childish to think of such times, the days of their ancestors, of those embellished and hagiographies, as relating to the present day. *Those men were virtuous, and we are weak. Who are we to play at such things?* he whispered to himself. 
+
+Ah, yes, old familiar doubt--no longer friend, no longer foe, but there all the same. *Are we not like children playing pretend?*
+
+The journey from the Urbecora had been swift, and tiresome, and painful, but without obstacle. From the lakeside town of Luria, he and Carolus traveled by carriage until they reached the horsemistress Ayla's homestead, northeast of the city of Cactu. There, they dined with her, and rested, and reminisced about the tranquil days tutoring the Macander children in the Daebariae. She tended to Amnar's wounds, applying her knowledge of herbs, too. 
+
+It had riddled Amnar with guilt to pause at Ayla's ranch, though it had been a necessity, for the next day the two Brotherhood men departed with four of her horses, and they made the utmost haste for Portus Arielae, even as the Legion approached it. It was the gods' good graces that the Legion opted not to risk sending their cavalry ahead.
+
+Three days ago, Amnar and Carolus arrived in Arielae, and mere hours later, Amnar and Nereus were aboard a bireme, packed full of the Brotherhood's most precious treasures and archives (that which they dared not destroy or leave behind in the Daebariae).
+
+He had arrived in Gora not half a day before this meeting.
+
+Now, five men stood on the beach.
+
+"We do not have many options," Grandmaster Vitu declared, opening the discussion. He was the eldest (Old Holtarna not withstanding) as well as their leader, a man weathered and yet not lacking for livelihood, even as he entered his ninth decade. "The Navy will no doubt arriving here, in force, in weeks, if not sooner." 
+
+"Our knights and apprentices are dispersed, hiding among the Republic's citizens," Sericles summarized. He was rector of the Academia, and Vitu's second, and finishing Vitu's thoughts was as natural as breath to him. "We are outlaws to the Senate. A renewed preternatural threat hunts us as we have not been hunted in generations."
+
+"We might yet negotiate some peace with the Optimates," Vitu said. He preferred caution, and still hoped for a less perilous path. "We should not be so quick to launch into a war we almost certainly will not win." 
+
+"At best, they will but lie to us," Nereus said, sadness in his voice. "If we want peace with them, we would need leverage that we don't have."
+
+"Perhaps we might seek refuge in the court of Emperor Alamjaka of Angwor?" Vitu offered, but he shook his head before any could reply to such a notion. "Forgive this cowardly old man."
+
+"There is nothing to forgive, Grandmaster," Amnar said. "Carolus entertained such fantasies too. Even I have in my dryest moments."
+
+"We would, of course, first rescue our Protector and his sister," Vitu reminded him, gently smiling. "The Jade Emperor would sell us to Doxe Lancus in a heartbeat."
+
+"Indeed," Holtarna said. "In truth, we have but two options, and each of you already knows it--voluntary dissolution, or victory in war."
+
+"And it is our Protector's will that we wage war," Nereus reminded Vitu and Sericles.
+
+"I cannot order my men to near certain death," Vitu said.
+
+"That order has already been given," Holtarna countered.
+
+"Still..." Vitu cast his eyes downward, into the white sand. "Again...apologies...I have lost many friends and...men like sons to me."
+
+"Alé is like a son to me," Amnar said, before he could think not to. 
+
+"As our brothers trickle into Helyopol, disguised as travellers and merchants and sailors," Sericles said, "many will be killed yet. Their wives will be widows. Our novices will not be spared. But...are we not a warrior people? The Protector has given his order, and we have relayed it. We cannot rescind it."
+
+"Nor am I proposing we do so..." Vitu clarified. "I never wished to be a war leader. Not in a war against our own countrymen. I do know, though, that such a war has come to us..."
+
+A red crab scuttled into their midst, and cut through their circle, going on about its way. 
+
+"Perhaps it is hubris," Nereus added, having overheard all these idle mumblings, these discharges of doubt and love of comfort. But, as he spoke his suggestion, Nereus' face was steel, marred and weathered by fresh scars, cut into his cheek and nose by a Ratul's poisoned blade. Not one hour earlier, Amnar had overheard as Nereus had said his comforting words, and issued his gentle commands, to his Debye. Indeed, they spoke aloud doubt, not so much for the sake of exploring it, but to acknowledge it. It did no good to try and deny its presence.
+
+"Surely, it is folly," Amnar said, his voice picking up, remembering Carolus' proxy. And he cracked a smile. That old smile, that Nereus had seen a thousand times, in the Academia, out hunting demons and sorcerers and monster...albeit now with a few more wrinkles about its edges.
+
+"Let it be then Heaven's folly," Nereus offered. For they were to do what they were to do for the sake of the love of their friend and lord. "For the son of Almius," Nereus proposed.
+
+"For Alé," Holtarna mused.
+
+And the other masters, and Vitu too, struck their chests and extended their arms in honor of their Protector. And they cast aside their doubts, for the moment, and renewed their oaths of obedience to the Macandri, and to the Forgotten Heart.
+
+\*\*\*
+
+<!--Debye scene; cf. Ch. 37 in the 2024 version.-->
+
+<br>
 
