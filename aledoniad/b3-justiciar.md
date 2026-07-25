@@ -1597,7 +1597,7 @@ With a groan, he shook his head, and whispered a chastisement to himself, before
 
 The night awakened far above, one star at a time. The frimament awakened amid the darkening violet and red of dusk. Five men met on the beach, calm waves lapping cooling sands. No refreshments, no attending servants, accompanied them--these men, the last five masters of the Brotherhood of the Forgotten Heart. On that beach stood Nereus Balbus, Old Holtarna, Grandmaster Vitu, Vicemaster Sericles Nuvus, and Amnarillaeus Antonnus. Amnar was no master, just a knight, but he partook of this meeting as Carolus' proxy, for Carolus had remained in Aestia, committed to his rescue of Aleanna.
 
-Masters Ioan Custonius, Kinayos Metalon, Brutus Uroquus, Oricalcius Primus, and Tårwald Heyljefysson had all died in the past month, slain by Ratulic assassins, or monstrous agents of Nemon. Nereus himself had almost died in Portus Arielae, but he was alert, and he caught his would-be killer just in time to force the vampire into a duel--a duel which Nereus only barely won. And Debye, and many other wives of the men of the Brotherhood, were driven to grief as the reality of being hunted became apparent. 
+Masters Ioan Custonius, Kinayos Metalon, Brutus Uroquus, Oricalcius Primus, and Tårwald Heyljefysson had all died in the past month, slain by Ratulic assassins, or monstrous agents of Nemon. Nereus himself had almost died in Portus Arielae, but he was alert, and he caught his would-be killer just in time to force the vampire into a duel--a duel which Nereus only barely survived. And Debye, and many other wives of the men of the Brotherhood, were driven to grief as the reality of being hunted became apparent. 
 
 *We've enjoyed much peace,* Amnar thought. *They are used to taking life for granted.* But Brotherhood knights had long died before old age wore them, and their widows mourned them, but with pride. Indeed, few women would be honored more among the Brotherhood than the widows of those who fell in war against evil.
 
@@ -1659,7 +1659,35 @@ And the other masters, and Vitu too, struck their chests and extended their arms
 
 \*\*\*
 
-<!--Debye scene; cf. Ch. 37 in the 2024 version.-->
+Debye, Mehan wife of Sericles, Claudia wife of Palmer, and several other knights' wives, as well as Ramye and Debina, prepared the next morning's meal for the men who had arrived on that Bireme earlier in the day.
+
+They kneaded dough, and they chopped herbs and vegetables from Holtarna's garden. They filleted mackerel, and laid it on the smoke rack. And they hauled out the amphora of sweet wine and of fish sauce, and drew non-salted water from a well uphill. 
+
+In the shadow of Holtarna's obsidian tower, Palmer Balbus, a knight of the Brotherhood, owned a small beachside villa. There, these men and their families had taken refuge, branded outlaws, hunted by the Legion. In its grand kitchen, their wives and their servants labored.
+
+Debye had been there when that man--that pale, blood-eyed man--slipped into the rented room where she slept beside her husband, their children, and Ramye, and Uli, sleeping on neaby beds or furs. In the moonlight which did manage to enter through the linen curtains, she had seen the visitor in armor like a beetle's shell--black like her husband's adamantine lorica. She had been paralyzed with raw, overwhelming fear, her heart racing like a cornered hare's. It beheld her like prey, and she felt her humanity stripped away by its gaze. She was not its mark.
+
+She recalled, as she mixed another measure of flour and water into a new bowl, how Nereus had moved so swiftly from her side to the pale man, his dagger's thrust dodged with ease, that she did not notice how he had made such a movement. 
+
+The pale man was fast, and he swung a blade of black glass so swiftly, that she only knew it had swung because Nereus had caught its wrist in his hand. But not before the pale man had sliced open her husband's face. He bled openly onto the inn's floorboards, onto Ramye's blankets. Everyone in the room scrambled awake. Two knights, armored and alert, bursted into their room--they had been guarding their door--and the pale man kicked Nereus away and fled out the room's small window in a flash.
+
+Nereus had later explained that it had been *Ratul*, a vampire. 
+
+A splash of oil, a pinch of ground saffron and pepper, and she kept stirring the mixture into dough. She was cooking for men she hated. She had never seen a vampire, she had never been so terrified that her legs and arms would not move, blood had never spilt onto her servantwoman's bedding, her children had never had to flee their home. She missed her father and mother, and her aunts, and her girlfriends in the Louka Koniyes baths complex. These Brotherhood women, she had met some of them before, when they visited Helyopol, or when she'd visit Aestia with Nereus. But they weren't family. They were practically strangers.
+
+She spotted Uli and one of the knights' daughters, similar in age, playing in the hall just outside the villa's kitchen. She hated him, and she hated that she hated him. He was one of the sweetest little boys she had ever met. Grateful for a family to call his own, eager to please, quick to learn from Ramye. Nereus was beginning to treat him almost as he had treated their own children when they were younger. But Uli had been brought to her house by the foolishness of Aledonus Macander.
+
+Innocent children died everywhere and in all times. It was sad, but *her* children had not been in danger. *Her* children had been blessed, with a virtuous father, and good-hearted family. They were safe, and fed, and they had futures. And now...they would be destitute if not dead, sooner or later. 
+
+She ruminated as she continued to mix, and then knead, and then bake, unleavened loaf after unleavened loaf. And when the masters' meeting had ended, she met her husband in their own small room, tucked away in some corner of the villa. 
+
+She curled up against Nereus after he had blown out the candle. She still felt safe when he held her. She felt safe enough to just stop thinking and hating and resenting and worrying. She kept telling him that she loved him, and she was sorry for feeling the way she did. And he would tell her it was okay, and that she had been through too much, and that he was sorry too, and he'd promise to protect her and their children. 
+
+And in the morning, when she woke up alone again, for Nereus always awoke before her, the anxiety would begin anew.
 
 <br>
+
+## Chapter XXXV
+03 Mid-Spring IA129
+
 
