@@ -312,3 +312,5 @@ He sat still, and cleared his mind using the method Old Holtarna had taught him,
 
 But he chose once more to say nothing, and he mounted Fuertitu, and slowly returned to his camp, in time to process the suspects his men had gathered up.
 
+<br>
+

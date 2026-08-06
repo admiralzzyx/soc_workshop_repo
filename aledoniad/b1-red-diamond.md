@@ -1438,4 +1438,5 @@ The crowd anticipated his words in silence. He could hear the birds singing. "I 
 
 He turned around, and saw a furious Vares, flanked on each side by a guard. "Get out of *my* palace you gods-damned imbecile." Aledonus did so, escorted by one of the guardsmen. He heard the crowd behind him laughing hysterically. He heard them jeer *Hail! The Hero of Helyopol!* amid their laughter. They did not stop for a long time.
 
+<br>
 

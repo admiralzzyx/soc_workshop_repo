@@ -2112,3 +2112,5 @@ Mara had not become his; she did not accept his anointing, nor did she drink fro
 
 For several minutes, Nemon stared at her corpse in silence, in disbelief. He did not understand it. Then he let out a piercing scream, and rushed to the nearest of his attendants. Nemon beat on him, and pulled flesh from flesh, spit in his wounds, and crushed his bones. His wrath was not sated, and he beat on the attendant's body until his anger turned to tears and sniveling. 
 
+<br>
+
