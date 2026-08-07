@@ -729,7 +729,7 @@ Saying nothing more, Lira nodded and stood from her stool, and left her plate to
 
 <br>
 
-## Chapter XVIII
+## Chapter XXVIII
 28 Early Spring IA129
 
 For the price of a copper asarius each, not one, but three separate beggars, living in their tents and loitering at their spots by the road to the tannery, had assured Purbakos that the Hero of Helyopol had been arrested by the Watch. The elderly one-eyed, one-armed, vagrant had told Purbakos that he had seen Anax Heremyos enter the city as a boy over six decades before, and that that was the last time Helyopol had ever hosted a heroic sort.
@@ -2130,7 +2130,8 @@ And Aledonus opened his eyes, and he lifted his head. "Yes, Purbakos?"
 
 "I have something I meant to give you, as tribute. It's worth countless denarii, I've not doubt."
 
-He drew the string of the leather pouch on his belt, and he fished from it the red diamond he had taken from Theyomnon. He withdrew it, and opened his hand before the anax-to-be.
+He drew the string of the leather pouch on his belt, and he fished from it
+the red diamond he had taken from Theyomnon. He withdrew it, and opened his hand before the anax-to-be.
 
 Aledonus laughed. Not bitterly, but the kind that loosens the shoulders and makes everyone around smile. Indeed, his friends joined him in laughing, and then Ariela and Purbakos joined too, though Purbakos did not understand.
 
@@ -2138,7 +2139,7 @@ Aledonus took the diamond, and he thanked Purbakos, as the laughter finally ease
 
 \*\*\*
 
-The last candle she would ever light in Helyopol flickered over the papyri on Lira's desk, in her apartment in Old Helyopol. She sat at it, going over it all, not so much reading as staring at the ink. When the trial ended, she wasted no time. The promissory note cleared, and she had the five hundred thousand denarii moved from Aledonus' account into her own. She was a very wealthy woman now. A pouch of golden aurei, withdrawn yesterday, also sat on her desk. 
+The last candle she would ever light in Helyopol flickered over the papyri on Lira's desk, in her apartment in Old Helyopol. She sat at it, going over it all, not so much reading as staring at the ink. When the trial ended, she wasted no time. The promissory note cleared, and she had the five hundred thousand denarii moved from Aledonus' account into her own. She was a very wealthy woman now. A pouch of golden aurei, withdrawn yesterday, also sat on her desk. And also a summons from Ilicia, which she ignored.
 
 She looked at another papyrus scrap. A correspondence, which had arrived two days ago, from the town of *Gorgôdrekô*, on the island of Gora. A merchant named Marius had informed her that an old shop therein was for sale, pending payment.
 
