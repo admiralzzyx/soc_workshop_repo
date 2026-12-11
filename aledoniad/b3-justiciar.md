@@ -19,7 +19,7 @@ Ariela--physician, researcher, and mortician--did not like to converse when she 
 
 Long ago, Ariela had a couch moved into this mortuary, for she realized she would spend entire nights working in it, as it also housed her private collection of codices, scrolls, and alchemical supplies. On this couch, Amnar had spent the past night. And it was no plain bench, but rather its frame had been carved ornately and lacquered, and its cushion was stuffed, not with straw, but with down. Though she spent much of her time among the dead, Ariela was a daughter of noble birth, and humbly preferred the finer things of life.
 
-The couch was opposite the rows of coffins where she stored the corpses. The smell of embalming fluid mixed with herbal aromatics, and just a bit of the city's smell too, permeated the dark chamber; Ariela tended to his wounds by candlelight, though outside it was daytime. The high windows' shutters she always kept more closed than not.
+The couch was opposite the rows of coffins, which she used to store corpses (though those were in another chamber). The smell of embalming resins and spirits mixed with herbal aromatics, and just a bit of the city's smell too, permeated the dark chamber; Ariela tended to his wounds by candlelight, though outside it was daytime. The high windows' shutters she always kept more closed than not. 
 
 She finished applying the poultice, and then sat on one of the coffins opposite him, crossing her legs under her long dress. "That should do it for the time being," she said.
 
@@ -27,7 +27,7 @@ She finished applying the poultice, and then sat on one of the coffins opposite 
 
 "Last night you lost a lot of blood. Now, you're swollen all over, and your arms, legs, and back are covered in bandages. No ligaments nor important nerves were severed, so, most likely, you won't become a cripple. You also took an axe to your back, broke several ribs, and should be dead, but all of that will heal with a lot of time and care, and with Brotherhood healing meditations. It will hurt for the rest of your life after that. As for before that, everything else will hurt. Oh, and it's also too early to know if you'll die from an infection or not. So, all things considered, my professional opinion is that the gods favored you last night, Amnar."
 
-"No," he said, "rather, I owe them yet. Until I have paid that debt, they will not let me take my rest." He stood, forcing himself up, and then paced about to let the blood flow through his body. Pain, naturally. He groaned. "No, indeed, I have much still to pay." Amnar did not hesitate to return to the couch. "How have things been going for you since we last spoke? It's been a while."
+"No," he said, "rather, I owe them yet. Until I have paid that debt, they will not let me take my rest." He stood, forcing himself up, and then paced about to let the blood flow through his body. Pain, naturally, and diziness. He groaned, one hand pressing against a wall as he moved. "No, indeed, I have much still to pay." Amnar did not hesitate to return to the couch. "How have things been going for you since we last spoke? It's been a while."
 
 "For the most part, this profession continues to afford me solitude," she said. "Don't worry about me, Amnar. I'm happy." She could doubtless sense the fury storming beneath his calm demeanor. He knew she did not want to burden him further.
 
@@ -71,7 +71,7 @@ But Amnar did not change his mind.
 
 "I will prepare what potions and poultices I can for your journey." She went to her things, the shelves of vials and jar, and began to fill a pouch, which she in-turn placed inside of Amnar's rucksack. She handed it all to him.
 
-"So much remains to be done," Amnar said. He slung his rucksack's straps over his shoulders, and tightened them. "The dangers we face have only just begun." He fastened his cloak, and Ariela provided him with a broad-rimmed hat and a walking stick, capped in bronze--the head of a snarling hound. He used it to pull himself to his feet. The three of them made a quick sacrifice of incense and fragrant cakes to Ludonia, for safe travels, and then Amnar began his departure from Helyopol.
+"So much remains to be done," Amnar said. He slung his rucksack's straps over his shoulders, and tightened them, grunting through clenched teeth and fists. "The dangers we face have only just begun." He fastened his cloak, and Ariela provided him with a broad-rimmed hat and a walking stick, capped in bronze--the head of a snarling hound. He used it to pull himself to his feet. The three of them made a quick sacrifice of incense and fragrant cakes to Ludonia, for safe travels, and then Amnar began his departure from Helyopol.
 
 \*\*\*
 
@@ -2128,10 +2128,9 @@ Purbakos then remembered.
 
 And Aledonus opened his eyes, and he lifted his head. "Yes, Purbakos?"
 
-"I have something I meant to give you, as tribute. It's worth countless denarii, I've not doubt."
+"I have something I meant to give you, as tribute. It's worth countless denarii, I've no doubt."
 
-He drew the string of the leather pouch on his belt, and he fished from it
-the red diamond he had taken from Theyomnon. He withdrew it, and opened his hand before the anax-to-be.
+He drew the string of the leather pouch on his belt, and he fished from it the red diamond he had taken from Theyomnon. He withdrew it, and opened his hand before the anax-to-be.
 
 Aledonus laughed. Not bitterly, but the kind that loosens the shoulders and makes everyone around smile. Indeed, his friends joined him in laughing, and then Ariela and Purbakos joined too, though Purbakos did not understand.
 
